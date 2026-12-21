@@ -9,13 +9,35 @@
   <title>Mysteries - SS</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/maskable-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div id="abertura" class="abertura" aria-hidden="true">
+    <div class="tape-strip t1"> CENA DO CRIME · NÃO ULTRAPASSE · CENA DO CRIME · NÃO ULTRAPASSE · CENA DO CRIME · NÃO ULTRAPASSE · CENA DO CRIME · NÃO ULTRAPASSE ·</div>
+    <span class="brand xl">
+      <span class="brand-name">Mysteries</span>
+      <span class="brand-sub"><span class="brand-ss">S&amp;S</span> Siena &amp; Schwaab</span>
+    </span>
+    <p class="hero-tag">Abrindo o dossiê…</p>
+    <div class="tape-strip t2"> CENA DO CRIME · NÃO ULTRAPASSE · CENA DO CRIME · NÃO ULTRAPASSE · CENA DO CRIME · NÃO ULTRAPASSE · CENA DO CRIME · NÃO ULTRAPASSE ·</div>
+  </div>
+  <script>
+    // Tela de abertura: some quando o app está pronto (mínimo de 1,2 s) ou, se algo falhar, em 8 s.
+    window.fecharAbertura = () => {
+      const el = document.getElementById('abertura');
+      if (!el) return;
+      setTimeout(() => {
+        el.classList.add('saindo');
+        setTimeout(() => el.remove(), 350);
+      }, Math.max(0, 1200 - performance.now()));
+    };
+    setTimeout(window.fecharAbertura, 8000);
+  </script>
   <header class="topbar">
     <div class="logo" id="logo"><span class="logo-m">Mysteries</span><span class="logo-ss"> - SS</span></div>
     <nav id="nav"></nav>

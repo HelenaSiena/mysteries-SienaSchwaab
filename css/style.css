@@ -672,7 +672,7 @@ details.suspect summary::-webkit-details-marker { display: none; }
 .brand.lg .brand-name { font-size: 28px; padding: 8px 14px 6px 16px; border-width: 3px; }
 .brand.xl, .brand.lg { flex-direction: column; gap: 14px; }
 .brand.xl .brand-name {
-  font-size: clamp(34px, 11vw, 52px);
+  font-size: clamp(22px, calc((100vw - 88px) / 7.6), 60px); /* cabe na largura de qualquer celular */
   padding: 12px 20px 9px 24px;
   border-width: 4px;
   border-style: double;
@@ -686,14 +686,15 @@ details.suspect summary::-webkit-details-marker { display: none; }
 body.is-gate .topbar { display: none; }
 .hero {
   position: relative;
-  min-height: calc(100svh - 32px);
+  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
   gap: 18px;
-  padding: 40px 6px 24px;
+  padding: calc(104px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) calc(104px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
   overflow: hidden;
 }
 .hero::before {
@@ -706,8 +707,6 @@ body.is-gate .topbar { display: none; }
   pointer-events: none;
   z-index: -1;
 }
-.hero-sm { min-height: auto; padding-top: 48px; }
-.hero-mark { margin-top: 30px; }
 .hero-title { font-size: 26px; margin: 4px 0 0; }
 .hero-tag { font-style: italic; color: #d9cdb8; margin: 0; font-size: 15px; opacity: 0.9; }
 .hero-tag.left { text-align: left; color: var(--amber); }
@@ -725,8 +724,8 @@ body.is-gate .topbar { display: none; }
   padding: 7px 0;
   box-shadow: 0 6px 18px #000a;
 }
-.tape-strip.t1 { top: 4%; transform: rotate(-7deg); }
-.tape-strip.t2 { bottom: 5%; transform: rotate(5deg); opacity: 0.85; }
+.tape-strip.t1 { top: calc(34px + env(safe-area-inset-top)); transform: rotate(-7deg); }
+.tape-strip.t2 { bottom: calc(34px + env(safe-area-inset-bottom)); transform: rotate(5deg); opacity: 0.85; }
 .access-card {
   width: 100%;
   max-width: 380px;
@@ -735,13 +734,14 @@ body.is-gate .topbar { display: none; }
   border: 1px solid var(--line);
   border-top: 3px solid var(--red2);
   border-radius: 14px;
-  padding: 18px 18px 4px;
+  padding: 18px;
   box-shadow: 0 18px 50px #000c;
   backdrop-filter: blur(4px);
 }
 .access-head { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; font-size: 13px; color: var(--amber); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; }
 .access-card input { font-size: 22px; letter-spacing: 0.4em; text-align: center; padding: 14px; }
-.access-card .error { text-align: center; min-height: 1.4em; }
+.access-card .error { text-align: center; margin: 12px 0 0; }
+.access-card .error:empty { display: none; }
 .badge-card { display: flex; align-items: center; gap: 12px; text-align: left; padding: 14px 18px; min-width: 150px; }
 .badge-card small { color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; font-size: 11px; }
 .case-no { display: inline-block; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #111; background: var(--amber); padding: 3px 8px; border-radius: 3px; font-weight: 800; transform: rotate(-1.5deg); margin-bottom: 8px; }
@@ -750,3 +750,27 @@ body.is-gate .topbar { display: none; }
 .mode-card { position: relative; overflow: hidden; min-height: 150px; background: linear-gradient(160deg, #221c26, #141118); }
 .mode-card::before { content: ""; position: absolute; top: 12px; right: -26px; width: 100px; height: 14px; background: repeating-linear-gradient(135deg, #f5c518 0 10px, #111 10px 20px); transform: rotate(35deg); opacity: 0.8; }
 .mode-card:active { transform: scale(0.98); }
+
+/* v8: telas de entrada de ponta a ponta e abertura */
+body.is-gate main { max-width: none; padding: 0; }
+.access-card { max-width: 420px; }
+.abertura {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 46%, #4a0d15 0%, var(--bg) 60%);
+  transition: opacity 0.35s;
+}
+.abertura.saindo { opacity: 0; pointer-events: none; }
+@media (max-width: 400px) { .topbar .brand-sub { display: none; } }
+@media (prefers-reduced-motion: reduce) { .brand.xl .brand-name { animation: none; } }
+@media (max-width: 359px) {
+  .topbar .brand-name { font-size: 13px; letter-spacing: 0.1em; }
+  #nav { gap: 4px; }
+}

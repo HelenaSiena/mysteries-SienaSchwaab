@@ -197,7 +197,7 @@ async function alertUser(msg) {
   if (settings.notify && document.hidden && 'Notification' in window && Notification.permission === 'granted') {
     try {
       const reg = await navigator.serviceWorker.ready;
-      reg.showNotification('Mysteries - SS', { body: msg, icon: 'icon.svg', tag: 'mysteries' });
+      reg.showNotification('Mysteries - SS', { body: msg, icon: 'icons/icon-192.png', tag: 'mysteries' });
     } catch { /* sem notificação */ }
   }
 }
@@ -1437,4 +1437,4 @@ document.addEventListener('visibilitychange', () => {
   }
 });
 
-boot();
+boot().finally(() => window.fecharAbertura?.());
