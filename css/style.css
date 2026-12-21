@@ -595,3 +595,55 @@ details.suspect summary::-webkit-details-marker { display: none; }
 .case-icon { color: var(--amber); }
 .case.played { opacity: 0.75; }
 .case-cover { border-color: var(--amber); }
+
+/* ---------- v5: modo de jogo, níveis recolhíveis, chamar atenção ---------- */
+.mode-hero h2 { font-size: 26px; }
+.mode-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0; }
+.mode-card {
+  font: inherit;
+  color: var(--text);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 14px;
+  border-radius: 16px;
+  border: 2px solid var(--line);
+  background: var(--panel2);
+  cursor: pointer;
+}
+.mode-card.on { border-color: var(--amber); box-shadow: 0 0 18px #f5a62333; }
+.mode-card strong { font-size: 17px; }
+.mode-icon .material-symbols-outlined { font-size: 34px; color: var(--amber); }
+
+.level-head {
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: none;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  text-align: left;
+}
+.level-head > .material-symbols-outlined { margin-left: auto; color: var(--muted); }
+.level.open { border-color: #3a3140; }
+.level .case-list { margin-top: 10px; }
+
+.link { font: inherit; background: none; border: none; color: var(--amber); text-decoration: underline; cursor: pointer; padding: 0; }
+.mode-line { margin: 4px 4px 0; }
+
+.sent { border-bottom: 1px dotted #b3121d66; }
+.nudge { margin-top: 12px; animation: shake 1.2s ease-in-out infinite; }
+@keyframes shake {
+  0%, 80%, 100% { transform: none; }
+  84% { transform: rotate(-2deg); }
+  88% { transform: rotate(2deg); }
+  92% { transform: rotate(-2deg); }
+}
+.seal-stamp { letter-spacing: 0.14em; }
+
+@media (max-width: 360px) { .mode-grid { grid-template-columns: 1fr; } }

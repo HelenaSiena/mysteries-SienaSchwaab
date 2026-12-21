@@ -27,8 +27,11 @@ const nav = document.getElementById('nav');
 const toastEl = document.getElementById('toast');
 
 const st = {
-  view: 'game',
+  view: 'mode',
   match: null,
+  openLevel: null,
+  nudgeTimer: null,
+  lastNudge: 0,
   caseData: null,
   registry: [],
   history: [],
@@ -47,7 +50,7 @@ const st = {
 };
 let player = localStorage.getItem(KEYS.player);
 let unlocked = sessionStorage.getItem(KEYS.unlocked) === '1';
-let settings = { notify: false, sound: true, test: false, ...JSON.parse(localStorage.getItem(KEYS.settings) || '{}') };
+let settings = { notify: false, sound: true, test: false, playMode: null, ...JSON.parse(localStorage.getItem(KEYS.settings) || '{}') };
 const saveSettings = () => localStorage.setItem(KEYS.settings, JSON.stringify(settings));
 
 // No modo teste, uma pessoa pode responder pelos dois.
@@ -55,6 +58,8 @@ const me = () => (settings.test && st.actingAs) || player;
 const partnerOf = (p) => PLAYERS.find((x) => x !== p);
 const matchDocId = () => (settings.test ? `${config.matchId}-teste` : config.matchId);
 const historyDocId = () => (settings.test ? 'historico-teste' : 'historico');
+const isRemote = () => settings.playMode === 'remote';
+const NUDGE_AFTER = 5 * 60 * 1000;
 
 /* ---------- utilidades ---------- */
 
@@ -189,6 +194,7 @@ function notifyChanges(old, m) {
   const newPings = (m.pings || []).slice((old.pings || []).length).filter((p) => p.from !== me());
   newPings.forEach((p) => {
     if (p.emoji === '📣') alertUser(`${p.from} está chamando você para jogar!`);
+    else if (p.emoji === '⏰') { alertUser(`${p.from} está esperando você responder há mais de 5 minutos! ⏰`); navigator.vibrate?.([300, 150, 300, 150, 300]); floatEmoji('⏰'); }
     else { floatEmoji(p.emoji); beep(880, 0.2); }
   });
   const newChat = (m.chat || []).slice((old.chat || []).length).filter((c) => c.from !== me());
@@ -432,11 +438,11 @@ window.addEventListener('popstate', (e) => {
     history.pushState({ view: st.view }, '');
     return;
   }
-  st.view = e.state?.view || 'game';
+  st.view = e.state?.view || 'mode';
   render();
 });
 history.replaceState({ root: true }, '');
-history.pushState({ view: 'game' }, '');
+history.pushState({ view: 'mode' }, '');
 
 /* ---------- visualizador de imagem ---------- */
 
@@ -508,7 +514,7 @@ const caseHeader = (c) => `
   <header class="case-head">
     <span class="tape"></span>
     <h1>${esc(c.title)}</h1>
-    <p class="muted">${levelChip(c.level)} · ${c.rounds.length} rodadas${st.match?.killer ? ` · ${icon('skull')} assassino` : ''}${st.match?.remote ? ` · ${icon('wifi')} a distância` : ''}</p>
+    <p class="muted">${levelChip(c.level)} · ${c.rounds.length} rodadas${st.match?.killer ? ` · ${icon('skull')} assassino` : ''}${isRemote() ? ` · ${icon('wifi')} a distância` : ''}</p>
     ${st.match ? progressBar(c, st.match) : ''}
   </header>`;
 
@@ -521,7 +527,7 @@ function partnerStatus(m, c, round) {
   const card = (p) => {
     let status;
     if (ks.dead[p]) status = `${icon('skull')} fora do jogo`;
-    else if (ans[p]) status = `${icon('lock')} resposta lacrada`;
+    else if (ans[p]) status = `${icon('check_circle')} respondido`;
     else status = `${icon('search')} investigando…`;
     return `
       <div class="pcard ${ans[p] ? 'ready' : ''} ${ks.dead[p] ? 'dead' : ''}">
@@ -533,6 +539,7 @@ function partnerStatus(m, c, round) {
 }
 
 function reactionsBar() {
+  if (!isRemote()) return '';
   return `
     <section class="reactions">
       ${REACTIONS.map((e) => `<button class="react" data-act="react" data-emoji="${e}" title="Mandar ${e}">${e}</button>`).join('')}
@@ -540,7 +547,7 @@ function reactionsBar() {
 }
 
 function chatPanel(m) {
-  if (!m.remote) return '';
+  if (!isRemote()) return '';
   const msgs = (m.chat || []).slice(-40);
   const who = me();
   return `
@@ -578,8 +585,7 @@ function dossierItem(d, isNew) {
     art = `<div class="photo-art">${icon('photo_camera')}<span>${esc(d.caption || '')}</span></div>`;
   }
   return `
-    <article class="doc ${esc(d.type)} ${isNew ? 'is-new' : ''}">
-      ${isNew ? '<span class="stamp-new">NOVO</span>' : ''}
+    <article class="doc ${esc(d.type)}">
       <header>${icon(DOC_ICON[d.type] || 'folder')}<h4>${esc(d.title)}</h4></header>
       ${art}
       ${storyText(d.body, d.title)}
@@ -624,6 +630,20 @@ function dangerPanel(m, c) {
       <span class="dots">${'●'.repeat(ks.errors[who])}${'○'.repeat(ks.limit - ks.errors[who])}</span>
       <span class="muted small">${ks.limit - ks.errors[who]} erro(s) até o assassino chegar em você</span>
     </section>`;
+}
+
+// Chamar atenção: só a distância e depois de 5 minutos esperando o outro.
+function nudgeButton(m, key, done) {
+  if (!isRemote() || done) return '';
+  const since = m.times?.[key]?.[me()];
+  if (!since) return '';
+  const waited = Date.now() - new Date(since).getTime();
+  if (waited < NUDGE_AFTER) {
+    clearTimeout(st.nudgeTimer);
+    st.nudgeTimer = setTimeout(render, NUDGE_AFTER - waited + 500);
+    return `<p class="muted small">${icon('timer')} Se ${esc(partnerOf(me()))} demorar mais de 5 minutos, você poderá chamar a atenção.</p>`;
+  }
+  return `<button class="btn danger big-btn nudge" data-act="nudge">⏰ Chamar a atenção de ${esc(partnerOf(me()))}</button>`;
 }
 
 const deathBox = (c, round) => `
@@ -686,6 +706,13 @@ function renderSettings() {
       </div>
     </section>
     <section class="panel">
+      <h3>Modo de jogo</h3>
+      <div class="chips">
+        <button class="chip ${settings.playMode === 'together' ? 'on' : ''}" data-act="set-mode" data-mode="together">${icon('wine_bar')} Jogando juntinhos</button>
+        <button class="chip ${settings.playMode === 'remote' ? 'on' : ''}" data-act="set-mode" data-mode="remote">${icon('wifi')} Jogar a distância</button>
+      </div>
+    </section>
+    <section class="panel">
       ${toggleRow('notify', 'Notificações', 'Avisa quando o outro responder, mandar mensagem ou chamar você, com o app aberto ou em segundo plano.')}
       ${toggleRow('sound', 'Som do app', 'Toca um aviso curto quando algo acontece na partida.')}
       ${toggleRow('test', 'Modo teste', 'Para testar sozinha: você responde pelos dois jogadores, numa partida separada da partida real.')}
@@ -699,10 +726,14 @@ function renderPick() {
   const played = new Set(st.history.map((h) => h.caseId));
   const sections = LEVELS.map((l) => {
     const list = st.registry.filter((c) => (c.level || 'easy') === l.id);
+    const open = st.openLevel === l.id;
     return `
-      <section class="panel">
-        <h3>${levelChip(l.id)} <span class="muted small">${l.min} a ${l.max} rodadas</span></h3>
-        ${list.length
+      <section class="panel level ${open ? 'open' : ''}">
+        <button class="level-head" data-act="toggle-level" data-level="${l.id}">
+          ${levelChip(l.id)} <span class="muted small">${l.min} a ${l.max} rodadas · ${list.length} casos</span>
+          ${icon(open ? 'expand_less' : 'expand_more')}
+        </button>
+        ${!open ? '' : list.length
           ? `<ul class="case-list">${list.map((c) => `
               <li><button class="case ${played.has(c.id) ? 'played' : ''}" data-case="${esc(c.id)}">
                 <span class="case-icon">${icon(played.has(c.id) ? 'task_alt' : 'folder_special')}</span>
@@ -721,8 +752,10 @@ function renderPick() {
       ${st.match ? `
         <button class="btn primary" data-act="continue">${icon('play_arrow')} Voltar para a partida atual</button>
         <button class="btn danger" data-act="restart">${icon('restart_alt')} Reiniciar esta história</button>` : ''}
-      ${callButtons()}
+      ${isRemote() ? callButtons() : ''}
     </section>
+    <p class="muted small mode-line">Modo: <strong>${isRemote() ? 'Jogar a distância' : 'Jogando juntinhos'}</strong> · <button class="link" data-go="mode">trocar</button></p>
+    <p class="muted small">Toque num nível para ver os casos.</p>
     ${sections}
     <section class="panel">
       <h3>${icon('auto_stories')} Gerar uma história extra</h3>
@@ -731,6 +764,30 @@ function renderPick() {
         ${LEVELS.map((l) => `<button class="chip ${st.storyLevel === l.id ? 'on' : ''}" data-act="story-level" data-level="${l.id}">${l.name}</button>`).join('')}
       </div>
       <button class="btn danger" data-act="gen-story">${icon('auto_awesome')} Gerar história ${levelOf(st.storyLevel).name}</button>
+    </section>`;
+}
+
+function renderMode() {
+  const mode = settings.playMode;
+  const card = (id, ic, title, desc) => `
+    <button class="mode-card ${mode === id ? 'on' : ''}" data-act="mode" data-mode="${id}">
+      <span class="mode-icon">${icon(ic)}</span>
+      <strong>${title}</strong>
+      <span class="muted small">${desc}</span>
+    </button>`;
+  app.innerHTML = `
+    ${testBar()}
+    <section class="panel mode-hero">
+      <p class="q-label">Olá, ${esc(player)}</p>
+      <h2>Como vamos jogar hoje?</h2>
+      <div class="mode-grid">
+        ${card('together', 'wine_bar', 'Jogando juntinhos', 'Lado a lado, cada um no seu celular. Vocês conversam ao vivo.')}
+        ${card('remote', 'wifi', 'Jogar a distância', 'Cada um em um lugar: conversa no app, emojis e chamar o outro.')}
+      </div>
+      ${st.match && mode ? `<button class="btn primary big-btn" data-act="continue">${icon('play_arrow')} Voltar para a partida atual</button>` : ''}
+    </section>
+    <section class="panel">
+      <button class="btn" data-go="settings">${icon('settings')} Configurações</button>
     </section>`;
 }
 
@@ -750,11 +807,6 @@ function renderSetup() {
         <span><strong>${icon('skull')} Modo assassino</strong><br>
         <span class="muted">Cada resposta errada aumenta o seu perigo. Com ${l.lives} erros, o assassino pega você. Se pegar os dois, ele vence.</span></span>
       </label>
-      <label class="toggle">
-        <input type="checkbox" id="remote-toggle">
-        <span><strong>${icon('wifi')} Jogar a distância</strong><br>
-        <span class="muted">Para quando vocês não estão juntos: abre uma conversa dentro do caso e o botão de chamar o outro.</span></span>
-      </label>
       <button class="btn primary" data-act="start">${icon('play_arrow')} Abrir o caso</button>
       <button class="btn" data-go="pick">Voltar</button>
     </section>`;
@@ -773,7 +825,7 @@ function renderIntro() {
       <article class="doc depoimento intro">${storyText(c.intro?.text || c.synopsis, 'Introdução')}</article>
       <p class="muted hint">${icon('touch_app')} Toque numa frase para anotar no seu caderno.</p>
       ${ans[who]
-        ? `<p class="status">${icon('check_circle')} Você leu.${bothDone ? '' : ' Aguardando o outro jogador…'}</p>`
+        ? `<p class="status">${icon('check_circle')} Você leu.${bothDone ? '' : ' Aguardando o outro jogador…'}</p>${nudgeButton(m, '0', bothDone)}`
         : `<button class="btn primary" data-act="ack-intro">${icon('check')} Li a introdução</button>`}
       ${bothDone ? `<button class="btn primary big-btn" data-act="next-round">${icon('play_arrow')} Começar a rodada 1</button>` : ''}
     </section>
@@ -800,7 +852,7 @@ function renderRound() {
   if (ks.dead[who]) {
     action = deathBox(c, ks.dead[who]);
   } else if (ans[who]) {
-    action = `<div class="sealed"><span class="seal-stamp">LACRADA</span><p class="status">${icon('lock')} Sua resposta está lacrada.${allDone ? '' : ' Aguardando o outro jogador…'}</p></div>`;
+    action = `<div class="sealed"><span class="seal-stamp">RESPONDIDO</span><p class="status">${icon('check_circle')} Sua resposta foi enviada.${allDone ? '' : ' Aguardando o outro jogador…'}</p>${nudgeButton(m, String(r), allDone)}</div>`;
   } else {
     const draft = st.draft?.round === r ? st.draft.value : null;
     action = `
@@ -822,10 +874,10 @@ function renderRound() {
     ${dangerPanel(m, c)}
     <section class="panel round-title">
       <h2>${icon('search')} Rodada ${r} de ${c.rounds.length}</h2>
-      <p class="muted small">Leiam as pistas novas, discutam e respondam lá embaixo. Toque numa frase para anotar.</p>
+      <p class="muted small">Leiam as pistas, discutam e respondam lá embaixo. Toque numa frase para anotar no caderno.</p>
     </section>
     <section class="panel">
-      <h3>${icon('folder_open')} Pistas novas</h3>
+      <h3>${icon('folder_open')} Pistas desta rodada</h3>
       <div class="dossier">${newClues.map((d) => dossierItem(d, true)).join('') || '<p class="muted">Nenhuma pista nova nesta rodada.</p>'}</div>
     </section>
     ${c.intro?.scene ? `
@@ -860,7 +912,7 @@ function renderFinal() {
   if (ks.dead[who]) {
     body = `${deathBox(c, ks.dead[who])}<p class="status">Aguardando a acusação de quem sobreviveu…</p>`;
   } else if ((m.finals || {})[who]) {
-    body = `<div class="sealed"><span class="seal-stamp">LACRADA</span><p class="status">${icon('lock')} Sua acusação está lacrada. Aguardando o outro jogador…</p></div>`;
+    body = `<div class="sealed"><span class="seal-stamp">RESPONDIDO</span><p class="status">${icon('check_circle')} Sua acusação foi enviada. Aguardando o outro jogador…</p>${nudgeButton(m, 'final', false)}</div>`;
   } else {
     const fields = [
       { key: 'culprit', label: 'Culpado', opts: c.suspects.map((s) => ({ value: s.id, label: s.name })) },
@@ -983,7 +1035,7 @@ function renderHistory() {
 }
 
 async function render() {
-  const navItems = [['pick', 'home', 'Casos'], ['history', 'history', 'Histórico'], ['settings', 'settings', 'Configurações']];
+  const navItems = [['mode', 'home', 'Início'], ['pick', 'folder_open', 'Casos'], ['history', 'history', 'Histórico'], ['settings', 'settings', 'Configurações']];
   nav.innerHTML = unlocked && player
     ? navItems.map(([v, i, t]) => `<button class="icon-btn ${st.view === v ? 'on' : ''}" data-go="${v}" title="${t}" aria-label="${t}">${icon(i)}</button>`).join('')
     : '';
@@ -992,6 +1044,7 @@ async function render() {
   if (st.view === 'settings') return renderSettings();
   if (st.view === 'history') return renderHistory();
   if (st.view === 'setup') return renderSetup();
+  if (st.view === 'mode' || !settings.playMode) return renderMode();
   if (!st.match || st.view === 'pick') return renderPick();
   try {
     await ensureCase();
@@ -1070,7 +1123,7 @@ async function nextRound() {
 }
 
 async function ackIntro() {
-  await patch({ [`answers.0.${me()}`]: 'ok' });
+  await patch({ [`answers.0.${me()}`]: 'ok', [`times.0.${me()}`]: new Date().toISOString() });
 }
 
 async function answerRound(form) {
@@ -1081,7 +1134,7 @@ async function answerRound(form) {
   if (m.answers?.[m.round]?.[who]) return render();
   st.draft = null;
   beep(300, 0.25);
-  await patch({ [`answers.${m.round}.${who}`]: choice });
+  await patch({ [`answers.${m.round}.${who}`]: choice, [`times.${m.round}.${who}`]: new Date().toISOString() });
 }
 
 async function answerFinal(form) {
@@ -1090,7 +1143,7 @@ async function answerFinal(form) {
   if (Object.values(vals).some((v) => !v)) return toast('Preencha todos os campos.');
   st.finalDraft = {};
   beep(300, 0.25);
-  await patch({ [`finals.${me()}`]: vals });
+  await patch({ [`finals.${me()}`]: vals, [`times.final.${me()}`]: new Date().toISOString() });
 }
 
 async function sendChat(form) {
@@ -1187,11 +1240,29 @@ async function onClick(e) {
   }
   switch (el.dataset.act) {
     case 'continue': return go('game');
+    case 'mode':
+      settings.playMode = el.dataset.mode;
+      saveSettings();
+      return go(st.match ? 'game' : 'pick');
+    case 'set-mode':
+      settings.playMode = el.dataset.mode;
+      saveSettings();
+      toast(isRemote() ? 'Modo: jogar a distância.' : 'Modo: jogando juntinhos.');
+      return render();
+    case 'toggle-level':
+      st.openLevel = st.openLevel === el.dataset.level ? null : el.dataset.level;
+      return render();
+    case 'nudge': {
+      if (Date.now() - st.lastNudge < 60000) return toast('Espere um minuto antes de chamar de novo.');
+      st.lastNudge = Date.now();
+      await sendPing('⏰');
+      return toast(`Chamada de atenção enviada para ${partnerOf(me())}. ⏰`);
+    }
     case 'restart': return restartMatch();
     case 'start':
       return startMatch(st.pendingCase, {
         killer: document.getElementById('killer-toggle')?.checked,
-        remote: document.getElementById('remote-toggle')?.checked,
+        remote: isRemote(),
       });
     case 'next-round': return nextRound();
     case 'ack-intro': return ackIntro();
@@ -1261,6 +1332,13 @@ function onChange(e) {
 }
 
 document.addEventListener('click', onClick);
+// Toque longo numa frase também anota (no lugar do menu de copiar do navegador).
+document.addEventListener('contextmenu', (e) => {
+  const sent = e.target.closest?.('.sent');
+  if (!sent) return;
+  e.preventDefault();
+  sent.click();
+});
 document.addEventListener('submit', onSubmit);
 document.addEventListener('change', onChange);
 document.addEventListener('input', (e) => { if (e.target.id === 'chat-input') st.chatDraft = e.target.value; });
