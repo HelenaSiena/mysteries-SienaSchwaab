@@ -181,6 +181,41 @@
       "file": "hard-005.json",
       "level": "hard",
       "rounds": 16
+    },
+    {
+      "id": "hard-006",
+      "title": "Consultório 3",
+      "file": "hard-006.json",
+      "level": "hard",
+      "rounds": 16
+    },
+    {
+      "id": "hard-007",
+      "title": "Rádio Ponte Nova",
+      "file": "hard-007.json",
+      "level": "hard",
+      "rounds": 16
+    },
+    {
+      "id": "hard-008",
+      "title": "Barracão da Estrela Azul",
+      "file": "hard-008.json",
+      "level": "hard",
+      "rounds": 16
+    },
+    {
+      "id": "hard-009",
+      "title": "Expedição do Cânion",
+      "file": "hard-009.json",
+      "level": "hard",
+      "rounds": 16
+    },
+    {
+      "id": "hard-010",
+      "title": "A Redação",
+      "file": "hard-010.json",
+      "level": "hard",
+      "rounds": 16
     }
   ]
 }
