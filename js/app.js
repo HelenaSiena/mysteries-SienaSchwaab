@@ -1,4 +1,5 @@
 import config from './config.js';
+import { sceneDataUrl } from './scene.js';
 
 /* ---------- constantes ---------- */
 
@@ -12,12 +13,14 @@ const LEVELS = [
   { id: 'heavy-hard', name: 'Heavy Hard', min: 21, max: 25, lives: 5 },
 ];
 const levelOf = (id) => LEVELS.find((l) => l.id === id) || LEVELS[0];
+const REACTIONS = ['🤔', '😱', '👀', '🔪', '🍷', '😂', '❤️'];
 const KEYS = {
   player: 'mystress.jogador',
   unlocked: 'mystress.desbloqueado',
   settings: 'mystress.config',
 };
 const DOC_ICON = { documento: 'description', depoimento: 'record_voice_over', foto: 'photo_camera', relatorio: 'assignment' };
+const APP_URL = `${location.origin}${location.pathname}`;
 
 const app = document.getElementById('app');
 const nav = document.getElementById('nav');
@@ -38,6 +41,8 @@ const st = {
   actingAs: null,
   draft: null,
   finalDraft: {},
+  chatDraft: '',
+  chatFocus: false,
   myLastUpdate: null,
 };
 let player = localStorage.getItem(KEYS.player);
@@ -47,6 +52,7 @@ const saveSettings = () => localStorage.setItem(KEYS.settings, JSON.stringify(se
 
 // No modo teste, uma pessoa pode responder pelos dois.
 const me = () => (settings.test && st.actingAs) || player;
+const partnerOf = (p) => PLAYERS.find((x) => x !== p);
 const matchDocId = () => (settings.test ? `${config.matchId}-teste` : config.matchId);
 const historyDocId = () => (settings.test ? 'historico-teste' : 'historico');
 
@@ -66,34 +72,78 @@ function toast(msg) {
 }
 const errorBox = (msg) => `<section class="panel"><p class="error">${esc(msg)}</p></section>`;
 const suspectName = (c, id) => c.suspects.find((s) => s.id === id)?.name ?? id;
-const paragraphs = (text, src) => String(text || '')
-  .split(/\n\s*\n/)
-  .map((p) => `<p data-src="${esc(src)}">${esc(p.trim())}</p>`)
-  .join('');
 const levelChip = (id) => `<span class="lvl lvl-${esc(levelOf(id).id)}">${levelOf(id).name}</span>`;
+const initials = (name) => {
+  const words = String(name).trim().split(/\s+/);
+  return words.length > 1 ? (words[0][0] + words[1][0]).toUpperCase() : words[0].slice(0, 2);
+};
+const hue = (s) => [...String(s)].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) % 360, 7);
+const timeOf = (iso) => new Date(iso).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
 
-function testBar() {
-  if (!settings.test) return '';
-  const who = me();
-  return `
-    <section class="panel test-bar">
-      <p>${icon('science')} <strong>Modo teste</strong>: partida separada da real. Respondendo como:</p>
-      <div class="chips">${PLAYERS.map((p) => `<button class="chip ${p === who ? 'on' : ''}" data-act="act-as" data-who="${p}">${p}</button>`).join('')}</div>
-    </section>`;
+function setPath(obj, path, value) {
+  const parts = path.split('.');
+  let o = obj;
+  parts.slice(0, -1).forEach((k) => { if (typeof o[k] !== 'object' || o[k] === null) o[k] = {}; o = o[k]; });
+  o[parts[parts.length - 1]] = value;
 }
 
-const caseHeader = (c) => `
-  ${testBar()}
-  <header class="case-head">
-    <span class="tape"></span>
-    <h1>${esc(c.title)}</h1>
-    <p class="muted">${levelChip(c.level)} · ${c.rounds.length} rodadas${st.match?.killer ? ` · ${icon('skull')} modo assassino` : ''}</p>
-  </header>`;
+/* ---------- caderno: anotar frases com um toque ---------- */
+
+const noteKey = () => `mystress.trechos.${player}.${st.match?.caseId}`;
+const getNotes = () => JSON.parse(localStorage.getItem(noteKey()) || '[]');
+const saveNotes = (list) => localStorage.setItem(noteKey(), JSON.stringify(list));
+
+function toggleNote(text, from) {
+  const list = getNotes();
+  const i = list.findIndex((n) => n.text === text);
+  if (i >= 0) {
+    list.splice(i, 1);
+    saveNotes(list);
+    return false;
+  }
+  list.push({ text, from });
+  saveNotes(list);
+  return true;
+}
+
+// Divide o texto em frases tocáveis. Cada frase anotada fica marcada.
+function storyText(text, src) {
+  const noted = new Set(getNotes().map((n) => n.text));
+  return String(text || '')
+    .split(/\n\s*\n/)
+    .map((par) => {
+      const sentences = par.trim().match(/[^.!?…]+[.!?…]+["”’)]*\s*|[^.!?…]+$/g) || [par];
+      return `<p class="story">${sentences.map((s) => {
+        const t = s.trim();
+        if (!t) return '';
+        return `<span class="sent ${noted.has(t) ? 'noted' : ''}" data-act="note" data-text="${esc(t)}" data-from="${esc(src)}">${esc(t)}</span> `;
+      }).join('')}</p>`;
+    })
+    .join('');
+}
+
+function notebookPanel() {
+  const list = getNotes();
+  return `
+    <section class="panel notebook">
+      <h3>${icon('menu_book')} Caderno de investigação <span class="count">${list.length}</span></h3>
+      <p class="muted small">Toque numa frase da história, de uma pista ou de uma descoberta para anotar aqui. Toque de novo para tirar. Só você vê.</p>
+      ${list.length
+        ? `<ul class="snips">${list.map((s, i) => `
+            <li>
+              <blockquote>${esc(s.text)}</blockquote>
+              <div class="snip-meta"><span class="muted">${esc(s.from)}</span>
+                <button class="icon-btn small" data-act="del-note" data-i="${i}" title="Apagar">${icon('delete')}</button>
+              </div>
+            </li>`).join('')}</ul>`
+        : '<p class="muted">Nenhuma anotação ainda.</p>'}
+    </section>`;
+}
 
 /* ---------- som e notificações ---------- */
 
 let audioCtx;
-function beep() {
+function beep(freq = 660, dur = 0.4) {
   if (!settings.sound) return;
   try {
     audioCtx ||= new (window.AudioContext || window.webkitAudioContext)();
@@ -101,14 +151,14 @@ function beep() {
     const o = audioCtx.createOscillator();
     const g = audioCtx.createGain();
     o.type = 'sine';
-    o.frequency.setValueAtTime(660, t);
-    o.frequency.exponentialRampToValueAtTime(440, t + 0.3);
+    o.frequency.setValueAtTime(freq, t);
+    o.frequency.exponentialRampToValueAtTime(freq * 0.66, t + dur * 0.75);
     g.gain.setValueAtTime(0.0001, t);
-    g.gain.exponentialRampToValueAtTime(0.25, t + 0.02);
-    g.gain.exponentialRampToValueAtTime(0.0001, t + 0.4);
+    g.gain.exponentialRampToValueAtTime(0.22, t + 0.02);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
     o.connect(g).connect(audioCtx.destination);
     o.start(t);
-    o.stop(t + 0.45);
+    o.stop(t + dur + 0.05);
   } catch { /* sem som */ }
 }
 
@@ -124,13 +174,28 @@ async function alertUser(msg) {
   }
 }
 
+function floatEmoji(emoji) {
+  const el = document.createElement('div');
+  el.className = 'float-emoji';
+  el.textContent = emoji;
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 1800);
+}
+
 // Avisa só sobre o que o outro jogador fez (não sobre as próprias ações).
 function notifyChanges(old, m) {
-  if (!old || !m || settings.test) return;
-  if (m.updated && m.updated === st.myLastUpdate) return;
+  if (!old || !m) return;
+  const other = partnerOf(player);
+  const newPings = (m.pings || []).slice((old.pings || []).length).filter((p) => p.from !== me());
+  newPings.forEach((p) => {
+    if (p.emoji === '📣') alertUser(`${p.from} está chamando você para jogar!`);
+    else { floatEmoji(p.emoji); beep(880, 0.2); }
+  });
+  const newChat = (m.chat || []).slice((old.chat || []).length).filter((c) => c.from !== me());
+  if (newChat.length) alertUser(`${newChat[newChat.length - 1].from}: ${newChat[newChat.length - 1].text}`);
+  if (settings.test || (m.updated && m.updated === st.myLastUpdate)) return;
   if (m.createdAt !== old.createdAt) return alertUser('Uma nova partida começou.');
   if (m.round > old.round) return alertUser(m.round === 1 ? 'A rodada 1 começou.' : `Rodada ${m.round} liberada.`);
-  const other = PLAYERS.find((p) => p !== player);
   const r = m.round;
   if (m.answers?.[r]?.[other] && !old.answers?.[r]?.[other]) {
     return alertUser(r === 0 ? `${other} leu a introdução.` : `${other} já respondeu.`);
@@ -154,16 +219,19 @@ async function checkPin(pin) {
 }
 
 /* ---------- armazenamento (documentos na coleção "partidas") ---------- */
+// update() grava só os campos alterados, para que as respostas dos dois não se sobrescrevam.
 
 function localBackend() {
   const key = (id) => `mystress.doc.${id}`;
+  const read = (id) => JSON.parse(localStorage.getItem(key(id)) || 'null');
   return {
-    async load(id) {
-      const raw = localStorage.getItem(key(id));
-      return raw ? JSON.parse(raw) : null;
-    },
-    async save(id, data) {
-      localStorage.setItem(key(id), JSON.stringify(data));
+    async load(id) { return read(id); },
+    async save(id, data) { localStorage.setItem(key(id), JSON.stringify(data)); },
+    async update(id, fields, pushes = {}) {
+      const doc = read(id) || {};
+      Object.entries(fields).forEach(([k, v]) => setPath(doc, k, v));
+      Object.entries(pushes).forEach(([k, v]) => { doc[k] = [...(doc[k] || []), v]; });
+      localStorage.setItem(key(id), JSON.stringify(doc));
     },
     subscribe(id, cb) {
       const handler = (e) => { if (e.key === key(id)) cb(e.newValue ? JSON.parse(e.newValue) : null); };
@@ -191,6 +259,11 @@ async function firestoreBackend() {
       return snap.exists() ? snap.data() : null;
     },
     save: (id, data) => fs.setDoc(ref(id), data),
+    update: (id, fields, pushes = {}) => {
+      const all = { ...fields };
+      Object.entries(pushes).forEach(([k, v]) => { all[k] = fs.arrayUnion(v); });
+      return fs.updateDoc(ref(id), all);
+    },
     subscribe: (id, cb) => fs.onSnapshot(ref(id), (snap) => cb(snap.exists() ? snap.data() : null)),
   };
   return fsBackend;
@@ -242,19 +315,34 @@ async function startSync() {
   st.synced = true;
 }
 
-async function commit() {
+// Grava a partida inteira (nova partida ou reinício).
+async function saveWhole() {
   st.match.updated = new Date().toISOString();
   st.myLastUpdate = st.match.updated;
   await st.backend.save(matchDocId(), st.match);
   render();
 }
 
-const newMatch = (caseId, killer) => ({
+// Grava só alguns campos (respostas, rodada, conversa) e mostra na hora.
+async function patch(fields, pushes = {}) {
+  const updated = new Date().toISOString();
+  st.myLastUpdate = updated;
+  const all = { ...fields, updated };
+  Object.entries(all).forEach(([k, v]) => setPath(st.match, k, v));
+  Object.entries(pushes).forEach(([k, v]) => { st.match[k] = [...(st.match[k] || []), v]; });
+  render();
+  await st.backend.update(matchDocId(), all, pushes);
+}
+
+const newMatch = (caseId, opts = {}) => ({
   caseId,
   round: 0,
   answers: {},
   finals: {},
-  killer: !!killer,
+  killer: !!opts.killer,
+  remote: !!opts.remote,
+  chat: [],
+  pings: [],
   createdAt: new Date().toISOString(),
 });
 
@@ -317,81 +405,15 @@ async function archiveIfNeeded() {
     finishedAt: new Date().toISOString(),
     scores: Object.fromEntries(PLAYERS.map((p) => [p, scoreOf(c, m, p).total])),
     killer: !!m.killer,
+    remote: !!m.remote,
     dead: Object.keys(ks.dead),
   };
   const doc = (await st.backend.load(historyDocId())) || { items: [] };
   if (!doc.items.some((i) => i.key === item.key)) doc.items.unshift(item);
   await st.backend.save(historyDocId(), doc);
   st.history = doc.items;
-  await st.backend.save(matchDocId(), m);
+  await st.backend.update(matchDocId(), { archived: true });
 }
-
-/* ---------- trechos salvos (só no aparelho de quem salvou) ---------- */
-
-const snipKey = () => `mystress.trechos.${player}.${st.match?.caseId}`;
-const getSnips = () => JSON.parse(localStorage.getItem(snipKey()) || '[]');
-function addSnip(text, from) {
-  const list = getSnips();
-  if (!list.some((s) => s.text === text)) list.push({ text, from });
-  localStorage.setItem(snipKey(), JSON.stringify(list));
-}
-function delSnip(i) {
-  const list = getSnips();
-  list.splice(i, 1);
-  localStorage.setItem(snipKey(), JSON.stringify(list));
-}
-
-function snipsPanel() {
-  const list = getSnips();
-  return `
-    <section class="panel">
-      <h3>${icon('bookmarks')} Meus trechos</h3>
-      <p class="muted">Selecione qualquer trecho da história e toque em "Salvar trecho". Só você vê.</p>
-      ${list.length
-        ? `<ul class="snips">${list.map((s, i) => `
-            <li>
-              <blockquote>${esc(s.text)}</blockquote>
-              <div class="snip-meta"><span class="muted">${esc(s.from)}</span>
-                <button class="icon-btn small" data-act="del-snip" data-i="${i}" title="Apagar">${icon('delete')}</button>
-              </div>
-            </li>`).join('')}</ul>`
-        : '<p class="muted">Nenhum trecho salvo ainda.</p>'}
-    </section>`;
-}
-
-const snipBtn = document.createElement('button');
-snipBtn.className = 'snip-btn';
-snipBtn.hidden = true;
-snipBtn.innerHTML = `${icon('bookmark_add')} Salvar trecho`;
-document.body.appendChild(snipBtn);
-let pendingSnip = null;
-let snipHide;
-
-document.addEventListener('selectionchange', () => {
-  const sel = document.getSelection();
-  const text = sel ? sel.toString().replace(/\s+/g, ' ').trim() : '';
-  const node = sel?.anchorNode;
-  const el = node && (node.nodeType === 1 ? node : node.parentElement);
-  const src = el?.closest?.('[data-src]');
-  clearTimeout(snipHide);
-  if (text.length >= 3 && src && st.match) {
-    pendingSnip = { text, from: src.dataset.src };
-    snipBtn.hidden = false;
-  } else {
-    // Espera um pouco: tocar no botão pode limpar a seleção antes do clique.
-    snipHide = setTimeout(() => { snipBtn.hidden = true; pendingSnip = null; }, 700);
-  }
-});
-
-snipBtn.addEventListener('click', () => {
-  if (!pendingSnip) return;
-  addSnip(pendingSnip.text, pendingSnip.from);
-  pendingSnip = null;
-  snipBtn.hidden = true;
-  document.getSelection()?.removeAllRanges();
-  toast('Trecho salvo em "Meus trechos".');
-  render();
-});
 
 /* ---------- navegação (botão voltar do celular) ---------- */
 
@@ -445,6 +467,179 @@ function openViewer(src, title) {
   history.pushState({ viewer: true }, '');
 }
 
+function sceneFigure(scene, title, caption) {
+  return `
+    <figure class="scene">
+      <img class="ill" data-act="zoom-scene" data-scene-of="${esc(title)}" src="${sceneDataUrl(scene, title)}" alt="${esc(title)}">
+      <figcaption>${icon('zoom_in')} ${esc(caption || 'Toque no mapa para ampliar')}</figcaption>
+    </figure>`;
+}
+
+function findScene(title) {
+  const c = st.caseData;
+  if (!c) return null;
+  if (title === 'Introdução' && c.intro?.scene) return c.intro.scene;
+  return c.dossier.find((d) => d.title === title)?.scene || null;
+}
+
+/* ---------- pedaços de tela ---------- */
+
+function testBar() {
+  if (!settings.test) return '';
+  const who = me();
+  return `
+    <section class="panel test-bar">
+      <p>${icon('science')} <strong>Modo teste</strong>: partida separada da real. Respondendo como:</p>
+      <div class="chips">${PLAYERS.map((p) => `<button class="chip ${p === who ? 'on' : ''}" data-act="act-as" data-who="${p}">${p}</button>`).join('')}</div>
+    </section>`;
+}
+
+function progressBar(c, m) {
+  const total = c.rounds.length;
+  const steps = [{ n: 0, label: 'Intro' }, ...c.rounds.map((r) => ({ n: r.number, label: r.number })), { n: total + 1, label: icon('gavel') }];
+  return `<div class="progress">${steps.map((s) => {
+    const cls = s.n < m.round ? 'done' : s.n === m.round ? 'current' : '';
+    return `<span class="step ${cls}">${s.label}</span>`;
+  }).join('')}</div>`;
+}
+
+const caseHeader = (c) => `
+  ${testBar()}
+  <header class="case-head">
+    <span class="tape"></span>
+    <h1>${esc(c.title)}</h1>
+    <p class="muted">${levelChip(c.level)} · ${c.rounds.length} rodadas${st.match?.killer ? ` · ${icon('skull')} assassino` : ''}${st.match?.remote ? ` · ${icon('wifi')} a distância` : ''}</p>
+    ${st.match ? progressBar(c, st.match) : ''}
+  </header>`;
+
+function partnerStatus(m, c, round) {
+  const who = me();
+  const other = partnerOf(who);
+  const ks = killerState(m, c);
+  // round -1 = acusação final
+  const ans = round === -1 ? (m.finals || {}) : (m.answers || {})[round] || {};
+  const card = (p) => {
+    let status;
+    if (ks.dead[p]) status = `${icon('skull')} fora do jogo`;
+    else if (ans[p]) status = `${icon('lock')} resposta lacrada`;
+    else status = `${icon('search')} investigando…`;
+    return `
+      <div class="pcard ${ans[p] ? 'ready' : ''} ${ks.dead[p] ? 'dead' : ''}">
+        <span class="avatar" style="--h:${hue(p)}">${initials(p)}</span>
+        <span><strong>${esc(p)}${p === who ? ' (você)' : ''}</strong><br><span class="small">${status}</span></span>
+      </div>`;
+  };
+  return `<section class="players-row">${card(who)}${card(other)}</section>`;
+}
+
+function reactionsBar() {
+  return `
+    <section class="reactions">
+      ${REACTIONS.map((e) => `<button class="react" data-act="react" data-emoji="${e}" title="Mandar ${e}">${e}</button>`).join('')}
+    </section>`;
+}
+
+function chatPanel(m) {
+  if (!m.remote) return '';
+  const msgs = (m.chat || []).slice(-40);
+  const who = me();
+  return `
+    <section class="panel chat">
+      <h3>${icon('forum')} Conversa</h3>
+      <div class="chat-list" id="chat-list">
+        ${msgs.length ? msgs.map((c) => `
+          <div class="msg ${c.from === who ? 'mine' : ''}">
+            <span class="msg-from">${esc(c.from)} · ${timeOf(c.at)}</span>
+            <span class="msg-text">${esc(c.text)}</span>
+          </div>`).join('') : '<p class="muted small">Ainda não tem mensagens. Combinem as teorias aqui, sem contar as respostas.</p>'}
+      </div>
+      <form id="chat-form" class="chat-form">
+        <input name="msg" id="chat-input" autocomplete="off" maxlength="300" placeholder="Escreva para ${esc(partnerOf(who))}…" value="${esc(st.chatDraft)}">
+        <button class="icon-btn" type="submit" title="Enviar">${icon('send')}</button>
+      </form>
+    </section>`;
+}
+
+function callButtons() {
+  return `
+    <div class="call-row">
+      <button class="btn" data-act="call-app">${icon('campaign')} Chamar no app</button>
+      <button class="btn" data-act="call-whats">${icon('chat')} Chamar pelo WhatsApp</button>
+    </div>`;
+}
+
+function dossierItem(d, isNew) {
+  let art = '';
+  if (d.scene) {
+    art = sceneFigure(d.scene, d.title, d.caption);
+  } else if (d.image) {
+    art = `<img class="ill" data-act="zoom" data-src-img="${esc(d.image)}" data-title="${esc(d.title)}" src="${esc(d.image)}" alt="${esc(d.title)}">`;
+  } else if (d.type === 'foto') {
+    art = `<div class="photo-art">${icon('photo_camera')}<span>${esc(d.caption || '')}</span></div>`;
+  }
+  return `
+    <article class="doc ${esc(d.type)} ${isNew ? 'is-new' : ''}">
+      ${isNew ? '<span class="stamp-new">NOVO</span>' : ''}
+      <header>${icon(DOC_ICON[d.type] || 'folder')}<h4>${esc(d.title)}</h4></header>
+      ${art}
+      ${storyText(d.body, d.title)}
+    </article>`;
+}
+
+function discoveriesPanel(c, upTo) {
+  const list = c.rounds.filter((r) => r.number <= upTo && r.reveal);
+  if (!list.length) return '';
+  return `
+    <section class="panel discoveries">
+      <h3>${icon('lightbulb')} Descobertas</h3>
+      ${list.map((r) => `<div class="disc"><span class="disc-n">${r.number}</span><div>${storyText(r.reveal, `Descoberta da rodada ${r.number}`)}</div></div>`).join('')}
+    </section>`;
+}
+
+function suspectsPanel(c) {
+  return `
+    <section class="panel">
+      <h3>${icon('group')} Suspeitos</h3>
+      <div class="suspect-grid">
+        ${c.suspects.map((s) => `
+          <details class="suspect">
+            <summary>
+              <span class="avatar" style="--h:${hue(s.name)}">${initials(s.name)}</span>
+              <span><strong>${esc(s.name)}</strong><br><span class="muted small">${esc(s.role)}</span></span>
+            </summary>
+            ${s.alibi ? `<div class="alibi"><span class="muted small">Álibi</span>${storyText(s.alibi, s.name)}</div>` : ''}
+          </details>`).join('')}
+      </div>
+    </section>`;
+}
+
+function dangerPanel(m, c) {
+  if (!m.killer) return '';
+  const ks = killerState(m, c);
+  const who = me();
+  if (ks.dead[who]) return `<section class="panel danger-panel">${icon('skull')} Você morreu na rodada ${ks.dead[who]}.</section>`;
+  return `
+    <section class="panel danger-panel">
+      <span>${icon('skull')} Perigo</span>
+      <span class="dots">${'●'.repeat(ks.errors[who])}${'○'.repeat(ks.limit - ks.errors[who])}</span>
+      <span class="muted small">${ks.limit - ks.errors[who]} erro(s) até o assassino chegar em você</span>
+    </section>`;
+}
+
+const deathBox = (c, round) => `
+  <div class="death">
+    <p>${icon('skull')} <strong>O assassino pegou você na rodada ${round}.</strong></p>
+    <p>${esc(c.killer?.deathText || 'Você chegou perto demais da verdade.')}</p>
+    <p class="muted">Você ainda acompanha o caso, mas não responde mais.</p>
+  </div>`;
+
+const introDetails = (c) => `
+  <details class="panel">
+    <summary><strong>${icon('auto_stories')} Reler a introdução</strong></summary>
+    ${c.intro?.scene ? sceneFigure(c.intro.scene, 'Introdução') : ''}
+    <article class="doc depoimento intro">${storyText(c.intro?.text || c.synopsis, 'Introdução')}</article>
+  </details>`;
+
 /* ---------- telas ---------- */
 
 function renderLogin() {
@@ -469,7 +664,7 @@ function renderPlayer() {
       <h1>Quem está jogando?</h1>
       <p class="muted">Fica salvo neste aparelho. Dá para trocar nas configurações.</p>
       <div class="players">
-        ${PLAYERS.map((p) => `<button class="player" data-player="${p}">${icon('person')} ${p}</button>`).join('')}
+        ${PLAYERS.map((p) => `<button class="player" data-player="${p}"><span class="avatar" style="--h:${hue(p)}">${initials(p)}</span> ${p}</button>`).join('')}
       </div>
     </section>`;
 }
@@ -492,7 +687,7 @@ function renderSettings() {
       </div>
     </section>
     <section class="panel">
-      ${toggleRow('notify', 'Notificações', 'Avisa quando o outro jogador responder ou quando uma rodada nova abrir, mesmo com o app em segundo plano.')}
+      ${toggleRow('notify', 'Notificações', 'Avisa quando o outro responder, mandar mensagem ou chamar você, com o app aberto ou em segundo plano.')}
       ${toggleRow('sound', 'Som do app', 'Toca um aviso curto quando algo acontece na partida.')}
       ${toggleRow('test', 'Modo teste', 'Para testar sozinha: você responde pelos dois jogadores, numa partida separada da partida real.')}
     </section>
@@ -510,9 +705,10 @@ function renderPick() {
         <h3>${levelChip(l.id)} <span class="muted small">${l.min} a ${l.max} rodadas</span></h3>
         ${list.length
           ? `<ul class="case-list">${list.map((c) => `
-              <li><button class="case" data-case="${esc(c.id)}">
-                <strong>${esc(c.title)}</strong>
-                <span class="muted">${c.rounds ?? '?'} rodadas${played.has(c.id) ? ` · ${icon('check')} já jogado` : ''}</span>
+              <li><button class="case ${played.has(c.id) ? 'played' : ''}" data-case="${esc(c.id)}">
+                <span class="case-icon">${icon(played.has(c.id) ? 'task_alt' : 'folder_special')}</span>
+                <span><strong>${esc(c.title)}</strong><br>
+                <span class="muted small">${c.rounds ?? '?'} rodadas${played.has(c.id) ? ' · já jogado' : ''}</span></span>
               </button></li>`).join('')}</ul>`
           : '<p class="muted">Nenhum caso neste nível ainda.</p>'}
       </section>`;
@@ -524,8 +720,9 @@ function renderPick() {
       <h2>${icon('folder_open')} Casos</h2>
       <p class="muted">Escolha um caso para começar.${st.match ? ' Começar outro caso substitui a partida atual.' : ''}</p>
       ${st.match ? `
-        <button class="btn" data-act="continue">${icon('arrow_back')} Voltar para a partida atual</button>
+        <button class="btn primary" data-act="continue">${icon('play_arrow')} Voltar para a partida atual</button>
         <button class="btn danger" data-act="restart">${icon('restart_alt')} Reiniciar esta história</button>` : ''}
+      ${callButtons()}
     </section>
     ${sections}
     <section class="panel">
@@ -544,64 +741,25 @@ function renderSetup() {
   const l = levelOf(c.level);
   app.innerHTML = `
     ${testBar()}
-    <section class="panel">
+    <section class="panel case-cover">
       <span class="tape"></span>
+      <p class="muted small">ARQUIVO CONFIDENCIAL</p>
       <h2>${esc(c.title)}</h2>
       <p>${levelChip(l.id)} · ${c.rounds} rodadas</p>
       <label class="toggle">
         <input type="checkbox" id="killer-toggle">
         <span><strong>${icon('skull')} Modo assassino</strong><br>
-        <span class="muted">Cada resposta errada numa rodada aumenta o seu perigo. Com ${l.lives} erros, o assassino pega você. Se pegar os dois, ele vence.</span></span>
+        <span class="muted">Cada resposta errada aumenta o seu perigo. Com ${l.lives} erros, o assassino pega você. Se pegar os dois, ele vence.</span></span>
       </label>
-      <button class="btn primary" data-act="start">${icon('play_arrow')} Começar</button>
+      <label class="toggle">
+        <input type="checkbox" id="remote-toggle">
+        <span><strong>${icon('wifi')} Jogar a distância</strong><br>
+        <span class="muted">Para quando vocês não estão juntos: abre uma conversa dentro do caso e o botão de chamar o outro.</span></span>
+      </label>
+      <button class="btn primary" data-act="start">${icon('play_arrow')} Abrir o caso</button>
       <button class="btn" data-go="pick">Voltar</button>
     </section>`;
 }
-
-function dossierItem(d) {
-  let art = '';
-  if (d.image) {
-    art = `<img class="ill" data-act="zoom" data-src-img="${esc(d.image)}" data-title="${esc(d.title)}" src="${esc(d.image)}" alt="${esc(d.title)}" title="Toque para ampliar">`;
-  } else if (d.type === 'foto') {
-    art = `<div class="photo-art">${icon('photo_camera')}<span>${esc(d.caption || '')}</span></div>`;
-  }
-  const caption = d.image && d.caption ? `<p class="caption">${esc(d.caption)}</p>` : '';
-  return `
-    <article class="doc ${esc(d.type)}">
-      <header>${icon(DOC_ICON[d.type] || 'folder')}<h4>${esc(d.title)}</h4></header>
-      ${art}${caption}
-      ${paragraphs(d.body, d.title)}
-    </article>`;
-}
-
-function discoveriesPanel(c, upTo) {
-  const list = c.rounds.filter((r) => r.number <= upTo && r.reveal);
-  if (!list.length) return '';
-  return `
-    <section class="panel">
-      <h3>${icon('search')} Descobertas</h3>
-      ${list.map((r) => `<p data-src="Descoberta da rodada ${r.number}"><strong>Rodada ${r.number}:</strong> ${esc(r.reveal)}</p>`).join('')}
-    </section>`;
-}
-
-function dangerPanel(m, c) {
-  if (!m.killer) return '';
-  const ks = killerState(m, c);
-  const who = me();
-  const other = PLAYERS.find((p) => p !== who);
-  const mine = ks.dead[who]
-    ? `${icon('skull')} Você morreu na rodada ${ks.dead[who]}.`
-    : `Seu perigo: <span class="dots">${'●'.repeat(ks.errors[who])}${'○'.repeat(ks.limit - ks.errors[who])}</span>`;
-  const theirs = ks.dead[other] ? `${icon('skull')} ${esc(other)} morreu na rodada ${ks.dead[other]}.` : `${esc(other)} ainda está vivo.`;
-  return `<section class="panel danger-panel"><p>${mine}</p><p class="muted">${theirs}</p></section>`;
-}
-
-const deathBox = (c, round) => `
-  <div class="death">
-    <p>${icon('skull')} <strong>O assassino pegou você na rodada ${round}.</strong></p>
-    <p>${esc(c.killer?.deathText || 'Você chegou perto demais da verdade.')}</p>
-    <p class="muted">Você ainda acompanha o caso, mas não responde mais.</p>
-  </div>`;
 
 function renderIntro() {
   const c = st.caseData, m = st.match, who = me();
@@ -609,19 +767,20 @@ function renderIntro() {
   const bothDone = PLAYERS.every((p) => ans[p]);
   app.innerHTML = `
     ${caseHeader(c)}
+    ${partnerStatus(m, c, 0)}
     <section class="panel">
-      <h2>${icon('menu_book')} Introdução</h2>
-      <article class="doc depoimento intro">${paragraphs(c.intro?.text || c.synopsis, 'Introdução')}</article>
-      <p class="muted hint">${icon('touch_app')} Segure o dedo sobre um trecho para selecionar e toque em "Salvar trecho".</p>
+      <h2>${icon('auto_stories')} Introdução</h2>
+      ${c.intro?.scene ? sceneFigure(c.intro.scene, 'Introdução') : ''}
+      <article class="doc depoimento intro">${storyText(c.intro?.text || c.synopsis, 'Introdução')}</article>
+      <p class="muted hint">${icon('touch_app')} Toque numa frase para anotar no seu caderno.</p>
       ${ans[who]
         ? `<p class="status">${icon('check_circle')} Você leu.${bothDone ? '' : ' Aguardando o outro jogador…'}</p>`
         : `<button class="btn primary" data-act="ack-intro">${icon('check')} Li a introdução</button>`}
-      ${bothDone
-        ? `<p class="status ok">${icon('lock_open')} Os dois leram.</p>
-           <button class="btn primary" data-act="next-round">Começar a rodada 1</button>`
-        : ''}
+      ${bothDone ? `<button class="btn primary big-btn" data-act="next-round">${icon('play_arrow')} Começar a rodada 1</button>` : ''}
     </section>
-    ${snipsPanel()}`;
+    ${reactionsBar()}
+    ${chatPanel(m)}
+    ${notebookPanel()}`;
 }
 
 function renderRound() {
@@ -631,56 +790,63 @@ function renderRound() {
   const ks = killerState(m, c);
   const alive = PLAYERS.filter((p) => !ks.dead[p]);
   const allDone = alive.every((p) => ans[p]);
-  const released = new Set(c.rounds.filter((x) => x.number <= r).flatMap((x) => x.clues || []));
-  const clues = c.dossier.filter((d) => released.has(d.id));
+  const newIds = new Set(rd.clues || []);
+  const olderIds = new Set(c.rounds.filter((x) => x.number < r).flatMap((x) => x.clues || []));
+  const newClues = c.dossier.filter((d) => newIds.has(d.id));
+  const oldClues = c.dossier.filter((d) => olderIds.has(d.id) && !newIds.has(d.id));
   const q = rd.question;
+  const canAnswer = !ks.dead[who] && !ans[who];
 
   let action;
   if (ks.dead[who]) {
     action = deathBox(c, ks.dead[who]);
   } else if (ans[who]) {
-    action = `<p class="status">${icon('check_circle')} Sua resposta está registrada.${allDone ? '' : ' Aguardando o outro jogador…'}</p>`;
+    action = `<div class="sealed"><span class="seal-stamp">LACRADA</span><p class="status">${icon('lock')} Sua resposta está lacrada.${allDone ? '' : ' Aguardando o outro jogador…'}</p></div>`;
   } else {
     const draft = st.draft?.round === r ? st.draft.value : null;
     action = `
       <form id="round-form">
         ${q.options.map((o) => `
           <label class="option"><input type="radio" name="choice" value="${esc(o)}" ${o === draft ? 'checked' : ''} required><span>${esc(o)}</span></label>`).join('')}
-        <button class="btn primary" type="submit">${icon('lock')} Já sei minha resposta</button>
+        <button class="btn primary big-btn" type="submit">${icon('lock')} Já sei minha resposta</button>
       </form>`;
   }
 
   const after = allDone
-    ? `${rd.reveal ? `<div class="reveal-box"><p data-src="Descoberta da rodada ${r}">${icon('search')} ${esc(rd.reveal)}</p></div>` : ''}
-       <button class="btn primary" data-act="next-round">${r < c.rounds.length ? 'Próxima rodada' : 'Ir para a acusação final'}</button>`
+    ? `${rd.reveal ? `<div class="reveal-box"><p class="reveal-title">${icon('lightbulb')} Descoberta da rodada ${r}</p>${storyText(rd.reveal, `Descoberta da rodada ${r}`)}</div>` : ''}
+       <button class="btn primary big-btn" data-act="next-round">${icon('arrow_forward')} ${r < c.rounds.length ? 'Próxima rodada' : 'Ir para a acusação final'}</button>`
     : '';
 
   app.innerHTML = `
     ${caseHeader(c)}
-    <section class="panel">
-      <h2>${icon('gavel')} Rodada ${r} de ${c.rounds.length}</h2>
-      <p class="muted">Você está jogando como <strong>${esc(who)}</strong>.</p>
-    </section>
+    ${partnerStatus(m, c, r)}
     ${dangerPanel(m, c)}
+    <section class="panel round-title">
+      <h2>${icon('search')} Rodada ${r} de ${c.rounds.length}</h2>
+      <p class="muted small">Leiam as pistas novas, discutam e respondam lá embaixo. Toque numa frase para anotar.</p>
+    </section>
     <section class="panel">
+      <h3>${icon('folder_open')} Pistas novas</h3>
+      <div class="dossier">${newClues.map((d) => dossierItem(d, true)).join('') || '<p class="muted">Nenhuma pista nova nesta rodada.</p>'}</div>
+    </section>
+    ${oldClues.length ? `
+      <details class="panel">
+        <summary><strong>${icon('inventory_2')} Pistas anteriores (${oldClues.length})</strong></summary>
+        <div class="dossier">${oldClues.map((d) => dossierItem(d, false)).join('')}</div>
+      </details>` : ''}
+    ${discoveriesPanel(c, r - 1)}
+    ${suspectsPanel(c)}
+    ${introDetails(c)}
+    ${notebookPanel()}
+    ${reactionsBar()}
+    ${chatPanel(m)}
+    <section class="panel question" id="pergunta">
+      <p class="q-label">Pergunta da rodada ${r}</p>
       <h3>${esc(q.text)}</h3>
       ${action}
       ${after}
     </section>
-    <section class="panel">
-      <h3>Dossiê</h3>
-      <div class="dossier">${clues.map(dossierItem).join('')}</div>
-    </section>
-    ${discoveriesPanel(c, r - 1)}
-    <section class="panel">
-      <h3>Suspeitos</h3>
-      <ul class="suspects">${c.suspects.map((s) => `<li data-src="Suspeitos"><strong>${esc(s.name)}</strong> <span class="muted">· ${esc(s.role)}</span></li>`).join('')}</ul>
-    </section>
-    <details class="panel">
-      <summary><strong>${icon('menu_book')} Reler a introdução</strong></summary>
-      <article class="doc depoimento intro">${paragraphs(c.intro?.text || c.synopsis, 'Introdução')}</article>
-    </details>
-    ${snipsPanel()}`;
+    ${canAnswer ? `<button class="fab" data-act="to-question">${icon('gavel')} Responder</button>` : ''}`;
 }
 
 function renderFinal() {
@@ -690,7 +856,7 @@ function renderFinal() {
   if (ks.dead[who]) {
     body = `${deathBox(c, ks.dead[who])}<p class="status">Aguardando a acusação de quem sobreviveu…</p>`;
   } else if ((m.finals || {})[who]) {
-    body = `<p class="status">${icon('check_circle')} Sua acusação está registrada. Aguardando o outro jogador…</p>`;
+    body = `<div class="sealed"><span class="seal-stamp">LACRADA</span><p class="status">${icon('lock')} Sua acusação está lacrada. Aguardando o outro jogador…</p></div>`;
   } else {
     const fields = [
       { key: 'culprit', label: 'Culpado', opts: c.suspects.map((s) => ({ value: s.id, label: s.name })) },
@@ -708,18 +874,23 @@ function renderFinal() {
               ${f.opts.map((o) => `<option value="${esc(o.value)}" ${st.finalDraft[f.key] === o.value ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}
             </select>
           </label>`).join('')}
-        <button class="btn primary" type="submit">${icon('lock')} Confirmar acusação</button>
+        <button class="btn primary big-btn" type="submit">${icon('gavel')} Confirmar acusação</button>
       </form>`;
   }
   app.innerHTML = `
     ${caseHeader(c)}
-    <section class="panel">
-      <h2>${icon('gavel')} Acusação final</h2>
-      ${body}
-    </section>
+    ${partnerStatus(m, c, -1)}
     ${dangerPanel(m, c)}
     ${discoveriesPanel(c, c.rounds.length)}
-    ${snipsPanel()}`;
+    ${suspectsPanel(c)}
+    ${notebookPanel()}
+    ${reactionsBar()}
+    ${chatPanel(m)}
+    <section class="panel question">
+      <p class="q-label">Acusação final</p>
+      <h2>${icon('gavel')} Quem fez, por quê, como e onde?</h2>
+      ${body}
+    </section>`;
 }
 
 function accusationView(c, m, p, deadRound) {
@@ -727,7 +898,7 @@ function accusationView(c, m, p, deadRound) {
   if (!f) {
     return `<div class="acc"><h4>${esc(p)}</h4><p class="muted">${deadRound ? `${icon('skull')} Morto na rodada ${deadRound}, sem acusação.` : 'Não respondeu.'}</p></div>`;
   }
-  const row = (label, value, ok) => `<li>${esc(label)}: ${esc(value)} ${icon(ok ? 'check' : 'close')}</li>`;
+  const row = (label, value, ok) => `<li class="${ok ? 'ok' : 'bad'}">${icon(ok ? 'check' : 'close')} ${esc(label)}: ${esc(value)}</li>`;
   return `
     <div class="acc"><h4>${esc(p)}</h4><ul>
       ${row('Culpado', suspectName(c, f.culprit), f.culprit === c.solution.culprit)}
@@ -745,11 +916,18 @@ function renderResult() {
   if (!m.archived) archiveIfNeeded().catch(() => {});
   const rows = PLAYERS.map((p) => ({ p, ...scoreOf(c, m, p) })).sort((a, b) => b.total - a.total);
   const tie = rows[0].total === rows[1].total;
-  const verdict = killerWon ? 'Ninguém venceu: o assassino pegou os dois.' : tie ? 'Empate!' : `${rows[0].p} venceu.`;
+  const verdict = killerWon ? 'Ninguém venceu: o assassino pegou os dois.' : tie ? 'Empate!' : `${rows[0].p} venceu!`;
 
   app.innerHTML = `
     ${caseHeader(c)}
     ${killerWon ? `<section class="panel death">${icon('skull')} <strong>O assassino venceu.</strong> Os dois foram pegos antes de fechar o caso.</section>` : ''}
+    <section class="panel verdict">
+      <p class="q-label">Veredito</p>
+      <h2>${esc(verdict)}</h2>
+      <ol class="scoreboard">
+        ${rows.map((r, i) => `<li class="${i === 0 && !tie && !killerWon ? 'winner' : ''}"><span><span class="avatar" style="--h:${hue(r.p)}">${initials(r.p)}</span> ${esc(r.p)}${ks.dead[r.p] ? ` ${icon('skull')}` : ''} <span class="muted small">(${r.rounds} acertos nas rodadas)</span></span><strong>${r.total} pts</strong></li>`).join('')}
+      </ol>
+    </section>
     <section class="panel reveal">
       <h2>${icon('verified')} A verdade</h2>
       <dl>
@@ -758,20 +936,15 @@ function renderResult() {
         <dt>Arma</dt><dd>${esc(s.weapon)}</dd>
         <dt>Local</dt><dd>${esc(s.location)}</dd>
       </dl>
-      ${s.explanation ? paragraphs(s.explanation, 'Solução') : ''}
-    </section>
-    <section class="panel">
-      <h2>Placar</h2>
-      <ol class="scoreboard">
-        ${rows.map((r) => `<li><span>${esc(r.p)}${ks.dead[r.p] ? ` ${icon('skull')}` : ''} <span class="muted">(${r.rounds} acertos nas rodadas)</span></span><strong>${r.total} pts</strong></li>`).join('')}
-      </ol>
-      <p class="status ok">${esc(verdict)}</p>
+      ${s.explanation ? storyText(s.explanation, 'Solução') : ''}
     </section>
     <section class="panel">
       <h3>Acusações</h3>
       ${PLAYERS.map((p) => accusationView(c, m, p, ks.dead[p])).join('')}
     </section>
     ${discoveriesPanel(c, c.rounds.length)}
+    ${reactionsBar()}
+    ${chatPanel(m)}
     <section class="panel">
       <button class="btn primary" data-go="pick">${icon('add')} Nova partida</button>
       <button class="btn" data-go="history">${icon('history')} Ver histórico</button>
@@ -792,9 +965,9 @@ function renderHistory() {
         return `
           <article class="hist">
             <strong>${esc(h.title)}</strong>
-            <span class="muted">${new Date(h.finishedAt).toLocaleDateString('pt-BR')} · ${levelOf(h.level).name} · ${h.rounds} rodadas${h.killer ? ' · modo assassino' : ''}</span>
+            <span class="muted small">${new Date(h.finishedAt).toLocaleDateString('pt-BR')} · ${levelOf(h.level).name} · ${h.rounds} rodadas${h.killer ? ' · assassino' : ''}${h.remote ? ' · a distância' : ''}</span>
             <div>${ps.map((x) => `${esc(x.p)}: ${x.v} pts${dead.includes(x.p) ? ` ${icon('skull')}` : ''}`).join(' · ')}</div>
-            <div class="status ok">${esc(verdict)}</div>
+            <div class="status ok">${icon('emoji_events')} ${esc(verdict)}</div>
           </article>`;
       }).join('') : '<p class="muted">Nenhum caso finalizado ainda.</p>'}
     </section>`;
@@ -818,10 +991,24 @@ async function render() {
     return;
   }
   const stage = stageOf();
-  if (stage === 'intro') return renderIntro();
-  if (stage === 'rounds') return renderRound();
-  if (stage === 'final') return renderFinal();
-  return renderResult();
+  if (stage === 'intro') renderIntro();
+  else if (stage === 'rounds') renderRound();
+  else if (stage === 'final') renderFinal();
+  else renderResult();
+  afterRender();
+}
+
+// Mantém a conversa rolada até o fim e o foco na caixa de texto.
+function afterRender() {
+  const list = document.getElementById('chat-list');
+  if (list) list.scrollTop = list.scrollHeight;
+  if (st.chatFocus) {
+    const input = document.getElementById('chat-input');
+    if (input) {
+      input.focus({ preventScroll: true });
+      input.setSelectionRange(input.value.length, input.value.length);
+    }
+  }
 }
 
 async function boot() {
@@ -838,27 +1025,28 @@ async function boot() {
 
 /* ---------- ações ---------- */
 
-async function startMatch(caseId, killer) {
+async function startMatch(caseId, opts) {
   const m = st.match;
   const finished = m && st.caseData?.id === m.caseId && stageOf() === 'result';
   if (m && !finished && !confirm('Começar este caso substitui a partida atual. Continuar?')) return;
-  st.match = newMatch(caseId, killer);
+  st.match = newMatch(caseId, opts);
   st.draft = null;
   st.finalDraft = {};
   st.view = 'game';
   history.pushState({ view: 'game' }, '');
-  await commit();
+  window.scrollTo(0, 0);
+  await saveWhole();
 }
 
 async function restartMatch() {
   if (!st.match) return;
   if (!confirm('Reiniciar esta história apaga as respostas dos dois e volta para a introdução. Continuar?')) return;
-  st.match = { ...newMatch(st.match.caseId, st.match.killer), restarts: (st.match.restarts || 0) + 1 };
+  st.match = { ...newMatch(st.match.caseId, st.match), restarts: (st.match.restarts || 0) + 1 };
   st.draft = null;
   st.finalDraft = {};
   st.view = 'game';
   history.pushState({ view: 'game' }, '');
-  await commit();
+  await saveWhole();
 }
 
 async function nextRound() {
@@ -866,18 +1054,14 @@ async function nextRound() {
   const ans = (m.answers || {})[m.round] || {};
   const alive = m.round === 0 ? PLAYERS : aliveOf(m, c);
   if (!alive.every((p) => ans[p])) return toast('Os dois precisam responder antes.');
-  m.round += 1;
   st.draft = null;
   window.scrollTo(0, 0);
-  await commit();
+  beep(520, 0.3);
+  await patch({ round: m.round + 1 });
 }
 
 async function ackIntro() {
-  const m = st.match;
-  m.answers ||= {};
-  m.answers[0] ||= {};
-  m.answers[0][me()] = 'ok';
-  await commit();
+  await patch({ [`answers.0.${me()}`]: 'ok' });
 }
 
 async function answerRound(form) {
@@ -885,27 +1069,44 @@ async function answerRound(form) {
   if (!choice) return;
   const m = st.match, who = me();
   if (killerState(m, st.caseData).dead[who]) return render();
-  m.answers ||= {};
-  m.answers[m.round] ||= {};
-  if (m.answers[m.round][who]) return render();
-  m.answers[m.round][who] = choice;
+  if (m.answers?.[m.round]?.[who]) return render();
   st.draft = null;
-  await commit();
+  beep(300, 0.25);
+  await patch({ [`answers.${m.round}.${who}`]: choice });
 }
 
 async function answerFinal(form) {
   const fd = new FormData(form);
   const vals = Object.fromEntries(FINAL_KEYS.map((k) => [k, fd.get(k)]));
   if (Object.values(vals).some((v) => !v)) return toast('Preencha todos os campos.');
-  st.match.finals ||= {};
-  st.match.finals[me()] = vals;
   st.finalDraft = {};
-  await commit();
+  beep(300, 0.25);
+  await patch({ [`finals.${me()}`]: vals });
+}
+
+async function sendChat(form) {
+  const text = String(new FormData(form).get('msg') || '').trim();
+  if (!text || !st.match) return;
+  st.chatDraft = '';
+  st.chatFocus = true;
+  await patch({}, { chat: { from: me(), text: text.slice(0, 300), at: new Date().toISOString() } });
+}
+
+async function sendPing(emoji) {
+  if (!st.match) return toast('Comece uma partida para chamar o outro jogador.');
+  if (emoji !== '📣') floatEmoji(emoji);
+  await patch({}, { pings: { from: me(), emoji, at: new Date().toISOString() } });
+  if (emoji === '📣') toast(`Chamado enviado para ${partnerOf(me())}.`);
+}
+
+function callWhatsApp() {
+  const text = `${me()} está te chamando para investigar um caso no Mystress - SS 🔎🍷 ${APP_URL}`;
+  window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
 }
 
 function storyPrompt(levelId) {
   const l = levelOf(levelId);
-  return `Gerar uma nova história de nível ${l.name} (${l.min} a ${l.max} rodadas) para o Mystress - SS, seguindo docs/case-schema.md (versão 3): introdução detalhada, uma descoberta por rodada e pegadinhas de acordo com o nível. Salvar em cases/ e atualizar cases/index.json.`;
+  return `Gerar uma nova história de nível ${l.name} (${l.min} a ${l.max} rodadas) para o Mystress - SS, seguindo docs/case-schema.md (versão 4): introdução detalhada, uma descoberta por rodada, mapa da cena (scene) e pegadinhas de acordo com o nível. Salvar em cases/ e atualizar cases/index.json.`;
 }
 
 async function genStory() {
@@ -978,13 +1179,39 @@ async function onClick(e) {
   switch (el.dataset.act) {
     case 'continue': return go('game');
     case 'restart': return restartMatch();
-    case 'start': return startMatch(st.pendingCase, document.getElementById('killer-toggle')?.checked);
+    case 'start':
+      return startMatch(st.pendingCase, {
+        killer: document.getElementById('killer-toggle')?.checked,
+        remote: document.getElementById('remote-toggle')?.checked,
+      });
     case 'next-round': return nextRound();
     case 'ack-intro': return ackIntro();
-    case 'zoom': openViewer(el.dataset.srcImg, el.dataset.title); return;
-    case 'del-snip':
-      delSnip(Number(el.dataset.i));
+    case 'note': {
+      const added = toggleNote(el.dataset.text, el.dataset.from);
+      el.classList.toggle('noted', added);
+      if (added) { el.classList.add('pop'); beep(990, 0.15); toast('Anotado no caderno.'); }
+      // redesenha só o caderno, para não perder a posição da tela
+      document.querySelectorAll('.notebook').forEach((n) => { n.outerHTML = notebookPanel(); });
+      return;
+    }
+    case 'del-note': {
+      const list = getNotes();
+      list.splice(Number(el.dataset.i), 1);
+      saveNotes(list);
       return render();
+    }
+    case 'zoom': openViewer(el.dataset.srcImg, el.dataset.title); return;
+    case 'zoom-scene': {
+      const scene = findScene(el.dataset.sceneOf);
+      if (scene) openViewer(sceneDataUrl(scene, el.dataset.sceneOf), el.dataset.sceneOf);
+      return;
+    }
+    case 'to-question':
+      document.getElementById('pergunta')?.scrollIntoView({ behavior: 'smooth' });
+      return;
+    case 'react': return sendPing(el.dataset.emoji);
+    case 'call-app': return sendPing('📣');
+    case 'call-whats': return callWhatsApp();
     case 'story-level':
       st.storyLevel = el.dataset.level;
       return render();
@@ -1012,10 +1239,11 @@ function onSubmit(e) {
     case 'login-form': return doLogin(form);
     case 'round-form': return answerRound(form);
     case 'final-form': return answerFinal(form);
+    case 'chat-form': return sendChat(form);
   }
 }
 
-// Guarda a escolha enquanto a tela é redesenhada por uma atualização do outro jogador.
+// Guarda escolhas e textos enquanto a tela é redesenhada por uma atualização do outro jogador.
 function onChange(e) {
   const t = e.target;
   if (t.dataset?.setting) return handleSetting(t.dataset.setting, t.checked);
@@ -1026,5 +1254,8 @@ function onChange(e) {
 document.addEventListener('click', onClick);
 document.addEventListener('submit', onSubmit);
 document.addEventListener('change', onChange);
+document.addEventListener('input', (e) => { if (e.target.id === 'chat-input') st.chatDraft = e.target.value; });
+document.addEventListener('focusin', (e) => { if (e.target.id === 'chat-input') st.chatFocus = true; });
+document.addEventListener('focusout', (e) => { if (e.target.id === 'chat-input') setTimeout(() => { if (document.activeElement?.id !== 'chat-input') st.chatFocus = false; }, 0); });
 
 boot();

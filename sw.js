@@ -1,10 +1,11 @@
-const CACHE = 'mystress-v4';
+const CACHE = 'mystress-v5';
 const SHELL = [
   './',
   'index.html',
   'css/style.css',
   'js/app.js',
   'js/config.js',
+  'js/scene.js',
   'manifest.webmanifest',
   'icon.svg',
   'cases/index.json',

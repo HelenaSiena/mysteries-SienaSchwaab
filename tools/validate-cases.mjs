@@ -1,6 +1,13 @@
 // Valida todos os casos de cases/index.json contra o esquema v3.
 // Uso: node tools/validate-cases.mjs
 import { readFileSync, existsSync } from 'node:fs';
+import { SCENE_TYPES } from '../js/scene.js';
+
+const TYPES = new Set(SCENE_TYPES());
+const checkScene = (scene, where, problems) => {
+  if (!scene) return;
+  (scene.items || []).forEach((it, i) => { if (!TYPES.has(it.type)) problems.push(`${where}: item ${i} com tipo desconhecido "${it.type}"`); });
+};
 
 const LEVELS = { easy: [3, 7], medium: [8, 15], hard: [16, 20], 'heavy-hard': [21, 25] };
 const index = JSON.parse(readFileSync('cases/index.json', 'utf8'));
@@ -29,7 +36,11 @@ for (const entry of index.cases) {
       if (!r.question?.options?.includes(r.question?.answer)) problems.push(`rodada ${r.number}: answer fora de options`);
       if (!r.reveal) problems.push(`rodada ${r.number}: falta reveal`);
     });
-    (c.dossier || []).forEach((d) => { if (d.image && !existsSync(d.image)) problems.push(`imagem ${d.image} não existe`); });
+    (c.dossier || []).forEach((d) => {
+      if (d.image && !existsSync(d.image)) problems.push(`imagem ${d.image} não existe`);
+      checkScene(d.scene, `pista ${d.id}`, problems);
+    });
+    checkScene(c.intro?.scene, 'introdução', problems);
   }
   const s = c.solution || {};
   if (!(c.suspects || []).some((x) => x.id === s.culprit)) problems.push('culpado fora de suspects');
