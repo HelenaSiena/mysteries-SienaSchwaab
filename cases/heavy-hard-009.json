@@ -1,0 +1,177 @@
+{
+  "id": "heavy-hard-009",
+  "schema": 3,
+  "level": "heavy-hard",
+  "title": "Cruzeiro do Atlântico",
+  "synopsis": "No meio de uma travessia com tempestade, o dono da companhia marítima foi encontrado morto no deck de popa, a dois dias do porto.",
+  "intro": {
+    "text": "Rolando Fialho tem 66 anos e é dono da companhia que opera o navio de cruzeiro Atlântico Sul. Ele herdou a empresa do pai, expandiu as rotas para o Nordeste e fez fama por ser exigente com manutenção e segurança. Nos últimos anos, tornou-se também um dos principais nomes do setor de turismo marítimo, presença constante em feiras e entrevistas.\n\nA viagem desta semana levava quatrocentos passageiros de Salvador para Santos, com paradas programadas e uma previsão de tempo instável. Durante a madrugada, o navio enfrentou ondas altas e teve que mudar de rota, o que gerou mensagens tensas entre a ponte de comando e a sede da companhia em São Paulo.\n\nNa manhã seguinte, a tripulação encontrou Rolando caído no deck de popa, junto ao guincho de amarração. Havia um cabo de amarração enrolado no equipamento, sangue no parapeito e uma garrafa de uísque vazia. Em uma das mãos, ele ainda segurava um papel dobrado, que a médica de bordo tentou não amassar."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Comandante Flávio Ortiz", "role": "Comandante do navio", "alibi": "Diz que esteve na ponte até as 2h, cuidando da rota, e depois foi dormir na cabine de comando." },
+    { "id": "s2", "name": "Doutora Bernadete Luz", "role": "Médica de bordo", "alibi": "Diz que dormiu na enfermaria, que fica no mesmo convés, e só foi chamada às 6h." },
+    { "id": "s3", "name": "Pedro Holanda", "role": "Imediato do navio", "alibi": "Diz que fez o turno da madrugada na ponte, com o comandante, até a troca de rota." },
+    { "id": "s4", "name": "Sueli Cardoso", "role": "Camareira-chefe", "alibi": "Diz que estava nos corredores de serviço até meia-noite e depois foi para o alojamento." },
+    { "id": "s5", "name": "Leopoldo Ventura", "role": "Chef do restaurante", "alibi": "Diz que levou uma garrafa de vinho ao deck às 23h e voltou direto para a cozinha." },
+    { "id": "s6", "name": "Miriam Quaresma", "role": "Passageira, viúva de um sócio da companhia", "alibi": "Diz que estava na sua cabine, dormindo, e não ouviu nada durante a tempestade." },
+    { "id": "s7", "name": "Artur Feitosa", "role": "Engenheiro chefe de máquinas", "alibi": "Diz que passou a noite na casa de máquinas, controlando as bombas de porão." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo de bordo", "body": "Traumatismo na nuca, compatível com a cabeça de ferro de um cabo de amarração. Morte entre 1h e 2h30. Sem sinais de luta." },
+    { "id": "d2", "type": "foto", "title": "Deck de popa", "body": "Cabo de amarração enrolado no guincho, manchas de sangue no parapeito e uma garrafa de uísque vazia.", "caption": "Deck de popa, 6h." },
+    { "id": "d3", "type": "relatorio", "title": "Diário de bordo", "body": "Mudança manual de rumo registrada na ponte às 0h45, por ordem do comandante, sem aviso ao imediato no turno." },
+    { "id": "d4", "type": "depoimento", "title": "Depoimento do comandante", "body": "Estive na ponte até as 2h, cuidando da rota por causa da tempestade. Depois fui dormir, cansado. Não desci ao deck." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Bernadete Luz", "body": "Fui chamada às 6h. O corpo estava frio. A pancada parecia ter sido dada por alguém atrás dele, na nuca." },
+    { "id": "d6", "type": "relatorio", "title": "Apólice de seguro", "body": "Cobertura de R$ 90 milhões em caso de naufrágio, renovada em setembro, assinada por Rolando e pelo comandante como representante de bordo." },
+    { "id": "d7", "type": "depoimento", "title": "Depoimento de Pedro Holanda", "body": "O comandante me pediu para registrar a tempestade como mais forte do que foi. Eu disse que não ia mentir no diário de bordo." },
+    { "id": "d8", "type": "depoimento", "title": "Depoimento de Sueli Cardoso", "body": "Ouvi o senhor Rolando dizer, na sexta, que ia ver os papéis do seguro com o comandante na ponte, e que ia denunciar tudo em Santos." },
+    { "id": "d9", "type": "documento", "title": "Mensagem de rádio da companhia", "body": "Enviada às 23h: não aceito a fraude do seguro, vou denunciar em Santos. Assinada por Rolando Fialho." },
+    { "id": "d10", "type": "depoimento", "title": "Depoimento de Leopoldo Ventura", "body": "Levei o vinho para o deck às 23h. O senhor Rolando estava conversando com alguém perto do guincho, mas não consegui ver quem era." },
+    { "id": "d11", "type": "depoimento", "title": "Depoimento de Miriam Quaresma", "body": "Ouvi um barulho de correia e ferro na popa, por volta de meia-noite e meia. Achei que fosse o vento batendo nas amarras." },
+    { "id": "d12", "type": "depoimento", "title": "Depoimento de Artur Feitosa", "body": "O comandante me mandou desligar o alarme do casco durante a viagem. Disse que era falso alarme, mas o painel mostrava infiltração." },
+    { "id": "d13", "type": "relatorio", "title": "Registro de transferências", "body": "Transferência de R$ 2,3 milhões da conta da companhia para uma empresa de consultoria, feita duas semanas antes da viagem. A empresa está ligada ao comandante." },
+    { "id": "d14", "type": "depoimento", "title": "Depoimento de Bernadete sobre o corpo", "body": "Havia uma marca de cabo na mão direita de Rolando, e ele segurava um papel de seguro dobrado, com o nome do comandante no alto." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1"],
+      "question": { "text": "Qual foi a causa da morte?", "options": ["Traumatismo por cabo de amarração", "Queda do convés", "Afogamento"], "answer": "Traumatismo por cabo de amarração" },
+      "reveal": "A pancada atingiu a nuca, e as marcas combinam com a cabeça de ferro de um cabo de amarração. Não há sinais de luta, o que sugere que ele estava de costas."
+    },
+    {
+      "number": 2,
+      "clues": ["d2"],
+      "question": { "text": "O que estava no parapeito do deck?", "options": ["Manchas de sangue", "Uma corda de salvamento", "Um recibo de seguro"], "answer": "Manchas de sangue" },
+      "reveal": "As manchas no parapeito mostram que a vítima foi empurrada contra a amurada depois do golpe. A garrafa de uísque ao lado mostra que havia mais de uma pessoa no deck."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "A que horas foi registrada a mudança manual de rumo?", "options": ["0h45", "6h", "3h10"], "answer": "0h45" },
+      "reveal": "A mudança de rumo foi dada por ordem do comandante, sem aviso ao imediato. Quem deu a ordem tinha acesso total à ponte naquela madrugada."
+    },
+    {
+      "number": 4,
+      "clues": ["d4"],
+      "question": { "text": "Até que horas o comandante disse ter ficado na ponte?", "options": ["2h", "0h", "6h"], "answer": "2h" },
+      "reveal": "O comandante diz que saiu da ponte às 2h. Mas a mudança de rumo do diário já tinha sido feita à meia-noite e quarenta e cinco."
+    },
+    {
+      "number": 5,
+      "clues": ["d5"],
+      "question": { "text": "Por onde o golpe foi dado?", "options": ["Pela nuca", "Pela frente", "Pelo peito"], "answer": "Pela nuca" },
+      "reveal": "O golpe foi dado por trás. A médica diz que a pessoa estava atrás da vítima, o que descarta uma queda acidental no convés."
+    },
+    {
+      "number": 6,
+      "clues": ["d6"],
+      "question": { "text": "Quanto valia a cobertura de naufrágio do navio?", "options": ["R$ 90 milhões", "R$ 9 milhões", "R$ 900 mil"], "answer": "R$ 90 milhões" },
+      "reveal": "A apólice foi renovada em setembro e tinha o comandante como representante de bordo. Ele tinha interesse direto no valor da cobertura."
+    },
+    {
+      "number": 7,
+      "clues": ["d7"],
+      "question": { "text": "O que o comandante pediu ao imediato?", "options": ["Registrar a tempestade como mais forte", "Trocar o diário de bordo", "Esconder a carga"], "answer": "Registrar a tempestade como mais forte" },
+      "reveal": "Pedro se recusou a mentir no diário. Um registro de tempestade maior justificaria um naufrágio, e isso é exatamente o que a apólice cobre."
+    },
+    {
+      "number": 8,
+      "clues": ["d8"],
+      "question": { "text": "Onde Rolando disse que conversaria com o comandante?", "options": ["Na ponte", "No restaurante", "Na cabine da popa"], "answer": "Na ponte" },
+      "reveal": "Rolando disse que iria ver os papéis do seguro com o comandante na ponte. A conversa, porém, não aconteceu lá, e sim no deck."
+    },
+    {
+      "number": 9,
+      "clues": ["d9"],
+      "question": { "text": "Em qual porto Rolando disse que denunciaria a fraude?", "options": ["Santos", "Vitória", "Rio Grande"], "answer": "Santos" },
+      "reveal": "A mensagem de rádio foi enviada às onze da noite. Rolando já tinha decidido denunciar a fraude antes de chegar ao destino."
+    },
+    {
+      "number": 10,
+      "clues": ["d10"],
+      "question": { "text": "Que horas Leopoldo levou vinho ao deck?", "options": ["23h", "1h", "20h"], "answer": "23h" },
+      "reveal": "Leopoldo viu Rolando conversando com alguém perto do guincho, mas não viu quem era. A pessoa estava de costas para a porta do deck."
+    },
+    {
+      "number": 11,
+      "clues": ["d11"],
+      "question": { "text": "Que barulho Miriam ouviu na popa?", "options": ["De correia e ferro", "De vidro quebrando", "De música alta"], "answer": "De correia e ferro" },
+      "reveal": "O barulho de correia e ferro veio do guincho de amarração, por volta de meia-noite e meia, enquanto o vento ainda estava forte."
+    },
+    {
+      "number": 12,
+      "clues": ["d12"],
+      "question": { "text": "O que o comandante mandou fazer com o alarme do casco?", "options": ["Desligar", "Trocar a bateria", "Testar"], "answer": "Desligar" },
+      "reveal": "O painel mostrava infiltração, e o alarme foi desligado por ordem do comandante. Quem desligou o alarme não quis que a água fosse notada."
+    },
+    {
+      "number": 13,
+      "clues": ["d13"],
+      "question": { "text": "Para que tipo de empresa foi feita a transferência de R$ 2,3 milhões?", "options": ["Consultoria ligada ao comandante", "Estaleiro", "Seguradora"], "answer": "Consultoria ligada ao comandante" },
+      "reveal": "A transferência saiu da conta da companhia para uma empresa ligada ao comandante, duas semanas antes da viagem. O dinheiro era a parte visível de uma fraude maior."
+    },
+    {
+      "number": 14,
+      "clues": ["d14"],
+      "question": { "text": "O que Rolando segurava na mão?", "options": ["Um papel de seguro dobrado", "Uma chave de cabine", "Um copo de vinho"], "answer": "Um papel de seguro dobrado" },
+      "reveal": "Rolando segurava um papel do seguro com o nome do comandante no alto. A marca de cabo na mão mostra que ele lutou para se soltar antes de cair."
+    },
+    {
+      "number": 15,
+      "clues": [],
+      "question": { "text": "Quem tinha a chave do guincho do deck?", "options": ["Comandante Flávio Ortiz", "Leopoldo Ventura", "Sueli Cardoso"], "answer": "Comandante Flávio Ortiz" },
+      "reveal": "A chave do guincho ficava com a ponte de comando. Só o comandante e o imediato podiam liberá-la, e a ordem ficava registrada no diário."
+    },
+    {
+      "number": 16,
+      "clues": [],
+      "question": { "text": "Em que mês o seguro foi renovado?", "options": ["Setembro", "Janeiro", "Junho"], "answer": "Setembro" },
+      "reveal": "A renovação foi feita em setembro, pouco antes de o painel do casco começar a mostrar infiltração. As datas combinam com a estratégia da fraude."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": { "text": "Quem assinou a apólice como representante de bordo?", "options": ["Comandante Flávio Ortiz", "Pedro Holanda", "Artur Feitosa"], "answer": "Comandante Flávio Ortiz" },
+      "reveal": "O comandante assinou como representante de bordo, o que lhe dava acesso às informações técnicas do navio e às decisões sobre rota e manutenção."
+    },
+    {
+      "number": 18,
+      "clues": [],
+      "question": { "text": "Quem viu o painel do casco sem registro no diário?", "options": ["Artur Feitosa", "Pedro Holanda", "Sueli Cardoso"], "answer": "Artur Feitosa" },
+      "reveal": "Artur foi o único que viu o painel com a infiltração, e ele foi orientado a desligar o alarme sem anotar nada no diário."
+    },
+    {
+      "number": 19,
+      "clues": [],
+      "question": { "text": "Quem perderia o emprego se a fraude fosse revelada?", "options": ["Comandante Flávio Ortiz", "Doutora Bernadete Luz", "Miriam Quaresma"], "answer": "Comandante Flávio Ortiz" },
+      "reveal": "A revelação da fraude derrubaria o comandante, que tinha a carreira e a reputação ligadas ao navio. Rolando ameaçava levar a denúncia a Santos."
+    },
+    {
+      "number": 20,
+      "clues": [],
+      "question": { "text": "Onde estava a garrafa de uísque na manhã seguinte?", "options": ["No deck de popa", "Na cabine do comandante", "Na cozinha"], "answer": "No deck de popa" },
+      "reveal": "A garrafa foi encontrada no deck, ao lado do guincho. Ela foi deixada ali por quem esteve com Rolando durante a conversa da noite."
+    },
+    {
+      "number": 21,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Seguro de navio", "Dívida de jogo", "Vingança de ex-funcionário", "Contrabando de carga"], "answer": "Seguro de navio" },
+      "reveal": "O comandante planejava afundar o navio para receber a cobertura de R$ 90 milhões. Rolando descobriu a fraude e ia denunciá-la em Santos. Ele foi atingido na nuca com o cabo de amarração do guincho."
+    }
+  ],
+  "options": {
+    "motives": ["Seguro de navio", "Dívida de jogo", "Vingança de ex-funcionário", "Contrabando de carga"],
+    "weapons": ["Cabo de amarração", "Lanterna de bordo", "Garrafa de uísque"],
+    "locations": ["Deck de popa", "Ponte de comando", "Cabine do comandante"]
+  },
+  "killer": { "deathText": "Você subiu ao deck de popa na madrugada. O vento era tão forte que ninguém ouviu o cabo batendo no guincho." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Seguro de navio",
+    "weapon": "Cabo de amarração",
+    "location": "Deck de popa",
+    "explanation": "O comandante Flávio Ortiz planejava afundar o navio para receber a apólice de R$ 90 milhões, e desviou R$ 2,3 milhões para uma consultoria ligada a ele. Rolando descobriu a fraude e ia denunciá-la em Santos. Na madrugada, o comandante encontrou o armador no deck de popa, discutiu e o atingiu na nuca com o cabo de amarração do guincho. Depois, deixou a garrafa e saiu, desligando o alarme do casco."
+  }
+}

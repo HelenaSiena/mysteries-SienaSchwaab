@@ -258,6 +258,34 @@
       "file": "heavy-hard-006.json",
       "level": "heavy-hard",
       "rounds": 21
+    },
+    {
+      "id": "heavy-hard-007",
+      "title": "Caixa de Música",
+      "file": "heavy-hard-007.json",
+      "level": "heavy-hard",
+      "rounds": 21
+    },
+    {
+      "id": "heavy-hard-008",
+      "title": "Universidade Fênix",
+      "file": "heavy-hard-008.json",
+      "level": "heavy-hard",
+      "rounds": 21
+    },
+    {
+      "id": "heavy-hard-009",
+      "title": "Cruzeiro do Atlântico",
+      "file": "heavy-hard-009.json",
+      "level": "heavy-hard",
+      "rounds": 21
+    },
+    {
+      "id": "heavy-hard-010",
+      "title": "Escola de Dança Aurora",
+      "file": "heavy-hard-010.json",
+      "level": "heavy-hard",
+      "rounds": 21
     }
   ]
 }

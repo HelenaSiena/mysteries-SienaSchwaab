@@ -1,0 +1,177 @@
+{
+  "id": "heavy-hard-007",
+  "schema": 3,
+  "level": "heavy-hard",
+  "title": "Caixa de Música",
+  "synopsis": "A restauradora mais respeitada da cidade foi encontrada na oficina, junto de uma caixa de música do século XIX que seria leiloada na semana seguinte.",
+  "intro": {
+    "text": "Esmeralda Quintas tem 62 anos e restaura instrumentos antigos há mais de trinta anos. Sua oficina ocupa o térreo de um prédio antigo, com bancadas de madeira, gavetas de desenhos técnicos e um cheiro constante de óleo de relógio. Ela é conhecida por recusar encomendas que não pode fazer com as próprias mãos e por tratar os aprendizes com rigor.\n\nNa semana passada, a casa de leilões Brandt anunciou que o lote 14 seria uma caixa de música francesa de 1890, com mecanismo original quase intacto. Esmeralda era a única pessoa autorizada a mexer no lote antes do leilão. Colecionadores de três estados demonstraram interesse, e o catálogo circulou em segredo por alguns dias.\n\nNa noite de sexta-feira, a faxineira encontrou a restauradora caída entre a bancada e a porta dos fundos. Ao lado dela, a caixa estava aberta, com a mola principal arrancada e um fio de aço enrolado em volta do pescoço. As câmeras do corredor registraram duas pessoas subindo a escada de serviço depois das dez da noite."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Benjamin Fontes", "role": "Ex-aprendiz de Esmeralda, hoje antiquário independente", "alibi": "Diz que saiu da oficina às 20h30, devolveu as chaves e passou a noite em casa, com a família." },
+    { "id": "s2", "name": "Helga Ramos", "role": "Assistente atual da oficina", "alibi": "Diz que saiu às 20h, depois de fechar as gavetas de ferramentas, e foi direto para o ponto de ônibus." },
+    { "id": "s3", "name": "Otávio Prado", "role": "Diretor da casa de leilões Brandt", "alibi": "Diz que jantou num restaurante da cidade até as 23h e não saiu do centro." },
+    { "id": "s4", "name": "Lia Sampaio", "role": "Colecionadora de caixas de música", "alibi": "Diz que estava no hotel, e que viu Franco passar pela calçada perto das 22h." },
+    { "id": "s5", "name": "Franco Queiroz", "role": "Relojoeiro vizinho do prédio", "alibi": "Diz que passeava com o cachorro na rua até as 22h15 e depois voltou para o apartamento." },
+    { "id": "s6", "name": "Marisa Tei", "role": "Faxineira do prédio", "alibi": "Diz que chegou às 7h de sábado para limpar e encontrou a porta encostada." },
+    { "id": "s7", "name": "Eduardo Lemos", "role": "Perito avaliador contratado pela Brandt", "alibi": "Diz que trabalhou no catálogo em casa, com o computador ligado a noite inteira." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Marcas finas e profundas no pescoço, compatíveis com fio de aço. Morte entre 21h e 22h30. Sem sinais de luta corporal." },
+    { "id": "d2", "type": "foto", "title": "Bancada principal", "body": "Caixa de música aberta sobre o pano verde, com a mola principal retirada e deixada de lado. Um estojo de ferramentas aberto ao lado.", "caption": "Oficina, 6h30." },
+    { "id": "d3", "type": "relatorio", "title": "Registro da portaria", "body": "Visitante com crachá número 7 registrado às 21h40, sem nome preenchido. O crachá era de visitante antigo, ainda ativo no sistema do prédio." },
+    { "id": "d4", "type": "depoimento", "title": "Depoimento de Benjamin Fontes", "body": "Saí às 20h30, depois de devolver as chaves para a Esmeralda. Passei a noite em casa. Não subi aquela escada há anos." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Helga Ramos", "body": "Saí às 20h. A Esmeralda estava trabalhando no mecanismo e disse que esperava uma visita para tratar do leilão." },
+    { "id": "d6", "type": "relatorio", "title": "Catálogo da Brandt", "body": "Lote 14: caixa de música francesa de 1890, com mecanismo original. Lance de partida de R$ 40 mil. Fotos do lote não podem circular antes da data do leilão." },
+    { "id": "d7", "type": "depoimento", "title": "Depoimento de Lia Sampaio", "body": "Vi o Franco saindo pela porta da frente, às 22h, com o cachorro. Ele parecia apressado e não olhou para mim." },
+    { "id": "d8", "type": "foto", "title": "Escada de serviço", "body": "Duas figuras subindo a escada: uma com casaco longo e cabelo preso, outra com uma pasta de couro debaixo do braço.", "caption": "Escada de serviço, 21h50." },
+    { "id": "d9", "type": "documento", "title": "Mensagens recuperadas", "body": "Mensagem do celular de Benjamin: Mando as fotos do lote 14 amanhã. Quem paga é o colecionador de Curitiba, ele aceita o preço da fita." },
+    { "id": "d10", "type": "depoimento", "title": "Depoimento de Otávio Prado", "body": "Na semana anterior pedi para a Esmeralda retirar o lote do leilão, porque a família do antigo dono queria vender em outro lugar. Ela recusou." },
+    { "id": "d11", "type": "depoimento", "title": "Depoimento de Marisa Tei", "body": "Quando cheguei, a gaveta dos desenhos técnicos estava aberta, com um papel fora do lugar. A dona Esmeralda não deixava nada assim." },
+    { "id": "d12", "type": "depoimento", "title": "Depoimento de Benjamin sobre o lote", "body": "Eu nunca mexi no lote 14. Só fiquei sabendo que existia pelo catálogo, que a Helga me mostrou no café." },
+    { "id": "d13", "type": "relatorio", "title": "Registro de ligações", "body": "Chamada do celular de Benjamin às 22h10, para um número de Curitiba, com duração de nove minutos." },
+    { "id": "d14", "type": "depoimento", "title": "Depoimento de Helga sobre a mola", "body": "A mola principal estava fraca quando saí. A Esmeralda disse que ia trocar por uma mola de aço que guardava numa gaveta da bancada." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1"],
+      "question": { "text": "Qual foi a causa da morte?", "options": ["Estrangulamento com fio metálico", "Queda da escada", "Envenenamento"], "answer": "Estrangulamento com fio metálico" },
+      "reveal": "As marcas no pescoço são finas e profundas, e não há sinais de luta. Quem fez isso chegou por trás e puxou com força, com as duas mãos, num único movimento."
+    },
+    {
+      "number": 2,
+      "clues": ["d2"],
+      "question": { "text": "O que estava sendo restaurado sobre a bancada?", "options": ["Caixa de música", "Relógio de pêndulo", "Violino"], "answer": "Caixa de música" },
+      "reveal": "A caixa estava aberta, com a mola principal retirada e deixada de lado. Quem a retirou sabia exatamente o que estava fazendo com o mecanismo."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "A que horas o crachá número 7 entrou no prédio?", "options": ["21h40", "19h", "23h30"], "answer": "21h40" },
+      "reveal": "O crachá era de um visitante antigo, que ainda não tinha sido recolhido. Ninguém registrou o nome da pessoa que o usou naquela noite."
+    },
+    {
+      "number": 4,
+      "clues": ["d4"],
+      "question": { "text": "A que horas Benjamin disse ter saído da oficina?", "options": ["20h30", "21h40", "23h"], "answer": "20h30" },
+      "reveal": "Benjamin afirma ter saído às 20h30, mas o crachá antigo indicava uma entrada posterior, às 21h40, e a versão dele não explica o horário."
+    },
+    {
+      "number": 5,
+      "clues": ["d5"],
+      "question": { "text": "A que horas Helga disse ter saído?", "options": ["20h", "21h30", "23h"], "answer": "20h" },
+      "reveal": "Helga saiu às 20h, e a Esmeralda continuou trabalhando no mecanismo. Ela já esperava uma visita para tratar do leilão naquela noite."
+    },
+    {
+      "number": 6,
+      "clues": ["d6"],
+      "question": { "text": "Qual era o lote 14 do leilão?", "options": ["Caixa de música de 1890", "Piano de cauda", "Relógio de pêndulo"], "answer": "Caixa de música de 1890" },
+      "reveal": "O lote tinha lance de partida de R$ 40 mil, e as fotos não podiam circular antes do leilão. Alguém que tirou fotos antes disso quebrou uma regra clara."
+    },
+    {
+      "number": 7,
+      "clues": ["d7"],
+      "question": { "text": "Quem Lia viu saindo pela porta da frente às 22h?", "options": ["Franco Queiroz", "Benjamin Fontes", "Marisa Tei"], "answer": "Franco Queiroz" },
+      "reveal": "Franco estava na rua com o cachorro, como disse. A pressa dele não tem relação com a oficina, mas a porta da frente não era a única saída do prédio."
+    },
+    {
+      "number": 8,
+      "clues": ["d8"],
+      "question": { "text": "Quantas pessoas aparecem na escada de serviço às 21h50?", "options": ["Uma", "Duas", "Nenhuma"], "answer": "Duas" },
+      "reveal": "Duas figuras subiam a escada de serviço. Uma delas carregava uma pasta de couro, o que não condiz com quem só ia devolver as chaves."
+    },
+    {
+      "number": 9,
+      "clues": ["d9"],
+      "question": { "text": "Para quem Benjamin enviou as fotos do lote 14?", "options": ["Um colecionador rival de Curitiba", "Otávio Prado", "Lia Sampaio"], "answer": "Um colecionador rival de Curitiba" },
+      "reveal": "A mensagem mostra que as fotos do lote saíram da oficina antes do leilão. Quem as enviou tinha um comprador já combinado."
+    },
+    {
+      "number": 10,
+      "clues": ["d10"],
+      "question": { "text": "O que Otávio pediu a Esmeralda na semana anterior?", "options": ["Que retirasse o lote do leilão", "Que aceitasse um lance", "Que devolvesse o dinheiro"], "answer": "Que retirasse o lote do leilão" },
+      "reveal": "Otávio queria o lote fora do leilão, o que dava a ele um motivo para pressionar a restauradora. Mas a recusa dela não explica, sozinha, como o fio foi usado."
+    },
+    {
+      "number": 11,
+      "clues": ["d11"],
+      "question": { "text": "O que estava fora do lugar na oficina quando Marisa chegou?", "options": ["Uma gaveta de desenhos técnicos", "Uma caixa de ferramentas", "Um vaso de flores"], "answer": "Uma gaveta de desenhos técnicos" },
+      "reveal": "A gaveta dos desenhos técnicos estava aberta, com um papel fora do lugar. Quem procurava os desenhos do mecanismo sabia onde ficavam guardados."
+    },
+    {
+      "number": 12,
+      "clues": ["d12"],
+      "question": { "text": "O que Benjamin disse sobre o lote 14?", "options": ["Que nunca mexeu nele", "Que o restaurou sozinho", "Que o vendeu"], "answer": "Que nunca mexeu nele" },
+      "reveal": "Benjamin diz que só soube do lote pelo catálogo. Essa afirmação é difícil de sustentar, porque as fotos que ele enviou tinham o lote em close."
+    },
+    {
+      "number": 13,
+      "clues": ["d13"],
+      "question": { "text": "Para onde ligou o celular de Benjamin às 22h10?", "options": ["Curitiba", "Casa da família", "Sala do leilão"], "answer": "Curitiba" },
+      "reveal": "A ligação durou nove minutos e foi para o mesmo número de Curitiba que aparece nas mensagens. Benjamin estava em contato direto com o comprador naquela noite."
+    },
+    {
+      "number": 14,
+      "clues": ["d14"],
+      "question": { "text": "O que Esmeralda ia trocar no mecanismo?", "options": ["A mola de aço", "O cilindro de cobre", "A tampa de madeira"], "answer": "A mola de aço" },
+      "reveal": "A mola de aço estava guardada numa gaveta da bancada. Quem conhecia a oficina sabia onde encontrá-la, e o fio usado no ataque veio dessa mesma peça."
+    },
+    {
+      "number": 15,
+      "clues": [],
+      "question": { "text": "Quem tinha a chave da oficina?", "options": ["Esmeralda, Helga e Benjamin", "Só Esmeralda", "Otávio Prado"], "answer": "Esmeralda, Helga e Benjamin" },
+      "reveal": "Três pessoas tinham cópia da chave da oficina. Benjamin ainda guardava a sua, do tempo de aprendiz, e devolveu só a do porteiro."
+    },
+    {
+      "number": 16,
+      "clues": [],
+      "question": { "text": "Qual foi o lance mais alto recebido pelo lote 14?", "options": ["R$ 180 mil", "R$ 40 mil", "R$ 9 mil"], "answer": "R$ 180 mil" },
+      "reveal": "O lance mais alto veio de um colecionador anônimo, e a diferença entre o preço de partida e o lance mostra quanto valia a informação antecipada."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": { "text": "Quem já tinha trabalhado com Esmeralda antes?", "options": ["Benjamin Fontes", "Lia Sampaio", "Eduardo Lemos"], "answer": "Benjamin Fontes" },
+      "reveal": "Benjamin foi aprendiz da restauradora por cinco anos e conhecia cada gaveta da oficina, inclusive a que guardava a mola de aço."
+    },
+    {
+      "number": 18,
+      "clues": [],
+      "question": { "text": "Quem copiou o desenho técnico do mecanismo antes do leilão?", "options": ["Benjamin Fontes", "Franco Queiroz", "Marisa Tei"], "answer": "Benjamin Fontes" },
+      "reveal": "Os desenhos técnicos estavam na gaveta aberta, e a cópia encontrada no celular de Benjamin tinha as mesmas medidas da caixa."
+    },
+    {
+      "number": 19,
+      "clues": [],
+      "question": { "text": "Quem ganharia com a retirada do lote do leilão?", "options": ["Otávio Prado", "Lia Sampaio", "Helga Ramos"], "answer": "Otávio Prado" },
+      "reveal": "Otávio tinha interesse em tirar o lote do leilão, mas ele já estava no centro da cidade e não tinha como chegar à oficina depois das dez."
+    },
+    {
+      "number": 20,
+      "clues": [],
+      "question": { "text": "Quem tinha uma mola de aço reserva em casa?", "options": ["Benjamin Fontes", "Helga Ramos", "Eduardo Lemos"], "answer": "Benjamin Fontes" },
+      "reveal": "Benjamin guardava uma mola de aço reserva em casa, herdada de Esmeralda. Ela foi usada para tentar reproduzir o mecanismo do lote."
+    },
+    {
+      "number": 21,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Espionagem de leilão", "Dívida de aluguel", "Ciúme pessoal", "Herança disputada"], "answer": "Espionagem de leilão" },
+      "reveal": "Benjamin entrou na oficina pela escada de serviço, com a chave antiga e uma pasta de desenhos. Esmeralda percebeu que ele copiava o lote para um comprador de Curitiba. Ao confrontá-lo, ele a estrangulou com o fio da mola de aço e levou as fotos."
+    }
+  ],
+  "options": {
+    "motives": ["Espionagem de leilão", "Dívida de aluguel", "Ciúme pessoal", "Herança disputada"],
+    "weapons": ["Mola de aço", "Chave de relojoeiro", "Pinça de latão"],
+    "locations": ["Oficina de restauro", "Sala do leilão", "Depósito do prédio"]
+  },
+  "killer": { "deathText": "Você entrou pela escada de serviço com a chave antiga. A caixa de música tocou uma única nota quando você encostou na bancada." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Espionagem de leilão",
+    "weapon": "Mola de aço",
+    "location": "Oficina de restauro",
+    "explanation": "Benjamin Fontes entrou na oficina pela escada de serviço com sua chave antiga, às 21h40, usando o crachá de visitante que nunca foi recolhido. Ele copiava os desenhos do lote 14 para um colecionador de Curitiba. Esmeralda o flagrou, houve discussão, e ele a estrangulou com o fio da mola de aço que ela tinha separado para a troca. Depois, pegou as fotos e a cópia dos desenhos e saiu sem ser visto."
+  }
+}
