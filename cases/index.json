@@ -76,6 +76,76 @@
       "file": "easy-010.json",
       "level": "easy",
       "rounds": 4
+    },
+    {
+      "id": "medium-001",
+      "title": "O Plantão da Ala Norte",
+      "file": "medium-001.json",
+      "level": "medium",
+      "rounds": 8
+    },
+    {
+      "id": "medium-002",
+      "title": "Cabine Nº 3",
+      "file": "medium-002.json",
+      "level": "medium",
+      "rounds": 8
+    },
+    {
+      "id": "medium-003",
+      "title": "Vinhedo Santa Rosa",
+      "file": "medium-003.json",
+      "level": "medium",
+      "rounds": 8
+    },
+    {
+      "id": "medium-004",
+      "title": "Instituto Verde Vivo",
+      "file": "medium-004.json",
+      "level": "medium",
+      "rounds": 8
+    },
+    {
+      "id": "medium-005",
+      "title": "Relojoaria Marconi",
+      "file": "medium-005.json",
+      "level": "medium",
+      "rounds": 8
+    },
+    {
+      "id": "medium-006",
+      "title": "Marina do Cais",
+      "file": "medium-006.json",
+      "level": "medium",
+      "rounds": 8
+    },
+    {
+      "id": "medium-007",
+      "title": "Companhia do Teatro Ruína",
+      "file": "medium-007.json",
+      "level": "medium",
+      "rounds": 8
+    },
+    {
+      "id": "medium-008",
+      "title": "Pedreira Nova",
+      "file": "medium-008.json",
+      "level": "medium",
+      "rounds": 8
+    },
+    {
+      "id": "medium-009",
+      "title": "Corrida das Serras",
+      "file": "medium-009.json",
+      "level": "medium",
+      "rounds": 8
+    },
+    {
+      "id": "medium-010",
+      "title": "Cartório do Morro",
+      "file": "medium-010.json",
+      "level": "medium",
+      "rounds": 8
     }
   ]
 }

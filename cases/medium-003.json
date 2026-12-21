@@ -1,0 +1,91 @@
+{
+  "id": "medium-003",
+  "schema": 3,
+  "level": "medium",
+  "title": "Vinhedo Santa Rosa",
+  "synopsis": "O dono do vinhedo foi encontrado dentro de uma cuba de fermentação, na adega, no fim da safra. O rótulo novo já estava impresso.",
+  "intro": {
+    "text": "Joaquim Santa Rosa tem 72 anos e cultiva o vinhedo da família havia cinquenta e um anos, numa encosta de terra vermelha, a quarenta minutos da cidade. Ele aprendeu o ofício com o pai e fez questão de manter o nome da família nos rótulos, mesmo quando as vendas caíram. Os vizinhos diziam que ele era teimoso, mas que nunca vendeu uma garrafa com a qualidade abaixo da prometida.\n\nNa última sexta da colheita, a adega fez a trasfega dos tanques de carvalho às 18h. Joaquim pediu que os funcionários fossem embora e ficou revisando os barris com o enólogo. Às 21h, a neta Marcela voltou para buscar o carro e encontrou o avô preso dentro de uma das cubas de fermentação, sem vida.\n\nNa mesa da administração, havia caixas de rótulos novos, com a palavra Reserva em letras douradas, que a família não tinha autorizado. A polícia pediu para lacrar a adega, e a distribuidora que comprava a safra já ligava para saber se o lote seria entregue."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Teodoro Lima", "role": "Enólogo da casa", "alibi": "Diz que saiu para a estrada às 18h30, mas que voltou para pegar amostras e não viu ninguém." },
+    { "id": "s2", "name": "Marcela Santa Rosa", "role": "Neta e administradora", "alibi": "Diz que estava no escritório até as 20h30 e só depois foi buscar o carro." },
+    { "id": "s3", "name": "Aurélio Brandão", "role": "Distribuidor da safra", "alibi": "Diz que saiu da adega às 18h10, depois de provar o lote novo." },
+    { "id": "s4", "name": "Nívea Soares", "role": "Provadora", "alibi": "Diz que provou o vinho às 18h e foi para casa de moto." },
+    { "id": "s5", "name": "Ramon Dias", "role": "Tratorista", "alibi": "Diz que estava nos parreirais até o fim da tarde, consertando a bomba." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo do legista", "body": "Golpe na têmpora. Morte por asfixia dentro da cuba, entre 19h e 21h." },
+    { "id": "d2", "type": "depoimento", "title": "Depoimento de Nívea Soares", "body": "Provei o vinho da safra às 18h. Teodoro insistia que o rótulo deveria dizer Reserva e não Premium, e o Joaquim dizia que não." },
+    { "id": "d3", "type": "documento", "title": "Rótulos novos", "body": "Lote de rótulos Reserva Carvalho impresso sem autorização da família, datado da semana anterior. A conta da impressão saiu da adega." },
+    { "id": "d4", "type": "foto", "title": "Adega de barricas", "body": "Ripa de carvalho apoiada na beirada da cuba, com fibra de vinho e marca de luva.", "caption": "Adega, 21h10." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Ramon Dias", "body": "Ouvi o Joaquim gritando com o Teodoro sobre um pedido de desculpas que ele nunca fez. Foi lá pelas seis e meia." },
+    { "id": "d6", "type": "depoimento", "title": "Depoimento de Marcela Santa Rosa", "body": "O vovô ia assinar a venda do vinhedo para o Aurélio na segunda. Ele disse que a produção seria transparente a partir de agora." },
+    { "id": "d7", "type": "relatorio", "title": "Registro de visitas da distribuidora", "body": "Aurélio chegou às 17h e saiu às 18h10, levando amostras do lote novo." },
+    { "id": "d8", "type": "depoimento", "title": "Depoimento de Teodoro Lima", "body": "Saí às 18h30 e voltei para pegar o tonel de amostras no fim da tarde. A adega estava vazia. Não vi ninguém." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d4"],
+      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Ripa de carvalho", "Bomba de trasfega", "Chave de tonel"], "answer": "Ripa de carvalho" },
+      "reveal": "A ripa tem fibra de vinho e marca de luva. Quem a usou sabia que ela ficava apoiada na beirada da cuba, e não guardada no galpão."
+    },
+    {
+      "number": 2,
+      "clues": ["d2"],
+      "question": { "text": "Quem insistia no rótulo Reserva?", "options": ["Teodoro Lima", "Joaquim Santa Rosa", "Aurélio Brandão"], "answer": "Teodoro Lima" },
+      "reveal": "Joaquim recusava o rótulo porque a safra não merecia o nome Reserva. Teodoro tinha outro plano para o lote."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "Quem autorizou os rótulos novos?", "options": ["Ninguém da família", "Marcela Santa Rosa", "Teodoro Lima"], "answer": "Ninguém da família" },
+      "reveal": "A impressão foi paga pela conta da adega. Quem tinha acesso a essa conta era o enólogo e a administração."
+    },
+    {
+      "number": 4,
+      "clues": ["d5"],
+      "question": { "text": "Sobre o que Joaquim gritava com Teodoro?", "options": ["Um pedido de desculpas", "Uma venda de vinhedo", "Um acordo de safra"], "answer": "Um pedido de desculpas" },
+      "reveal": "Joaquim queria que Teodoro reconhecesse a fraude diante da família, e Teodoro se recusou a fazê-lo."
+    },
+    {
+      "number": 5,
+      "clues": ["d6"],
+      "question": { "text": "Para quem a venda do vinhedo seria assinada?", "options": ["Aurélio Brandão", "Teodoro Lima", "Ramon Dias"], "answer": "Aurélio Brandão" },
+      "reveal": "A venda não dependia do enólogo, e ele não ganharia nada com ela. Ele só tinha a perder com a transparência que Joaquim queria."
+    },
+    {
+      "number": 6,
+      "clues": ["d7"],
+      "question": { "text": "Quem esteve na adega naquela tarde, além da família?", "options": ["Aurélio Brandão", "Nívea Soares", "Ramon Dias"], "answer": "Aurélio Brandão" },
+      "reveal": "Aurélio saiu às 18h10. A cuba só foi fechada depois das 18h30, quando o enólogo passou por ela para a trasfega."
+    },
+    {
+      "number": 7,
+      "clues": ["d8"],
+      "question": { "text": "Quem voltou à adega depois das 18h30?", "options": ["Teodoro Lima", "Aurélio Brandão", "Ramon Dias"], "answer": "Teodoro Lima" },
+      "reveal": "Teodoro voltou sozinho. A cuba estava com o vinho do lote que levava os rótulos Reserva, e ele sabia disso."
+    },
+    {
+      "number": 8,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Fraude no rótulo", "Dívida com distribuidor", "Herança do vinhedo"], "answer": "Fraude no rótulo" },
+      "reveal": "A fraude estava toda nos rótulos e na conta da adega. Joaquim ia cancelar o lote na reunião de segunda e expor o enólogo."
+    }
+  ],
+  "options": {
+    "motives": ["Fraude no rótulo", "Dívida com distribuidor", "Herança do vinhedo", "Briga de família"],
+    "weapons": ["Ripa de carvalho", "Bomba de trasfega", "Chave de tonel"],
+    "locations": ["Adega de barricas", "Galpão de máquinas", "Escritório do vinhedo"]
+  },
+  "killer": { "deathText": "Você ficou na adega depois de todos. O cheiro de fermentação encobriu o barulho da porta fechando." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Fraude no rótulo",
+    "weapon": "Ripa de carvalho",
+    "location": "Adega de barricas",
+    "explanation": "Teodoro usou a conta da adega para imprimir o rótulo Reserva e vender um lote inferior. Joaquim descobriu e marcou a reunião para cancelar o lote. Teodoro voltou à adega, discutiu com ele perto da cuba e o atingiu com a ripa de carvalho."
+  }
+}

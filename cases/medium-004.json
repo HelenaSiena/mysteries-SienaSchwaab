@@ -1,0 +1,91 @@
+{
+  "id": "medium-004",
+  "schema": 3,
+  "level": "medium",
+  "title": "Instituto Verde Vivo",
+  "synopsis": "O diretor de uma ONG ambiental foi encontrado no viveiro de mudas, no fim da tarde. A doação de uma fundação tinha sumido da conta.",
+  "intro": {
+    "text": "Breno Carvalho dirige o Instituto Verde Vivo há nove anos. O instituto reflorestou quarenta hectares de mata nativa e mantém um viveiro com mais de cem espécies. Breno era conhecido por dar palestras em escolas e por defender o trabalho dos voluntários, que chegavam cedo e saíam tarde. Tinha fama de ser sovina com as contas, mas de nunca deixar uma muda morrer por falta de cuidado.\n\nNa sexta-feira, uma fundação estrangeira depositou R$ 220 mil para o projeto do viveiro novo. Às 15h12, a transferência foi autorizada com a senha do tesoureiro, mas Breno disse, ao saber da notícia, que nunca tinha pedido nada. Ao fim da tarde, a equipe da cozinha encontrou o diretor caído entre as mudas, com um machado de poda ao lado.\n\nA polícia começou o trabalho pelo viveiro. A vice-diretora estava no instituto até o fim da tarde, mas disse que foi para casa cedo. Os voluntários estavam preocupados com o futuro do projeto e a direção pediu que ninguém comentasse o caso."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Janaína Ribeiro", "role": "Vice-diretora", "alibi": "Diz que saiu do instituto às 16h30, depois de uma reunião com a fundação, e foi para casa." },
+    { "id": "s2", "name": "Tadeu Seixas", "role": "Tesoureiro", "alibi": "Diz que digitou a autorização a pedido de Breno, às 15h10, e saiu para o almoço." },
+    { "id": "s3", "name": "Lívia Campos", "role": "Voluntária do viveiro", "alibi": "Diz que estava regando as mudas até as 17h, no fundo do viveiro." },
+    { "id": "s4", "name": "Dona Otília", "role": "Cozinheira do instituto", "alibi": "Diz que estava preparando o lanche dos voluntários até as 17h." },
+    { "id": "s5", "name": "Renan Mota", "role": "Fotógrafo do projeto", "alibi": "Diz que tirou fotos no viveiro às 15h e foi embora antes das 16h." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Corte profundo no ombro e na nuca com lâmina larga. Morte entre 16h e 17h30." },
+    { "id": "d2", "type": "relatorio", "title": "Planilha de doações", "body": "Doação de R$ 220 mil da fundação desapareceu da conta do instituto. A autorização digital foi feita às 15h12 com a senha do tesoureiro." },
+    { "id": "d3", "type": "depoimento", "title": "Depoimento de Tadeu Seixas", "body": "Eu digitei a autorização, mas o Breno tinha me pedido. Ele disse que era para o viveiro novo, e que ia assinar depois." },
+    { "id": "d4", "type": "depoimento", "title": "Depoimento de Lívia Campos", "body": "Vi a Janaína saindo do viveiro com um saco de mudas grande, por volta das 16h30." },
+    { "id": "d5", "type": "foto", "title": "Viveiro de mudas", "body": "Machado de poda apoiado no caixote, com a lâmina limpa.", "caption": "Viveiro, 17h45." },
+    { "id": "d6", "type": "relatorio", "title": "Câmera da portaria", "body": "Janaína chegou às 15h40 e saiu às 16h45 pelo portão do estacionamento, sem passar pela recepção." },
+    { "id": "d7", "type": "depoimento", "title": "Depoimento de Renan Mota", "body": "Tirei fotos no viveiro às 15h. O Breno estava lá com um homem de boné, que parecia vender mudas. Não o reconheci." },
+    { "id": "d8", "type": "depoimento", "title": "Depoimento de Dona Otília", "body": "Ouvi o Breno dizer para a Janaína que ele não ia mais assinar com a fundação, e que a verba ficaria com a equipe. Ela ficou muito brava." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d5"],
+      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Machado de poda", "Enxada", "Pá de jardim"], "answer": "Machado de poda" },
+      "reveal": "A lâmina foi limpa com álcool, mas a junta do cabo ainda guarda resíduo. Quem limpou o machado teve pouco tempo."
+    },
+    {
+      "number": 2,
+      "clues": ["d2"],
+      "question": { "text": "Quanto dinheiro saiu da conta do instituto?", "options": ["R$ 220 mil", "R$ 22 mil", "R$ 2,2 mil"], "answer": "R$ 220 mil" },
+      "reveal": "A transferência foi autorizada com a senha do tesoureiro, num horário em que a vice-diretora ainda estava no instituto."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "Quem pediu a transferência?", "options": ["Breno Carvalho", "Tadeu Seixas", "Janaína Ribeiro"], "answer": "Breno Carvalho" },
+      "reveal": "Breno negava ter pedido, e a autorização só existe no sistema com a senha do tesoureiro. Quem sabia essa senha além dele?"
+    },
+    {
+      "number": 4,
+      "clues": ["d4"],
+      "question": { "text": "Quem saiu do viveiro carregando um saco de mudas?", "options": ["Janaína Ribeiro", "Tadeu Seixas", "Lívia Campos"], "answer": "Janaína Ribeiro" },
+      "reveal": "O saco de mudas era do viveiro novo, e não de uma muda comum. Quem o carregava não era voluntária."
+    },
+    {
+      "number": 5,
+      "clues": ["d7"],
+      "question": { "text": "Quem estava com Breno no viveiro antes das 16h?", "options": ["Um homem de boné", "Janaína Ribeiro", "Lívia Campos"], "answer": "Um homem de boné" },
+      "reveal": "O homem de boné era o fornecedor de mudas. Ele saiu às 15h30 e não voltou a falar com Breno, então não ajuda a esclarecer o horário da morte."
+    },
+    {
+      "number": 6,
+      "clues": ["d6"],
+      "question": { "text": "Por onde a vice-diretora saiu do instituto?", "options": ["Portão do estacionamento", "Recepção", "Portão da trilha"], "answer": "Portão do estacionamento" },
+      "reveal": "Quem sai pela garagem não passa pela recepção, então ninguém confirma a hora exata de saída dela. Mas a câmera registrou a saída às 16h45."
+    },
+    {
+      "number": 7,
+      "clues": ["d8"],
+      "question": { "text": "Quem perderia o cargo com a saída da fundação?", "options": ["Janaína Ribeiro", "Tadeu Seixas", "Lívia Campos"], "answer": "Janaína Ribeiro" },
+      "reveal": "A diretoria ia substituir a vice na sexta, e a verba seria controlada pela fundação, e não por ela. Dona Otília ouviu a discussão."
+    },
+    {
+      "number": 8,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Desvio de doações", "Briga por cargo", "Dívida pessoal"], "answer": "Desvio de doações" },
+      "reveal": "A conta da fundação tinha movimento anterior de Janaína, e uma parte do dinheiro seguia para uma empresa de viveiros em nome dela."
+    }
+  ],
+  "options": {
+    "motives": ["Desvio de doações", "Briga por cargo", "Dívida pessoal", "Vingança de equipe"],
+    "weapons": ["Machado de poda", "Enxada", "Pá de jardim"],
+    "locations": ["Viveiro de mudas", "Estacionamento do instituto", "Recepção"]
+  },
+  "killer": { "deathText": "Você foi até o viveiro para uma conversa final. A última muda que você regou ainda estava molhada quando a luz apagou." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Desvio de doações",
+    "weapon": "Machado de poda",
+    "location": "Viveiro de mudas",
+    "explanation": "Janaína pediu que Breno autorizasse a transferência e a usou para desviar parte da doação para uma empresa em seu nome. Quando Breno decidiu cancelar a verba, ela o encontrou no viveiro e o atingiu com o machado de poda. Saiu pelo estacionamento para não passar pela recepção."
+  }
+}

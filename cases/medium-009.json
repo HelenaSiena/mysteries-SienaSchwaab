@@ -1,0 +1,91 @@
+{
+  "id": "medium-009",
+  "schema": 3,
+  "level": "medium",
+  "title": "Corrida das Serras",
+  "synopsis": "O treinador de uma equipe de ciclismo foi encontrado no box de apoio, horas antes da largada. Um exame de controle estava marcado para a semana seguinte.",
+  "intro": {
+    "text": "Gilberto Nunes treina equipes de ciclismo de estrada havia vinte e cinco anos. Foi atleta na juventude, correu em três estados e depois se tornou um dos treinadores mais respeitados do circuito das serras. Dizia que o segredo de um bom atleta não era a força, mas a disciplina, e costumava repetir isso para os jovens da equipe.\n\nNa sexta-feira, a equipe estava no box de apoio da Corrida das Serras, a sessenta quilômetros da cidade, preparando as bicicletas para a largada de sábado. Às 18h, Gilberto discutiu com uma das atletas, Renata Melo, sobre um exame de controle que a organização faria na semana seguinte. Ele queria que ela se retirasse da corrida. Por volta das 19h, a massagista Lúcia encontrou o treinador caído perto de uma bicicleta, com ferimentos na cabeça.\n\nNa mesa de apoio, havia um frasco de injeção com etiqueta de vitamina. A equipe médica disse que não aplicou nada fora do protocolo, e a organização pediu o silêncio dos atletas até o fim da investigação."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Renata Melo", "role": "Atleta da equipe", "alibi": "Diz que saiu do box às 18h45 para pegar o ônibus da organização." },
+    { "id": "s2", "name": "Otávio Brito", "role": "Médico da equipe", "alibi": "Diz que estava no hotel, atendendo outros atletas, desde as 17h." },
+    { "id": "s3", "name": "Lúcia Fraga", "role": "Massagista", "alibi": "Diz que estava no box, secando as bicicletas, até as 19h." },
+    { "id": "s4", "name": "Leandro Sampaio", "role": "Atleta de equipe rival", "alibi": "Diz que estava no pelotão de treino, na estrada, até o pôr do sol." },
+    { "id": "s5", "name": "Chico Almeida", "role": "Organizador da corrida", "alibi": "Diz que estava na sala de inscrições, conferindo os números dos atletas." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Golpe na têmpora com objeto de metal curvo. Morte entre 19h e 20h. Vestígios de substância estimulante no sangue." },
+    { "id": "d2", "type": "relatorio", "title": "Frasco no box", "body": "Frasco de injeção com etiqueta de vitamina, mas com resíduo de estimulante, encontrado na mesa de apoio. Sem registro na equipe médica." },
+    { "id": "d3", "type": "depoimento", "title": "Depoimento de Otávio Brito", "body": "Prescrevi vitamina para a equipe, sempre com registro. Não dei nada para a Renata sem registro, e não tenho esse frasco no meu estoque." },
+    { "id": "d4", "type": "foto", "title": "Box de apoio", "body": "Estribo de bicicleta no chão, com fita de guidão desfiada e marca de luva.", "caption": "Box, 19h30." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Lúcia Fraga", "body": "Às 18h, a Renata me pediu para secar a bicicleta dela no box. Ela estava discutindo com o treinador sobre o exame." },
+    { "id": "d6", "type": "depoimento", "title": "Depoimento de Leandro Sampaio", "body": "Vi a Renata sair do box com a mochila às 18h45, correndo para o ônibus. O ônibus só saía às 19h30, então ela estava com pressa." },
+    { "id": "d7", "type": "relatorio", "title": "Exame de controle", "body": "Exame de sangue feito pela organização deu resultado positivo para estimulante. Coleta marcada para a semana seguinte." },
+    { "id": "d8", "type": "depoimento", "title": "Depoimento de Chico Almeida", "body": "Ouvi o Gilberto dizer na sala de inscrições que ia contar à organização o caso da Renata antes da largada." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d4"],
+      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Estribo de bicicleta", "Garrafa de água", "Cronômetro"], "answer": "Estribo de bicicleta" },
+      "reveal": "O estribo tem marca de luva, e não de sapato. Quem o usou estava com as mãos firmes e preparado para o golpe."
+    },
+    {
+      "number": 2,
+      "clues": ["d2"],
+      "question": { "text": "O que foi encontrado na mesa de apoio?", "options": ["Frasco de estimulante disfarçado de vitamina", "Cronômetro", "Mapa da prova"], "answer": "Frasco de estimulante disfarçado de vitamina" },
+      "reveal": "O frasco não tinha registro da equipe médica. Quem usava o box tinha acesso a esse tipo de material."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "Quem prescreveu vitamina para a equipe?", "options": ["Otávio Brito", "Gilberto Nunes", "Lúcia Fraga"], "answer": "Otávio Brito" },
+      "reveal": "O médico confirma que nunca prescreveu estimulante. O frasco foi usado por alguém que conhecia o nome da vitamina e sabia onde ficava o box."
+    },
+    {
+      "number": 4,
+      "clues": ["d5"],
+      "question": { "text": "Sobre o que Renata discutia com o treinador?", "options": ["O exame antidoping", "O preço da bicicleta", "A rota da prova"], "answer": "O exame antidoping" },
+      "reveal": "O treinador queria que ela se retirasse da corrida, e ela recusou. Ela sabia que o exame sairia na semana seguinte."
+    },
+    {
+      "number": 5,
+      "clues": ["d6"],
+      "question": { "text": "Quem saiu do box correndo às 18h45?", "options": ["Renata Melo", "Leandro Sampaio", "Chico Almeida"], "answer": "Renata Melo" },
+      "reveal": "Leandro achou que ela estava com pressa para o ônibus, mas ele só saía às 19h30. Ela tinha tempo de sobra para voltar ao box."
+    },
+    {
+      "number": 6,
+      "clues": ["d7"],
+      "question": { "text": "Quando foi marcada a coleta do exame?", "options": ["Na semana seguinte", "Hoje", "No ano que vem"], "answer": "Na semana seguinte" },
+      "reveal": "O exame tinha resultado positivo, mas a coleta só seria feita depois. A atleta ainda tinha tempo para tentar esconder o problema."
+    },
+    {
+      "number": 7,
+      "clues": ["d8"],
+      "question": { "text": "Quem ia contar à organização o caso da atleta antes da largada?", "options": ["Gilberto Nunes", "Renata Melo", "Otávio Brito"], "answer": "Gilberto Nunes" },
+      "reveal": "Gilberto já tinha avisado a organização, e a atleta seria suspensa antes do fim da prova. Ela sabia disso por causa da conversa do fim da tarde."
+    },
+    {
+      "number": 8,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Doping escondido", "Briga por prêmio", "Dívida de patrocínio"], "answer": "Doping escondido" },
+      "reveal": "Renata matou o treinador antes que a organização recebesse a denúncia, e tentou fazer parecer um acidente no box."
+    }
+  ],
+  "options": {
+    "motives": ["Doping escondido", "Briga por prêmio", "Dívida de patrocínio", "Ciúme de equipe"],
+    "weapons": ["Estribo de bicicleta", "Garrafa de água", "Cronômetro"],
+    "locations": ["Box de apoio", "Ônibus da organização", "Hotel da equipe"]
+  },
+  "killer": { "deathText": "Você estava no box quando a conversa virou discussão. Alguém apagou a luz, e a bicicleta caiu sobre o chão de cimento." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Doping escondido",
+    "weapon": "Estribo de bicicleta",
+    "location": "Box de apoio",
+    "explanation": "Renata usava um frasco de estimulante disfarçado de vitamina. Gilberto ia denunciá-la antes da largada. Ela voltou ao box depois de sair correndo e o atingiu com o estribo da própria bicicleta, tentando passar a morte por acidente."
+  }
+}

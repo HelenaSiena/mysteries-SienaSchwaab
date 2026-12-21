@@ -1,0 +1,91 @@
+{
+  "id": "medium-006",
+  "schema": 3,
+  "level": "medium",
+  "title": "Marina do Cais",
+  "synopsis": "O dono da marina foi encontrado no convés de um barco de manutenção, na noite em que uma carga de peças importadas deveria sair do porto.",
+  "intro": {
+    "text": "Hélcio Brum administra a Marina do Cais há dezessete anos, com cem vagas para barcos de pesca e lazer. Antes disso, trabalhou como mecânico de motores de popa e ficou conhecido por consertar qualquer embarcação com as próprias mãos. Os pescadores diziam que ele era honesto com preço e rígido com a manutenção, e que nunca deixava um barco sair do cais com um motor duvidoso.\n\nNa quinta-feira, a marina recebeu uma encomenda de peças de motor importadas, marcada para sair do depósito na mesma noite. Às 22h30, o pescador Quinzinho viu uma pessoa de colete amarelo subindo a rampa do barco de manutenção, e às 23h30 o mecânico Tiago encontrou Hélcio caído no convés do Estrela-do-Sul, com a cabeça ferida.\n\nA marina tem duas sócias. A parte comercial, os contratos e os pagamentos passam pela administração, e a contadora Miriam tinha o hábito de deixar o colete amarelo do depósito pendurado na porta do escritório. A polícia lacrou o depósito e pediu os registros de retirada das últimas semanas."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Patrícia Nóbrega", "role": "Sócia e administradora comercial", "alibi": "Diz que saiu da marina às 21h30 e foi para casa de carro." },
+    { "id": "s2", "name": "Tiago Lessa", "role": "Mecânico da marina", "alibi": "Diz que consertou o motor do Estrela-do-Sul até as 21h e foi embora." },
+    { "id": "s3", "name": "Miriam Costa", "role": "Contadora", "alibi": "Diz que estava no escritório até as 22h, fechando as notas do mês." },
+    { "id": "s4", "name": "Quinzinho Ramos", "role": "Pescador de ponto fixo", "alibi": "Diz que estava no bar da marina até meia-noite." },
+    { "id": "s5", "name": "Eduardo Vaz", "role": "Comprador de peças", "alibi": "Diz que estava em outra cidade, retirando um carregamento." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Golpe na nuca com objeto metálico pesado e pontiagudo. Morte entre 22h e 23h30. Sinais de queda do convés." },
+    { "id": "d2", "type": "depoimento", "title": "Depoimento de Tiago Lessa", "body": "Estava consertando o motor do Estrela-do-Sul até as 21h. O Hélcio falou que tinha uma encomenda de peças importadas para liberar no porto." },
+    { "id": "d3", "type": "relatorio", "title": "Lista de peças", "body": "Peças de motor importadas, registradas como sucata, em nome da empresa Nóbrega & Brum. Valor declarado: R$ 310 mil." },
+    { "id": "d4", "type": "foto", "title": "Convés do Estrela-do-Sul", "body": "Âncora de bolso caída perto da amurada, com resto de corda cortada e marca de mão no cabo.", "caption": "Convés, 7h." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Quinzinho Ramos", "body": "Vi uma pessoa de colete amarelo andando no cais às 22h30, com uma sacola de ferramenta. Entrou no barco de manutenção, mas não vi o rosto." },
+    { "id": "d6", "type": "depoimento", "title": "Depoimento de Miriam Costa", "body": "O Hélcio queria denunciar o esquema à receita na segunda-feira. Ele tinha guardado os documentos no escritório dele, e a denúncia dependia da assinatura dele." },
+    { "id": "d7", "type": "depoimento", "title": "Depoimento de Eduardo Vaz", "body": "Comprei peças da marina por seis meses. Nunca vi o Hélcio negociando sem a Patrícia por perto." },
+    { "id": "d8", "type": "relatorio", "title": "Registro do depósito", "body": "Sacola de ferramenta com peças importadas retirada às 22h20, com a senha da sócia administradora, e levada para o barco de manutenção." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d4"],
+      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Âncora de bolso", "Gancho de amarração", "Chave de catraca"], "answer": "Âncora de bolso" },
+      "reveal": "A corda da âncora foi cortada na ponta, e a marca de mão no cabo mostra que a âncora foi levantada e não caiu sozinha."
+    },
+    {
+      "number": 2,
+      "clues": ["d2"],
+      "question": { "text": "Qual negócio Hélcio estava liberando naquela noite?", "options": ["Encomenda de peças importadas", "Venda do barco", "Contrato de aluguel"], "answer": "Encomenda de peças importadas" },
+      "reveal": "Tiago viu a encomenda chegar, mas não sabia quem a recebia. Ele estava no barco ao lado e não viu a carga sair."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "Em nome de qual empresa as peças estavam registradas?", "options": ["Nóbrega & Brum", "Marina do Cais", "Vaz Importados"], "answer": "Nóbrega & Brum" },
+      "reveal": "A empresa tem o nome das duas sócias. A assinatura da parte comercial é de quem administra os pagamentos."
+    },
+    {
+      "number": 4,
+      "clues": ["d5"],
+      "question": { "text": "Quem usava o colete amarelo do depósito naquela noite?", "options": ["Miriam Costa", "Tiago Lessa", "Patrícia Nóbrega"], "answer": "Patrícia Nóbrega" },
+      "reveal": "Miriam também tinha um colete igual, mas estava no escritório. O colete do depósito tinha sumido do gancho às 21h, e a sócia sabia onde ele ficava."
+    },
+    {
+      "number": 5,
+      "clues": ["d6"],
+      "question": { "text": "O que Hélcio pretendia fazer na segunda-feira?", "options": ["Denunciar o esquema à receita", "Vender a marina", "Pedir demissão"], "answer": "Denunciar o esquema à receita" },
+      "reveal": "Hélcio guardava os documentos no escritório dele. A denúncia dependia de uma assinatura que só ele podia dar, e a sócia sabia disso."
+    },
+    {
+      "number": 6,
+      "clues": ["d7"],
+      "question": { "text": "Quem negociava as peças em nome da marina?", "options": ["Patrícia Nóbrega", "Hélcio Brum", "Tiago Lessa"], "answer": "Patrícia Nóbrega" },
+      "reveal": "Eduardo comprava sem nunca falar com Hélcio. A parte comercial e os pagamentos passavam pela sócia administradora."
+    },
+    {
+      "number": 7,
+      "clues": ["d8"],
+      "question": { "text": "Quem retirou a sacola do depósito às 22h20?", "options": ["Patrícia Nóbrega", "Miriam Costa", "Quinzinho Ramos"], "answer": "Patrícia Nóbrega" },
+      "reveal": "A retirada usou a senha da sócia, e a sacola voltou para o barco de manutenção. Quem estava no cais era a dona da senha, e não quem vestia o colete."
+    },
+    {
+      "number": 8,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Contrabando de peças", "Briga de sócios", "Dívida de marina"], "answer": "Contrabando de peças" },
+      "reveal": "Hélcio tinha descoberto que as peças eram contrabandeadas e ia denunciar. A sócia o confrontou no barco antes da denúncia."
+    }
+  ],
+  "options": {
+    "motives": ["Contrabando de peças", "Briga de sócios", "Dívida de marina", "Seguro de embarcação"],
+    "weapons": ["Âncora de bolso", "Gancho de amarração", "Chave de catraca"],
+    "locations": ["Convés do barco", "Escritório da marina", "Depósito de peças"]
+  },
+  "killer": { "deathText": "Você subiu no barco de manutenção com a sacola na mão. A amarra estalou, e o cais ficou escuro atrás de você." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Contrabando de peças",
+    "weapon": "Âncora de bolso",
+    "location": "Convés do barco",
+    "explanation": "Patrícia montou o contrabando das peças com a empresa da família e usou a senha do depósito para retirar a carga. Hélcio ia denunciar tudo na segunda. Ela o encontrou no convés do barco de manutenção e o atingiu com a âncora de bolso, depois voltou ao cais de colete amarelo."
+  }
+}

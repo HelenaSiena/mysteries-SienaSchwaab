@@ -1,0 +1,91 @@
+{
+  "id": "medium-005",
+  "schema": 3,
+  "level": "medium",
+  "title": "Relojoaria Marconi",
+  "synopsis": "O relojoeiro mais antigo do bairro foi encontrado na oficina, cercado de relógios parados, numa noite em que o alarme da loja foi desarmado.",
+  "intro": {
+    "text": "Waldemar Marconi tem 78 anos e trabalha como relojoeiro havia cinquenta anos na mesma loja, na Rua do Relógio. Aprendeu o ofício com o pai, e a loja guarda relógios de bolso e de parede que atravessaram três gerações do bairro. Waldemar gostava de contar a história de cada peça e recusava consertos que, segundo ele, não valiam a pena.\n\nNa quinta-feira, às 19h50, o neto Silas entrou na loja pela porta dos fundos com a sacola de ferramentas do avô, como fazia desde menino. Às 20h, a vizinha Teresa Lúcia viu a luz da oficina acesa e ouviu vozes baixas. Na manhã seguinte, a filha Vilma chegou para abrir a loja e encontrou o pai caído ao lado da bancada, com um martelo de relojoeiro no chão.\n\nA loja estava com o alarme desarmado, e o seguro sobre o acervo tinha sido atualizado na semana anterior. A polícia começou pela família, mas o corretor do seguro também pediu para ser ouvido."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Silas Prado", "role": "Neto e aprendiz", "alibi": "Diz que entrou na loja às 19h50 para pegar as ferramentas e saiu logo em seguida." },
+    { "id": "s2", "name": "Vilma Marconi", "role": "Filha, beneficiária da apólice", "alibi": "Diz que estava em casa com a família e só soube da morte pela manhã." },
+    { "id": "s3", "name": "Dário Gomes", "role": "Relojoeiro rival, cliente antigo", "alibi": "Diz que passou pela rua às 20h, viu a luz acesa e foi para casa." },
+    { "id": "s4", "name": "Nilson Freire", "role": "Corretor de seguros", "alibi": "Diz que estava no escritório até as 21h, revisando a apólice da loja." },
+    { "id": "s5", "name": "Teresa Lúcia", "role": "Vizinha", "alibi": "Diz que estava na varanda até as 21h e não saiu de casa." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Golpe na têmpora com objeto de cabo curto e cabeça de metal. Morte entre 20h e 21h. Relógio de bolso partido no chão." },
+    { "id": "d2", "type": "documento", "title": "Apólice de seguro", "body": "Apólice de R$ 800 mil sobre o acervo da loja. Beneficiária: Vilma Marconi. A alteração de endosso foi assinada na semana anterior, com letra que o corretor atribui ao neto." },
+    { "id": "d3", "type": "depoimento", "title": "Depoimento de Vilma Marconi", "body": "Eu era a beneficiária, mas nunca quis o seguro. O pai queria que o Silas ficasse com a loja, e eu aceitei isso." },
+    { "id": "d4", "type": "depoimento", "title": "Depoimento de Teresa Lúcia", "body": "Vi o Silas entrar na loja às 19h50, pela porta dos fundos, com a sacola de ferramentas do avô." },
+    { "id": "d5", "type": "foto", "title": "Oficina", "body": "Martelo de relojoeiro sobre a bancada, com cabo de madeira e uma pequena peça de relógio presa no bico.", "caption": "Oficina, 7h da manhã." },
+    { "id": "d6", "type": "depoimento", "title": "Depoimento de Dário Gomes", "body": "Passei às 20h e vi a luz da loja acesa. Dava para ver a sombra de um homem alto, mais alto que o Waldemar. Não consegui ver quem era." },
+    { "id": "d7", "type": "relatorio", "title": "Registro do alarme", "body": "A porta dos fundos foi desarmada às 19h55 com um cartão de funcionário, o cartão de Silas Prado." },
+    { "id": "d8", "type": "depoimento", "title": "Depoimento de Silas Prado", "body": "Emprestei o cartão na semana passada ao Nilson, que estava cuidando da papelada da apólice. Ele devia ter devolvido." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d5"],
+      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Martelo de relojoeiro", "Pinça de aço", "Lupa de ourives"], "answer": "Martelo de relojoeiro" },
+      "reveal": "A peça presa no bico do martelo é de um relógio que não estava na oficina. Quem trouxe o martelo para a bancada tinha a ferramenta do avô por perto."
+    },
+    {
+      "number": 2,
+      "clues": ["d2"],
+      "question": { "text": "Quem era a beneficiária do seguro?", "options": ["Vilma Marconi", "Silas Prado", "Nilson Freire"], "answer": "Vilma Marconi" },
+      "reveal": "A assinatura da mudança não é de Waldemar. O corretor diz que a letra é de quem costumava preencher os formulários da loja."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "Quem disse que nunca quis o seguro?", "options": ["Vilma Marconi", "Silas Prado", "Dário Gomes"], "answer": "Vilma Marconi" },
+      "reveal": "Vilma não queria o dinheiro. O pai tinha deixado claro que a loja deveria ficar com o neto, e a família sabia disso."
+    },
+    {
+      "number": 4,
+      "clues": ["d4"],
+      "question": { "text": "Quem entrou pela porta dos fundos às 19h50?", "options": ["Silas Prado", "Dário Gomes", "Teresa Lúcia"], "answer": "Silas Prado" },
+      "reveal": "Silas entrou com a sacola de ferramentas do avô, mas não saiu pela mesma porta. Ele disse que pegou as ferramentas e foi embora."
+    },
+    {
+      "number": 5,
+      "clues": ["d6"],
+      "question": { "text": "Quem era mais alto que Waldemar na loja?", "options": ["Silas Prado", "Vilma Marconi", "Teresa Lúcia"], "answer": "Silas Prado" },
+      "reveal": "A sombra vista por Dário mostra um homem alto, e Waldemar era baixo. Quem entrou na loja naquela noite era mais alto que a vítima."
+    },
+    {
+      "number": 6,
+      "clues": ["d7"],
+      "question": { "text": "Qual cartão desarmou o alarme?", "options": ["Cartão de funcionário de Silas", "Cartão da filha", "Chave mestra"], "answer": "Cartão de funcionário de Silas" },
+      "reveal": "O cartão era de Silas, mas ele afirma que tinha emprestado. A pessoa que o recebeu ainda não foi ouvida com atenção pela polícia."
+    },
+    {
+      "number": 7,
+      "clues": ["d8"],
+      "question": { "text": "Para quem Silas disse que emprestou o cartão?", "options": ["Nilson Freire", "Vilma Marconi", "Dário Gomes"], "answer": "Nilson Freire" },
+      "reveal": "Nilson nega qualquer contato com o cartão. Mas ele estava com a papelada da apólice e tinha acesso ao escritório naquela semana."
+    },
+    {
+      "number": 8,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Seguro fraudado", "Briga de família", "Dívida de loja"], "answer": "Seguro fraudado" },
+      "reveal": "Silas tinha dívidas com um credor e precisava do dinheiro do seguro. A apólice foi alterada para deixá-lo como único beneficiário após a morte do avô."
+    }
+  ],
+  "options": {
+    "motives": ["Seguro fraudado", "Briga de família", "Dívida de loja", "Herança da relojoaria"],
+    "weapons": ["Martelo de relojoeiro", "Pinça de aço", "Lupa de ourives"],
+    "locations": ["Oficina de relojoaria", "Escritório do corretor", "Porta dos fundos"]
+  },
+  "killer": { "deathText": "Você desarmou o alarme com um cartão que não era seu. A oficina ficou silenciosa, e nenhum relógio voltou a bater." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Seguro fraudado",
+    "weapon": "Martelo de relojoeiro",
+    "location": "Oficina de relojoaria",
+    "explanation": "Silas devia dinheiro a um credor e alterou a apólice para ser o único beneficiário. Pegou o cartão emprestado do próprio nome, para parecer que não tinha entrado, e voltou à oficina. Waldemar percebeu a alteração e Silas o atingiu com o martelo de relojoeiro."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "medium-008",
+  "schema": 3,
+  "level": "medium",
+  "title": "Pedreira Nova",
+  "synopsis": "O engenheiro responsável pelo laudo de uma pedreira foi encontrado junto ao britador, no fim do expediente, enquanto o laudo de segurança era liberado.",
+  "intro": {
+    "text": "Ramiro Sá é engenheiro de minas e trabalha na Pedreira Nova havia dezenove anos. Começou como topógrafo, passou a cuidar das frentes de lavra e, nos últimos seis anos, assinou os laudos de estabilidade do talude norte, a maior parede de rocha da região. Ramiro era metódico, dava aula para os jovens engenheiros e recusava liberar qualquer frente sem medição completa.\n\nNa sexta-feira, a pedreira tinha prazo para entregar ao Ministério o laudo final de estabilidade do talude norte, que determinaria se a frente poderia voltar a operar depois de seis meses parada. Ramiro tinha dito à equipe que o talude estava em risco alto e que ele entregaria a versão original na sexta de manhã.\n\nÀs 17h30, o operador do britador desligou a máquina para a troca de correia. Por volta de 18h, o chefe de segurança encontrou Ramiro caído na frente do painel de comando, com uma marreta de aço ao lado. O laudo original não estava no arquivo técnico, e a versão que circulava tinha risco baixo."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Celso Ramalho", "role": "Chefe de segurança", "alibi": "Diz que fez a ronda do talude às 17h e voltou para a sala da segurança às 18h." },
+    { "id": "s2", "name": "Dalva Nunes", "role": "Técnica de laboratório", "alibi": "Diz que saiu da pedreira às 16h, depois de coletar as amostras de rocha." },
+    { "id": "s3", "name": "Rildo Costa", "role": "Operador do britador", "alibi": "Diz que trocou a correia do britador entre 17h30 e 18h e não saiu da máquina." },
+    { "id": "s4", "name": "Viviane Prado", "role": "Engenheira-assistente de Ramiro", "alibi": "Diz que estava no escritório da engenharia, revisando as medições do talude." },
+    { "id": "s5", "name": "Valdemar Lima", "role": "Dono da pedreira", "alibi": "Diz que estava em reunião com a prefeitura até as 17h30." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo do legista", "body": "Traumatismo craniano com objeto de aço pesado. Morte entre 17h e 18h. Corpo encontrado perto do painel do britador, desligado." },
+    { "id": "d2", "type": "documento", "title": "Laudo de estabilidade", "body": "Versão com risco baixo, com assinatura digital de Ramiro Sá, mas sem data de revisão. A versão original, com risco alto, não foi localizada." },
+    { "id": "d3", "type": "depoimento", "title": "Depoimento de Viviane Prado", "body": "O Ramiro ia entregar o laudo original na sexta. Eu tinha cópias, mas o Celso pediu a chave do arquivo técnico, e o original estava lá." },
+    { "id": "d4", "type": "foto", "title": "Britador", "body": "Marreta de aço encostada no painel de comando, com marcas de solda no cabo.", "caption": "Britador, 18h10." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Rildo Costa", "body": "Às 17h30 desliguei o britador para a troca de correia. Vi o Celso subindo a escada de serviço com um rolo de papel." },
+    { "id": "d6", "type": "relatorio", "title": "Registro de acesso ao arquivo", "body": "Chave do arquivo técnico usada às 16h50 com o cartão do chefe de segurança." },
+    { "id": "d7", "type": "depoimento", "title": "Depoimento de Dalva Nunes", "body": "Eu não assinei o laudo final. A assinatura digital é do Ramiro, mas o certificado estava instalado no computador da segurança." },
+    { "id": "d8", "type": "depoimento", "title": "Depoimento de Valdemar Lima", "body": "Mandei o Celso cuidar da segurança, e não da assinatura. Ele tinha ordens para liberar a pedreira na sexta, se o laudo permitisse." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d4"],
+      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Marreta de aço", "Chave de tubo", "Pá de concreto"], "answer": "Marreta de aço" },
+      "reveal": "A marreta foi limpa, mas a solda do cabo mostra que ela veio de outra área da pedreira, não da oficina do britador."
+    },
+    {
+      "number": 2,
+      "clues": ["d2"],
+      "question": { "text": "Qual laudo estava em circulação?", "options": ["Versão com risco baixo", "Versão original com risco alto", "Nenhum laudo"], "answer": "Versão com risco baixo" },
+      "reveal": "A versão baixa tem a assinatura de Ramiro, mas não tem data de revisão. Quem a assinou tinha acesso ao certificado digital."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "Quem pediu a chave do arquivo técnico?", "options": ["Celso Ramalho", "Viviane Prado", "Valdemar Lima"], "answer": "Celso Ramalho" },
+      "reveal": "Viviane tinha as cópias, mas o original estava guardado no arquivo técnico, e só a segurança tinha a chave de acesso."
+    },
+    {
+      "number": 4,
+      "clues": ["d6"],
+      "question": { "text": "Com qual cartão a chave do arquivo foi usada às 16h50?", "options": ["Cartão do chefe de segurança", "Cartão de Ramiro", "Cartão de Rildo"], "answer": "Cartão do chefe de segurança" },
+      "reveal": "O chefe diz que o cartão estava guardado no armário da segurança. Mas o armário só tinha o cartão de Ramiro, que estava na engenharia."
+    },
+    {
+      "number": 5,
+      "clues": ["d5"],
+      "question": { "text": "Quem foi visto subindo a escada de serviço com um rolo de papel?", "options": ["Celso Ramalho", "Ramiro Sá", "Viviane Prado"], "answer": "Celso Ramalho" },
+      "reveal": "Rildo não viu o rosto no primeiro momento, mas reconhece o rolo de papel do arquivo técnico, que tinha a marca da segurança."
+    },
+    {
+      "number": 6,
+      "clues": ["d7"],
+      "question": { "text": "Quem tinha o certificado digital instalado no computador da segurança?", "options": ["Ramiro Sá", "Dalva Nunes", "Celso Ramalho"], "answer": "Celso Ramalho" },
+      "reveal": "Dalva não assinou o laudo final. Quem tinha o certificado podia gerar a assinatura sem a presença de Ramiro."
+    },
+    {
+      "number": 7,
+      "clues": ["d8"],
+      "question": { "text": "Quem recebeu ordem para liberar a pedreira se o laudo permitisse?", "options": ["Celso Ramalho", "Rildo Costa", "Viviane Prado"], "answer": "Celso Ramalho" },
+      "reveal": "A liberação dependia do laudo de risco baixo, e o dono sabia disso. Ele não sabia, porém, que a assinatura tinha sido feita sem Ramiro."
+    },
+    {
+      "number": 8,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Laudo adulterado", "Briga de equipe", "Dívida com fornecedor"], "answer": "Laudo adulterado" },
+      "reveal": "Celso ganhava bônus pela liberação de frentes de lavra. Ramiro ia derrubar o laudo na sexta e impedir a liberação."
+    }
+  ],
+  "options": {
+    "motives": ["Laudo adulterado", "Briga de equipe", "Dívida com fornecedor", "Bônus de produção"],
+    "weapons": ["Marreta de aço", "Chave de tubo", "Pá de concreto"],
+    "locations": ["Britador", "Arquivo técnico", "Talude norte"]
+  },
+  "killer": { "deathText": "Você leu o laudo original até o fim. O painel do britador acendeu, e a máquina começou a girar sozinha." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Laudo adulterado",
+    "weapon": "Marreta de aço",
+    "location": "Britador",
+    "explanation": "Celso pegou o original no arquivo com o cartão da segurança e gerou a assinatura digital do laudo com risco baixo, usando o certificado do computador da segurança. Ramiro descobriu a adulteração ao final do expediente e foi confrontá-lo perto do britador. Celso o atingiu com a marreta de aço."
+  }
+}
