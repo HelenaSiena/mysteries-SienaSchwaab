@@ -244,6 +244,20 @@
       "file": "heavy-hard-004.json",
       "level": "heavy-hard",
       "rounds": 21
+    },
+    {
+      "id": "heavy-hard-005",
+      "title": "Usina Vale Azul",
+      "file": "heavy-hard-005.json",
+      "level": "heavy-hard",
+      "rounds": 21
+    },
+    {
+      "id": "heavy-hard-006",
+      "title": "Fazenda Três Pinheiros",
+      "file": "heavy-hard-006.json",
+      "level": "heavy-hard",
+      "rounds": 21
     }
   ]
 }
