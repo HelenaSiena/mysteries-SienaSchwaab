@@ -1,4 +1,4 @@
-# Mystress - SS
+# Mysteries - SS
 
 App de investigação criminal para Siena e Schwaab jogarem cada um no seu celular.
 PWA: abra no navegador e use "Adicionar à tela inicial".

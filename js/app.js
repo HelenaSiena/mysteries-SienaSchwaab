@@ -5,7 +5,7 @@ import { sceneDataUrl } from './scene.js';
 
 const PLAYERS = ['Siena', 'Schwaab'];
 // Nome e logo do app: trocar aqui muda o cabeçalho, o login e o título da aba.
-const BRAND = { name: 'Mystress', sub: 'Siena & Schwaab' };
+const BRAND = { name: 'Mysteries', sub: 'Siena & Schwaab' };
 const TAGLINES = [
   'Todo mundo mente. As pistas, não.',
   'Dois detetives. Um culpado.',
@@ -191,7 +191,7 @@ async function alertUser(msg) {
   if (settings.notify && document.hidden && 'Notification' in window && Notification.permission === 'granted') {
     try {
       const reg = await navigator.serviceWorker.ready;
-      reg.showNotification('Mystress - SS', { body: msg, icon: 'icon.svg', tag: 'mystress' });
+      reg.showNotification('Mysteries - SS', { body: msg, icon: 'icon.svg', tag: 'mysteries' });
     } catch { /* sem notificação */ }
   }
 }
@@ -1214,13 +1214,13 @@ async function sendPing(emoji) {
 }
 
 function callWhatsApp() {
-  const text = `${me()} está te chamando para investigar um caso no Mystress - SS 🔎🍷 ${APP_URL}`;
+  const text = `${me()} está te chamando para investigar um caso no Mysteries - SS 🔎🍷 ${APP_URL}`;
   window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
 }
 
 function storyPrompt(levelId) {
   const l = levelOf(levelId);
-  return `Gerar uma nova história de nível ${l.name} (${l.min} a ${l.max} rodadas) para o Mystress - SS, seguindo docs/case-schema.md (versão 4): introdução detalhada, uma descoberta por rodada, mapa da cena (scene) e pegadinhas de acordo com o nível. Salvar em cases/ e atualizar cases/index.json.`;
+  return `Gerar uma nova história de nível ${l.name} (${l.min} a ${l.max} rodadas) para o Mysteries - SS, seguindo docs/case-schema.md (versão 4): introdução detalhada, uma descoberta por rodada, mapa da cena (scene) e pegadinhas de acordo com o nível. Salvar em cases/ e atualizar cases/index.json.`;
 }
 
 async function genStory() {
