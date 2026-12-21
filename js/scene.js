@@ -164,9 +164,12 @@ const SPRITES = {
   key: (w, h) => `
     <circle cx="${w * 0.28}" cy="${h / 2}" r="${Math.min(w, h) * 0.18}" fill="none" stroke="#d9b14a" stroke-width="3"/>
     <path d="M${w * 0.45} ${h / 2}H${w * 0.9}M${w * 0.8} ${h / 2}V${h * 0.68}M${w * 0.7} ${h / 2}V${h * 0.64}" stroke="#d9b14a" stroke-width="3"/>`,
-  stairs: (w, h) => `
-    <rect x="1" y="1" width="${w - 2}" height="${h - 2}" fill="#5a4a3a" stroke="#2a2018" stroke-width="2"/>
-    ${Array.from({ length: Math.max(3, Math.floor(h / 14)) }, (_, i, a) => `<path d="M1 ${(i + 1) * (h / (a.length + 1))}H${w - 1}" stroke="#2a2018" stroke-width="2"/>`).join('')}`,
+  stairs: (w, h) => {
+    const n = Math.max(3, Math.floor(h / 14));
+    return `
+      <rect x="1" y="1" width="${w - 2}" height="${h - 2}" fill="#5a4a3a" stroke="#2a2018" stroke-width="2"/>
+      ${Array.from({ length: n }, (_, i) => `<path d="M1 ${(i + 1) * (h / (n + 1))}H${w - 1}" stroke="#2a2018" stroke-width="2"/>`).join('')}`;
+  },
   bathtub: (w, h) => `
     <rect x="2" y="2" width="${w - 4}" height="${h - 4}" rx="${Math.min(w, h) * 0.3}" fill="#f2f2f0" stroke="#9a9a98" stroke-width="2"/>
     <rect x="${w * 0.12}" y="${h * 0.15}" width="${w * 0.76}" height="${h * 0.7}" rx="${Math.min(w, h) * 0.25}" fill="#9cc6dd"/>`,
@@ -293,7 +296,12 @@ export function renderScene(scene, title = '') {
       const x = M + it.x * C, y = M + it.y * C;
       const rot = it.rot ? ` rotate(${it.rot} ${w / 2} ${h / 2})` : '';
       const shadow = ['blood', 'spill', 'rug', 'chalk'].includes(it.type) ? '' : ' filter="url(#shadow)"';
-      const sprite = it.type === 'body' && it.chalk ? SPRITES.chalk(w, h) : draw(w, h, it.color);
+      let sprite;
+      try {
+        sprite = it.type === 'body' && it.chalk ? SPRITES.chalk(w, h) : draw(w, h, it.color);
+      } catch {
+        sprite = SPRITES.marker(w, h); // item com problema vira um cone de evidência
+      }
       body += `<g transform="translate(${x} ${y})${rot}"${shadow}>${sprite}</g>`;
       if (['lamp', 'candle'].includes(it.type)) {
         glows += `<circle cx="${x + w / 2}" cy="${y + h / 2}" r="${C * 2.4}" fill="url(#warmglow)"/>`;

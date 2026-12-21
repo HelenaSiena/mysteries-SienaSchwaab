@@ -636,7 +636,6 @@ const deathBox = (c, round) => `
 const introDetails = (c) => `
   <details class="panel">
     <summary><strong>${icon('auto_stories')} Reler a introdução</strong></summary>
-    ${c.intro?.scene ? sceneFigure(c.intro.scene, 'Introdução') : ''}
     <article class="doc depoimento intro">${storyText(c.intro?.text || c.synopsis, 'Introdução')}</article>
   </details>`;
 
@@ -829,6 +828,11 @@ function renderRound() {
       <h3>${icon('folder_open')} Pistas novas</h3>
       <div class="dossier">${newClues.map((d) => dossierItem(d, true)).join('') || '<p class="muted">Nenhuma pista nova nesta rodada.</p>'}</div>
     </section>
+    ${c.intro?.scene ? `
+      <details class="panel scene-panel">
+        <summary><strong>${icon('map')} Mapa da cena do crime</strong></summary>
+        ${sceneFigure(c.intro.scene, 'Introdução')}
+      </details>` : ''}
     ${oldClues.length ? `
       <details class="panel">
         <summary><strong>${icon('inventory_2')} Pistas anteriores (${oldClues.length})</strong></summary>
@@ -881,6 +885,11 @@ function renderFinal() {
     ${caseHeader(c)}
     ${partnerStatus(m, c, -1)}
     ${dangerPanel(m, c)}
+    ${c.intro?.scene ? `
+      <details class="panel scene-panel">
+        <summary><strong>${icon('map')} Mapa da cena do crime</strong></summary>
+        ${sceneFigure(c.intro.scene, 'Introdução')}
+      </details>` : ''}
     ${discoveriesPanel(c, c.rounds.length)}
     ${suspectsPanel(c)}
     ${notebookPanel()}
