@@ -216,6 +216,34 @@
       "file": "hard-010.json",
       "level": "hard",
       "rounds": 16
+    },
+    {
+      "id": "heavy-hard-001",
+      "title": "Sanatório Monte Alegre",
+      "file": "heavy-hard-001.json",
+      "level": "heavy-hard",
+      "rounds": 21
+    },
+    {
+      "id": "heavy-hard-002",
+      "title": "Porto dos Contrabandistas",
+      "file": "heavy-hard-002.json",
+      "level": "heavy-hard",
+      "rounds": 21
+    },
+    {
+      "id": "heavy-hard-003",
+      "title": "Herdeiros do Castelo",
+      "file": "heavy-hard-003.json",
+      "level": "heavy-hard",
+      "rounds": 21
+    },
+    {
+      "id": "heavy-hard-004",
+      "title": "Festival de Inverno",
+      "file": "heavy-hard-004.json",
+      "level": "heavy-hard",
+      "rounds": 21
     }
   ]
 }

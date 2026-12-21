@@ -1,0 +1,177 @@
+{
+  "id": "heavy-hard-002",
+  "schema": 3,
+  "level": "heavy-hard",
+  "title": "Porto dos Contrabandistas",
+  "synopsis": "O despachante aduaneiro mais experiente do porto foi encontrado no armazém 9, junto a um lote que não deveria ter saído da alfândega.",
+  "intro": {
+    "text": "Lauro Ventura tem 59 anos e trabalha como despachante aduaneiro no Porto Seco da Baía Grande desde os vinte e quatro. Começou como ajudante de armazém e aprendeu, na prática, a ler declarações de importação, a conferir lacres e a identificar uma carga que não bate com o manifesto. Era respeitado pelos estivadores por nunca deixar uma caixa ser liberada sem conferência, mesmo quando a pressão vinha de cima.\n\nNas últimas semanas, Lauro começou a dizer, em voz baixa, que estava cansado de assinar coisas que não via. Ele mandou uma mensagem a um contato de fora do porto dizendo que queria sair do esquema. Ninguém sabia exatamente de que esquema ele falava, mas a equipe de armazém percebeu que o clima tinha mudado.\n\nNa quinta-feira, às 21h30, um dos estivadores encontrou Lauro caído no armazém 9, perto de uma pilha de caixas de eletrônicos, com um gancho de estiva ao lado. A declaração de importação daquele lote havia sido liberada às 18h30, e o canhoto tinha uma assinatura que o auditor fiscal disse não ser dele. A polícia lacrou o armazém e pediu os registros de portaria das últimas quarenta e oito horas."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Mirtes Araújo", "role": "Chefe de armazém", "alibi": "Diz que foi embora do porto às 18h e não entrou no armazém 9 depois da reunião." },
+    { "id": "s2", "name": "Gilson Barbosa", "role": "Auditor fiscal da alfândega", "alibi": "Diz que estava na sala de auditoria, revisando processos, até as 20h." },
+    { "id": "s3", "name": "Dalton Peixoto", "role": "Agente de carga", "alibi": "Diz que estava no escritório da agência, do outro lado da rua, até as 21h." },
+    { "id": "s4", "name": "Raquel Viana", "role": "Despachante júnior", "alibi": "Diz que saiu às 17h30, depois de conferir o último lote do dia." },
+    { "id": "s5", "name": "Otacílio Freire", "role": "Estivador", "alibi": "Diz que estava na doca, descarregando um navio, até as 19h30." },
+    { "id": "s6", "name": "Ronaldo Mendes", "role": "Caminhoneiro", "alibi": "Diz que chegou ao pátio às 19h45 para pegar uma carga e foi embora às 20h." },
+    { "id": "s7", "name": "Cassiana Lopes", "role": "Compradora de eletrônicos", "alibi": "Diz que estava num jantar de negócios na cidade alta, até as 23h." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Golpe na têmpora com gancho de estiva. Morte entre 19h e 21h. Sinais de arrasto até a porta do armazém." },
+    { "id": "d2", "type": "relatorio", "title": "Declaração de importação", "body": "DI de catorze caixas de eletrônicos, liberada às 18h30 por Lauro, com carimbo da alfândega que não confere com o modelo oficial." },
+    { "id": "d3", "type": "depoimento", "title": "Depoimento de Gilson Barbosa", "body": "Eu não liberei a carga. A assinatura no canhoto é parecida com a minha, mas não é. Quem fez aquilo conhecia meu traçado." },
+    { "id": "d4", "type": "foto", "title": "Armazém 9", "body": "Gancho de estiva encostado numa pilha de caixas, com lacre de metal quebrado no chão.", "caption": "Armazém 9, 21h30." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Dalton Peixoto", "body": "O Lauro me ligou às 17h dizendo que a Mirtes tinha pedido para antecipar a liberação de um lote, e que ele não gostava disso." },
+    { "id": "d6", "type": "depoimento", "title": "Depoimento de Raquel Viana", "body": "Eu conferi o lote das catorze caixas e a numeração dos lacres não batia com o manifesto. Mostrei para a Mirtes, que mandou eu esquecer." },
+    { "id": "d7", "type": "relatorio", "title": "Registro de lacres", "body": "Lacres do lote foram trocados às 17h40 com a chave do armazém 9, usada por Mirtes Araújo na tarde da quinta." },
+    { "id": "d8", "type": "depoimento", "title": "Depoimento de Otacílio Freire", "body": "Às 19h vi um homem de colete laranja saindo pelo portão da doca, empurrando um carrinho vazio. Não vi o rosto, só o jeito de empurrar." },
+    { "id": "d9", "type": "depoimento", "title": "Depoimento de Ronaldo Mendes", "body": "Eu levaria o lote da Cassiana. A carga saiu do pátio às 19h45, mas o Lauro tinha dito que faltava uma caixa, e eu não levei nada." },
+    { "id": "d10", "type": "relatorio", "title": "Contrato de exportação", "body": "Cassiana Lopes aparece como compradora final das caixas, pagas em dinheiro vivo, com nota fiscal emitida pela agência de Dalton Peixoto." },
+    { "id": "d11", "type": "depoimento", "title": "Depoimento de Cassiana Lopes", "body": "Eu comprava caixas de eletrônicos da Mirtes há dois anos. Ela dizia que eram liberadas sem problema, e que eu não precisava me preocupar." },
+    { "id": "d12", "type": "documento", "title": "Mensagem de Lauro", "body": "Enviada às 16h a um número desconhecido: 'Não vou mais assinar lacre falso. A Mirtes passou do limite. Quero sair dessa.'" },
+    { "id": "d13", "type": "depoimento", "title": "Depoimento de Mirtes Araújo", "body": "Eu fui embora do porto às 18h. Não entrei no armazém 9 depois da reunião. Não sei nada sobre lacres." },
+    { "id": "d14", "type": "relatorio", "title": "Registro da portaria", "body": "Mirtes saiu pelo portão de serviço às 19h50, registrada com cartão de visitante, sem motivo informado." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1"],
+      "question": { "text": "Qual foi a causa da morte?", "options": ["Golpe com gancho de estiva", "Afogamento na doca", "Asfixia por poeira"], "answer": "Golpe com gancho de estiva" },
+      "reveal": "O golpe foi dado de frente, enquanto Lauro conferia as caixas. O arrasto mostra que o corpo foi movido depois, e não no lugar do ataque."
+    },
+    {
+      "number": 2,
+      "clues": ["d4"],
+      "question": { "text": "Qual objeto foi usado?", "options": ["Gancho de estiva", "Lacre de metal", "Paleteira"], "answer": "Gancho de estiva" },
+      "reveal": "O gancho era usado pelos estivadores do turno e estava encostado na pilha de caixas. Quem o pegou sabia onde ele estava."
+    },
+    {
+      "number": 3,
+      "clues": ["d2"],
+      "question": { "text": "Quantas caixas a declaração de importação liberou às 18h30?", "options": ["14 caixas", "4 caixas", "40 caixas"], "answer": "14 caixas" },
+      "reveal": "A declaração tinha um carimbo da alfândega que não confere com o modelo oficial. Quem fez a falsificação conhecia o formulário por dentro."
+    },
+    {
+      "number": 4,
+      "clues": ["d3"],
+      "question": { "text": "Quem a assinatura do canhoto deveria identificar?", "options": ["Gilson Barbosa", "Lauro Ventura", "Mirtes Araújo"], "answer": "Gilson Barbosa" },
+      "reveal": "O auditor diz que a assinatura é parecida com a dele, mas não foi ele quem liberou a carga. Quem imitou o traço tinha acesso a papéis antigos."
+    },
+    {
+      "number": 5,
+      "clues": ["d5"],
+      "question": { "text": "Quem pediu a antecipação da liberação?", "options": ["Mirtes Araújo", "Dalton Peixoto", "Cassiana Lopes"], "answer": "Mirtes Araújo" },
+      "reveal": "Lauro recebeu o pedido por telefone, e Dalton confirma que foi avisado pelo próprio Lauro sobre a pressão que vinha de dentro do armazém."
+    },
+    {
+      "number": 6,
+      "clues": ["d6"],
+      "question": { "text": "Sobre o que Raquel alertou?", "options": ["Numeração dos lacres", "Preço das caixas", "Rota do caminhão"], "answer": "Numeração dos lacres" },
+      "reveal": "Os lacres não batiam com o manifesto, e Raquel levou a dúvida à chefia. A resposta foi pedir silêncio, e não uma conferência."
+    },
+    {
+      "number": 7,
+      "clues": ["d7"],
+      "question": { "text": "Quem trocou os lacres do lote às 17h40?", "options": ["Mirtes Araújo", "Otacílio Freire", "Ronaldo Mendes"], "answer": "Mirtes Araújo" },
+      "reveal": "A troca foi feita com a chave do armazém 9, que ficava com a chefe de armazém naquela tarde. Só ela tinha acesso fora do turno."
+    },
+    {
+      "number": 8,
+      "clues": ["d8"],
+      "question": { "text": "O que o homem de colete laranja empurrava?", "options": ["Carrinho vazio", "Caixa de ferramentas", "Mala de viagem"], "answer": "Carrinho vazio" },
+      "reveal": "Otacílio viu o colete laranja do depósito. Ele não viu o rosto, só a altura e o modo de empurrar, que era o de quem já fazia aquilo há anos."
+    },
+    {
+      "number": 9,
+      "clues": [],
+      "question": { "text": "Quem usava colete laranja na área de carga naquela noite?", "options": ["Mirtes Araújo", "Gilson Barbosa", "Cassiana Lopes"], "answer": "Mirtes Araújo" },
+      "reveal": "Mirtes era a única com acesso ao depósito de coletes a essa hora, o que a colocava na doca no horário da saída do carrinho."
+    },
+    {
+      "number": 10,
+      "clues": ["d9"],
+      "question": { "text": "A que horas a carga saiu do pátio?", "options": ["19h45", "18h", "21h"], "answer": "19h45" },
+      "reveal": "Ronaldo diz que a carga saiu com uma caixa a menos do que o lote declarado. A caixa que faltou é a que Lauro tinha denunciado."
+    },
+    {
+      "number": 11,
+      "clues": ["d10"],
+      "question": { "text": "Quem aparece como compradora final?", "options": ["Cassiana Lopes", "Dalton Peixoto", "Raquel Viana"], "answer": "Cassiana Lopes" },
+      "reveal": "A compradora pagava em dinheiro e usava a nota fiscal da agência de Dalton como cobertura. Dalton não sabia do destino final da carga."
+    },
+    {
+      "number": 12,
+      "clues": ["d11"],
+      "question": { "text": "Há quanto tempo Cassiana comprava das caixas?", "options": ["Dois anos", "Seis meses", "Dez anos"], "answer": "Dois anos" },
+      "reveal": "Cassiana confirma que as caixas sempre foram liberadas com facilidade, e que a chefe de armazém a tranquilizava sempre que havia dúvida."
+    },
+    {
+      "number": 13,
+      "clues": ["d12"],
+      "question": { "text": "Para quem Lauro enviou a mensagem das 16h?", "options": ["Número desconhecido", "Mirtes Araújo", "Gilson Barbosa"], "answer": "Número desconhecido" },
+      "reveal": "A mensagem mostra que Lauro queria sair do esquema. O destinatário era alguém de fora da alfândega, o que tornava o caso mais grave."
+    },
+    {
+      "number": 14,
+      "clues": ["d13"],
+      "question": { "text": "Que horas Mirtes disse ter saído do porto?", "options": ["18h", "19h50", "21h"], "answer": "18h" },
+      "reveal": "Mirtes diz que não voltou ao armazém. A portaria, porém, registra outra saída, bem depois da reunião, e a versão dela começa a ruir."
+    },
+    {
+      "number": 15,
+      "clues": ["d14"],
+      "question": { "text": "Por qual portão Mirtes saiu às 19h50?", "options": ["Portão de serviço", "Portão principal", "Portão do estacionamento"], "answer": "Portão de serviço" },
+      "reveal": "A saída foi registrada com cartão de visitante, sem motivo informado, o que mostra que ela não tinha razão oficial para passar pelo portão de serviço."
+    },
+    {
+      "number": 16,
+      "clues": [],
+      "question": { "text": "Quem tinha a chave do armazém 9 naquela semana?", "options": ["Mirtes Araújo", "Raquel Viana", "Dalton Peixoto"], "answer": "Mirtes Araújo" },
+      "reveal": "A chave era a mesma usada para trocar os lacres, e ficava guardada na sala da chefia de armazém, com um registro de retirada que ela assinava."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": { "text": "Quem entregou a nota fiscal falsa a Cassiana?", "options": ["Dalton Peixoto", "Lauro Ventura", "Gilson Barbosa"], "answer": "Dalton Peixoto" },
+      "reveal": "A nota saiu do escritório de Dalton, mas ele só assinava o que a chefe de armazém mandava, sem conferir a origem da carga."
+    },
+    {
+      "number": 18,
+      "clues": [],
+      "question": { "text": "Quem ouviu a discussão entre Lauro e a chefe de armazém?", "options": ["Otacílio Freire", "Cassiana Lopes", "Raquel Viana"], "answer": "Otacílio Freire" },
+      "reveal": "Otacílio ouviu Lauro dizer que não ia assinar mais nada, e a chefe respondeu com uma ameaça que ele não entendeu na hora."
+    },
+    {
+      "number": 19,
+      "clues": [],
+      "question": { "text": "Quem tinha motivo para impedir que Lauro saísse do esquema?", "options": ["Mirtes Araújo", "Gilson Barbosa", "Ronaldo Mendes"], "answer": "Mirtes Araújo" },
+      "reveal": "Mirtes dependia da assinatura de Lauro para liberar os lacres sem registro. Sem ele, o esquema inteiro cairia sobre a chefia do armazém."
+    },
+    {
+      "number": 20,
+      "clues": [],
+      "question": { "text": "Quem vinha recebendo parte do dinheiro das caixas?", "options": ["Mirtes Araújo", "Raquel Viana", "Otacílio Freire"], "answer": "Mirtes Araújo" },
+      "reveal": "A chefe recebia uma comissão em dinheiro por cada lote liberado, e a contabilidade da compradora registra esses pagamentos."
+    },
+    {
+      "number": 21,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Liberação de carga falsificada", "Briga de sindicato", "Dívida com quadrilha"], "answer": "Liberação de carga falsificada"},
+      "reveal": "Mirtes liberava cargas falsificadas com a ajuda de documentos antigos de Lauro. Quando ele decidiu sair, ela o atacou no armazém 9 e saiu pelo portão de serviço."
+    }
+  ],
+  "options": {
+    "motives": ["Liberação de carga falsificada", "Briga de sindicato", "Dívida com quadrilha", "Herança do porto"],
+    "weapons": ["Gancho de estiva", "Lacre de metal", "Paleteira"],
+    "locations": ["Armazém 9", "Pátio de containers", "Escritório da alfândega"]
+  },
+  "killer": { "deathText": "Você abriu o armazém com a chave da chefia. O cheiro de caixa nova tomou conta do corredor, e a porta se fechou devagar." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Liberação de carga falsificada",
+    "weapon": "Gancho de estiva",
+    "location": "Armazém 9",
+    "explanation": "Mirtes liberava cargas com lacres trocados e declarações falsas, com a ajuda de Cassiana e da agência de Dalton. Lauro ia denunciar o esquema. Mirtes voltou ao armazém 9 com a chave da chefia, o encontrou entre as caixas e o atingiu com o gancho de estiva. Saiu pelo portão de serviço, de colete laranja."
+  }
+}
