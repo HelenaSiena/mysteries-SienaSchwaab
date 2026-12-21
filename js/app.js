@@ -813,8 +813,9 @@ function renderMode() {
     ${testBar()}
     <section class="panel mode-hero">
       <span class="case-no">Arquivo aberto · ${new Date().toLocaleDateString('pt-BR')}</span>
-      <p class="q-label">Detetive ${esc(player)},</p>
-      <h2>Tem um caso esperando por vocês.</h2>
+      <p class="q-label">Centro de Investigação · Dupla de Matar 🔪</p>
+      <h2>Agente ${esc(player)}, tem um caso esperando por vocês.</h2>
+      <p class="muted small">Seu parceiro de crime (digo, de investigação) já foi avisado.</p>
       <p class="hero-tag left">${TAGLINES[Math.floor(Math.random() * TAGLINES.length)]}</p>
       <p class="muted">Como vai ser a investigação de hoje?</p>
       <div class="mode-grid">
