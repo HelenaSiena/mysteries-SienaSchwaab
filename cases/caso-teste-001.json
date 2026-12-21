@@ -2,7 +2,10 @@
   "id": "caso-teste-001",
   "title": "O Ateliê Azul",
   "difficulty": "hard",
-  "synopsis": "Otávio Matos, restaurador, foi encontrado morto no ateliê que dividia com a sócia. Quatro suspeitos, um relógio parado e uma tela que não deveria estar ali.",
+  "synopsis": "Otávio Matos, restaurador, foi encontrado morto no ateliê que dividia com a sócia. Um relógio parado e uma tela que não deveria estar ali.",
+  "intro": {
+    "text": "Terça-feira, quase 23h. O zelador do prédio da Rua das Acácias sobe ao ateliê e encontra Otávio Matos caído entre as prateleiras de pigmentos. A porta estava trancada por dentro. Sobre a mesa de restauração, uma tela azul, enrolada e sem assinatura, que ninguém se lembra de ter visto ali antes. O relógio da sala parou. Ninguém ainda sabe se foi a queda ou a hora da morte que o parou. Quem esteve no ateliê naquela noite, e o que Otávio tinha descoberto sobre aquela tela?"
+  },
   "themes": ["caso de teste", "hard", "pegadinhas"],
   "suspects": [
     { "id": "s1", "name": "Lia Prado", "role": "Sócia do ateliê", "alibi": "Diz que saiu às 21h30 e pegou um táxi." },
@@ -28,7 +31,8 @@
       "type": "foto",
       "title": "Sala dos pigmentos",
       "body": "Pote de pigmento derrubado. Pegadas de salto alto no pó azul.",
-      "caption": "Registro da cena, 23h05"
+      "caption": "Registro da cena, 23h05",
+      "image": "ilustracoes/caso-teste-001-d3.svg"
     },
     {
       "id": "d4",

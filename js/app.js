@@ -160,11 +160,12 @@ async function commit() {
 }
 
 function newMatch(caseId) {
-  return { caseId, round: 1, answers: {}, finals: {}, createdAt: new Date().toISOString() };
+  return { caseId, round: 0, answers: {}, finals: {}, createdAt: new Date().toISOString() };
 }
 
 function stageOf() {
   const m = st.match, c = st.caseData;
+  if (m.round === 0) return 'intro';
   if (m.round <= c.rounds.length) return 'rounds';
   const f = m.finals || {};
   return PLAYERS.every((p) => f[p]) ? 'result' : 'final';
@@ -260,16 +261,71 @@ function renderPick() {
     </section>`;
 }
 
+const destaquesKey = () => `mystress.destaques.${player}.${st.match.caseId}`;
+const getDestaques = () => JSON.parse(localStorage.getItem(destaquesKey()) || '[]');
+
+function toggleDestaque(id) {
+  const list = getDestaques();
+  const next = list.includes(id) ? list.filter((x) => x !== id) : [...list, id];
+  localStorage.setItem(destaquesKey(), JSON.stringify(next));
+}
+
+function starBtn(id) {
+  const on = getDestaques().includes(id);
+  return `<button class="star ${on ? 'on' : ''}" data-act="star" data-id="${esc(id)}" title="Destacar">${icon(on ? 'bookmark' : 'bookmark_border')}</button>`;
+}
+
+function destaquesPanel() {
+  const c = st.caseData;
+  const ids = getDestaques();
+  const items = [{ id: 'intro', title: 'Introdução', body: c.intro.text }, ...c.dossier];
+  const saved = items.filter((i) => ids.includes(i.id));
+  return `
+    <section class="panel">
+      <h3>${icon('bookmark')} Meus destaques</h3>
+      <p class="muted">Só você vê estes destaques, neste aparelho.</p>
+      ${saved.length
+        ? saved.map((i) => `<p><strong>${esc(i.title)}:</strong> ${esc(i.body)}</p>`).join('')
+        : '<p class="muted">Nada salvo ainda. Use o marcador nas pistas.</p>'}
+    </section>`;
+}
+
 function dossierItem(d) {
-  const art = d.type === 'foto'
-    ? `<div class="photo-art">${icon('photo_camera')}<span>${esc(d.caption || '')}</span></div>`
-    : '';
+  let art = '';
+  if (d.image) {
+    art = `<img class="ill" src="${esc(d.image)}" alt="${esc(d.title)}">`;
+  } else if (d.type === 'foto') {
+    art = `<div class="photo-art">${icon('photo_camera')}<span>${esc(d.caption || '')}</span></div>`;
+  }
+  const caption = d.image && d.caption ? `<p class="caption">${esc(d.caption)}</p>` : '';
   return `
     <article class="doc ${esc(d.type)}">
-      <header>${icon(DOC_ICON[d.type] || 'folder')}<h4>${esc(d.title)}</h4></header>
-      ${art}
+      <header>${icon(DOC_ICON[d.type] || 'folder')}<h4>${esc(d.title)}</h4>${starBtn(d.id)}</header>
+      ${art}${caption}
       <p>${esc(d.body)}</p>
     </article>`;
+}
+
+function renderIntro() {
+  const c = st.caseData, ans = (st.match.answers || {})[0] || {};
+  const mine = ans[player];
+  const bothDone = PLAYERS.every((p) => ans[p]);
+  app.innerHTML = `
+    ${caseHeader(c)}
+    <section class="panel">
+      <h2>${icon('menu_book')} Introdução</h2>
+      <article class="doc depoimento">
+        <header>${icon('menu_book')}<h4>O que aconteceu</h4>${starBtn('intro')}</header>
+        <p>${esc(c.intro.text)}</p>
+      </article>
+      ${mine
+        ? `<p class="status">${icon('check_circle')} Você leu. Aguardando o outro jogador…</p>`
+        : `<button class="btn primary" data-act="ack-intro">${icon('check')} Li a introdução</button>`}
+      ${bothDone
+        ? `<p class="status ok">${icon('lock_open')} Os dois leram.</p>
+           <button class="btn primary" data-act="next-round">Começar a rodada 1</button>`
+        : ''}
+    </section>`;
 }
 
 function renderRound() {
@@ -292,6 +348,7 @@ function renderRound() {
       <h3>Dossiê</h3>
       <div class="dossier">${clues.map(dossierItem).join('')}</div>
     </section>
+    ${destaquesPanel()}
     <section class="panel">
       <h3>Suspeitos</h3>
       <ul class="suspects">${c.suspects.map((s) => `<li><strong>${esc(s.name)}</strong> <span class="muted">· ${esc(s.role)}</span></li>`).join('')}</ul>
@@ -407,6 +464,7 @@ async function render() {
     return;
   }
   const stage = stageOf();
+  if (stage === 'intro') return renderIntro();
   if (stage === 'rounds') return renderRound();
   if (stage === 'final') return renderFinal();
   return renderResult();
@@ -506,6 +564,16 @@ async function onClick(e) {
     case 'continue': st.view = 'game'; return render();
     case 'settings': st.view = 'settings'; return render();
     case 'next-round': return nextRound();
+    case 'ack-intro': {
+      const m = st.match;
+      m.answers ||= {};
+      m.answers[0] ||= {};
+      m.answers[0][player] = 'ok';
+      return commit();
+    }
+    case 'star':
+      toggleDestaque(el.dataset.id);
+      return render();
     case 'copy-request':
       try {
         await navigator.clipboard.writeText(STORY_REQUEST);
