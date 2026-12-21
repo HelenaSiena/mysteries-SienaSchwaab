@@ -440,6 +440,48 @@
       "number": 16,
       "clues": [],
       "question": {
+        "text": "Quantos dias faltavam para o desfile?",
+        "options": [
+          "Cinco",
+          "Dois",
+          "Vinte"
+        ],
+        "answer": "Cinco"
+      },
+      "reveal": "O desfile estava a cinco dias, e o carro da ala precisava de ajustes finais."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": {
+        "text": "Qual era a cor principal da ala no ensaio?",
+        "options": [
+          "Azul",
+          "Verde",
+          "Branca"
+        ],
+        "answer": "Azul"
+      },
+      "reveal": "O tecido azul da fantasia estava guardado nas gavetas do barracão."
+    },
+    {
+      "number": 18,
+      "clues": [],
+      "question": {
+        "text": "Quantas cópias da letra existiam?",
+        "options": [
+          "Três",
+          "Uma",
+          "Sete"
+        ],
+        "answer": "Três"
+      },
+      "reveal": "Havia a versão original, a cópia do compositor e a versão registrada."
+    },
+    {
+      "number": 19,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Samba vendido",

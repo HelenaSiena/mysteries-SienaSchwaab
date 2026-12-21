@@ -540,6 +540,48 @@
       "number": 21,
       "clues": [],
       "question": {
+        "text": "Quantas pessoas estavam na plateia?",
+        "options": [
+          "Trezentas",
+          "Cinquenta",
+          "Mil"
+        ],
+        "answer": "Trezentas"
+      },
+      "reveal": "A plateia tinha cerca de trezentas pessoas, entre professores, jornalistas e patrocinadores."
+    },
+    {
+      "number": 22,
+      "clues": [],
+      "question": {
+        "text": "Que cor tinha o fundo da tela do anúncio?",
+        "options": [
+          "Azul-escuro",
+          "Branco",
+          "Verde"
+        ],
+        "answer": "Azul-escuro"
+      },
+      "reveal": "O fundo escuro destacava o gráfico, que era a peça central do anúncio."
+    },
+    {
+      "number": 23,
+      "clues": [],
+      "question": {
+        "text": "Qual era o título da apresentação?",
+        "options": [
+          "Novos materiais para células solares",
+          "Energia limpa",
+          "Ciência aberta"
+        ],
+        "answer": "Novos materiais para células solares"
+      },
+      "reveal": "O título anunciava o projeto que o reitor queria apresentar como a maior descoberta."
+    },
+    {
+      "number": 24,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Fraude de pesquisa",

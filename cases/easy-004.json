@@ -194,6 +194,20 @@
     },
     {
       "number": 4,
+      "clues": [],
+      "question": {
+        "text": "Quando o guia foi visto pela última vez?",
+        "options": [
+          "Sábado à noite",
+          "Domingo cedo",
+          "Sexta à tarde"
+        ],
+        "answer": "Sábado à noite"
+      },
+      "reveal": "Ele jantou com os hóspedes e disse que sairia cedo para o barco, mas não apareceu."
+    },
+    {
+      "number": 5,
       "clues": [
         "d5"
       ],

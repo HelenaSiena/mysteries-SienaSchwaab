@@ -539,6 +539,34 @@
       "number": 21,
       "clues": [],
       "question": {
+        "text": "Qual era a pressão máxima da linha?",
+        "options": [
+          "Dez bar",
+          "Dois bar",
+          "Cem bar"
+        ],
+        "answer": "Dez bar"
+      },
+      "reveal": "A linha suportava dez bar, e o alarme só disparava acima disso."
+    },
+    {
+      "number": 22,
+      "clues": [],
+      "question": {
+        "text": "Quantos operadores estavam no turno da noite?",
+        "options": [
+          "Quatro",
+          "Dois",
+          "Seis"
+        ],
+        "answer": "Quatro"
+      },
+      "reveal": "Quatro operadores revezavam os painéis, e dois deles ficavam na sala de controle."
+    },
+    {
+      "number": 23,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Vazamento encoberto",

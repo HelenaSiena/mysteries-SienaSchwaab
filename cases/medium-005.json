@@ -290,6 +290,48 @@
       "number": 8,
       "clues": [],
       "question": {
+        "text": "Qual era o valor da apólice?",
+        "options": [
+          "R$ 300 mil",
+          "R$ 30 mil",
+          "R$ 3 milhões"
+        ],
+        "answer": "R$ 300 mil"
+      },
+      "reveal": "A apólice cobria a loja e a vida do dono, com Vilma como beneficiária até a alteração."
+    },
+    {
+      "number": 9,
+      "clues": [],
+      "question": {
+        "text": "A que horas o alarme foi desarmado?",
+        "options": [
+          "19h30",
+          "22h",
+          "20h45"
+        ],
+        "answer": "19h30"
+      },
+      "reveal": "O desarme aconteceu pouco antes da entrada registrada pela porta dos fundos."
+    },
+    {
+      "number": 10,
+      "clues": [],
+      "question": {
+        "text": "Quantas pessoas estavam na loja às 19h?",
+        "options": [
+          "Duas",
+          "Uma",
+          "Nenhuma"
+        ],
+        "answer": "Duas"
+      },
+      "reveal": "Waldemar e uma funcionária estavam na loja até o fim do expediente."
+    },
+    {
+      "number": 11,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Seguro fraudado",

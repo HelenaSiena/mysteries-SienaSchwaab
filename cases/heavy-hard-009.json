@@ -537,6 +537,62 @@
       "number": 21,
       "clues": [],
       "question": {
+        "text": "Quantos passageiros estavam a bordo?",
+        "options": [
+          "Quatrocentos",
+          "Duzentos",
+          "Oitocentos"
+        ],
+        "answer": "Quatrocentos"
+      },
+      "reveal": "Quatrocentos passageiros dividiam o navio com a tripulação."
+    },
+    {
+      "number": 22,
+      "clues": [],
+      "question": {
+        "text": "A que horas a tempestade atingiu o navio?",
+        "options": [
+          "Meia-noite",
+          "Duas da manhã",
+          "Seis da manhã"
+        ],
+        "answer": "Meia-noite"
+      },
+      "reveal": "A onda mais alta veio à meia-noite, e a ordem de mudança de rota foi dada logo depois."
+    },
+    {
+      "number": 23,
+      "clues": [],
+      "question": {
+        "text": "Qual era a velocidade do navio na madrugada?",
+        "options": [
+          "Dez nós",
+          "Vinte nós",
+          "Cinco nós"
+        ],
+        "answer": "Dez nós"
+      },
+      "reveal": "Com ondas altas, o navio reduziu a velocidade para dez nós."
+    },
+    {
+      "number": 24,
+      "clues": [],
+      "question": {
+        "text": "De qual porto o cruzeiro partiu?",
+        "options": [
+          "Salvador",
+          "Recife",
+          "Vitória"
+        ],
+        "answer": "Salvador"
+      },
+      "reveal": "O cruzeiro partiu de Salvador com destino a Santos."
+    },
+    {
+      "number": 25,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Seguro de navio",

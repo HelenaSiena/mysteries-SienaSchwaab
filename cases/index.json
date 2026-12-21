@@ -26,56 +26,56 @@
       "title": "A Festa dos Setenta",
       "file": "easy-003.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 5
     },
     {
       "id": "easy-004",
       "title": "Vale do Sol",
       "file": "easy-004.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 5
     },
     {
       "id": "easy-005",
       "title": "O Cachorro Não Latiu",
       "file": "easy-005.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 5
     },
     {
       "id": "easy-006",
       "title": "O Bistrô Serrano",
       "file": "easy-006.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 6
     },
     {
       "id": "easy-007",
       "title": "O Hotel Solar",
       "file": "easy-007.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 6
     },
     {
       "id": "easy-008",
       "title": "Quadra Vazia",
       "file": "easy-008.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 6
     },
     {
       "id": "easy-009",
       "title": "Cartas Marcadas",
       "file": "easy-009.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 7
     },
     {
       "id": "easy-010",
       "title": "Villa Girassol",
       "file": "easy-010.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 7
     },
     {
       "id": "medium-001",
@@ -96,56 +96,56 @@
       "title": "Vinhedo Santa Rosa",
       "file": "medium-003.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 9
     },
     {
       "id": "medium-004",
       "title": "Instituto Verde Vivo",
       "file": "medium-004.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 10
     },
     {
       "id": "medium-005",
       "title": "Relojoaria Marconi",
       "file": "medium-005.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 11
     },
     {
       "id": "medium-006",
       "title": "Marina do Cais",
       "file": "medium-006.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 12
     },
     {
       "id": "medium-007",
       "title": "Companhia do Teatro Ruína",
       "file": "medium-007.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 13
     },
     {
       "id": "medium-008",
       "title": "Pedreira Nova",
       "file": "medium-008.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 14
     },
     {
       "id": "medium-009",
       "title": "Corrida das Serras",
       "file": "medium-009.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 15
     },
     {
       "id": "medium-010",
       "title": "Cartório do Morro",
       "file": "medium-010.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 15
     },
     {
       "id": "hard-001",
@@ -166,56 +166,56 @@
       "title": "Estufa 4",
       "file": "hard-003.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 17
     },
     {
       "id": "hard-004",
       "title": "Hangar Dois",
       "file": "hard-004.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 17
     },
     {
       "id": "hard-005",
       "title": "Leilão da Casa Ferraz",
       "file": "hard-005.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 18
     },
     {
       "id": "hard-006",
       "title": "Consultório 3",
       "file": "hard-006.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 18
     },
     {
       "id": "hard-007",
       "title": "Rádio Ponte Nova",
       "file": "hard-007.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 19
     },
     {
       "id": "hard-008",
       "title": "Barracão da Estrela Azul",
       "file": "hard-008.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 19
     },
     {
       "id": "hard-009",
       "title": "Expedição do Cânion",
       "file": "hard-009.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 20
     },
     {
       "id": "hard-010",
       "title": "A Redação",
       "file": "hard-010.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 20
     },
     {
       "id": "heavy-hard-001",
@@ -236,56 +236,56 @@
       "title": "Herdeiros do Castelo",
       "file": "heavy-hard-003.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 22
     },
     {
       "id": "heavy-hard-004",
       "title": "Festival de Inverno",
       "file": "heavy-hard-004.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 22
     },
     {
       "id": "heavy-hard-005",
       "title": "Usina Vale Azul",
       "file": "heavy-hard-005.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 23
     },
     {
       "id": "heavy-hard-006",
       "title": "Fazenda Três Pinheiros",
       "file": "heavy-hard-006.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 23
     },
     {
       "id": "heavy-hard-007",
       "title": "Caixa de Música",
       "file": "heavy-hard-007.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 24
     },
     {
       "id": "heavy-hard-008",
       "title": "Universidade Fênix",
       "file": "heavy-hard-008.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 24
     },
     {
       "id": "heavy-hard-009",
       "title": "Cruzeiro do Atlântico",
       "file": "heavy-hard-009.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 25
     },
     {
       "id": "heavy-hard-010",
       "title": "Escola de Dança Aurora",
       "file": "heavy-hard-010.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 25
     }
   ]
 }

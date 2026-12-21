@@ -206,6 +206,48 @@
     },
     {
       "number": 4,
+      "clues": [],
+      "question": {
+        "text": "Quantos sócios estavam no clube naquela noite?",
+        "options": [
+          "Quatro",
+          "Dois",
+          "Seis"
+        ],
+        "answer": "Quatro"
+      },
+      "reveal": "Os quatro sócios estavam no clube, e cada um tinha acesso à sala de jogos."
+    },
+    {
+      "number": 5,
+      "clues": [],
+      "question": {
+        "text": "Quem tinha a combinação do cofre?",
+        "options": [
+          "Marcos Aragão",
+          "Otto",
+          "Bento Queiroz"
+        ],
+        "answer": "Marcos Aragão"
+      },
+      "reveal": "A combinação do cofre do clube era conhecida por poucos, e Marcos era um deles."
+    },
+    {
+      "number": 6,
+      "clues": [],
+      "question": {
+        "text": "Onde Marcos disse ter fumado?",
+        "options": [
+          "Na varanda do clube",
+          "No estacionamento",
+          "Na cozinha"
+        ],
+        "answer": "Na varanda do clube"
+      },
+      "reveal": "Ele disse que fumou sozinho, mas a varanda dá vista para a porta da sala de jogos."
+    },
+    {
+      "number": 7,
       "clues": [
         "d6"
       ],

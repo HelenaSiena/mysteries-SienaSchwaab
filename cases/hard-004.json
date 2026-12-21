@@ -432,6 +432,20 @@
       "number": 16,
       "clues": [],
       "question": {
+        "text": "Quantas notas de reposição foram assinadas naquela semana?",
+        "options": [
+          "Quatro",
+          "Uma",
+          "Doze"
+        ],
+        "answer": "Quatro"
+      },
+      "reveal": "As quatro notas tinham a mesma assinatura, e nenhuma peça chegou ao hangar."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Peças desviadas",

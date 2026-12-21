@@ -290,6 +290,90 @@
       "number": 8,
       "clues": [],
       "question": {
+        "text": "Qual era a data do laudo original?",
+        "options": [
+          "Sexta-feira",
+          "Segunda-feira",
+          "Quinta-feira"
+        ],
+        "answer": "Sexta-feira"
+      },
+      "reveal": "O laudo original tinha sido assinado na sexta, antes da revisão."
+    },
+    {
+      "number": 9,
+      "clues": [],
+      "question": {
+        "text": "Quantos arquivos foram alterados no sistema?",
+        "options": [
+          "Dois",
+          "Cinco",
+          "Um"
+        ],
+        "answer": "Dois"
+      },
+      "reveal": "Foram alterados o laudo e o relatório que o acompanhava."
+    },
+    {
+      "number": 10,
+      "clues": [],
+      "question": {
+        "text": "Em que sala ficava o arquivo técnico?",
+        "options": [
+          "Sala 2 do térreo",
+          "Sala 5 do subsolo",
+          "Sala de segurança"
+        ],
+        "answer": "Sala 2 do térreo"
+      },
+      "reveal": "O arquivo ficava perto da portaria, e só a engenharia tinha a chave."
+    },
+    {
+      "number": 11,
+      "clues": [],
+      "question": {
+        "text": "Quem assinava os laudos da pedreira?",
+        "options": [
+          "O engenheiro responsável",
+          "O chefe de segurança",
+          "O diretor comercial"
+        ],
+        "answer": "O engenheiro responsável"
+      },
+      "reveal": "A assinatura digital era do engenheiro, guardada no computador da segurança."
+    },
+    {
+      "number": 12,
+      "clues": [],
+      "question": {
+        "text": "Que horas o britador foi desligado?",
+        "options": [
+          "17h",
+          "16h",
+          "18h30"
+        ],
+        "answer": "17h"
+      },
+      "reveal": "O britador parou às cinco para o último turno, e o painel ficou com o comando liberado."
+    },
+    {
+      "number": 13,
+      "clues": [],
+      "question": {
+        "text": "Quantos funcionários ainda estavam na pedreira às 17h30?",
+        "options": [
+          "Três",
+          "Nenhum",
+          "Dez"
+        ],
+        "answer": "Três"
+      },
+      "reveal": "Três funcionários da manutenção saíram depois da discussão."
+    },
+    {
+      "number": 14,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Laudo adulterado",

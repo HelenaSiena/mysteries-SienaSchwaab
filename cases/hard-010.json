@@ -440,6 +440,62 @@
       "number": 16,
       "clues": [],
       "question": {
+        "text": "Quantas páginas tinha a reportagem?",
+        "options": [
+          "Seis",
+          "Duas",
+          "Doze"
+        ],
+        "answer": "Seis"
+      },
+      "reveal": "A reportagem tinha seis páginas e um quadro com as transferências."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": {
+        "text": "Em que turno a impressão era feita?",
+        "options": [
+          "Noturno",
+          "Matutino",
+          "Vespertino"
+        ],
+        "answer": "Noturno"
+      },
+      "reveal": "A impressão era feita na madrugada, depois que a última edição era fechada."
+    },
+    {
+      "number": 18,
+      "clues": [],
+      "question": {
+        "text": "Que cor de tinta estava na chapa?",
+        "options": [
+          "Preta",
+          "Azul",
+          "Vermelha"
+        ],
+        "answer": "Preta"
+      },
+      "reveal": "A tinta preta do fechamento estava fresca na chapa de chumbo."
+    },
+    {
+      "number": 19,
+      "clues": [],
+      "question": {
+        "text": "Quantos exemplares seriam impressos?",
+        "options": [
+          "Cinco mil",
+          "Mil",
+          "Vinte mil"
+        ],
+        "answer": "Cinco mil"
+      },
+      "reveal": "A tiragem seria de cinco mil exemplares, distribuídos antes do meio-dia."
+    },
+    {
+      "number": 20,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Notícia sobre corrupção",

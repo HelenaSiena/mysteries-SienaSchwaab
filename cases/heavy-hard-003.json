@@ -541,6 +541,20 @@
       "number": 21,
       "clues": [],
       "question": {
+        "text": "Quantos convidados eram esperados na festa?",
+        "options": [
+          "Oitenta",
+          "Trinta",
+          "Duzentos"
+        ],
+        "answer": "Oitenta"
+      },
+      "reveal": "Oitenta convidados estavam na lista, e o patriarca queria a presença de todos."
+    },
+    {
+      "number": 22,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Título de nobreza falso",

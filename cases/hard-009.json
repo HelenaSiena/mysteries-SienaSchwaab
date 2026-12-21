@@ -459,6 +459,62 @@
       "number": 16,
       "clues": [],
       "question": {
+        "text": "Quantos dias durava a expedição?",
+        "options": [
+          "Doze",
+          "Três",
+          "Trinta"
+        ],
+        "answer": "Doze"
+      },
+      "reveal": "A equipe ficaria doze dias no cânion, com retorno previsto para o fim do mês."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": {
+        "text": "Quantas pessoas estavam no acampamento naquela noite?",
+        "options": [
+          "Seis",
+          "Duas",
+          "Dez"
+        ],
+        "answer": "Seis"
+      },
+      "reveal": "Seis pessoas dormiam no acampamento, e duas estavam em trilhas diferentes."
+    },
+    {
+      "number": 18,
+      "clues": [],
+      "question": {
+        "text": "Que tipo de rocha tinha o fóssil?",
+        "options": [
+          "Arenito",
+          "Basalto",
+          "Calcário"
+        ],
+        "answer": "Arenito"
+      },
+      "reveal": "O arenito da fenda era macio, e por isso a remoção parecia fácil."
+    },
+    {
+      "number": 19,
+      "clues": [],
+      "question": {
+        "text": "Qual era o alcance do rádio da base?",
+        "options": [
+          "Portátil de longo alcance",
+          "De bolso",
+          "De bordo"
+        ],
+        "answer": "Portátil de longo alcance"
+      },
+      "reveal": "O rádio portátil alcançava a base apenas da borda do cânion."
+    },
+    {
+      "number": 20,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Fóssil roubado",

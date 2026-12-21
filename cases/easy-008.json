@@ -197,6 +197,34 @@
     },
     {
       "number": 4,
+      "clues": [],
+      "question": {
+        "text": "Quantos alunos ainda estavam na quadra quando o treino acabou?",
+        "options": [
+          "Nenhum",
+          "Dois",
+          "Oito"
+        ],
+        "answer": "Nenhum"
+      },
+      "reveal": "Os alunos saíram pela entrada principal, antes de o professor ir ao depósito."
+    },
+    {
+      "number": 5,
+      "clues": [],
+      "question": {
+        "text": "Para que o professor usava a corda de salto?",
+        "options": [
+          "Amarrar os alunos em exercícios",
+          "Prender as bolas",
+          "Fechar a porta"
+        ],
+        "answer": "Amarrar os alunos em exercícios"
+      },
+      "reveal": "A corda fazia parte de um exercício de equilíbrio, e os alunos já estavam acostumados a vê-la."
+    },
+    {
+      "number": 6,
       "clues": [
         "d6"
       ],

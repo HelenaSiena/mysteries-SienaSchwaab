@@ -295,6 +295,20 @@
       "number": 8,
       "clues": [],
       "question": {
+        "text": "Quantas barricas do lote Reserva estavam marcadas?",
+        "options": [
+          "Doze",
+          "Seis",
+          "Trinta"
+        ],
+        "answer": "Doze"
+      },
+      "reveal": "Doze barricas estavam marcadas, mas só seis eram do vinho anunciado."
+    },
+    {
+      "number": 9,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Fraude no rótulo",

@@ -540,6 +540,48 @@
       "number": 21,
       "clues": [],
       "question": {
+        "text": "Quantos anos tinha a caixa de música?",
+        "options": [
+          "Cento e trinta anos",
+          "Cinquenta anos",
+          "Duzentos anos"
+        ],
+        "answer": "Cento e trinta anos"
+      },
+      "reveal": "A caixa tinha mais de cento e trinta anos, e a pintura original estava intacta."
+    },
+    {
+      "number": 22,
+      "clues": [],
+      "question": {
+        "text": "Quantas gavetas tinha a bancada principal?",
+        "options": [
+          "Doze",
+          "Quatro",
+          "Vinte"
+        ],
+        "answer": "Doze"
+      },
+      "reveal": "As doze gavetas guardavam desenhos, peças e ferramentas."
+    },
+    {
+      "number": 23,
+      "clues": [],
+      "question": {
+        "text": "Quantos prospectos do lote circularam?",
+        "options": [
+          "Dois",
+          "Cinco",
+          "Nenhum"
+        ],
+        "answer": "Dois"
+      },
+      "reveal": "Dois prospectos circularam, um oficial e outro com fotos internas."
+    },
+    {
+      "number": 24,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Espionagem de leilão",

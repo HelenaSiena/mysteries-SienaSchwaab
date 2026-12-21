@@ -289,6 +289,34 @@
       "number": 8,
       "clues": [],
       "question": {
+        "text": "Em que conta o dinheiro foi depositado?",
+        "options": [
+          "Empresa em nome de Janaína",
+          "Conta de Breno",
+          "Fundação parceira"
+        ],
+        "answer": "Empresa em nome de Janaína"
+      },
+      "reveal": "A empresa tinha sido aberta meses antes, e o nome dela aparecia no contrato social."
+    },
+    {
+      "number": 9,
+      "clues": [],
+      "question": {
+        "text": "Quando a verba seria cancelada?",
+        "options": [
+          "Na segunda-feira",
+          "No fim do mês",
+          "Naquela tarde"
+        ],
+        "answer": "Na segunda-feira"
+      },
+      "reveal": "Breno tinha marcado a decisão para a segunda, em reunião com o conselho."
+    },
+    {
+      "number": 10,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Desvio de doações",

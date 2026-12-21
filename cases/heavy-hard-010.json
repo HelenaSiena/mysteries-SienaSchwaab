@@ -531,6 +531,62 @@
       "number": 21,
       "clues": [],
       "question": {
+        "text": "Quantos finalistas disputavam a bolsa?",
+        "options": [
+          "Cinco",
+          "Três",
+          "Oito"
+        ],
+        "answer": "Cinco"
+      },
+      "reveal": "Cinco finalistas disputavam a bolsa, todas do nível avançado."
+    },
+    {
+      "number": 22,
+      "clues": [],
+      "question": {
+        "text": "Em que dia da semana foi o ensaio final?",
+        "options": [
+          "Quarta-feira",
+          "Quinta-feira",
+          "Sábado"
+        ],
+        "answer": "Quarta-feira"
+      },
+      "reveal": "O ensaio da bolsa foi na quarta, véspera do anúncio."
+    },
+    {
+      "number": 23,
+      "clues": [],
+      "question": {
+        "text": "Quantas barras havia no Estúdio 2?",
+        "options": [
+          "Duas",
+          "Uma",
+          "Quatro"
+        ],
+        "answer": "Duas"
+      },
+      "reveal": "As duas barras ficavam em paredes opostas, e uma delas era a preferida da professora."
+    },
+    {
+      "number": 24,
+      "clues": [],
+      "question": {
+        "text": "Qual era o valor da bolsa?",
+        "options": [
+          "Integral",
+          "Metade",
+          "Um terço"
+        ],
+        "answer": "Integral"
+      },
+      "reveal": "A bolsa cobria todas as despesas do curso, por um ano, em Nova York."
+    },
+    {
+      "number": 25,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Concurso de bolsa fraudado",

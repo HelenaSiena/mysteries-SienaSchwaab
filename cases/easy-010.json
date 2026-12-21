@@ -213,6 +213,48 @@
     },
     {
       "number": 4,
+      "clues": [],
+      "question": {
+        "text": "Quem tinha a chave do elevador de serviço?",
+        "options": [
+          "A zeladoria",
+          "Os moradores do terceiro andar",
+          "Ninguém"
+        ],
+        "answer": "A zeladoria"
+      },
+      "reveal": "Só a zeladoria tinha a chave, mas a porta costumava ficar encostada durante a obra."
+    },
+    {
+      "number": 5,
+      "clues": [],
+      "question": {
+        "text": "Com que frequência Iara mandava mensagens a Renato?",
+        "options": [
+          "Todos os dias",
+          "Uma vez por mês",
+          "Nunca"
+        ],
+        "answer": "Todos os dias"
+      },
+      "reveal": "As mensagens chegavam à noite, e Renato guardou algumas delas como prova."
+    },
+    {
+      "number": 6,
+      "clues": [],
+      "question": {
+        "text": "Que obra estava em andamento no prédio?",
+        "options": [
+          "Reforma da piscina",
+          "Pintura da fachada",
+          "Troca de elevadores"
+        ],
+        "answer": "Reforma da piscina"
+      },
+      "reveal": "O pó de cimento veio da reforma da área da piscina, e a obra deixava material espalhado."
+    },
+    {
+      "number": 7,
       "clues": [
         "d6"
       ],

@@ -190,6 +190,34 @@
     },
     {
       "number": 4,
+      "clues": [],
+      "question": {
+        "text": "Que caderno estava guardado na despensa?",
+        "options": [
+          "Caderno de contas",
+          "Caderno de receitas",
+          "Caderno de escala"
+        ],
+        "answer": "Caderno de contas"
+      },
+      "reveal": "Nele estavam as anotações paralelas dos pedidos, feitas à mão e fora do sistema."
+    },
+    {
+      "number": 5,
+      "clues": [],
+      "question": {
+        "text": "O que Rafael pretendia fazer no dia seguinte?",
+        "options": [
+          "Contar aos sócios",
+          "Pedir demissão",
+          "Vender a parte dele"
+        ],
+        "answer": "Contar aos sócios"
+      },
+      "reveal": "Ele tinha as contas em mãos e marcou uma reunião com os dois sócios para a manhã seguinte."
+    },
+    {
+      "number": 6,
       "clues": [
         "d6"
       ],

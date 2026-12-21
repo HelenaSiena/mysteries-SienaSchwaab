@@ -288,6 +288,104 @@
       "number": 8,
       "clues": [],
       "question": {
+        "text": "Quantos dias faltavam para a largada?",
+        "options": [
+          "Dois",
+          "Sete",
+          "Quinze"
+        ],
+        "answer": "Dois"
+      },
+      "reveal": "A largada estava marcada para dois dias depois, com a equipe já no hotel."
+    },
+    {
+      "number": 9,
+      "clues": [],
+      "question": {
+        "text": "Onde o frasco ficava escondido?",
+        "options": [
+          "Dentro de uma caixa de vitaminas",
+          "Na bolsa de treino",
+          "Na bicicleta"
+        ],
+        "answer": "Dentro de uma caixa de vitaminas"
+      },
+      "reveal": "A caixa tinha o rótulo da equipe, e só a atleta a usava."
+    },
+    {
+      "number": 10,
+      "clues": [],
+      "question": {
+        "text": "Quem recolhia o material do box?",
+        "options": [
+          "O mecânico da equipe",
+          "O treinador",
+          "Ninguém"
+        ],
+        "answer": "O mecânico da equipe"
+      },
+      "reveal": "O mecânico guardava as ferramentas e os frascos no mesmo armário."
+    },
+    {
+      "number": 11,
+      "clues": [],
+      "question": {
+        "text": "Quantas vezes o exame antidoping foi remarcado?",
+        "options": [
+          "Uma",
+          "Nenhuma",
+          "Três"
+        ],
+        "answer": "Uma"
+      },
+      "reveal": "A coleta foi remarcada uma vez, a pedido da atleta."
+    },
+    {
+      "number": 12,
+      "clues": [],
+      "question": {
+        "text": "A que horas começou a chuva no treino?",
+        "options": [
+          "17h",
+          "16h",
+          "18h30"
+        ],
+        "answer": "17h"
+      },
+      "reveal": "A chuva atrasou os treinos e deixou o box molhado."
+    },
+    {
+      "number": 13,
+      "clues": [],
+      "question": {
+        "text": "De que cor era a bicicleta de Renata?",
+        "options": [
+          "Azul",
+          "Vermelha",
+          "Preta"
+        ],
+        "answer": "Azul"
+      },
+      "reveal": "O estribo com fita desfiada pertencia à bicicleta azul da equipe."
+    },
+    {
+      "number": 14,
+      "clues": [],
+      "question": {
+        "text": "Quantos atletas da equipe fariam a prova?",
+        "options": [
+          "Três",
+          "Um",
+          "Seis"
+        ],
+        "answer": "Três"
+      },
+      "reveal": "Três atletas estavam inscritas, e Renata era a principal delas."
+    },
+    {
+      "number": 15,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Doping escondido",

@@ -438,6 +438,34 @@
       "number": 16,
       "clues": [],
       "question": {
+        "text": "Quantas fichas o envelope pardo tinha?",
+        "options": [
+          "Doze",
+          "Três",
+          "Quarenta"
+        ],
+        "answer": "Doze"
+      },
+      "reveal": "As doze fichas tinham os nomes das pacientes que pagaram."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": {
+        "text": "Em que sala ficava o arquivo de fichas?",
+        "options": [
+          "Sala de arquivo",
+          "Copa",
+          "Almoxarifado"
+        ],
+        "answer": "Sala de arquivo"
+      },
+      "reveal": "O arquivo ficava numa sala separada, com a chave guardada na recepção."
+    },
+    {
+      "number": 18,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Chantagem com prontuário",

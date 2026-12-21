@@ -205,6 +205,34 @@
     },
     {
       "number": 4,
+      "clues": [],
+      "question": {
+        "text": "Com que documento a estadia foi paga?",
+        "options": [
+          "Fatura falsa",
+          "Cheque",
+          "Cartão da empresa"
+        ],
+        "answer": "Fatura falsa"
+      },
+      "reveal": "A fatura tinha o nome de uma empresa inexistente, usada para encobrir a conta."
+    },
+    {
+      "number": 5,
+      "clues": [],
+      "question": {
+        "text": "O que aconteceu com as câmeras da área de serviço?",
+        "options": [
+          "Foram desligadas antes da meia-noite",
+          "Nunca funcionaram",
+          "Estavam sob manutenção"
+        ],
+        "answer": "Foram desligadas antes da meia-noite"
+      },
+      "reveal": "O registro mostra o desligamento antes da meia-noite, o que deixou a área de serviço sem imagens."
+    },
+    {
+      "number": 6,
       "clues": [
         "d7"
       ],

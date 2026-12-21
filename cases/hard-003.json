@@ -441,6 +441,20 @@
       "number": 16,
       "clues": [],
       "question": {
+        "text": "Quantas linhagens estavam em teste no laboratório?",
+        "options": [
+          "Duas",
+          "Cinco",
+          "Uma"
+        ],
+        "answer": "Duas"
+      },
+      "reveal": "Além do milho, outra linhagem estava em teste, mas só o milho tinha protocolo de patente."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Patente roubada",

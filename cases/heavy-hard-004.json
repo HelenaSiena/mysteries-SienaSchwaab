@@ -539,6 +539,20 @@
       "number": 21,
       "clues": [],
       "question": {
+        "text": "Quantas músicas da cantora estavam no contrato?",
+        "options": [
+          "Doze",
+          "Três",
+          "Vinte"
+        ],
+        "answer": "Doze"
+      },
+      "reveal": "Doze músicas do repertório, incluindo a que fez sucesso no ano anterior, estavam no contrato."
+    },
+    {
+      "number": 22,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Cláusula de contrato",

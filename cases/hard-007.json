@@ -439,6 +439,48 @@
       "number": 16,
       "clues": [],
       "question": {
+        "text": "Quantas fitas faltavam no arquivo?",
+        "options": [
+          "Seis",
+          "Duas",
+          "Vinte"
+        ],
+        "answer": "Seis"
+      },
+      "reveal": "Seis fitas antigas sumiram, todas com entrevistas de anos anteriores."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": {
+        "text": "Em que horário o programa da manhã ia ao ar?",
+        "options": [
+          "Das seis às nove",
+          "Das nove ao meio-dia",
+          "Das três às cinco"
+        ],
+        "answer": "Das seis às nove"
+      },
+      "reveal": "O programa começava cedo e era o de maior audiência da emissora."
+    },
+    {
+      "number": 18,
+      "clues": [],
+      "question": {
+        "text": "Qual era a frequência da rádio?",
+        "options": [
+          "FM 101.3",
+          "AM 740",
+          "FM 98.5"
+        ],
+        "answer": "FM 101.3"
+      },
+      "reveal": "A frequência era a mesma usada desde a fundação da emissora."
+    },
+    {
+      "number": 19,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Exposição de segredo",

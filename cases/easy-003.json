@@ -204,6 +204,20 @@
     },
     {
       "number": 4,
+      "clues": [],
+      "question": {
+        "text": "Onde o veneno de rato foi comprado?",
+        "options": [
+          "Loja de ração do bairro",
+          "Cartão do escritório",
+          "Farmácia do centro"
+        ],
+        "answer": "Cartão do escritório"
+      },
+      "reveal": "A compra ficou no cartão do escritório, usado por quem tinha acesso ao caixa da casa."
+    },
+    {
+      "number": 5,
       "clues": [
         "d6"
       ],

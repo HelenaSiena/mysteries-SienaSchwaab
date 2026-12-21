@@ -203,6 +203,20 @@
     },
     {
       "number": 4,
+      "clues": [],
+      "question": {
+        "text": "Quantas pessoas tinham o código do alarme?",
+        "options": [
+          "Duas",
+          "Uma",
+          "Cinco"
+        ],
+        "answer": "Duas"
+      },
+      "reveal": "O código era conhecido pela recepcionista e pelo próprio veterinário, e mais ninguém."
+    },
+    {
+      "number": 5,
       "clues": [
         "d5",
         "d7"

@@ -299,6 +299,62 @@
       "number": 8,
       "clues": [],
       "question": {
+        "text": "Em que cais estava o barco de manutenção?",
+        "options": [
+          "Cais 3",
+          "Cais 1",
+          "Cais 7"
+        ],
+        "answer": "Cais 3"
+      },
+      "reveal": "O barco ficava no cais 3, o mais afastado do escritório."
+    },
+    {
+      "number": 9,
+      "clues": [],
+      "question": {
+        "text": "Quantas caixas de peças foram liberadas?",
+        "options": [
+          "Doze",
+          "Três",
+          "Trinta"
+        ],
+        "answer": "Doze"
+      },
+      "reveal": "As doze caixas foram registradas como peças de reposição."
+    },
+    {
+      "number": 10,
+      "clues": [],
+      "question": {
+        "text": "Quem tinha a senha do depósito?",
+        "options": [
+          "Patrícia Nóbrega",
+          "Hélcio",
+          "Porteiro do cais"
+        ],
+        "answer": "Patrícia Nóbrega"
+      },
+      "reveal": "A senha ficava com a gerência, e a gerência era dela."
+    },
+    {
+      "number": 11,
+      "clues": [],
+      "question": {
+        "text": "Que documento faltava no embarque?",
+        "options": [
+          "Declaração de importação",
+          "Seguro do barco",
+          "Licença de pesca"
+        ],
+        "answer": "Declaração de importação"
+      },
+      "reveal": "Sem a declaração, a carga não podia sair pelo porto."
+    },
+    {
+      "number": 12,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Contrabando de peças",

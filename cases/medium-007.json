@@ -288,6 +288,76 @@
       "number": 8,
       "clues": [],
       "question": {
+        "text": "Quantas sessões faltavam para a estreia?",
+        "options": [
+          "Três",
+          "Uma",
+          "Dez"
+        ],
+        "answer": "Três"
+      },
+      "reveal": "O ensaio geral estava marcado para sexta, faltando três sessões."
+    },
+    {
+      "number": 9,
+      "clues": [],
+      "question": {
+        "text": "Qual ato tinha a cena de troca de papel?",
+        "options": [
+          "Segundo ato",
+          "Primeiro ato",
+          "Epílogo"
+        ],
+        "answer": "Segundo ato"
+      },
+      "reveal": "A troca aconteceu entre as cenas do segundo ato, quando a coxia ficava vazia."
+    },
+    {
+      "number": 10,
+      "clues": [],
+      "question": {
+        "text": "Quem levou o contrapeso de chumbo à coxia?",
+        "options": [
+          "Equipe de palco",
+          "Ana Clara",
+          "O diretor"
+        ],
+        "answer": "Equipe de palco"
+      },
+      "reveal": "O contrapeso era de rotina e subia com a equipe, mas a fita de segurança foi retirada depois."
+    },
+    {
+      "number": 11,
+      "clues": [],
+      "question": {
+        "text": "Quem tinha a chave do camarim?",
+        "options": [
+          "Ana Clara",
+          "Gustavo Bastos",
+          "A figurinista"
+        ],
+        "answer": "Ana Clara"
+      },
+      "reveal": "Ela tinha a chave do próprio camarim, e ninguém mais a usava."
+    },
+    {
+      "number": 12,
+      "clues": [],
+      "question": {
+        "text": "Quem o diretor chamou para ensaiar a cena três vezes?",
+        "options": [
+          "Ana Clara",
+          "Gustavo Bastos",
+          "A figurinista"
+        ],
+        "answer": "Ana Clara"
+      },
+      "reveal": "Ele repetiu a cena três vezes, sempre com Ana Clara ao lado."
+    },
+    {
+      "number": 13,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Papel roubado",

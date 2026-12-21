@@ -549,6 +549,34 @@
       "number": 21,
       "clues": [],
       "question": {
+        "text": "Quantos bois estavam recolhidos no curral naquela noite?",
+        "options": [
+          "Cento e vinte",
+          "Quarenta",
+          "Trezentos"
+        ],
+        "answer": "Cento e vinte"
+      },
+      "reveal": "O rebanho estava recolhido no curral, e a porteira ficou aberta."
+    },
+    {
+      "number": 22,
+      "clues": [],
+      "question": {
+        "text": "Qual era a árvore mais antiga da reserva?",
+        "options": [
+          "Pinheiro-do-paraná",
+          "Peroba",
+          "Jatobá"
+        ],
+        "answer": "Pinheiro-do-paraná"
+      },
+      "reveal": "A árvore dava nome à fazenda e era a primeira a cair na área de corte."
+    },
+    {
+      "number": 23,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Desmatamento ilegal",

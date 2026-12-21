@@ -287,6 +287,104 @@
       "number": 8,
       "clues": [],
       "question": {
+        "text": "Quantas certidões foram emitidas naquele mês?",
+        "options": [
+          "Doze",
+          "Três",
+          "Trinta"
+        ],
+        "answer": "Doze"
+      },
+      "reveal": "Doze certidões saíram do cartório naquele mês, e uma delas era a de Heitor."
+    },
+    {
+      "number": 9,
+      "clues": [],
+      "question": {
+        "text": "Em que ano o livro foi aberto?",
+        "options": [
+          "1978",
+          "1992",
+          "2001"
+        ],
+        "answer": "1978"
+      },
+      "reveal": "O livro com a página 214 era o registro mais antigo da cidade alta."
+    },
+    {
+      "number": 10,
+      "clues": [],
+      "question": {
+        "text": "Quem conferia o livro de carimbos?",
+        "options": [
+          "O escrevente de plantão",
+          "O tabelião",
+          "Um advogado externo"
+        ],
+        "answer": "O escrevente de plantão"
+      },
+      "reveal": "O livro era conferido pelo escrevente toda sexta."
+    },
+    {
+      "number": 11,
+      "clues": [],
+      "question": {
+        "text": "Que cor era o papel da certidão falsa?",
+        "options": [
+          "Branco",
+          "Amarelado",
+          "Azul"
+        ],
+        "answer": "Amarelado"
+      },
+      "reveal": "O papel amarelado imitava os livros antigos do cartório."
+    },
+    {
+      "number": 12,
+      "clues": [],
+      "question": {
+        "text": "Quanto foi cobrado pela certidão?",
+        "options": [
+          "Dois mil reais",
+          "Duzentos reais",
+          "Dez mil reais"
+        ],
+        "answer": "Dois mil reais"
+      },
+      "reveal": "O pagamento foi em dinheiro, e o valor ficou anotado num papel."
+    },
+    {
+      "number": 13,
+      "clues": [],
+      "question": {
+        "text": "Quanto tempo o cartório esperou antes de avisar a corregedoria?",
+        "options": [
+          "Uma semana",
+          "Um dia",
+          "Um mês"
+        ],
+        "answer": "Uma semana"
+      },
+      "reveal": "Otacílio pediu uma semana para confirmar a suspeita antes de avisar a corregedoria."
+    },
+    {
+      "number": 14,
+      "clues": [],
+      "question": {
+        "text": "Quem levou o carimbo para a sala de registros?",
+        "options": [
+          "Ivo Brasil",
+          "Otacílio",
+          "Um estagiário"
+        ],
+        "answer": "Ivo Brasil"
+      },
+      "reveal": "Ele pegou o carimbo no armário e o deixou sobre a mesa, com tinta fresca."
+    },
+    {
+      "number": 15,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Falsificação de certidão",

@@ -439,6 +439,34 @@
       "number": 16,
       "clues": [],
       "question": {
+        "text": "Quanto valia a estátua no catálogo?",
+        "options": [
+          "R$ 800 mil",
+          "R$ 80 mil",
+          "R$ 8 milhões"
+        ],
+        "answer": "R$ 800 mil"
+      },
+      "reveal": "O valor de catálogo estava na capa, e o certificado era o que sustentava o preço."
+    },
+    {
+      "number": 17,
+      "clues": [],
+      "question": {
+        "text": "Em que andar ficava a galeria da entrada?",
+        "options": [
+          "Térreo",
+          "Segundo andar",
+          "Subsolo"
+        ],
+        "answer": "Térreo"
+      },
+      "reveal": "A galeria ficava no térreo, ao lado da recepção, com câmera apontada para a porta."
+    },
+    {
+      "number": 18,
+      "clues": [],
+      "question": {
         "text": "Qual foi o motivo principal?",
         "options": [
           "Falsa autenticidade",
