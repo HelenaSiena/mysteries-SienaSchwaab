@@ -10,7 +10,7 @@ export default {
 
   // Link da thread Histórias do projeto (abre no celular pelo botão "Gerar história").
   // Deixe '' até o link ser conhecido.
-  storiesUrl: '',
+  storiesUrl: 'https://claude.ai/code/project/chan_014AdvkziscYdoVswk2GswJv?overviewTab=parasol&parasolOver=cmsg_014AdvkziscYdoVswk2GswJvY7eb7GkCU8xcE7PBiFcomk',
 
   // Identificador da partida compartilhada entre Siena e Schwaab.
   matchId: 'partida-atual',
