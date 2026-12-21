@@ -647,3 +647,7 @@ details.suspect summary::-webkit-details-marker { display: none; }
 .seal-stamp { letter-spacing: 0.14em; }
 
 @media (max-width: 360px) { .mode-grid { grid-template-columns: 1fr; } }
+
+/* v6 */
+.fab.fab-icon { padding: 0; width: 58px; height: 58px; justify-content: center; }
+.fab.fab-icon .material-symbols-outlined { font-size: 28px; }

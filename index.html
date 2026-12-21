@@ -26,9 +26,17 @@
   <script>
     if ('serviceWorker' in navigator) {
       // Quando uma versão nova do app assume, recarrega para não ficar com código antigo.
+      // Na primeira instalação não recarrega, e nunca recarrega enquanto alguém digita
+      // (isso fechava o teclado do PIN): espera sair do campo ou minimizar o app.
       let reloaded = false;
+      const hadController = !!navigator.serviceWorker.controller;
+      const typing = () => /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '');
+      const reloadNow = () => { if (!reloaded) { reloaded = true; location.reload(); } };
       navigator.serviceWorker.addEventListener('controllerchange', () => {
-        if (!reloaded) { reloaded = true; location.reload(); }
+        if (!hadController) return;
+        if (!typing()) return reloadNow();
+        document.addEventListener('focusout', () => setTimeout(() => { if (!typing()) reloadNow(); }, 300));
+        document.addEventListener('visibilitychange', () => { if (document.hidden) reloadNow(); });
       });
       navigator.serviceWorker.register('sw.js');
     }

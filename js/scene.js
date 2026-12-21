@@ -183,11 +183,14 @@ const SPRITES = {
     <path d="M2 2H${w - 2}V${h * 0.6}Q${w * 0.6} ${h - 2} 2 ${h - 2}Z" fill="#141416" stroke="#000" stroke-width="2"/>
     <rect x="2" y="2" width="${w - 4}" height="${h * 0.14}" fill="#f2efe6"/>`,
   easel: (w, h) => `
-    <path d="M${w * 0.15} ${h * 0.95}L${w / 2} ${h * 0.05}L${w * 0.85} ${h * 0.95}" fill="none" stroke="#6b4a2a" stroke-width="3"/>
-    <rect x="${w * 0.2}" y="${h * 0.25}" width="${w * 0.6}" height="${h * 0.4}" fill="#e8dfc8" stroke="#6b4a2a" stroke-width="2"/>`,
+    <path d="M${w * 0.18} ${h * 0.97}L${w * 0.42} ${h * 0.04}M${w * 0.82} ${h * 0.97}L${w * 0.58} ${h * 0.04}M${w / 2} ${h * 0.04}L${w / 2} ${h * 0.85}" fill="none" stroke="#6b4a2a" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="${w * 0.14}" y="${h * 0.66}" width="${w * 0.72}" height="5" rx="2" fill="#8a6038" stroke="#4a3018" stroke-width="1"/>`,
   canvas: (w, h, c = '#3f6fb5') => `
-    <rect x="2" y="${h * 0.25}" width="${w - 4}" height="${h * 0.5}" rx="${h * 0.25}" fill="${c}" stroke="#1f3f70" stroke-width="2"/>
-    <path d="M${w * 0.2} ${h * 0.4}H${w * 0.85}M${w * 0.2} ${h * 0.6}H${w * 0.85}" stroke="#1f3f70" stroke-width="1"/>`,
+    <rect x="1" y="1" width="${w - 2}" height="${h - 2}" fill="#b48a5a" stroke="#4a3018" stroke-width="2"/>
+    <rect x="5" y="5" width="${w - 10}" height="${h - 10}" fill="#f1ead8"/>
+    <path d="M${w * 0.15} ${h * 0.3}C${w * 0.35} ${h * 0.15} ${w * 0.6} ${h * 0.45} ${w * 0.85} ${h * 0.25}" stroke="${c}" stroke-width="${Math.max(4, w * 0.12)}" fill="none" stroke-linecap="round"/>
+    <path d="M${w * 0.2} ${h * 0.65}C${w * 0.4} ${h * 0.5} ${w * 0.55} ${h * 0.8} ${w * 0.8} ${h * 0.6}" stroke="${c}" stroke-opacity="0.7" stroke-width="${Math.max(3, w * 0.08)}" fill="none" stroke-linecap="round"/>
+    <circle cx="${w * 0.7}" cy="${h * 0.82}" r="${Math.max(2, w * 0.04)}" fill="${c}"/>`,
   car: (w, h, c = '#7a1f25') => `
     <rect x="2" y="2" width="${w - 4}" height="${h - 4}" rx="${Math.min(w, h) * 0.25}" fill="${c}" stroke="#2a0a0c" stroke-width="2"/>
     <rect x="${w * 0.15}" y="${h * 0.18}" width="${w * 0.7}" height="${h * 0.22}" rx="4" fill="#1d2b3a"/>
@@ -278,8 +281,26 @@ export function renderScene(scene, title = '') {
   let glows = '';
   let badges = '';
   let n = 0;
+  const placed = [];
+  // Badge numerado longe dos outros, para os números não ficarem um em cima do outro.
+  const spot = (bx, by) => {
+    const minX = M + 12, maxX = M + W - 12, minY = M + 12, maxY = M + H - 12;
+    const tries = [[0, 0], [0, 26], [-26, 0], [0, -26], [26, 0], [-26, 26], [26, 26], [-26, -26], [26, -26], [0, 52], [-52, 0]];
+    for (const [dx, dy] of tries) {
+      const x = Math.min(maxX, Math.max(minX, bx + dx)), y = Math.min(maxY, Math.max(minY, by + dy));
+      if (placed.every(([px, py]) => Math.hypot(px - x, py - y) >= 26)) { placed.push([x, y]); return [x, y]; }
+    }
+    placed.push([bx, by]);
+    return [bx, by];
+  };
+  // O número de cada item segue a ordem da lista (legenda), mas o desenho vai por camadas:
+  // chão (manchas, tapetes, pegadas) -> móveis grandes -> objetos -> corpo e objetos que ficam "em cima".
+  const LAYER = { rug: 0, spill: 0, blood: 1, chalk: 1, footprints: 1, canvas: 4, body: 3, knife: 4, gun: 4, glass: 4, bottle: 4, paper: 4, phone: 4, key: 4, candle: 4, lamp: 4, bag: 4, clock: 4, marker: 5 };
+  const numbered = items.map((raw) => ({ raw, num: raw.label ? ++n : 0 }));
+  numbered.forEach((o, i) => { o.i = i; });
+  numbered.sort((a, b) => (LAYER[a.raw.type] ?? 2) - (LAYER[b.raw.type] ?? 2) || a.i - b.i);
 
-  items.forEach((raw) => {
+  numbered.forEach(({ raw, num }) => {
     const it = { ...raw, type: ALIASES[raw.type] || raw.type };
     if (it.type === 'door' || it.type === 'window') {
       openings += wallOpening(it, W, H, FLOOR_COLOR[floor]);
@@ -307,8 +328,7 @@ export function renderScene(scene, title = '') {
         glows += `<circle cx="${x + w / 2}" cy="${y + h / 2}" r="${C * 2.4}" fill="url(#warmglow)"/>`;
       }
     }
-    if (it.label) {
-      n += 1;
+    if (num) {
       let bx, by;
       if (it.type === 'footprints' && it.points?.length) {
         const mid = it.points[Math.floor(it.points.length / 2)];
@@ -323,8 +343,9 @@ export function renderScene(scene, title = '') {
         bx = M + (it.x + (it.w || 1)) * C - 4;
         by = M + it.y * C + 4;
       }
+      [bx, by] = spot(bx, by);
       badges += `<g><circle cx="${bx}" cy="${by}" r="12" fill="#b3121d" stroke="#fff4dc" stroke-width="2"/>
-        <text x="${bx}" y="${by + 4.5}" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">${n}</text></g>`;
+        <text x="${bx}" y="${by + 4.5}" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">${num}</text></g>`;
     }
   });
 

@@ -94,7 +94,8 @@ function setPath(obj, path, value) {
 
 /* ---------- caderno: anotar frases com um toque ---------- */
 
-const noteKey = () => `mystress.trechos.${player}.${st.match?.caseId}`;
+// No modo teste o caderno fica separado, para não misturar com a partida real.
+const noteKey = () => `mystress.trechos${settings.test ? '-teste' : ''}.${player}.${st.match?.caseId}`;
 const getNotes = () => JSON.parse(localStorage.getItem(noteKey()) || '[]');
 const saveNotes = (list) => localStorage.setItem(noteKey(), JSON.stringify(list));
 
@@ -239,6 +240,7 @@ function localBackend() {
       Object.entries(pushes).forEach(([k, v]) => { doc[k] = [...(doc[k] || []), v]; });
       localStorage.setItem(key(id), JSON.stringify(doc));
     },
+    async remove(id) { localStorage.removeItem(key(id)); },
     subscribe(id, cb) {
       const handler = (e) => { if (e.key === key(id)) cb(e.newValue ? JSON.parse(e.newValue) : null); };
       window.addEventListener('storage', handler);
@@ -270,6 +272,7 @@ async function firestoreBackend() {
       Object.entries(pushes).forEach(([k, v]) => { all[k] = fs.arrayUnion(v); });
       return fs.updateDoc(ref(id), all);
     },
+    remove: (id) => fs.deleteDoc(ref(id)),
     subscribe: (id, cb) => fs.onSnapshot(ref(id), (snap) => cb(snap.exists() ? snap.data() : null)),
   };
   return fsBackend;
@@ -662,6 +665,12 @@ const introDetails = (c) => `
 /* ---------- telas ---------- */
 
 function renderLogin() {
+  // Se a tela de PIN já está aberta, só atualiza o erro: redesenhar tiraria o foco e fecharia o teclado.
+  const form = document.getElementById('login-form');
+  if (form) {
+    form.querySelector('.error').textContent = st.error || '';
+    return;
+  }
   app.innerHTML = `
     <section class="login">
       <div>${icon('policy').replace('material-symbols-outlined', 'material-symbols-outlined big')}</div>
@@ -669,7 +678,7 @@ function renderLogin() {
       <p class="muted">Só Siena e Schwaab entram aqui.</p>
       <form id="login-form" class="card">
         <label class="field"><span>PIN de acesso</span>
-          <input name="pin" type="password" autocomplete="off" required>
+          <input name="pin" type="password" autocomplete="off" enterkeyhint="go" required>
         </label>
         <button class="btn primary" type="submit">Entrar</button>
         <p class="error">${esc(st.error)}</p>
@@ -716,6 +725,8 @@ function renderSettings() {
       ${toggleRow('notify', 'Notificações', 'Avisa quando o outro responder, mandar mensagem ou chamar você, com o app aberto ou em segundo plano.')}
       ${toggleRow('sound', 'Som do app', 'Toca um aviso curto quando algo acontece na partida.')}
       ${toggleRow('test', 'Modo teste', 'Para testar sozinha: você responde pelos dois jogadores, numa partida separada da partida real.')}
+      <button class="btn" data-act="clear-test">${icon('delete_sweep')} Apagar registros do modo teste</button>
+      <p class="muted small">Apaga a partida de teste, o histórico de teste e o caderno de teste deste aparelho. A partida real não é tocada.</p>
     </section>
     <section class="panel">
       <button class="btn danger" data-act="lock">${icon('lock')} Bloquear o app</button>
@@ -902,7 +913,7 @@ function renderRound() {
       ${action}
       ${after}
     </section>
-    ${canAnswer ? `<button class="fab" data-act="to-question">${icon('gavel')} Responder</button>` : ''}`;
+    ${canAnswer ? `<button class="fab fab-icon" data-act="to-question" title="Responder" aria-label="Responder">${icon('gavel')}</button>` : ''}`;
 }
 
 function renderFinal() {
@@ -1187,12 +1198,35 @@ async function doLogin(form) {
   if (!ok) {
     await new Promise((r) => setTimeout(r, 800));
     st.error = 'PIN incorreto.';
+    form.elements.pin.value = '';
     return render();
   }
   unlocked = true;
   st.error = '';
   sessionStorage.setItem(KEYS.unlocked, '1');
   return boot();
+}
+
+// Apaga tudo o que foi feito no modo teste (no Firebase e neste aparelho).
+async function clearTestData() {
+  if (!confirm('Apagar a partida de teste, o histórico de teste e o caderno de teste? A partida real continua como está.')) return;
+  const backend = st.backend || (config.firebase?.apiKey ? await firestoreBackend() : localBackend());
+  try {
+    await backend.remove(`${config.matchId}-teste`);
+    await backend.remove('historico-teste');
+  } catch (e) {
+    toast(`Não consegui apagar: ${e.message}`);
+    return;
+  }
+  Object.keys(localStorage).filter((k) => k.startsWith('mystress.trechos-teste.')).forEach((k) => localStorage.removeItem(k));
+  if (settings.test) {
+    st.match = null;
+    st.caseData = null;
+    st.history = [];
+    st.actingAs = null;
+  }
+  toast('Registros do modo teste apagados.');
+  render();
 }
 
 async function handleSetting(key, on) {
@@ -1301,6 +1335,8 @@ async function onClick(e) {
       st.draft = null;
       st.finalDraft = {};
       return render();
+    case 'clear-test':
+      return clearTestData();
     case 'lock':
       sessionStorage.removeItem(KEYS.unlocked);
       localStorage.removeItem(KEYS.player);
