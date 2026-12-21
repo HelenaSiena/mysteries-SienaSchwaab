@@ -3,38 +3,49 @@
 Cada história é um arquivo JSON em `cases/` e uma entrada em `cases/index.json`.
 Use este formato exato para o app conseguir ler o caso.
 
-**Versão do esquema: 2** (acrescenta `intro`, `image` nas pistas e até 15 rodadas).
+**Versão do esquema: 3** (níveis, introdução longa, descobertas por rodada, modo assassino).
+
+## Níveis
+| `level`      | Nome no app | Rodadas | Pistas e pegadinhas |
+|--------------|-------------|---------|---------------------|
+| `easy`       | Easy        | 3 a 7   | Poucas pegadinhas, culpado dedutível com atenção. Bom para jogar rápido. |
+| `medium`     | Medium      | 8 a 15  | Um falso culpado forte e pelo menos duas pegadinhas. |
+| `hard`       | Hard        | 16 a 20 | Vários falsos culpados, depoimentos que se contradizem, pistas que só fazem sentido juntas. |
+| `heavy-hard` | Heavy Hard  | 21 a 25 | Tudo do Hard, mais reviravoltas tardias e pelo menos uma pista plantada pelo culpado. |
+
+O app mostra o nível e o número de rodadas na lista de casos.
 
 ## Ordem de uma partida
-1. **Introdução**: o texto `intro.text` conta o que aconteceu e como a cena foi encontrada. Cada jogador lê e confirma. Ela não diz quantos suspeitos existem.
-2. **Rodadas**: de 1 a 15, em ordem. Cada rodada libera as pistas de `clues` e faz uma pergunta. Os dois respondem em sigilo. A próxima rodada só abre quando os dois respondem.
+1. **Introdução** (`intro.text`): conta a história de verdade, em detalhes. Quem era a vítima (idade, profissão, há quanto tempo fazia o que fazia, com quem convivia), o lugar, o que aconteceu naquele dia, como e por quem a cena foi encontrada, o que a polícia sabe no começo. **Não diga quantos suspeitos existem.** Vários parágrafos, separados por linha em branco (`\n\n`).
+2. **Rodadas**: em ordem. Cada rodada libera as pistas de `clues` e faz uma pergunta. Os dois respondem em sigilo. Quando os dois respondem, o app mostra a **descoberta** da rodada (`reveal`): um detalhe novo sobre o crime. A próxima rodada só abre depois disso.
 3. **Acusação final**: culpado, motivo, arma e local.
 4. **Revelação**: a solução e o placar.
 
-Cada jogador pode marcar pistas e a introdução como destaque (fica só no aparelho dele).
+Os jogadores podem selecionar e salvar trechos de qualquer texto (introdução, pistas, descobertas).
+
+## Modo assassino (opcional, escolhido no início da partida)
+Cada resposta errada numa rodada aumenta o perigo de quem errou. Ao chegar ao limite do nível (Easy 2, Medium 3, Hard 4, Heavy Hard 5 erros), o assassino mata o jogador, que para de responder. Se os dois morrerem, o assassino vence.
+O caso pode trazer `killer.deathText`, o texto mostrado quando alguém morre (sem revelar o nome do culpado).
 
 ## Regras gerais
-- Modo **hard**: pistas pouco óbvias, pelo menos uma pegadinha e um falso culpado com motivo convincente.
-- Até 15 rodadas. Use 3 a 6 para a maioria dos casos; a história pode pedir mais ou menos.
-- 4 a 6 suspeitos. O número pode mudar de caso para caso.
-- Cada pista (item do `dossier`) aparece em uma rodada, em `clues`. Uma pista pode aparecer só na rodada em que faz sentido.
-- Uma pergunta por rodada. A resposta (`answer`) tem que estar exatamente na lista `options`.
-- A rodada pode perguntar outras coisas além do culpado: a hora da morte, o objeto que sumiu, quem mentiu, de onde veio uma arma.
-- A solução tem que ser única e coerente com as pistas.
-- Textos em português do Brasil.
-- Sem imagens geradas por IA. Ilustrações são arquivos SVG simples, em `ilustracoes/`, feitos à mão pela thread Histórias.
-- Não repetir premissa, culpado, motivo ou arma de casos anteriores (veja `themes` e `id` em `cases/index.json`).
+- Pistas pouco óbvias, de acordo com o nível.
+- 4 a 8 suspeitos, conforme o nível.
+- Uma pergunta por rodada; `answer` tem que estar exatamente em `options`. As perguntas variam: a arma, a hora da morte, quem mentiu, o que sumiu, de onde veio um objeto, quem tinha a chave.
+- `reveal` de uma rodada não pode entregar a resposta da pergunta dessa mesma rodada para quem ainda não respondeu (ela só aparece depois que os dois responderam, mas não deve entregar respostas de rodadas futuras).
+- A solução tem que ser única e coerente com as pistas e descobertas.
+- Português do Brasil. Sem imagens geradas por IA. Ilustrações são SVG em `ilustracoes/`, opcionais.
+- Não repetir premissa, culpado, motivo ou arma de casos anteriores (veja `cases/index.json`).
 
 ## Campos
 ```json
 {
-  "id": "caso-002",
+  "id": "easy-001",
+  "schema": 3,
+  "level": "easy",
   "title": "Título do caso",
-  "difficulty": "hard",
-  "synopsis": "Uma frase ou duas, sem entregar a solução e sem dizer quantos suspeitos há.",
-  "themes": ["tema", "pegadinhas"],
+  "synopsis": "Uma frase, sem entregar a solução e sem número de suspeitos.",
   "intro": {
-    "text": "O texto da introdução. Conta a cena, como foi encontrada, o que a polícia sabe. Sem número de suspeitos."
+    "text": "Parágrafo 1...\n\nParágrafo 2...\n\nParágrafo 3..."
   },
   "suspects": [
     { "id": "s1", "name": "Nome", "role": "Papel", "alibi": "O que diz ter feito." }
@@ -46,7 +57,7 @@ Cada jogador pode marcar pistas e a introdução como destaque (fica só no apar
       "title": "Título",
       "body": "Texto da pista.",
       "caption": "Legenda (opcional; obrigatória para foto)",
-      "image": "ilustracoes/caso-002-d1.svg (opcional)"
+      "image": "ilustracoes/easy-001-d1.svg (opcional)"
     }
   ],
   "rounds": [
@@ -57,7 +68,8 @@ Cada jogador pode marcar pistas e a introdução como destaque (fica só no apar
         "text": "Pergunta da rodada?",
         "options": ["Opção A", "Opção B", "Opção C"],
         "answer": "Opção B"
-      }
+      },
+      "reveal": "O que vocês descobrem depois que os dois respondem."
     }
   ],
   "options": {
@@ -65,29 +77,31 @@ Cada jogador pode marcar pistas e a introdução como destaque (fica só no apar
     "weapons": ["..."],
     "locations": ["..."]
   },
+  "killer": { "deathText": "Texto da morte do jogador, sem nomear o culpado." },
   "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
   "solution": {
     "culprit": "s1",
     "motive": "Um dos itens de options.motives",
     "weapon": "Um dos itens de options.weapons",
     "location": "Um dos itens de options.locations",
-    "explanation": "Explicação curta, lida ao final."
+    "explanation": "Explicação, lida ao final."
   }
 }
 ```
 
-### Detalhes
-- `intro` é obrigatório. `intro.text` pode ter vários parágrafos separados por linha em branco.
-- `image` é opcional. Se existir, o app mostra o SVG no lugar da moldura de foto. Se não existir e o tipo for `foto`, o app mostra uma moldura com a legenda.
-- Os textos das pistas aceitam quebras de linha.
+## Entrada em `cases/index.json`
+```json
+{ "id": "easy-001", "title": "Título", "file": "easy-001.json", "level": "easy", "rounds": 5 }
+```
+`rounds` é o número de itens de `rounds` no arquivo do caso.
 
 ## Checklist antes de salvar o caso
-1. `id` novo e igual ao nome do arquivo.
-2. `intro.text` existe e não diz quantos suspeitos há.
-3. Todo id citado em `rounds[].clues` existe em `dossier`.
-4. `rounds` tem de 1 a 15 itens, numerados de 1 em diante, sem pulos.
-5. Todo `answer` está em `question.options`.
+1. `id` novo, igual ao nome do arquivo, no padrão `<nível>-<número>` (ex.: `medium-004`).
+2. `level` válido e número de rodadas dentro da faixa do nível.
+3. `intro.text` detalhado e sem número de suspeitos.
+4. Todo id em `rounds[].clues` existe em `dossier`; toda rodada tem `reveal`.
+5. Rodadas numeradas de 1 em diante, sem pulos; todo `answer` está em `options`.
 6. `solution.culprit` existe em `suspects`; motivo, arma e local existem em `options`.
 7. Se houver `image`, o arquivo existe em `ilustracoes/`.
-8. Adicionar o caso em `cases/index.json`.
-9. Validar com `node -e "JSON.parse(require('fs').readFileSync('cases/NOME.json','utf8'))"`.
+8. Entrada em `cases/index.json` com `level` e `rounds`.
+9. Validar com `node tools/validate-cases.mjs`.
