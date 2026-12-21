@@ -1,0 +1,105 @@
+{
+  "id": "caso-teste-001",
+  "title": "O Ateliê Azul",
+  "difficulty": "hard",
+  "synopsis": "Otávio Matos, restaurador, foi encontrado morto no ateliê que dividia com a sócia. Quatro suspeitos, um relógio parado e uma tela que não deveria estar ali.",
+  "themes": ["caso de teste", "hard", "pegadinhas"],
+  "suspects": [
+    { "id": "s1", "name": "Lia Prado", "role": "Sócia do ateliê", "alibi": "Diz que saiu às 21h30 e pegou um táxi." },
+    { "id": "s2", "name": "Renan Duarte", "role": "Ex-aprendiz", "alibi": "Diz que foi embora às 21h." },
+    { "id": "s3", "name": "Vera Salles", "role": "Curadora da galeria", "alibi": "Diz que nunca esteve no ateliê naquela noite." },
+    { "id": "s4", "name": "Júlio Ramos", "role": "Vizinho do andar de cima", "alibi": "Diz que estava em casa, ouvindo música." }
+  ],
+  "dossier": [
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo preliminar",
+      "body": "Óbito estimado entre 21h10 e 23h. Ferimento único, de lâmina fina, na lateral do pescoço. O relógio de parede da sala estava parado às 22h40, mas o laudo não diz se ele parou com a queda."
+    },
+    {
+      "id": "d2",
+      "type": "depoimento",
+      "title": "Depoimento de Lia Prado",
+      "body": "Saí do ateliê às 21h30 e fui direto para o táxi. Otávio estava nervoso com uma tela que ele não tinha pintado. Não voltei."
+    },
+    {
+      "id": "d3",
+      "type": "foto",
+      "title": "Sala dos pigmentos",
+      "body": "Pote de pigmento derrubado. Pegadas de salto alto no pó azul.",
+      "caption": "Registro da cena, 23h05"
+    },
+    {
+      "id": "d4",
+      "type": "depoimento",
+      "title": "Depoimento de Renan Duarte",
+      "body": "Vi uma mulher de casaco vermelho na calçada, perto das dez. Não vi o rosto. Eu já tinha ido embora, não é?"
+    },
+    {
+      "id": "d5",
+      "type": "relatorio",
+      "title": "Registro da portaria",
+      "body": "Câmera do prédio: uma mulher sai às 22h55 com uma sacola de tecido, sem casaco. O vizinho Júlio Ramos declarou ter ouvido uma queda pesada perto das 22h40."
+    },
+    {
+      "id": "d6",
+      "type": "documento",
+      "title": "Inventário da sala",
+      "body": "Falta um estilete de restauração do suporte de ferramentas. A tela azul, encontrada enrolada no armário, é falsa, segundo o perito."
+    },
+    {
+      "id": "d7",
+      "type": "depoimento",
+      "title": "Depoimento de Júlio Ramos",
+      "body": "Ouvi uma queda e, logo depois, o relógio da sala batendo. Não olhei o relógio. Achei que fosse o vento."
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d2", "d3"],
+      "question": {
+        "text": "Quem mentiu sobre a própria movimentação naquela noite?",
+        "options": ["Lia Prado", "Renan Duarte", "Vera Salles", "Júlio Ramos"],
+        "answer": "Lia Prado"
+      }
+    },
+    {
+      "number": 2,
+      "clues": ["d4", "d5"],
+      "question": {
+        "text": "Qual é a hora mais provável da morte?",
+        "options": ["21h10", "22h40", "23h05", "22h55"],
+        "answer": "22h40"
+      }
+    },
+    {
+      "number": 3,
+      "clues": ["d6", "d7"],
+      "question": {
+        "text": "Qual objeto saiu da cena e não foi encontrado?",
+        "options": ["Estilete de restauração", "Tela azul", "Sacola de tecido"],
+        "answer": "Estilete de restauração"
+      }
+    }
+  ],
+  "options": {
+    "motives": [
+      "Encobrir a falsificação de uma tela",
+      "Dívida de jogo",
+      "Vingança por um romance",
+      "Herança disputada"
+    ],
+    "weapons": ["Estilete de restauração", "Espátula de metal", "Tesoura de tecido"],
+    "locations": ["Sala dos pigmentos", "Escada de serviço", "Sala de exposição"]
+  },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s3",
+    "motive": "Encobrir a falsificação de uma tela",
+    "weapon": "Estilete de restauração",
+    "location": "Sala dos pigmentos",
+    "explanation": "A sacola de tecido levada pela curadora guardava o estilete. Lia mentiu sobre a hora por causa da briga com Otávio, não por causa do crime. O relógio parou com a queda, não com a morte."
+  }
+}

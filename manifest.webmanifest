@@ -1,0 +1,15 @@
+{
+  "name": "Mystress - SS",
+  "short_name": "Mystress",
+  "description": "Jogo de investigação criminal para Siena e Schwaab.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

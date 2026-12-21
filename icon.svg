@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0a0a0f"/>
+  <rect x="-40" y="300" width="592" height="64" fill="#f5a623" transform="rotate(-18 256 256)"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="170" fill="#b3121d">MS</text>
+</svg>

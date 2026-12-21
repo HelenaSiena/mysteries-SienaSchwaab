@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {
+      "id": "caso-teste-001",
+      "title": "O Ateliê Azul",
+      "file": "caso-teste-001.json",
+      "themes": ["caso de teste", "hard", "pegadinhas"]
+    }
+  ]
+}
