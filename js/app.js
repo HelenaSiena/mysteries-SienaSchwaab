@@ -82,8 +82,12 @@ function localBackend() {
 async function firestoreBackend() {
   const SDK = 'https://www.gstatic.com/firebasejs/10.14.1';
   const { initializeApp } = await import(`${SDK}/firebase-app.js`);
+  const auth = await import(`${SDK}/firebase-auth.js`);
   const fs = await import(`${SDK}/firebase-firestore.js`);
-  const db = fs.getFirestore(initializeApp(config.firebase));
+  const app = initializeApp(config.firebase);
+  // Login anônimo: as regras do Firestore exigem request.auth != null.
+  await auth.signInAnonymously(auth.getAuth(app));
+  const db = fs.getFirestore(app);
   const ref = fs.doc(db, 'partidas', config.matchId);
   return {
     async load() {
