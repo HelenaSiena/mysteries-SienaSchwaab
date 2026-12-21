@@ -1,4 +1,4 @@
-const CACHE = 'mystress-v1';
+const CACHE = 'mystress-v3';
 const SHELL = [
   './',
   'index.html',

@@ -297,7 +297,7 @@ function destaquesPanel() {
 function dossierItem(d) {
   let art = '';
   if (d.image) {
-    art = `<img class="ill" src="${esc(d.image)}" alt="${esc(d.title)}">`;
+    art = `<img class="ill" data-act="zoom" data-src="${esc(d.image)}" data-title="${esc(d.title)}" src="${esc(d.image)}" alt="${esc(d.title)}" title="Toque para ampliar">`;
   } else if (d.type === 'foto') {
     art = `<div class="photo-art">${icon('photo_camera')}<span>${esc(d.caption || '')}</span></div>`;
   }
@@ -495,6 +495,33 @@ async function startMatch(caseId) {
   await commit();
 }
 
+// Visualizador de imagem em tela cheia, com zoom por botões ou pinça (touch-action).
+function openViewer(src, title) {
+  document.getElementById('viewer')?.remove();
+  let zoom = 1;
+  const v = document.createElement('div');
+  v.id = 'viewer';
+  v.className = 'viewer';
+  v.innerHTML = `
+    <div class="viewer-bar">
+      <strong>${esc(title)}</strong>
+      <div>
+        <button class="icon-btn" data-zoom="out" title="Diminuir">${icon('zoom_out')}</button>
+        <button class="icon-btn" data-zoom="in" title="Ampliar">${icon('zoom_in')}</button>
+        <button class="icon-btn" data-zoom="close" title="Fechar">${icon('close')}</button>
+      </div>
+    </div>
+    <div class="viewer-body"><img id="viewer-img" src="${esc(src)}" alt="${esc(title)}"></div>`;
+  v.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-zoom]');
+    if (!b) return;
+    if (b.dataset.zoom === 'close') return v.remove();
+    zoom = Math.min(4, Math.max(1, zoom + (b.dataset.zoom === 'in' ? 0.5 : -0.5)));
+    document.getElementById('viewer-img').style.width = `${zoom * 100}%`;
+  });
+  document.body.appendChild(v);
+}
+
 // Reinicia o mesmo caso: volta para a introdução e apaga respostas e acusações.
 // Os destaques de cada jogador continuam no aparelho.
 async function restartMatch() {
@@ -573,7 +600,8 @@ async function onClick(e) {
   }
   if (el.dataset.case) return startMatch(el.dataset.case);
   switch (el.dataset.act) {
-    case 'home': st.view = 'game'; return render();
+    case 'home': st.view = 'pick'; return render();
+    case 'zoom': openViewer(el.dataset.src, el.dataset.title); return;
     case 'pick': st.view = 'pick'; return render();
     case 'continue': st.view = 'game'; return render();
     case 'settings': st.view = 'settings'; return render();

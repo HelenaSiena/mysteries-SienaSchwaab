@@ -1,84 +1,176 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Desenho da sala dos pigmentos, estilo esboço">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Desenho colorido da sala dos pigmentos, com legendas numeradas">
   <defs>
-    <filter id="sketch" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3642"/><stop offset="1" stop-color="#2a2630"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a3a2c"/><stop offset="1" stop-color="#2e241b"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe9a8" stop-opacity="0.85"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pigment" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f4f9e"/><stop offset="0.6" stop-color="#3b78d6"/><stop offset="1" stop-color="#2a5fb8"/>
+    </linearGradient>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2d5aa0"/><stop offset="0.5" stop-color="#5b8fd1"/><stop offset="1" stop-color="#2d5aa0"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2d27a"/><stop offset="1" stop-color="#8a6420"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="hand" x="-2%" y="-2%" width="104%" height="104%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.5"/>
     </filter>
-    <filter id="smudge"><feGaussianBlur stdDeviation="3"/></filter>
   </defs>
 
-  <!-- papel -->
-  <rect width="640" height="400" fill="#e6dfcc"/>
+  <!-- parede e chão -->
+  <rect width="800" height="330" fill="url(#wall)"/>
+  <rect y="330" width="800" height="170" fill="url(#floor)"/>
+  <path d="M0 330 L800 330" stroke="#1a1612" stroke-width="3"/>
 
-  <g filter="url(#sketch)" fill="none" stroke="#2a2420" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- parede e linha do chão -->
-    <path d="M0 210 L640 210"/>
-    <path d="M30 20 L30 210 M610 20 L610 210" stroke-dasharray="2 0"/>
-    <!-- janela aberta, cortina -->
-    <rect x="470" y="30" width="110" height="90"/>
-    <path d="M525 30 L525 120 M470 75 L500 66 M580 75 L550 66"/>
-    <path d="M470 120 Q452 150 470 210" stroke-width="1.5"/>
-    <!-- relógio parado às 22h40 -->
-    <circle cx="300" cy="62" r="34"/>
-    <path d="M300 62 L300 40 M300 62 L316 70" stroke-width="3"/>
-    <path d="M288 26 L292 30 M312 26 L308 30" stroke-width="1.5"/>
-    <!-- prateleira com potes -->
-    <path d="M40 80 L240 80 M40 140 L240 140"/>
-    <rect x="58" y="50" width="22" height="30"/>
-    <rect x="92" y="56" width="22" height="24"/>
-    <rect x="126" y="44" width="22" height="36"/>
-    <rect x="160" y="58" width="24" height="22"/>
-    <rect x="62" y="110" width="26" height="30"/>
-    <rect x="200" y="100" width="24" height="40"/>
-    <!-- suporte de ferramentas com uma vaga vazia -->
-    <path d="M420 150 L560 150 M420 150 L420 210 M560 150 L560 210"/>
-    <path d="M440 120 L440 150 M470 120 L470 150 M500 120 L500 150 M530 120 L530 150" stroke-width="3"/>
-    <path d="M470 105 L470 120" stroke-dasharray="3 3" stroke-width="1"/>
-    <text x="462" y="112" font-family="Georgia, serif" font-size="11" fill="#2a2420" stroke="none">vaga vazia</text>
-    <!-- mesa com tela azul enrolada -->
-    <path d="M330 170 L500 170 L500 210"/>
-    <path d="M345 170 Q352 160 360 170" stroke-width="1"/>
-    <ellipse cx="380" cy="162" rx="30" ry="9" fill="#4a7fc0" fill-opacity="0.35"/>
-    <path d="M350 162 L410 162" stroke-width="1"/>
+  <!-- janela aberta com luz -->
+  <rect x="560" y="46" width="160" height="180" fill="#1c2540"/>
+  <path d="M560 46 L720 46 L720 226 L560 226 Z" fill="url(#light)" opacity="0.7"/>
+  <path d="M640 46 L640 226 M560 136 L720 136" stroke="#5b5468" stroke-width="5"/>
+  <path d="M720 60 L790 40 L790 250 L720 226 Z" fill="#2c3554" stroke="#4a4560" stroke-width="2"/>
+  <path d="M560 226 L520 260 L520 330" fill="none" stroke="#1a1612" stroke-width="2" opacity="0.4"/>
+
+  <!-- relógio parado em 22h40 -->
+  <circle cx="380" cy="92" r="44" fill="#efe4c8" stroke="#5a4630" stroke-width="5"/>
+  <circle cx="380" cy="92" r="36" fill="none" stroke="#b8a682" stroke-width="1"/>
+  <path d="M380 54 L380 62 M418 92 L410 92 M380 130 L380 122 M342 92 L350 92" stroke="#3a2c20" stroke-width="3"/>
+  <line x1="380" y1="92" x2="365" y2="73" stroke="#2a2018" stroke-width="4" stroke-linecap="round"/>
+  <line x1="380" y1="92" x2="350" y2="107" stroke="#2a2018" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="380" cy="92" r="3" fill="#2a2018"/>
+
+  <!-- prateleira com potes de pigmento -->
+  <rect x="40" y="150" width="270" height="10" fill="#6b4f36"/>
+  <rect x="40" y="236" width="270" height="10" fill="#6b4f36"/>
+  <g>
+    <rect x="58" y="108" width="30" height="42" rx="5" fill="#2f5aa8"/>
+    <rect x="98" y="118" width="28" height="32" rx="5" fill="#8c3b2b"/>
+    <rect x="136" y="98" width="30" height="52" rx="5" fill="#c9a227"/>
+    <rect x="176" y="120" width="26" height="30" rx="5" fill="#3f7a52"/>
+    <rect x="212" y="104" width="30" height="46" rx="5" fill="#6b3b7a"/>
+    <rect x="58" y="192" width="34" height="44" rx="5" fill="#b8602a"/>
+    <rect x="104" y="200" width="28" height="36" rx="5" fill="#2f5aa8"/>
+    <rect x="142" y="184" width="30" height="52" rx="5" fill="#e0d4b0"/>
+    <rect x="224" y="196" width="32" height="40" rx="5" fill="#3f7a52"/>
+  </g>
+  <g fill="#000" opacity="0.25"><rect x="60" y="150" width="30" height="4"/><rect x="138" y="150" width="30" height="4"/></g>
+
+  <!-- suporte de ferramentas com vaga vazia -->
+  <rect x="430" y="210" width="190" height="8" fill="#6b4f36"/>
+  <g>
+    <rect x="446" y="150" width="14" height="60" rx="3" fill="#8a8a94"/>
+    <rect x="474" y="160" width="12" height="50" rx="3" fill="#8a8a94"/>
+    <rect x="552" y="152" width="16" height="58" rx="3" fill="#8a8a94"/>
+    <rect x="586" y="164" width="10" height="46" rx="3" fill="#8a8a94"/>
+  </g>
+  <rect x="506" y="150" width="30" height="60" rx="4" fill="none" stroke="#c9b98a" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <!-- mesa com a tela azul enrolada -->
+  <rect x="300" y="290" width="170" height="10" fill="#6b4f36"/>
+  <rect x="306" y="300" width="8" height="30" fill="#4a3626"/>
+  <rect x="456" y="300" width="8" height="30" fill="#4a3626"/>
+  <rect x="330" y="268" width="110" height="22" rx="11" fill="url(#canvas)"/>
+  <ellipse cx="330" cy="279" rx="11" ry="11" fill="#2d5aa0"/>
+  <path d="M352 272 L416 272 M352 280 L416 280" stroke="#1f3f70" stroke-width="1"/>
+
+  <!-- porta com ferrolho -->
+  <rect x="690" y="170" width="110" height="330" fill="#3b2a20"/>
+  <rect x="700" y="182" width="90" height="140" fill="none" stroke="#2a1d15" stroke-width="3"/>
+  <rect x="700" y="340" width="90" height="150" fill="none" stroke="#2a1d15" stroke-width="3"/>
+  <rect x="690" y="318" width="22" height="14" rx="3" fill="url(#brass)"/>
+  <circle cx="770" cy="386" r="6" fill="url(#brass)"/>
+
+  <!-- poça de pigmento azul -->
+  <g filter="url(#soft)" opacity="0.9">
+    <ellipse cx="250" cy="398" rx="130" ry="34" fill="url(#pigment)"/>
+  </g>
+  <ellipse cx="200" cy="412" rx="46" ry="12" fill="#2f6ac0" opacity="0.9"/>
+  <ellipse cx="308" cy="384" rx="20" ry="6" fill="#3b78d6" opacity="0.9"/>
+  <circle cx="352" cy="402" r="4" fill="#3b78d6"/>
+  <circle cx="142" cy="392" r="3" fill="#3b78d6"/>
+
+  <!-- pote tombado e tampa -->
+  <g transform="translate(332 362) rotate(-72)">
+    <rect x="-22" y="-28" width="44" height="56" rx="7" fill="#8c3b2b"/>
+    <rect x="-18" y="-36" width="36" height="9" rx="2" fill="#5a4a3a"/>
+  </g>
+  <ellipse cx="366" cy="396" rx="10" ry="4" fill="#5a4a3a"/>
+
+  <!-- contorno de giz do corpo, no chão perto da prateleira -->
+  <g fill="none" stroke="#f4f1e8" stroke-width="3" stroke-dasharray="8 6" opacity="0.9" filter="url(#hand)">
+    <path d="M70 448 Q110 430 160 438 Q206 446 236 440"/>
+    <path d="M70 448 L60 466 M236 440 L252 458"/>
+    <path d="M168 438 Q176 420 194 422 Q212 426 210 440"/>
   </g>
 
-  <!-- manchas de pigmento azul (pintadas, sem contorno) -->
-  <g filter="url(#smudge)" opacity="0.8">
-    <ellipse cx="250" cy="300" rx="110" ry="30" fill="#2c5fb3"/>
-    <ellipse cx="210" cy="312" rx="50" ry="14" fill="#3b78d6"/>
-    <ellipse cx="300" cy="286" rx="26" ry="9" fill="#3b78d6"/>
+  <!-- pegadas de salto alto, da porta até a poça -->
+  <g fill="#120d0a" opacity="0.8">
+    <ellipse cx="652" cy="446" rx="7" ry="10" transform="rotate(-18 652 446)"/>
+    <ellipse cx="626" cy="428" rx="7" ry="10" transform="rotate(-18 626 428)"/>
+    <ellipse cx="594" cy="414" rx="7" ry="10" transform="rotate(-18 594 414)"/>
+    <ellipse cx="566" cy="400" rx="7" ry="10" transform="rotate(-18 566 400)"/>
+    <ellipse cx="534" cy="392" rx="7" ry="10" transform="rotate(-18 534 392)"/>
+    <ellipse cx="506" cy="384" rx="7" ry="10" transform="rotate(-18 506 384)"/>
   </g>
 
-  <g filter="url(#sketch)" fill="none" stroke="#2a2420" stroke-width="2" stroke-linejoin="round">
-    <!-- pote de pigmento tombado, com a tampa ao lado -->
-    <path d="M340 290 L372 268 L392 282 L360 306 Z"/>
-    <path d="M372 268 L380 258 L396 266 L392 282"/>
-    <path d="M410 300 L424 298 L424 308 L410 310 Z"/>
-    <!-- contorno de giz do corpo, perto da estante -->
-    <path d="M120 330 Q150 318 175 330 Q200 344 230 330 Q255 318 275 332" stroke-dasharray="6 5" stroke-width="2.5"/>
-    <path d="M118 318 L130 300 M276 318 L266 300" stroke-dasharray="6 5" stroke-width="2.5"/>
-    <text x="140" y="358" font-family="Georgia, serif" font-size="13" fill="#2a2420" stroke="none">contorno de giz</text>
-    <!-- pegadas de salto alto, da porta até a estante -->
-    <g stroke-width="1.5">
-      <ellipse cx="540" cy="350" rx="8" ry="5" transform="rotate(-20 540 350)"/>
-      <path d="M538 355 L536 372"/>
-      <ellipse cx="520" cy="340" rx="8" ry="5" transform="rotate(-20 520 340)"/>
-      <path d="M518 345 L516 362"/>
-      <ellipse cx="478" cy="326" rx="8" ry="5" transform="rotate(-20 478 326)"/>
-      <path d="M476 331 L474 348"/>
-      <ellipse cx="456" cy="314" rx="8" ry="5" transform="rotate(-20 456 314)"/>
-      <path d="M454 319 L452 336"/>
-    </g>
-    <!-- porta com a corrente fechada por dentro -->
-    <path d="M585 210 L585 390"/>
-    <path d="M555 210 L555 400" stroke-width="1"/>
-    <path d="M595 300 L592 300 L592 304" stroke-width="1.5"/>
-    <!-- mancha de terebintina no chão -->
-    <path d="M90 250 Q110 240 130 252 Q140 268 118 274 Q96 276 90 250 Z" fill="#8a7a3a" fill-opacity="0.25" stroke-width="1"/>
+  <!-- legendas numeradas -->
+  <g font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">
+    <path d="M150 420 L150 350" stroke="#f5f0e0" stroke-width="1.5"/>
+    <circle cx="150" cy="340" r="14" fill="#b3121d" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="150" y="345" text-anchor="middle" fill="#fff">1</text>
+    <text x="172" y="345" fill="#f5f0e0">corpo (contorno de giz)</text>
+
+    <path d="M300 404 L300 450" stroke="#f5f0e0" stroke-width="1.5"/>
+    <circle cx="300" cy="462" r="14" fill="#b3121d" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="300" y="467" text-anchor="middle" fill="#fff">2</text>
+    <text x="322" y="467" fill="#f5f0e0">pigmento azul derramado</text>
+
+    <path d="M360 396 L400 430" stroke="#f5f0e0" stroke-width="1.5"/>
+    <circle cx="410" cy="440" r="14" fill="#b3121d" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="410" y="445" text-anchor="middle" fill="#fff">3</text>
+    <text x="430" y="445" fill="#f5f0e0">pote tombado</text>
+
+    <path d="M590 418 L560 452" stroke="#f5f0e0" stroke-width="1.5"/>
+    <circle cx="552" cy="466" r="14" fill="#b3121d" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="552" y="471" text-anchor="middle" fill="#fff">4</text>
+    <text x="446" y="486" fill="#f5f0e0">pegadas de salto alto</text>
+
+    <path d="M380 136 L380 170" stroke="#f5f0e0" stroke-width="1.5"/>
+    <circle cx="512" cy="26" r="14" fill="#b3121d" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="512" y="31" text-anchor="middle" fill="#fff">5</text>
+    <path d="M498 33 L424 86" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="528" y="31" fill="#f5f0e0">relógio parado às 22h40</text>
+
+    <path d="M520 226 L520 180" stroke="#f5f0e0" stroke-width="1.5" opacity="0"/>
+    <circle cx="520" cy="236" r="0" fill="none"/>
+    <circle cx="492" cy="112" r="14" fill="#b3121d" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="492" y="117" text-anchor="middle" fill="#fff">6</text>
+    <path d="M506 114 L522 150" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="436" y="96" fill="#f5f0e0" text-anchor="end">vaga vazia no suporte</text>
+
+    <path d="M460 268 L470 240" stroke="#f5f0e0" stroke-width="1.5"/>
+    <circle cx="478" cy="232" r="14" fill="#b3121d" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="478" y="237" text-anchor="middle" fill="#fff">7</text>
+
+    <path d="M560 250 L600 300" stroke="#f5f0e0" stroke-width="1.5"/>
+    <circle cx="610" cy="312" r="14" fill="#b3121d" stroke="#f5f0e0" stroke-width="1.5"/>
+    <text x="610" y="317" text-anchor="middle" fill="#fff">8</text>
+    <text x="568" y="334" fill="#f5f0e0">janela aberta</text>
+
+    <path d="M720 320 L700 330" stroke="#f5f0e0" stroke-width="1.5"/>
+    <circle cx="690" cy="300" r="0" fill="none"/>
+    <text x="620" y="366" fill="#f5f0e0" opacity="0">.</text>
   </g>
 
-  <!-- legenda à mão -->
-  <g font-family="Georgia, serif" font-size="13" fill="#2a2420">
-    <text x="24" y="382">Esboço da cena · 23h05 · a porta estava trancada por dentro</text>
+  <!-- legenda de cor -->
+  <g font-family="Inter, Arial, sans-serif" font-size="12" fill="#f5f0e0">
+    <rect x="24" y="24" width="250" height="30" rx="6" fill="#0a0a0f" opacity="0.7"/>
+    <text x="36" y="44">Esboço da cena · porta trancada por dentro</text>
   </g>
 </svg>

@@ -24,7 +24,14 @@
   <div id="toast" class="toast" role="status" hidden></div>
   <script type="module" src="js/app.js"></script>
   <script>
-    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+    if ('serviceWorker' in navigator) {
+      // Quando uma versão nova do app assume, recarrega para não ficar com código antigo.
+      let reloaded = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!reloaded) { reloaded = true; location.reload(); }
+      });
+      navigator.serviceWorker.register('sw.js');
+    }
   </script>
 </body>
 </html>

@@ -258,3 +258,31 @@ dd { margin: 0; }
   z-index: 9;
 }
 .toast[hidden] { display: none; }
+
+.viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: #05050a;
+  display: flex;
+  flex-direction: column;
+}
+.viewer-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #0a0a0f;
+  border-bottom: 1px solid var(--line);
+}
+.viewer-bar strong { font-size: 15px; }
+.viewer-bar > div { display: flex; gap: 6px; }
+.viewer-body {
+  flex: 1;
+  overflow: auto;
+  touch-action: pinch-zoom pan-x pan-y;
+  -webkit-overflow-scrolling: touch;
+}
+.viewer-body img { display: block; width: 100%; max-width: none; height: auto; }
+.ill { cursor: zoom-in; }
