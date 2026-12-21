@@ -1,4 +1,4 @@
-const CACHE = 'mysteries-v11';
+const CACHE = 'mysteries-v12';
 const SHELL = [
   './',
   'index.html',

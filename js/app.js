@@ -65,7 +65,13 @@ const st = {
   myLastUpdate: null,
 };
 let player = localStorage.getItem(KEYS.player);
-let unlocked = sessionStorage.getItem(KEYS.unlocked) === '1';
+// O PIN vale por 12 horas neste aparelho, mesmo fechando o app.
+const LOGIN_TTL = 12 * 60 * 60 * 1000;
+const loginValid = () => {
+  const age = Date.now() - Number(localStorage.getItem(KEYS.unlocked) || NaN);
+  return age >= 0 && age < LOGIN_TTL;
+};
+let unlocked = loginValid();
 let settings = { notify: false, sound: true, test: false, playMode: null, ...JSON.parse(localStorage.getItem(KEYS.settings) || '{}') };
 const saveSettings = () => localStorage.setItem(KEYS.settings, JSON.stringify(settings));
 
@@ -1244,7 +1250,7 @@ async function doLogin(form) {
   }
   unlocked = true;
   st.error = '';
-  sessionStorage.setItem(KEYS.unlocked, '1');
+  localStorage.setItem(KEYS.unlocked, String(Date.now()));
   return boot();
 }
 
@@ -1380,7 +1386,7 @@ async function onClick(e) {
     case 'clear-test':
       return clearTestData();
     case 'lock':
-      sessionStorage.removeItem(KEYS.unlocked);
+      localStorage.removeItem(KEYS.unlocked);
       localStorage.removeItem(KEYS.player);
       unlocked = false;
       player = null;
@@ -1422,5 +1428,13 @@ document.addEventListener('change', onChange);
 document.addEventListener('input', (e) => { if (e.target.id === 'chat-input') st.chatDraft = e.target.value; });
 document.addEventListener('focusin', (e) => { if (e.target.id === 'chat-input') st.chatFocus = true; });
 document.addEventListener('focusout', (e) => { if (e.target.id === 'chat-input') setTimeout(() => { if (document.activeElement?.id !== 'chat-input') st.chatFocus = false; }, 0); });
+
+// App que ficou aberto em segundo plano: ao voltar depois de 12h, pede o PIN de novo.
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && unlocked && !loginValid()) {
+    unlocked = false;
+    render();
+  }
+});
 
 boot();
