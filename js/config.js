@@ -8,6 +8,10 @@ export default {
     hash: 'JmmU4mfjTZD1V4jEcYQbi/Wxlmdg+ZOooNJOxpoRmqY=',
   },
 
+  // Link da thread Histórias do projeto (abre no celular pelo botão "Gerar história").
+  // Deixe '' até o link ser conhecido.
+  storiesUrl: '',
+
   // Identificador da partida compartilhada entre Siena e Schwaab.
   matchId: 'partida-atual',
 

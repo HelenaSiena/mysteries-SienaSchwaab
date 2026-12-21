@@ -254,8 +254,11 @@ function renderPick() {
       ${st.match ? `<button class="btn" data-act="continue">${icon('arrow_back')} Voltar para a partida atual</button>` : ''}
     </section>
     <section class="panel">
-      <h3>Pedir uma história extra</h3>
-      <p class="muted">O app não chama a IA sozinho. Copie o pedido e cole na thread Histórias do projeto.</p>
+      <h3>Gerar uma história extra</h3>
+      <p class="muted">O app não chama a IA sozinho. Abra a thread Histórias, copie o pedido e cole lá.</p>
+      ${config.storiesUrl
+        ? `<a class="btn primary" href="${esc(config.storiesUrl)}" target="_blank" rel="noopener">${icon('open_in_new')} Abrir a thread Histórias</a>`
+        : '<p class="muted">Link da thread Histórias ainda não configurado.</p>'}
       <textarea id="story-request" readonly rows="3">${esc(STORY_REQUEST)}</textarea>
       <button class="btn" data-act="copy-request">${icon('content_copy')} Copiar pedido</button>
     </section>`;
