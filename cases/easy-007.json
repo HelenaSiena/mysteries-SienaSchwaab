@@ -1,60 +1,253 @@
 {
   "id": "easy-007",
-  "schema": 3,
+  "schema": 4,
   "level": "easy",
   "title": "O Hotel Solar",
   "synopsis": "O gerente do hotel foi encontrado no fundo do poço do elevador de serviço, numa madrugada em que as câmeras estavam desligadas.",
   "intro": {
-    "text": "Aurélio Penna foi gerente do Hotel Solar desde a reforma de 2016. O prédio tem quarenta e dois quartos e funciona há trinta anos no centro antigo da cidade. Aurélio conhecia cada hóspede pelo nome e tinha o hábito de passar a madrugada revisando as contas na sala da recepção, com o cartão de serviço no bolso da camisa.\n\nNa madrugada de terça-feira, o elevador de serviço foi chamado no térreo às 0h55 e subiu sem parar até o terceiro andar. Quando o porteiro abriu a porta da escada, encontrou o corpo do gerente no fundo do poço, com o cabo de um extintor de incêndio sobre a cabine. O sistema de câmeras do térreo tinha sido desligado duas horas antes, segundo o técnico.\n\nA polícia encontrou no bolso de Aurélio uma nota manuscrita sem assinatura. A recepção ainda não sabe quem estava hospedado naquela semana, e a diretoria pediu discrição à imprensa."
+    "text": "Aurélio Penna foi gerente do Hotel Solar desde a reforma de 2016. O prédio tem quarenta e dois quartos e funciona há trinta anos no centro antigo da cidade. Aurélio conhecia cada hóspede pelo nome e tinha o hábito de passar a madrugada revisando as contas na sala da recepção, com o cartão de serviço no bolso da camisa.\n\nNa madrugada de terça-feira, o elevador de serviço foi chamado no térreo às 0h55 e subiu sem parar até o terceiro andar. Quando o porteiro abriu a porta da escada, encontrou o corpo do gerente no fundo do poço, com o cabo de um extintor de incêndio sobre a cabine. O sistema de câmeras do térreo tinha sido desligado duas horas antes, segundo o técnico.\n\nA polícia encontrou no bolso de Aurélio uma nota manuscrita sem assinatura. A recepção ainda não sabe quem estava hospedado naquela semana, e a diretoria pediu discrição à imprensa.",
+    "scene": {
+      "w": 12,
+      "h": 8,
+      "floor": "tile",
+      "light": "night",
+      "walls": [],
+      "items": [
+        {
+          "type": "blood",
+          "x": 4.4,
+          "y": 3.4,
+          "w": 2.4,
+          "h": 2,
+          "label": "sangue no piso"
+        },
+        {
+          "type": "marker",
+          "x": 5.5,
+          "y": 5,
+          "w": 1,
+          "h": 1,
+          "label": "cabo de extintor"
+        },
+        {
+          "type": "stairs",
+          "x": 0.5,
+          "y": 0.6,
+          "w": 1.5,
+          "h": 5,
+          "label": "escada de serviço"
+        },
+        {
+          "type": "box",
+          "x": 1.5,
+          "y": 6,
+          "w": 2,
+          "h": 1.2,
+          "label": "caixas de lençóis"
+        },
+        {
+          "type": "key",
+          "x": 9,
+          "y": 1,
+          "w": 0.6,
+          "h": 0.6,
+          "label": "chave-mestra"
+        },
+        {
+          "type": "phone",
+          "x": 9.2,
+          "y": 2.6,
+          "w": 0.8,
+          "h": 0.6,
+          "label": "telefone de emergência"
+        },
+        {
+          "type": "lamp",
+          "x": 10.5,
+          "y": 0.5,
+          "w": 1,
+          "h": 1,
+          "label": "luz de emergência"
+        },
+        {
+          "type": "door",
+          "side": "top",
+          "x": 7.2,
+          "w": 1.2,
+          "label": "porta do elevador",
+          "locked": true
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Kleber Montes", "role": "Hóspede do quarto 302, representante comercial", "alibi": "Diz que dormiu cedo e não saiu do quarto." },
-    { "id": "s2", "name": "Sônia Ribas", "role": "Recepcionista da noite", "alibi": "Diz que ficou na recepção a noite toda." },
-    { "id": "s3", "name": "Edu Pacheco", "role": "Camareiro", "alibi": "Diz que subiu ao terceiro andar às 2h para arrumar um quarto e voltou ao depósito." },
-    { "id": "s4", "name": "Mirela Duarte", "role": "Hóspede do quarto 305, jornalista", "alibi": "Diz que chegou tarde e foi direto para o quarto." }
+    {
+      "id": "s1",
+      "name": "Kleber Montes",
+      "role": "Hóspede do quarto 302, representante comercial",
+      "alibi": "Diz que dormiu cedo e não saiu do quarto."
+    },
+    {
+      "id": "s2",
+      "name": "Sônia Ribas",
+      "role": "Recepcionista da noite",
+      "alibi": "Diz que ficou na recepção a noite toda."
+    },
+    {
+      "id": "s3",
+      "name": "Edu Pacheco",
+      "role": "Camareiro",
+      "alibi": "Diz que subiu ao terceiro andar às 2h para arrumar um quarto e voltou ao depósito."
+    },
+    {
+      "id": "s4",
+      "name": "Mirela Duarte",
+      "role": "Hóspede do quarto 305, jornalista",
+      "alibi": "Diz que chegou tarde e foi direto para o quarto."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Traumatismo craniano. Hora da morte entre 1h e 2h30." },
-    { "id": "d2", "type": "relatorio", "title": "Registro do elevador", "body": "Elevador de serviço chamado no térreo às 0h55 e subiu sem parar até o terceiro andar, onde a porta foi aberta com cartão de serviço." },
-    { "id": "d3", "type": "depoimento", "title": "Depoimento de Sônia Ribas", "body": "Ouvi a campainha do elevador de serviço, mas estava no telefone com a central. Achei que fosse o camareiro." },
-    { "id": "d4", "type": "foto", "title": "Poço do elevador", "body": "Cabo de extintor vermelho caído sobre a cabine, com manchas de sangue.", "caption": "Terceiro andar, 3h10." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Mirela Duarte", "body": "Vi um homem de terno subindo pela escada de serviço à 0h40. Ele tinha um envelope pardo. Não vi o rosto, estava de costas." },
-    { "id": "d6", "type": "documento", "title": "Nota no bolso da vítima", "body": "Foto recortada de um jornal, com a nota manuscrita: 'Sei do quarto 302 e da fraude.'" },
-    { "id": "d7", "type": "relatorio", "title": "Registro de hóspedes", "body": "Kleber Montes trocou para o quarto 302 na semana passada, com um pedido de fatura em nome de uma empresa de fachada." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Traumatismo craniano. Hora da morte entre 1h e 2h30."
+    },
+    {
+      "id": "d2",
+      "type": "relatorio",
+      "title": "Registro do elevador",
+      "body": "Elevador de serviço chamado no térreo às 0h55 e subiu sem parar até o terceiro andar, onde a porta foi aberta com cartão de serviço."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Sônia Ribas",
+      "body": "Ouvi a campainha do elevador de serviço, mas estava no telefone com a central. Achei que fosse o camareiro."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Poço do elevador",
+      "body": "Cabo de extintor vermelho caído sobre a cabine, com manchas de sangue.",
+      "caption": "Terceiro andar, 3h10."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Mirela Duarte",
+      "body": "Vi um homem de terno subindo pela escada de serviço à 0h40. Ele tinha um envelope pardo. Não vi o rosto, estava de costas."
+    },
+    {
+      "id": "d6",
+      "type": "documento",
+      "title": "Nota no bolso da vítima",
+      "body": "Foto recortada de um jornal, com a nota manuscrita: 'Sei do quarto 302 e da fraude.'"
+    },
+    {
+      "id": "d7",
+      "type": "relatorio",
+      "title": "Registro de hóspedes",
+      "body": "Kleber Montes trocou para o quarto 302 na semana passada, com um pedido de fatura em nome de uma empresa de fachada."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1", "d4"],
-      "question": { "text": "Qual objeto foi usado para ferir a vítima?", "options": ["Cabo de extintor", "Chave de fenda", "Vaso de porcelana"], "answer": "Cabo de extintor" },
+      "clues": [
+        "d1",
+        "d4"
+      ],
+      "question": {
+        "text": "Qual objeto foi usado para ferir a vítima?",
+        "options": [
+          "Cabo de extintor",
+          "Chave de fenda",
+          "Vaso de porcelana"
+        ],
+        "answer": "Cabo de extintor"
+      },
       "reveal": "O cabo estava sobre a cabine, e o golpe foi dado de dentro do elevador. Aurélio não caiu da escada."
     },
     {
       "number": 2,
-      "clues": ["d2", "d3"],
-      "question": { "text": "Em que andar estava o elevador quando parou?", "options": ["Terceiro andar", "Térreo", "Décimo andar"], "answer": "Terceiro andar" },
+      "clues": [
+        "d2",
+        "d3"
+      ],
+      "question": {
+        "text": "Em que andar estava o elevador quando parou?",
+        "options": [
+          "Terceiro andar",
+          "Térreo",
+          "Décimo andar"
+        ],
+        "answer": "Terceiro andar"
+      },
       "reveal": "A porta do terceiro andar foi aberta com um cartão de serviço, e não por alguém da recepção. Quem entrou ali tinha acesso à área do camareiro."
     },
     {
       "number": 3,
-      "clues": ["d5", "d6"],
-      "question": { "text": "Quem estava no terceiro andar com um envelope à 0h40?", "options": ["Kleber Montes", "Edu Pacheco", "Mirela Duarte"], "answer": "Kleber Montes" },
+      "clues": [
+        "d5",
+        "d6"
+      ],
+      "question": {
+        "text": "Quem estava no terceiro andar com um envelope à 0h40?",
+        "options": [
+          "Kleber Montes",
+          "Edu Pacheco",
+          "Mirela Duarte"
+        ],
+        "answer": "Kleber Montes"
+      },
       "reveal": "A nota no bolso de Aurélio fala do quarto 302 e de uma fraude. O envelope que a hóspede viu tinha o mesmo papel."
     },
     {
       "number": 4,
-      "clues": ["d7"],
-      "question": { "text": "Qual era o motivo principal?", "options": ["Medo de ser exposto", "Briga de herança", "Dívida de jogo"], "answer": "Medo de ser exposto" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Qual era o motivo principal?",
+        "options": [
+          "Medo de ser exposto",
+          "Briga de herança",
+          "Dívida de jogo"
+        ],
+        "answer": "Medo de ser exposto"
+      },
       "reveal": "A fatura falsa estava em nome de uma empresa de fachada, e Aurélio já havia comentado com a diretoria que ia levar o caso à polícia."
     }
   ],
   "options": {
-    "motives": ["Medo de ser exposto", "Briga de herança", "Dívida de jogo", "Ciúme antigo"],
-    "weapons": ["Cabo de extintor", "Chave de fenda", "Vaso de porcelana"],
-    "locations": ["Elevador de serviço", "Escada de serviço", "Recepção"]
+    "motives": [
+      "Medo de ser exposto",
+      "Briga de herança",
+      "Dívida de jogo",
+      "Ciúme antigo"
+    ],
+    "weapons": [
+      "Cabo de extintor",
+      "Chave de fenda",
+      "Vaso de porcelana"
+    ],
+    "locations": [
+      "Elevador de serviço",
+      "Escada de serviço",
+      "Recepção"
+    ]
   },
-  "killer": { "deathText": "Você subiu no elevador de serviço para pedir uma explicação. A porta se fechou, e o cartão do hotel ficou no chão." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você subiu no elevador de serviço para pedir uma explicação. A porta se fechou, e o cartão do hotel ficou no chão."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Medo de ser exposto",

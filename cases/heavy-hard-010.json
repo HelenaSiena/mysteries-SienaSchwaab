@@ -1,172 +1,576 @@
 {
   "id": "heavy-hard-010",
-  "schema": 3,
+  "schema": 4,
   "level": "heavy-hard",
   "title": "Escola de Dança Aurora",
   "synopsis": "A diretora de uma escola de balé tradicional foi encontrada no estúdio, na noite em que a bolsa internacional da escola seria anunciada.",
   "intro": {
-    "text": "Vanda Lúcia tem 60 anos e dirige a Escola de Dança Aurora há vinte e dois anos. Ex-bailarina principal de uma companhia do sul, ela é conhecida pelo rigor nos ensaios, pela disciplina dos alunos e pela proposta de formar bailarinos que consigam competir fora do país. A escola tem três estúdios, uma pequena biblioteca de partituras e um ateliê de figurinos que atende espetáculos da cidade inteira.\n\nNesta semana, a escola realizou a seleção de uma bolsa de estudos integral em uma academia de Nova York. Havia cinco finalistas, e a decisão final caberia à direção, com base nas notas de avaliação. Vanda tinha prometido anunciar o resultado na sexta-feira, depois de revisar as planilhas com a coordenação.\n\nNa noite de quarta-feira, a zeladora viu a luz do Estúdio 2 acesa, com o ar-condicionado desligado e a porta encostada. Lá dentro, Vanda estava caída perto da barra de madeira, com um ferimento na têmpora e a pasta de avaliação aberta no chão. Os alunos já tinham saído, e a família de uma das finalistas chegou à escola pouco depois, pedindo explicações."
+    "text": "Vanda Lúcia tem 60 anos e dirige a Escola de Dança Aurora há vinte e dois anos. Ex-bailarina principal de uma companhia do sul, ela é conhecida pelo rigor nos ensaios, pela disciplina dos alunos e pela proposta de formar bailarinos que consigam competir fora do país. A escola tem três estúdios, uma pequena biblioteca de partituras e um ateliê de figurinos que atende espetáculos da cidade inteira.\n\nNesta semana, a escola realizou a seleção de uma bolsa de estudos integral em uma academia de Nova York. Havia cinco finalistas, e a decisão final caberia à direção, com base nas notas de avaliação. Vanda tinha prometido anunciar o resultado na sexta-feira, depois de revisar as planilhas com a coordenação.\n\nNa noite de quarta-feira, a zeladora viu a luz do Estúdio 2 acesa, com o ar-condicionado desligado e a porta encostada. Lá dentro, Vanda estava caída perto da barra de madeira, com um ferimento na têmpora e a pasta de avaliação aberta no chão. Os alunos já tinham saído, e a família de uma das finalistas chegou à escola pouco depois, pedindo explicações.",
+    "scene": {
+      "w": 14,
+      "h": 8,
+      "floor": "wood",
+      "light": "night",
+      "walls": [],
+      "items": [
+        {
+          "type": "canvas",
+          "x": 0.3,
+          "y": 0.3,
+          "w": 0.8,
+          "h": 7,
+          "label": "espelho com fita marcada"
+        },
+        {
+          "type": "blood",
+          "x": 3.5,
+          "y": 4.6,
+          "w": 2.4,
+          "h": 1.8,
+          "label": "sangue no piso"
+        },
+        {
+          "type": "body",
+          "x": 3.8,
+          "y": 4.6,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "diretora caída"
+        },
+        {
+          "type": "marker",
+          "x": 6,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "label": "barra de ballet"
+        },
+        {
+          "type": "paper",
+          "x": 8.5,
+          "y": 4.5,
+          "w": 1.4,
+          "h": 1.2,
+          "label": "pasta de avaliação"
+        },
+        {
+          "type": "chair",
+          "x": 10.5,
+          "y": 1.5,
+          "w": 1,
+          "h": 1,
+          "label": "cadeira"
+        },
+        {
+          "type": "window",
+          "side": "top",
+          "x": 8,
+          "w": 2,
+          "label": "janela do estúdio"
+        },
+        {
+          "type": "lamp",
+          "x": 12.5,
+          "y": 0.3,
+          "w": 1,
+          "h": 1,
+          "label": "luz do teto"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 11,
+          "w": 1.4,
+          "label": "porta de saída"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Simone Arantes", "role": "Vice-diretora e professora de balé clássico", "alibi": "Diz que ficou no Estúdio 1 com a secretária, revisando a seleção, até as 20h, e saiu depois que Vanda foi embora." },
-    { "id": "s2", "name": "Ricardo Vaz", "role": "Pianista acompanhador dos ensaios", "alibi": "Diz que tocou para o ensaio até as 19h30 e foi para casa de carro, sem voltar ao prédio." },
-    { "id": "s3", "name": "Laura Brito", "role": "Aluna finalista da bolsa", "alibi": "Diz que ficou no vestiário até as 20h, depois de chorar por causa da seleção." },
-    { "id": "s4", "name": "Dona Celina", "role": "Secretária da coordenação", "alibi": "Diz que digitou as notas no sistema da escola e saiu para pegar o ônibus às 20h15." },
-    { "id": "s5", "name": "Thiago Monteiro", "role": "Ex-bailarino e figurinista", "alibi": "Diz que trabalhou no ateliê de figurinos até as 20h e depois foi embora." },
-    { "id": "s6", "name": "Yara Freire", "role": "Mãe de uma aluna não selecionada", "alibi": "Diz que esperava no carro, na rua, e não entrou no prédio naquela noite." },
-    { "id": "s7", "name": "Bruno Castro", "role": "Zelador da escola", "alibi": "Diz que fez a ronda dos estúdios às 20h15 e depois foi para a portaria." }
+    {
+      "id": "s1",
+      "name": "Simone Arantes",
+      "role": "Vice-diretora e professora de balé clássico",
+      "alibi": "Diz que ficou no Estúdio 1 com a secretária, revisando a seleção, até as 20h, e saiu depois que Vanda foi embora."
+    },
+    {
+      "id": "s2",
+      "name": "Ricardo Vaz",
+      "role": "Pianista acompanhador dos ensaios",
+      "alibi": "Diz que tocou para o ensaio até as 19h30 e foi para casa de carro, sem voltar ao prédio."
+    },
+    {
+      "id": "s3",
+      "name": "Laura Brito",
+      "role": "Aluna finalista da bolsa",
+      "alibi": "Diz que ficou no vestiário até as 20h, depois de chorar por causa da seleção."
+    },
+    {
+      "id": "s4",
+      "name": "Dona Celina",
+      "role": "Secretária da coordenação",
+      "alibi": "Diz que digitou as notas no sistema da escola e saiu para pegar o ônibus às 20h15."
+    },
+    {
+      "id": "s5",
+      "name": "Thiago Monteiro",
+      "role": "Ex-bailarino e figurinista",
+      "alibi": "Diz que trabalhou no ateliê de figurinos até as 20h e depois foi embora."
+    },
+    {
+      "id": "s6",
+      "name": "Yara Freire",
+      "role": "Mãe de uma aluna não selecionada",
+      "alibi": "Diz que esperava no carro, na rua, e não entrou no prédio naquela noite."
+    },
+    {
+      "id": "s7",
+      "name": "Bruno Castro",
+      "role": "Zelador da escola",
+      "alibi": "Diz que fez a ronda dos estúdios às 20h15 e depois foi para a portaria."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Pancada na têmpora com barra de madeira laqueada, do tipo usado em ensaios de balé. Morte entre 19h30 e 20h30. Sinais de queda após o golpe." },
-    { "id": "d2", "type": "foto", "title": "Estúdio 2", "body": "Espelhos com fita adesiva marcada, uma pasta de avaliação aberta no chão e um par de sapatilhas esquecido perto da janela.", "caption": "Estúdio 2, 21h." },
-    { "id": "d3", "type": "relatorio", "title": "Notas da bolsa", "body": "Notas finais da seleção: Laura Brito em primeiro lugar, com a segunda colocada logo atrás. Notas lançadas às 18h50 pela secretaria." },
-    { "id": "d4", "type": "depoimento", "title": "Depoimento de Simone Arantes", "body": "Fiquei no Estúdio 1 com a Dona Celina até as 20h, revisando a seleção. Saí depois que a Vanda foi embora para o estúdio." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Ricardo Vaz", "body": "Toquei para o ensaio até as 19h30. Quando saí, a Simone estava no corredor, e ouvi a Vanda chamando por ela no Estúdio 2." },
-    { "id": "d6", "type": "relatorio", "title": "Planilha de notas", "body": "Planilha alterada às 18h40. A nota da segunda colocada foi reduzida sem justificativa, com a senha da coordenação." },
-    { "id": "d7", "type": "depoimento", "title": "Depoimento de Dona Celina", "body": "Quem tinha a senha da coordenação era a Simone. Eu só digitava as notas que ela ditava, e nunca perguntei o motivo." },
-    { "id": "d8", "type": "foto", "title": "Corredor da escola", "body": "Uma figura de casaco preto saindo do Estúdio 2, com algo comprido apoiado no ombro, em direção à escada de serviço.", "caption": "Corredor, 19h58." },
-    { "id": "d9", "type": "depoimento", "title": "Depoimento de Thiago Monteiro", "body": "Estive no ateliê até as 20h, fazendo o figurino do espetáculo. A Vanda passou por lá às 19h30 e disse que ia encontrar a Simone." },
-    { "id": "d10", "type": "documento", "title": "E-mail impresso da diretora", "body": "Vou anular a bolsa se a nota da segunda colocada foi mexida. Não aceito acordos. Conversamos às 19h30, no estúdio." },
-    { "id": "d11", "type": "depoimento", "title": "Depoimento de Yara Freire", "body": "Minha filha ficou fora da lista. Ouvi a Simone dizer, na porta da sala de espera, que a bolsa já tinha dono." },
-    { "id": "d12", "type": "depoimento", "title": "Depoimento de Bruno Castro", "body": "Às 20h15 vi a luz do Estúdio 2 acesa, com o ar-condicionado desligado. A porta estava encostada, e não vi ninguém lá dentro." },
-    { "id": "d13", "type": "relatorio", "title": "Registro de chaves", "body": "Chave do Estúdio 2 retirada da recepção às 19h45 pela secretaria da coordenação, com registro de devolução às 20h20." },
-    { "id": "d14", "type": "depoimento", "title": "Depoimento de Laura Brito", "body": "Fiquei no vestiário até as 20h. Eu sabia que a minha nota estava certa, mas a Simone me disse para não contar nada a ninguém." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Pancada na têmpora com barra de madeira laqueada, do tipo usado em ensaios de balé. Morte entre 19h30 e 20h30. Sinais de queda após o golpe."
+    },
+    {
+      "id": "d2",
+      "type": "foto",
+      "title": "Estúdio 2",
+      "body": "Espelhos com fita adesiva marcada, uma pasta de avaliação aberta no chão e um par de sapatilhas esquecido perto da janela.",
+      "caption": "Estúdio 2, 21h."
+    },
+    {
+      "id": "d3",
+      "type": "relatorio",
+      "title": "Notas da bolsa",
+      "body": "Notas finais da seleção: Laura Brito em primeiro lugar, com a segunda colocada logo atrás. Notas lançadas às 18h50 pela secretaria."
+    },
+    {
+      "id": "d4",
+      "type": "depoimento",
+      "title": "Depoimento de Simone Arantes",
+      "body": "Fiquei no Estúdio 1 com a Dona Celina até as 20h, revisando a seleção. Saí depois que a Vanda foi embora para o estúdio."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Ricardo Vaz",
+      "body": "Toquei para o ensaio até as 19h30. Quando saí, a Simone estava no corredor, e ouvi a Vanda chamando por ela no Estúdio 2."
+    },
+    {
+      "id": "d6",
+      "type": "relatorio",
+      "title": "Planilha de notas",
+      "body": "Planilha alterada às 18h40. A nota da segunda colocada foi reduzida sem justificativa, com a senha da coordenação."
+    },
+    {
+      "id": "d7",
+      "type": "depoimento",
+      "title": "Depoimento de Dona Celina",
+      "body": "Quem tinha a senha da coordenação era a Simone. Eu só digitava as notas que ela ditava, e nunca perguntei o motivo."
+    },
+    {
+      "id": "d8",
+      "type": "foto",
+      "title": "Corredor da escola",
+      "body": "Uma figura de casaco preto saindo do Estúdio 2, com algo comprido apoiado no ombro, em direção à escada de serviço.",
+      "caption": "Corredor, 19h58."
+    },
+    {
+      "id": "d9",
+      "type": "depoimento",
+      "title": "Depoimento de Thiago Monteiro",
+      "body": "Estive no ateliê até as 20h, fazendo o figurino do espetáculo. A Vanda passou por lá às 19h30 e disse que ia encontrar a Simone."
+    },
+    {
+      "id": "d10",
+      "type": "documento",
+      "title": "E-mail impresso da diretora",
+      "body": "Vou anular a bolsa se a nota da segunda colocada foi mexida. Não aceito acordos. Conversamos às 19h30, no estúdio."
+    },
+    {
+      "id": "d11",
+      "type": "depoimento",
+      "title": "Depoimento de Yara Freire",
+      "body": "Minha filha ficou fora da lista. Ouvi a Simone dizer, na porta da sala de espera, que a bolsa já tinha dono."
+    },
+    {
+      "id": "d12",
+      "type": "depoimento",
+      "title": "Depoimento de Bruno Castro",
+      "body": "Às 20h15 vi a luz do Estúdio 2 acesa, com o ar-condicionado desligado. A porta estava encostada, e não vi ninguém lá dentro."
+    },
+    {
+      "id": "d13",
+      "type": "relatorio",
+      "title": "Registro de chaves",
+      "body": "Chave do Estúdio 2 retirada da recepção às 19h45 pela secretaria da coordenação, com registro de devolução às 20h20."
+    },
+    {
+      "id": "d14",
+      "type": "depoimento",
+      "title": "Depoimento de Laura Brito",
+      "body": "Fiquei no vestiário até as 20h. Eu sabia que a minha nota estava certa, mas a Simone me disse para não contar nada a ninguém."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1"],
-      "question": { "text": "Com o que Vanda foi atingida?", "options": ["Barra de ballet", "Pedra de porta", "Vaso de cerâmica"], "answer": "Barra de ballet" },
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Com o que Vanda foi atingida?",
+        "options": [
+          "Barra de ballet",
+          "Pedra de porta",
+          "Vaso de cerâmica"
+        ],
+        "answer": "Barra de ballet"
+      },
       "reveal": "O ferimento na têmpora tem o formato da madeira laqueada da barra. Vanda caiu logo depois do golpe, o que sugere que o agressor estava de frente para ela."
     },
     {
       "number": 2,
-      "clues": ["d2"],
-      "question": { "text": "O que estava aberto no chão do estúdio?", "options": ["Uma pasta de avaliação", "Um caderno de receitas", "Um mapa"], "answer": "Uma pasta de avaliação" },
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "O que estava aberto no chão do estúdio?",
+        "options": [
+          "Uma pasta de avaliação",
+          "Um caderno de receitas",
+          "Um mapa"
+        ],
+        "answer": "Uma pasta de avaliação"
+      },
       "reveal": "A pasta de avaliação estava aberta, com as notas da seleção. Alguém tinha revisado os papéis antes do crime, e o conteúdo deles interessava à diretora."
     },
     {
       "number": 3,
-      "clues": ["d3"],
-      "question": { "text": "Quem ficou em primeiro lugar na bolsa?", "options": ["Laura Brito", "Simone Arantes", "Yara Freire"], "answer": "Laura Brito" },
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "Quem ficou em primeiro lugar na bolsa?",
+        "options": [
+          "Laura Brito",
+          "Simone Arantes",
+          "Yara Freire"
+        ],
+        "answer": "Laura Brito"
+      },
       "reveal": "As notas foram lançadas às 18h50 pela secretaria. Laura estava em primeiro, mas a segunda colocada ficou muito perto dela, o que faz qualquer mudança de nota pesar."
     },
     {
       "number": 4,
-      "clues": ["d4"],
-      "question": { "text": "Até que horas Simone disse ter ficado no Estúdio 1?", "options": ["20h", "19h", "21h"], "answer": "20h" },
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "Até que horas Simone disse ter ficado no Estúdio 1?",
+        "options": [
+          "20h",
+          "19h",
+          "21h"
+        ],
+        "answer": "20h"
+      },
       "reveal": "Simone diz que saiu do Estúdio 1 às 20h, depois que Vanda já estava no Estúdio 2. Mas ela sabia exatamente o que a diretora queria discutir naquela noite."
     },
     {
       "number": 5,
-      "clues": ["d5"],
-      "question": { "text": "Quem Ricardo viu no corredor depois das 19h30?", "options": ["Simone Arantes", "Laura Brito", "Bruno Castro"], "answer": "Simone Arantes" },
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Quem Ricardo viu no corredor depois das 19h30?",
+        "options": [
+          "Simone Arantes",
+          "Laura Brito",
+          "Bruno Castro"
+        ],
+        "answer": "Simone Arantes"
+      },
       "reveal": "Ricardo ouviu Vanda chamando por Simone no Estúdio 2. A conversa entre as duas começou antes das 20h, e não há registro de testemunhas depois disso."
     },
     {
       "number": 6,
-      "clues": ["d6"],
-      "question": { "text": "O que a planilha de notas mostrava?", "options": ["Nota da segunda colocada reduzida sem justificativa", "Nota de Laura apagada", "Datas trocadas"], "answer": "Nota da segunda colocada reduzida sem justificativa" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "O que a planilha de notas mostrava?",
+        "options": [
+          "Nota da segunda colocada reduzida sem justificativa",
+          "Nota de Laura apagada",
+          "Datas trocadas"
+        ],
+        "answer": "Nota da segunda colocada reduzida sem justificativa"
+      },
       "reveal": "A alteração foi feita às 18h40 com a senha da coordenação. A nota reduzida era a que daria a bolsa a outra aluna, e não a Laura."
     },
     {
       "number": 7,
-      "clues": ["d7"],
-      "question": { "text": "Quem tinha a senha da coordenação?", "options": ["Simone Arantes", "Vanda Lúcia", "Bruno Castro"], "answer": "Simone Arantes" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Quem tinha a senha da coordenação?",
+        "options": [
+          "Simone Arantes",
+          "Vanda Lúcia",
+          "Bruno Castro"
+        ],
+        "answer": "Simone Arantes"
+      },
       "reveal": "A secretária só digitava as notas que Simone ditava. Ela não sabia do motivo da alteração, mas a senha que a planilha usou era a de Simone."
     },
     {
       "number": 8,
-      "clues": ["d8"],
-      "question": { "text": "O que a figura levava apoiado no ombro?", "options": ["Algo comprido", "Uma bolsa", "Um casaco dobrado"], "answer": "Algo comprido" },
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "O que a figura levava apoiado no ombro?",
+        "options": [
+          "Algo comprido",
+          "Uma bolsa",
+          "Um casaco dobrado"
+        ],
+        "answer": "Algo comprido"
+      },
       "reveal": "A figura saiu do Estúdio 2 às 19h58, em direção à escada de serviço, com algo comprido. Esse horário fica depois da conversa com Thiago e antes da luz do estúdio ser vista."
     },
     {
       "number": 9,
-      "clues": ["d9"],
-      "question": { "text": "Com quem Vanda disse que ia se encontrar?", "options": ["Simone Arantes", "Yara Freire", "Bruno Castro"], "answer": "Simone Arantes" },
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Com quem Vanda disse que ia se encontrar?",
+        "options": [
+          "Simone Arantes",
+          "Yara Freire",
+          "Bruno Castro"
+        ],
+        "answer": "Simone Arantes"
+      },
       "reveal": "Thiago ouviu Vanda dizer que ia encontrar Simone, e a conversa estava marcada para o estúdio, às 19h30."
     },
     {
       "number": 10,
-      "clues": ["d10"],
-      "question": { "text": "Que decisão Vanda disse que tomaria?", "options": ["Anular a bolsa", "Demitir a secretária", "Vender o prédio"], "answer": "Anular a bolsa" },
+      "clues": [
+        "d10"
+      ],
+      "question": {
+        "text": "Que decisão Vanda disse que tomaria?",
+        "options": [
+          "Anular a bolsa",
+          "Demitir a secretária",
+          "Vender o prédio"
+        ],
+        "answer": "Anular a bolsa"
+      },
       "reveal": "O e-mail da diretora mostra que ela não aceitaria acordos. Anular a bolsa seria a consequência direta da descoberta da planilha alterada."
     },
     {
       "number": 11,
-      "clues": ["d11"],
-      "question": { "text": "O que Simone disse que a bolsa já tinha?", "options": ["Dono", "Prazo", "Preço"], "answer": "Dono" },
+      "clues": [
+        "d11"
+      ],
+      "question": {
+        "text": "O que Simone disse que a bolsa já tinha?",
+        "options": [
+          "Dono",
+          "Prazo",
+          "Preço"
+        ],
+        "answer": "Dono"
+      },
       "reveal": "Yara ouviu Simone dizer que a bolsa já tinha dono, na porta da sala de espera. Essa frase mostra que o resultado já estava decidido antes da avaliação final."
     },
     {
       "number": 12,
-      "clues": ["d12"],
-      "question": { "text": "Que horas Bruno viu a luz do Estúdio 2 acesa?", "options": ["20h15", "19h", "21h30"], "answer": "20h15" },
+      "clues": [
+        "d12"
+      ],
+      "question": {
+        "text": "Que horas Bruno viu a luz do Estúdio 2 acesa?",
+        "options": [
+          "20h15",
+          "19h",
+          "21h30"
+        ],
+        "answer": "20h15"
+      },
       "reveal": "Bruno viu a luz acesa e o ar-condicionado desligado, e a porta estava encostada. Ele não entrou, e não havia ninguém dentro quando passou."
     },
     {
       "number": 13,
-      "clues": ["d13"],
-      "question": { "text": "Quem retirou a chave do Estúdio 2 da recepção?", "options": ["A secretaria da coordenação", "Vanda Lúcia", "Laura Brito"], "answer": "A secretaria da coordenação" },
+      "clues": [
+        "d13"
+      ],
+      "question": {
+        "text": "Quem retirou a chave do Estúdio 2 da recepção?",
+        "options": [
+          "A secretaria da coordenação",
+          "Vanda Lúcia",
+          "Laura Brito"
+        ],
+        "answer": "A secretaria da coordenação"
+      },
       "reveal": "A chave foi retirada às 19h45 pela secretaria da coordenação e devolvida às 20h20. Quem pediu a chave sabia que o estúdio estaria vazio naquele horário."
     },
     {
       "number": 14,
-      "clues": ["d14"],
-      "question": { "text": "O que Simone pediu para Laura não fazer?", "options": ["Contar nada", "Ir ao estúdio", "Ligar para a mãe"], "answer": "Contar nada" },
+      "clues": [
+        "d14"
+      ],
+      "question": {
+        "text": "O que Simone pediu para Laura não fazer?",
+        "options": [
+          "Contar nada",
+          "Ir ao estúdio",
+          "Ligar para a mãe"
+        ],
+        "answer": "Contar nada"
+      },
       "reveal": "Laura sabia que a nota dela estava certa, mas Simone pediu silêncio. A pressão sobre a aluna mostra que alguém precisava que a bolsa ficasse com outra pessoa."
     },
     {
       "number": 15,
       "clues": [],
-      "question": { "text": "Quem usava a barra do Estúdio 2 com mais frequência?", "options": ["Simone Arantes", "Ricardo Vaz", "Laura Brito"], "answer": "Simone Arantes" },
+      "question": {
+        "text": "Quem usava a barra do Estúdio 2 com mais frequência?",
+        "options": [
+          "Simone Arantes",
+          "Ricardo Vaz",
+          "Laura Brito"
+        ],
+        "answer": "Simone Arantes"
+      },
       "reveal": "A barra do Estúdio 2 era a preferida de Simone, que dava aulas ali pela manhã. Por isso a barra estava sempre no mesmo lugar, perto da janela."
     },
     {
       "number": 16,
       "clues": [],
-      "question": { "text": "Quando a bolsa seria anunciada?", "options": ["Na sexta-feira", "No mesmo dia", "Em janeiro"], "answer": "Na sexta-feira" },
+      "question": {
+        "text": "Quando a bolsa seria anunciada?",
+        "options": [
+          "Na sexta-feira",
+          "No mesmo dia",
+          "Em janeiro"
+        ],
+        "answer": "Na sexta-feira"
+      },
       "reveal": "O anúncio estava marcado para sexta, depois da revisão com a coordenação. Vanda tinha pressa em corrigir o que já estava errado."
     },
     {
       "number": 17,
       "clues": [],
-      "question": { "text": "Quem entregou o relatório de seleção à direção?", "options": ["Simone Arantes", "Dona Celina", "Thiago Monteiro"], "answer": "Simone Arantes" },
+      "question": {
+        "text": "Quem entregou o relatório de seleção à direção?",
+        "options": [
+          "Simone Arantes",
+          "Dona Celina",
+          "Thiago Monteiro"
+        ],
+        "answer": "Simone Arantes"
+      },
       "reveal": "Simone entregou o relatório final, com as notas já alteradas. Ela era a única ponte entre a banca e a direção naquela semana."
     },
     {
       "number": 18,
       "clues": [],
-      "question": { "text": "Quem era o ex-bailarino da escola?", "options": ["Thiago Monteiro", "Bruno Castro", "Ricardo Vaz"], "answer": "Thiago Monteiro" },
+      "question": {
+        "text": "Quem era o ex-bailarino da escola?",
+        "options": [
+          "Thiago Monteiro",
+          "Bruno Castro",
+          "Ricardo Vaz"
+        ],
+        "answer": "Thiago Monteiro"
+      },
       "reveal": "Thiago dançou na companhia de Vanda antes de se dedicar aos figurinos. Ele conhecia as duas bem e não tinha interesse na bolsa."
     },
     {
       "number": 19,
       "clues": [],
-      "question": { "text": "Quem perderia prestígio com a anulação da bolsa?", "options": ["Simone Arantes", "Ricardo Vaz", "Yara Freire"], "answer": "Simone Arantes" },
+      "question": {
+        "text": "Quem perderia prestígio com a anulação da bolsa?",
+        "options": [
+          "Simone Arantes",
+          "Ricardo Vaz",
+          "Yara Freire"
+        ],
+        "answer": "Simone Arantes"
+      },
       "reveal": "A anulação exporia a alteração da planilha, que tinha a senha de Simone. Ela perderia o cargo de vice-diretora e a credibilidade com as famílias."
     },
     {
       "number": 20,
       "clues": [],
-      "question": { "text": "Onde ficava a chave reserva do estúdio?", "options": ["Na recepção", "No ateliê", "No carro da diretora"], "answer": "Na recepção" },
+      "question": {
+        "text": "Onde ficava a chave reserva do estúdio?",
+        "options": [
+          "Na recepção",
+          "No ateliê",
+          "No carro da diretora"
+        ],
+        "answer": "Na recepção"
+      },
       "reveal": "A chave reserva ficava na recepção, onde a secretaria a retirou naquela noite. Quem sabia disso tinha acesso livre ao estúdio."
     },
     {
       "number": 21,
       "clues": [],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Concurso de bolsa fraudado", "Ciúme entre alunas", "Dívida com a escola", "Herança do estúdio"], "answer": "Concurso de bolsa fraudado" },
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Concurso de bolsa fraudado",
+          "Ciúme entre alunas",
+          "Dívida com a escola",
+          "Herança do estúdio"
+        ],
+        "answer": "Concurso de bolsa fraudado"
+      },
       "reveal": "Simone alterou a nota de uma candidata para garantir a bolsa a outra aluna. Vanda descobriu, marcou a conversa no estúdio e ameaçou anular o resultado. Simone a atingiu com a barra de ballet e deixou a pasta aberta no chão."
     }
   ],
   "options": {
-    "motives": ["Concurso de bolsa fraudado", "Ciúme entre alunas", "Dívida com a escola", "Herança do estúdio"],
-    "weapons": ["Barra de ballet", "Vaso de cerâmica", "Pedra de porta"],
-    "locations": ["Estúdio 2", "Ateliê de figurinos", "Recepção"]
+    "motives": [
+      "Concurso de bolsa fraudado",
+      "Ciúme entre alunas",
+      "Dívida com a escola",
+      "Herança do estúdio"
+    ],
+    "weapons": [
+      "Barra de ballet",
+      "Vaso de cerâmica",
+      "Pedra de porta"
+    ],
+    "locations": [
+      "Estúdio 2",
+      "Ateliê de figurinos",
+      "Recepção"
+    ]
   },
-  "killer": { "deathText": "Você entrou no Estúdio 2 com a chave da recepção. Os espelhos refletiram a sua silhueta antes que a luz se apagasse." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você entrou no Estúdio 2 com a chave da recepção. Os espelhos refletiram a sua silhueta antes que a luz se apagasse."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Concurso de bolsa fraudado",

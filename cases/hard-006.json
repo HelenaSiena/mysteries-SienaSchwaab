@@ -1,139 +1,482 @@
 {
   "id": "hard-006",
-  "schema": 3,
+  "schema": 4,
   "level": "hard",
   "title": "Consultório 3",
   "synopsis": "O psiquiatra de uma clínica de bairro foi encontrado no consultório, depois do último atendimento do dia. Havia fichas espalhadas pela sala de espera.",
   "intro": {
-    "text": "Afonso Quental tem 63 anos e atende há trinta anos no consultório da Rua Dona Eulália, num prédio de dois andares com quatro salas. Formado em uma universidade de medicina antiga, é conhecido por ouvir os pacientes sem pressa e por manter os prontuários escritos à mão, mesmo depois da informatização. Os pacientes o chamam de doutor Afonso e dizem que ele é o único que lembra o nome de todos os filhos.\n\nNa quarta-feira, Afonso assinou uma denúncia ao conselho regional de medicina, relatando o uso indevido de prontuários por alguém da recepção. Ele não citou nomes no documento, mas pediu que a secretária do consultório, que mantinha o sistema de fichas, fosse afastada da função até a investigação. Na quinta, a clínica teve um dia tenso, com atendimentos cancelados e uma discussão na sala de espera.\n\nNa noite de quinta, o zelador do prédio encontrou Afonso caído atrás da poltrona do consultório 3, com a cabeça ferida. Sobre a mesa, o pesa-papel de cristal estava fora do lugar. A polícia pediu os registros da recepção e a lista de pacientes que tinham recebido ligações anônimas na semana."
+    "text": "Afonso Quental tem 63 anos e atende há trinta anos no consultório da Rua Dona Eulália, num prédio de dois andares com quatro salas. Formado em uma universidade de medicina antiga, é conhecido por ouvir os pacientes sem pressa e por manter os prontuários escritos à mão, mesmo depois da informatização. Os pacientes o chamam de doutor Afonso e dizem que ele é o único que lembra o nome de todos os filhos.\n\nNa quarta-feira, Afonso assinou uma denúncia ao conselho regional de medicina, relatando o uso indevido de prontuários por alguém da recepção. Ele não citou nomes no documento, mas pediu que a secretária do consultório, que mantinha o sistema de fichas, fosse afastada da função até a investigação. Na quinta, a clínica teve um dia tenso, com atendimentos cancelados e uma discussão na sala de espera.\n\nNa noite de quinta, o zelador do prédio encontrou Afonso caído atrás da poltrona do consultório 3, com a cabeça ferida. Sobre a mesa, o pesa-papel de cristal estava fora do lugar. A polícia pediu os registros da recepção e a lista de pacientes que tinham recebido ligações anônimas na semana.",
+    "scene": {
+      "w": 10,
+      "h": 7,
+      "floor": "wood",
+      "light": "dim",
+      "walls": [],
+      "items": [
+        {
+          "type": "desk",
+          "x": 5,
+          "y": 0.5,
+          "w": 3,
+          "h": 1.8,
+          "label": "mesa do psiquiatra"
+        },
+        {
+          "type": "blood",
+          "x": 2.2,
+          "y": 2.4,
+          "w": 2.2,
+          "h": 1.6,
+          "label": "sangue no tapete"
+        },
+        {
+          "type": "body",
+          "x": 3,
+          "y": 2.8,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "psiquiatra caído"
+        },
+        {
+          "type": "chair",
+          "x": 6.2,
+          "y": 2.6,
+          "w": 1,
+          "h": 1,
+          "label": "poltrona"
+        },
+        {
+          "type": "paper",
+          "x": 5.4,
+          "y": 5,
+          "w": 1.4,
+          "h": 1.2,
+          "label": "pasta de prontuários"
+        },
+        {
+          "type": "glass",
+          "x": 7.6,
+          "y": 0.8,
+          "w": 0.6,
+          "h": 0.6,
+          "label": "pesa-papel de cristal"
+        },
+        {
+          "type": "shelf",
+          "x": 8.5,
+          "y": 3.5,
+          "w": 1.2,
+          "h": 3,
+          "label": "arquivo de fichas"
+        },
+        {
+          "type": "window",
+          "side": "top",
+          "x": 5,
+          "w": 1.6,
+          "label": "janela"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 2,
+          "w": 1.4,
+          "label": "porta da sala de espera"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Mônica Leitão", "role": "Secretária e responsável pelo sistema de fichas", "alibi": "Diz que saiu da clínica às 18h, depois de deixar as fichas do dia prontas." },
-    { "id": "s2", "name": "Teo Faria", "role": "Paciente em tratamento", "alibi": "Diz que saiu da clínica às 17h30, depois de uma discussão na sala de espera." },
-    { "id": "s3", "name": "Lívia Gusmão", "role": "Psicóloga da clínica, sócia de Afonso", "alibi": "Diz que atendeu até as 18h e depois foi para casa, de carro." },
-    { "id": "s4", "name": "Isadora Pimentel", "role": "Paciente, recebeu ligação anônima", "alibi": "Diz que saiu da consulta às 17h e foi direto para casa." },
-    { "id": "s5", "name": "Cléber Ramos", "role": "Marido de paciente", "alibi": "Diz que estava no trabalho, numa oficina do outro lado da cidade, até as 21h." },
-    { "id": "s6", "name": "Raimundo Sena", "role": "Síndico do prédio", "alibi": "Diz que estava na portaria do prédio até a ronda das 22h." }
+    {
+      "id": "s1",
+      "name": "Mônica Leitão",
+      "role": "Secretária e responsável pelo sistema de fichas",
+      "alibi": "Diz que saiu da clínica às 18h, depois de deixar as fichas do dia prontas."
+    },
+    {
+      "id": "s2",
+      "name": "Teo Faria",
+      "role": "Paciente em tratamento",
+      "alibi": "Diz que saiu da clínica às 17h30, depois de uma discussão na sala de espera."
+    },
+    {
+      "id": "s3",
+      "name": "Lívia Gusmão",
+      "role": "Psicóloga da clínica, sócia de Afonso",
+      "alibi": "Diz que atendeu até as 18h e depois foi para casa, de carro."
+    },
+    {
+      "id": "s4",
+      "name": "Isadora Pimentel",
+      "role": "Paciente, recebeu ligação anônima",
+      "alibi": "Diz que saiu da consulta às 17h e foi direto para casa."
+    },
+    {
+      "id": "s5",
+      "name": "Cléber Ramos",
+      "role": "Marido de paciente",
+      "alibi": "Diz que estava no trabalho, numa oficina do outro lado da cidade, até as 21h."
+    },
+    {
+      "id": "s6",
+      "name": "Raimundo Sena",
+      "role": "Síndico do prédio",
+      "alibi": "Diz que estava na portaria do prédio até a ronda das 22h."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Golpe na têmpora com pesa-papel de cristal. Morte entre 18h e 19h30. Caído atrás da poltrona do consultório 3." },
-    { "id": "d2", "type": "relatorio", "title": "Agenda da clínica", "body": "Última consulta às 17h com a paciente Isadora Pimentel. Consultório fechado às 19h, sem registro de saída da secretária na portaria." },
-    { "id": "d3", "type": "depoimento", "title": "Depoimento de Teo Faria", "body": "Tive uma crise na sala de espera e gritei com o doutor, porque ele tinha mandado um prontuário meu para o conselho. Saí às 17h30." },
-    { "id": "d4", "type": "foto", "title": "Sala de espera", "body": "Pasta de prontuários espalhada no sofá, com um envelope pardo sem remetente, aberto.", "caption": "Sala de espera, 19h45." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Lívia Gusmão", "body": "O Afonso queria vender parte da clínica para um grupo de investidores. Discutimos na reunião da semana passada. Mas nunca faria algo contra ele." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento de Cléber Ramos", "body": "Minha mulher, a Isadora, me disse que alguém ligava pedindo dinheiro com detalhes do tratamento dela. Eu desconfiei do doutor, e liguei para ele." },
-    { "id": "d7", "type": "relatorio", "title": "Registro de ligações", "body": "Ligações anônimas para pacientes, feitas do ramal da recepção na tarde de quinta, com voz feminina." },
-    { "id": "d8", "type": "depoimento", "title": "Depoimento de Isadora Pimentel", "body": "Recebi uma ligação na quinta cobrando oito mil reais, dizendo que tinha meu prontuário e que ia contar ao meu marido se eu não pagasse." },
-    { "id": "d9", "type": "documento", "title": "Carta ao conselho", "body": "Notificação do conselho regional sobre o uso indevido de prontuários. Afonso assinou a denúncia na quarta-feira, sem citar nomes." },
-    { "id": "d10", "type": "depoimento", "title": "Depoimento de Raimundo Sena", "body": "Ouvi a secretária falando com o doutor no corredor sobre 'a lista'. Ele disse que ia entregar a lista ao conselho na segunda." },
-    { "id": "d11", "type": "relatorio", "title": "Chave do arquivo de prontuários", "body": "Chave do arquivo retirada às 16h pela recepção, com registro no caderno, e devolvida às 18h40." },
-    { "id": "d12", "type": "depoimento", "title": "Depoimento de Mônica Leitão", "body": "Fui embora às 18h, depois de deixar as fichas do dia prontas. A chave do arquivo sempre fica comigo, mas não voltei à clínica depois." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Golpe na têmpora com pesa-papel de cristal. Morte entre 18h e 19h30. Caído atrás da poltrona do consultório 3."
+    },
+    {
+      "id": "d2",
+      "type": "relatorio",
+      "title": "Agenda da clínica",
+      "body": "Última consulta às 17h com a paciente Isadora Pimentel. Consultório fechado às 19h, sem registro de saída da secretária na portaria."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Teo Faria",
+      "body": "Tive uma crise na sala de espera e gritei com o doutor, porque ele tinha mandado um prontuário meu para o conselho. Saí às 17h30."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Sala de espera",
+      "body": "Pasta de prontuários espalhada no sofá, com um envelope pardo sem remetente, aberto.",
+      "caption": "Sala de espera, 19h45."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Lívia Gusmão",
+      "body": "O Afonso queria vender parte da clínica para um grupo de investidores. Discutimos na reunião da semana passada. Mas nunca faria algo contra ele."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Cléber Ramos",
+      "body": "Minha mulher, a Isadora, me disse que alguém ligava pedindo dinheiro com detalhes do tratamento dela. Eu desconfiei do doutor, e liguei para ele."
+    },
+    {
+      "id": "d7",
+      "type": "relatorio",
+      "title": "Registro de ligações",
+      "body": "Ligações anônimas para pacientes, feitas do ramal da recepção na tarde de quinta, com voz feminina."
+    },
+    {
+      "id": "d8",
+      "type": "depoimento",
+      "title": "Depoimento de Isadora Pimentel",
+      "body": "Recebi uma ligação na quinta cobrando oito mil reais, dizendo que tinha meu prontuário e que ia contar ao meu marido se eu não pagasse."
+    },
+    {
+      "id": "d9",
+      "type": "documento",
+      "title": "Carta ao conselho",
+      "body": "Notificação do conselho regional sobre o uso indevido de prontuários. Afonso assinou a denúncia na quarta-feira, sem citar nomes."
+    },
+    {
+      "id": "d10",
+      "type": "depoimento",
+      "title": "Depoimento de Raimundo Sena",
+      "body": "Ouvi a secretária falando com o doutor no corredor sobre 'a lista'. Ele disse que ia entregar a lista ao conselho na segunda."
+    },
+    {
+      "id": "d11",
+      "type": "relatorio",
+      "title": "Chave do arquivo de prontuários",
+      "body": "Chave do arquivo retirada às 16h pela recepção, com registro no caderno, e devolvida às 18h40."
+    },
+    {
+      "id": "d12",
+      "type": "depoimento",
+      "title": "Depoimento de Mônica Leitão",
+      "body": "Fui embora às 18h, depois de deixar as fichas do dia prontas. A chave do arquivo sempre fica comigo, mas não voltei à clínica depois."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1"],
-      "question": { "text": "Qual foi a causa da morte?", "options": ["Golpe com pesa-papel de cristal", "Overdose de calmante", "Queda da janela"], "answer": "Golpe com pesa-papel de cristal" },
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Qual foi a causa da morte?",
+        "options": [
+          "Golpe com pesa-papel de cristal",
+          "Overdose de calmante",
+          "Queda da janela"
+        ],
+        "answer": "Golpe com pesa-papel de cristal"
+      },
       "reveal": "O pesa-papel estava na mesa do consultório, e não em outro lugar. Quem o atacou conhecia o hábito do doutor de deixá-lo à mão."
     },
     {
       "number": 2,
       "clues": [],
-      "question": { "text": "Qual objeto foi usado?", "options": ["Pesa-papel de cristal", "Tesoura cirúrgica", "Abajur de metal"], "answer": "Pesa-papel de cristal" },
+      "question": {
+        "text": "Qual objeto foi usado?",
+        "options": [
+          "Pesa-papel de cristal",
+          "Tesoura cirúrgica",
+          "Abajur de metal"
+        ],
+        "answer": "Pesa-papel de cristal"
+      },
       "reveal": "O cristal se partiu, e a vítima foi encontrada com fragmentos no chão. O objeto era de uso diário da clínica."
     },
     {
       "number": 3,
-      "clues": ["d2"],
-      "question": { "text": "A que horas a secretária saiu da clínica?", "options": ["18h", "17h", "19h30"], "answer": "18h" },
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "A que horas a secretária saiu da clínica?",
+        "options": [
+          "18h",
+          "17h",
+          "19h30"
+        ],
+        "answer": "18h"
+      },
       "reveal": "A agenda mostra a última consulta às 17h, mas a saída da secretária não aparece na portaria. Ela diz que saiu às 18h, sem testemunha."
     },
     {
       "number": 4,
-      "clues": ["d3"],
-      "question": { "text": "Quem gritou com o doutor na sala de espera?", "options": ["Teo Faria", "Isadora Pimentel", "Cléber Ramos"], "answer": "Teo Faria" },
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "Quem gritou com o doutor na sala de espera?",
+        "options": [
+          "Teo Faria",
+          "Isadora Pimentel",
+          "Cléber Ramos"
+        ],
+        "answer": "Teo Faria"
+      },
       "reveal": "Teo saiu às 17h30, e a briga foi por um prontuário que o doutor tinha enviado ao conselho. Ele tinha motivo para raiva, mas não voltou."
     },
     {
       "number": 5,
-      "clues": ["d4"],
-      "question": { "text": "O que estava no sofá da sala de espera?", "options": ["Pasta de prontuários com envelope pardo", "Uma bolsa", "Um jornal"], "answer": "Pasta de prontuários com envelope pardo" },
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "O que estava no sofá da sala de espera?",
+        "options": [
+          "Pasta de prontuários com envelope pardo",
+          "Uma bolsa",
+          "Um jornal"
+        ],
+        "answer": "Pasta de prontuários com envelope pardo"
+      },
       "reveal": "O envelope não tinha remetente, mas as fichas eram de pacientes que tinham recebido ligações. Alguém organizou a lista antes de sair."
     },
     {
       "number": 6,
-      "clues": ["d5"],
-      "question": { "text": "Quem discutiu com Afonso sobre vender parte da clínica?", "options": ["Lívia Gusmão", "Raimundo Sena", "Cléber Ramos"], "answer": "Lívia Gusmão" },
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Quem discutiu com Afonso sobre vender parte da clínica?",
+        "options": [
+          "Lívia Gusmão",
+          "Raimundo Sena",
+          "Cléber Ramos"
+        ],
+        "answer": "Lívia Gusmão"
+      },
       "reveal": "A discussão foi sobre negócios, e a colega diz que não tinha ligação com as fichas dos pacientes. Mas ela também tinha pressa para o negócio."
     },
     {
       "number": 7,
-      "clues": ["d6"],
-      "question": { "text": "Quem desconfiou do médico depois das ligações?", "options": ["Cléber Ramos", "Teo Faria", "Raimundo Sena"], "answer": "Cléber Ramos" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Quem desconfiou do médico depois das ligações?",
+        "options": [
+          "Cléber Ramos",
+          "Teo Faria",
+          "Raimundo Sena"
+        ],
+        "answer": "Cléber Ramos"
+      },
       "reveal": "Cléber ligou para o consultório, mas o doutor não atendeu. Ele afirma que não foi à clínica, e a ligação ficou registrada como não atendida."
     },
     {
       "number": 8,
-      "clues": ["d7"],
-      "question": { "text": "De que telefone partiram as ligações anônimas?", "options": ["Do ramal da clínica", "De celular pessoal", "De um orelhão"], "answer": "Do ramal da clínica" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "De que telefone partiram as ligações anônimas?",
+        "options": [
+          "Do ramal da clínica",
+          "De celular pessoal",
+          "De um orelhão"
+        ],
+        "answer": "Do ramal da clínica"
+      },
       "reveal": "As ligações saíram do ramal da recepção, o que aponta para quem tinha acesso ao sistema da clínica."
     },
     {
       "number": 9,
-      "clues": ["d8"],
-      "question": { "text": "Quanto a paciente Isadora foi chantageada?", "options": ["Oito mil reais", "Oitocentos reais", "Oitenta mil reais"], "answer": "Oito mil reais" },
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "Quanto a paciente Isadora foi chantageada?",
+        "options": [
+          "Oito mil reais",
+          "Oitocentos reais",
+          "Oitenta mil reais"
+        ],
+        "answer": "Oito mil reais"
+      },
       "reveal": "Isadora recusou pagar e a ligação ficou gravada. A voz era de quem trabalhava na recepção e já tinha falado com ela antes."
     },
     {
       "number": 10,
-      "clues": ["d9"],
-      "question": { "text": "Quem assinou a denúncia ao conselho?", "options": ["Afonso Quental", "Lívia Gusmão", "Mônica Leitão"], "answer": "Afonso Quental" },
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Quem assinou a denúncia ao conselho?",
+        "options": [
+          "Afonso Quental",
+          "Lívia Gusmão",
+          "Mônica Leitão"
+        ],
+        "answer": "Afonso Quental"
+      },
       "reveal": "A denúncia foi assinada na quarta-feira, sem nomes, e já estava com o conselho quando a secretária soube que seria afastada."
     },
     {
       "number": 11,
-      "clues": ["d10"],
-      "question": { "text": "Sobre o que a secretária falava com o doutor no corredor?", "options": ["A lista de pacientes", "As férias da equipe", "O estoque de remédios"], "answer": "A lista de pacientes" },
+      "clues": [
+        "d10"
+      ],
+      "question": {
+        "text": "Sobre o que a secretária falava com o doutor no corredor?",
+        "options": [
+          "A lista de pacientes",
+          "As férias da equipe",
+          "O estoque de remédios"
+        ],
+        "answer": "A lista de pacientes"
+      },
       "reveal": "Raimundo ouviu a palavra lista e entendeu que o doutor pretendia entregar os nomes ao conselho. A lista era a prova que faltava."
     },
     {
       "number": 12,
-      "clues": ["d11"],
-      "question": { "text": "Quem retirou a chave do arquivo às 16h?", "options": ["Mônica Leitão", "Afonso Quental", "Lívia Gusmão"], "answer": "Mônica Leitão" },
+      "clues": [
+        "d11"
+      ],
+      "question": {
+        "text": "Quem retirou a chave do arquivo às 16h?",
+        "options": [
+          "Mônica Leitão",
+          "Afonso Quental",
+          "Lívia Gusmão"
+        ],
+        "answer": "Mônica Leitão"
+      },
       "reveal": "A chave foi devolvida às 18h40, depois que a secretária já tinha dito que estava indo embora. O caderno da recepção guarda essa hora."
     },
     {
       "number": 13,
-      "clues": ["d12"],
-      "question": { "text": "Onde a secretária disse ter estado depois das 18h?", "options": ["Em casa", "No consultório", "Na academia"], "answer": "Em casa" },
+      "clues": [
+        "d12"
+      ],
+      "question": {
+        "text": "Onde a secretária disse ter estado depois das 18h?",
+        "options": [
+          "Em casa",
+          "No consultório",
+          "Na academia"
+        ],
+        "answer": "Em casa"
+      },
       "reveal": "Mônica diz que saiu às 18h, mas o caderno mostra a chave devolvida às 18h40, com a porta do arquivo aberta por alguém que não era do atendimento."
     },
     {
       "number": 14,
       "clues": [],
-      "question": { "text": "Quem tinha acesso a todas as fichas do sistema?", "options": ["Mônica Leitão", "Teo Faria", "Raimundo Sena"], "answer": "Mônica Leitão" },
+      "question": {
+        "text": "Quem tinha acesso a todas as fichas do sistema?",
+        "options": [
+          "Mônica Leitão",
+          "Teo Faria",
+          "Raimundo Sena"
+        ],
+        "answer": "Mônica Leitão"
+      },
       "reveal": "Só a recepção tinha acesso a todas as fichas. O doutor só via as que ele mesmo atendia, e a secretária sabia de todos os nomes."
     },
     {
       "number": 15,
       "clues": [],
-      "question": { "text": "Quem entregou as fichas no envelope pardo?", "options": ["Mônica Leitão", "Lívia Gusmão", "Cléber Ramos"], "answer": "Mônica Leitão" },
+      "question": {
+        "text": "Quem entregou as fichas no envelope pardo?",
+        "options": [
+          "Mônica Leitão",
+          "Lívia Gusmão",
+          "Cléber Ramos"
+        ],
+        "answer": "Mônica Leitão"
+      },
       "reveal": "O protocolo de entrega do envelope era da recepção, e a pasta estava com o registro de quem a preparou."
     },
     {
       "number": 16,
       "clues": [],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Chantagem com prontuário", "Briga profissional", "Herança"], "answer": "Chantagem com prontuário" },
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Chantagem com prontuário",
+          "Briga profissional",
+          "Herança"
+        ],
+        "answer": "Chantagem com prontuário"
+      },
       "reveal": "Mônica queria dinheiro dos pacientes com as fichas. Afonso descobriu e ia entregá-la ao conselho, e ela o matou no consultório antes da reunião."
     }
   ],
   "options": {
-    "motives": ["Chantagem com prontuário", "Briga profissional", "Herança", "Dívida de clínica"],
-    "weapons": ["Pesa-papel de cristal", "Tesoura cirúrgica", "Abajur de metal"],
-    "locations": ["Consultório 3", "Sala de espera", "Arquivo de prontuários"]
+    "motives": [
+      "Chantagem com prontuário",
+      "Briga profissional",
+      "Herança",
+      "Dívida de clínica"
+    ],
+    "weapons": [
+      "Pesa-papel de cristal",
+      "Tesoura cirúrgica",
+      "Abajur de metal"
+    ],
+    "locations": [
+      "Consultório 3",
+      "Sala de espera",
+      "Arquivo de prontuários"
+    ]
   },
-  "killer": { "deathText": "Você trancou a porta do arquivo com a chave na mão. O corredor ficou em silêncio, e a última ficha caiu da mesa." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você trancou a porta do arquivo com a chave na mão. O corredor ficou em silêncio, e a última ficha caiu da mesa."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Chantagem com prontuário",

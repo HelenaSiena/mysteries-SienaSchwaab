@@ -1,139 +1,483 @@
 {
   "id": "hard-007",
-  "schema": 3,
+  "schema": 4,
   "level": "hard",
   "title": "Rádio Ponte Nova",
   "synopsis": "O apresentador do programa da manhã foi encontrado na cabine de transmissão, com o som ainda ligado. Havia fitas faltando no arquivo da rádio.",
   "intro": {
-    "text": "Juvenal Pena apresenta o programa da manhã da Rádio Ponte Nova há dezoito anos. Começou como repórter de rua, aprendeu a locução com um mestre da época do rádio de válvulas e chegou à rádio como sócio minoritário. Era conhecido pela voz grave, pelos plantões de notícias da cidade e por perguntar, sem rodeios, o que os políticos não queriam responder no ar.\n\nNa terça-feira, Juvenal avisou a produção que, na quinta, levaria ao ar um material gravado em reuniões de direção, com discussões sobre a dívida da emissora com a prefeitura. A diretoria pediu que o programa não fosse ao ar, e o patrocinador principal ameaçou retirar a verba se o assunto fosse tratado. Juvenal manteve a decisão e pediu ao técnico de som que separasse as fitas.\n\nNa noite de sábado, a cabine de transmissão foi encontrada com o microfone ainda ligado. Juvenal estava caído na cadeira, com a cabeça ferida. O cabo do microfone estava solto no chão, e o arquivo de fitas tinha três gravações a menos do que o registro indicava."
+    "text": "Juvenal Pena apresenta o programa da manhã da Rádio Ponte Nova há dezoito anos. Começou como repórter de rua, aprendeu a locução com um mestre da época do rádio de válvulas e chegou à rádio como sócio minoritário. Era conhecido pela voz grave, pelos plantões de notícias da cidade e por perguntar, sem rodeios, o que os políticos não queriam responder no ar.\n\nNa terça-feira, Juvenal avisou a produção que, na quinta, levaria ao ar um material gravado em reuniões de direção, com discussões sobre a dívida da emissora com a prefeitura. A diretoria pediu que o programa não fosse ao ar, e o patrocinador principal ameaçou retirar a verba se o assunto fosse tratado. Juvenal manteve a decisão e pediu ao técnico de som que separasse as fitas.\n\nNa noite de sábado, a cabine de transmissão foi encontrada com o microfone ainda ligado. Juvenal estava caído na cadeira, com a cabeça ferida. O cabo do microfone estava solto no chão, e o arquivo de fitas tinha três gravações a menos do que o registro indicava.",
+    "scene": {
+      "w": 10,
+      "h": 7,
+      "floor": "carpet",
+      "light": "night",
+      "walls": [],
+      "items": [
+        {
+          "type": "table",
+          "x": 2,
+          "y": 0.5,
+          "w": 6,
+          "h": 2,
+          "label": "mesa de controle"
+        },
+        {
+          "type": "tv",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 1.4,
+          "h": 1.2,
+          "label": "monitor do sinal"
+        },
+        {
+          "type": "paper",
+          "x": 1,
+          "y": 2.6,
+          "w": 1.2,
+          "h": 1.2,
+          "label": "roteiro do programa"
+        },
+        {
+          "type": "chair",
+          "x": 4.5,
+          "y": 3.6,
+          "w": 1.2,
+          "h": 1.2,
+          "label": "cadeira do apresentador"
+        },
+        {
+          "type": "body",
+          "x": 6.5,
+          "y": 4.8,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "apresentador"
+        },
+        {
+          "type": "marker",
+          "x": 7.6,
+          "y": 3.2,
+          "w": 1,
+          "h": 1,
+          "label": "cabo de microfone"
+        },
+        {
+          "type": "box",
+          "x": 8,
+          "y": 5,
+          "w": 1.6,
+          "h": 1.4,
+          "label": "fitas do arquivo"
+        },
+        {
+          "type": "lamp",
+          "x": 9,
+          "y": 0.3,
+          "w": 1,
+          "h": 1,
+          "label": "luz de no ar"
+        },
+        {
+          "type": "door",
+          "side": "left",
+          "y": 4,
+          "w": 1.4,
+          "label": "porta da cabine"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Dilson Prates", "role": "Técnico de som da rádio", "alibi": "Diz que fez a manutenção da mesa às 21h e foi para casa." },
-    { "id": "s2", "name": "Sueli Meireles", "role": "Produtora do programa", "alibi": "Diz que estava na sala de produção, fechando a grade de quinta, até as 22h." },
-    { "id": "s3", "name": "Rogério Vasques", "role": "Sócio da emissora", "alibi": "Diz que jantou com a família das 20h às 23h, num restaurante do centro." },
-    { "id": "s4", "name": "Marta Coutinho", "role": "Locutora do jornal da tarde", "alibi": "Diz que saiu da rádio às 19h e foi para o clube, onde ficou até meia-noite." },
-    { "id": "s5", "name": "Caetano Lobo", "role": "Ouvinte com contrato de colaboração", "alibi": "Diz que estava em casa, ouvindo o programa pelo celular." },
-    { "id": "s6", "name": "Nilda Brito", "role": "Diretora de programação", "alibi": "Diz que estava na reunião de direção, por chamada de vídeo, até as 22h30." }
+    {
+      "id": "s1",
+      "name": "Dilson Prates",
+      "role": "Técnico de som da rádio",
+      "alibi": "Diz que fez a manutenção da mesa às 21h e foi para casa."
+    },
+    {
+      "id": "s2",
+      "name": "Sueli Meireles",
+      "role": "Produtora do programa",
+      "alibi": "Diz que estava na sala de produção, fechando a grade de quinta, até as 22h."
+    },
+    {
+      "id": "s3",
+      "name": "Rogério Vasques",
+      "role": "Sócio da emissora",
+      "alibi": "Diz que jantou com a família das 20h às 23h, num restaurante do centro."
+    },
+    {
+      "id": "s4",
+      "name": "Marta Coutinho",
+      "role": "Locutora do jornal da tarde",
+      "alibi": "Diz que saiu da rádio às 19h e foi para o clube, onde ficou até meia-noite."
+    },
+    {
+      "id": "s5",
+      "name": "Caetano Lobo",
+      "role": "Ouvinte com contrato de colaboração",
+      "alibi": "Diz que estava em casa, ouvindo o programa pelo celular."
+    },
+    {
+      "id": "s6",
+      "name": "Nilda Brito",
+      "role": "Diretora de programação",
+      "alibi": "Diz que estava na reunião de direção, por chamada de vídeo, até as 22h30."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Golpe na têmpora com cabo de microfone grosso. Morte entre 22h e 23h. Sinais de luta leve." },
-    { "id": "d2", "type": "relatorio", "title": "Log do estúdio", "body": "Cabine fechada com o som ligado às 22h10, sem operador registrado na mesa de controle." },
-    { "id": "d3", "type": "depoimento", "title": "Depoimento de Sueli Meireles", "body": "O Juvenal ia revelar no ar, na quinta, a dívida da rádio com a prefeitura. Ele me disse isso na terça, e pediu que eu segurasse o roteiro." },
-    { "id": "d4", "type": "foto", "title": "Cabine de transmissão", "body": "Cabo de microfone enrolado na cadeira, com o plugue arrancado.", "caption": "Cabine, 23h10." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Rogério Vasques", "body": "Eu não queria que ele falasse da prefeitura, mas fui jantar com a família e só voltei para casa depois da meia-noite." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento de Marta Coutinho", "body": "Ouvi o Juvenal discutindo com o Dilson no corredor sobre gravações antigas. Ele dizia que o Dilson tinha passado fitas para alguém de fora." },
-    { "id": "d7", "type": "relatorio", "title": "Registro do arquivo de fitas", "body": "Fitas de gravação das reuniões de direção foram copiadas no sábado, à tarde, com a senha do técnico de som." },
-    { "id": "d8", "type": "depoimento", "title": "Depoimento de Dilson Prates", "body": "Fiz a manutenção da mesa às 21h e fui para casa. Não copiei fita nenhuma e não estava na rádio depois disso." },
-    { "id": "d9", "type": "depoimento", "title": "Depoimento de Caetano Lobo", "body": "Vi um homem de camisa preta saindo pela porta de serviço do estúdio às 22h40, com um cabo enrolado no ombro. Não vi o rosto." },
-    { "id": "d10", "type": "documento", "title": "Contrato de patrocínio", "body": "O patrocinador exigiu que o programa da manhã fosse retirado do ar se houvesse denúncia contra a prefeitura, sob pena de rescisão." },
-    { "id": "d11", "type": "depoimento", "title": "Depoimento de Nilda Brito", "body": "O Juvenal ia apresentar as gravações como prova no programa. Eu aprovei o roteiro sem ouvir o conteúdo das fitas." },
-    { "id": "d12", "type": "relatorio", "title": "Escala da equipe", "body": "Dilson trocou de turno com o operador de sábado, e a troca não foi registrada na recepção da rádio." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Golpe na têmpora com cabo de microfone grosso. Morte entre 22h e 23h. Sinais de luta leve."
+    },
+    {
+      "id": "d2",
+      "type": "relatorio",
+      "title": "Log do estúdio",
+      "body": "Cabine fechada com o som ligado às 22h10, sem operador registrado na mesa de controle."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Sueli Meireles",
+      "body": "O Juvenal ia revelar no ar, na quinta, a dívida da rádio com a prefeitura. Ele me disse isso na terça, e pediu que eu segurasse o roteiro."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Cabine de transmissão",
+      "body": "Cabo de microfone enrolado na cadeira, com o plugue arrancado.",
+      "caption": "Cabine, 23h10."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Rogério Vasques",
+      "body": "Eu não queria que ele falasse da prefeitura, mas fui jantar com a família e só voltei para casa depois da meia-noite."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Marta Coutinho",
+      "body": "Ouvi o Juvenal discutindo com o Dilson no corredor sobre gravações antigas. Ele dizia que o Dilson tinha passado fitas para alguém de fora."
+    },
+    {
+      "id": "d7",
+      "type": "relatorio",
+      "title": "Registro do arquivo de fitas",
+      "body": "Fitas de gravação das reuniões de direção foram copiadas no sábado, à tarde, com a senha do técnico de som."
+    },
+    {
+      "id": "d8",
+      "type": "depoimento",
+      "title": "Depoimento de Dilson Prates",
+      "body": "Fiz a manutenção da mesa às 21h e fui para casa. Não copiei fita nenhuma e não estava na rádio depois disso."
+    },
+    {
+      "id": "d9",
+      "type": "depoimento",
+      "title": "Depoimento de Caetano Lobo",
+      "body": "Vi um homem de camisa preta saindo pela porta de serviço do estúdio às 22h40, com um cabo enrolado no ombro. Não vi o rosto."
+    },
+    {
+      "id": "d10",
+      "type": "documento",
+      "title": "Contrato de patrocínio",
+      "body": "O patrocinador exigiu que o programa da manhã fosse retirado do ar se houvesse denúncia contra a prefeitura, sob pena de rescisão."
+    },
+    {
+      "id": "d11",
+      "type": "depoimento",
+      "title": "Depoimento de Nilda Brito",
+      "body": "O Juvenal ia apresentar as gravações como prova no programa. Eu aprovei o roteiro sem ouvir o conteúdo das fitas."
+    },
+    {
+      "id": "d12",
+      "type": "relatorio",
+      "title": "Escala da equipe",
+      "body": "Dilson trocou de turno com o operador de sábado, e a troca não foi registrada na recepção da rádio."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1"],
-      "question": { "text": "Qual foi a causa da morte?", "options": ["Golpe na cabeça com cabo", "Afogamento", "Eletrocussão"], "answer": "Golpe na cabeça com cabo" },
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Qual foi a causa da morte?",
+        "options": [
+          "Golpe na cabeça com cabo",
+          "Afogamento",
+          "Eletrocussão"
+        ],
+        "answer": "Golpe na cabeça com cabo"
+      },
       "reveal": "O cabo grosso deixou marca circular, e o golpe foi dado com uma mão firme. Juvenal não esperava a agressão e não conseguiu se levantar."
     },
     {
       "number": 2,
-      "clues": ["d4"],
-      "question": { "text": "Qual objeto foi usado?", "options": ["Cabo de microfone", "Haste de pedestal", "Gravador de fita"], "answer": "Cabo de microfone" },
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "Qual objeto foi usado?",
+        "options": [
+          "Cabo de microfone",
+          "Haste de pedestal",
+          "Gravador de fita"
+        ],
+        "answer": "Cabo de microfone"
+      },
       "reveal": "O cabo estava enrolado na cadeira e o plugue arrancado. Quem o usou sabia que ele era pesado o suficiente para o golpe."
     },
     {
       "number": 3,
-      "clues": ["d2"],
-      "question": { "text": "A que horas a cabine foi deixada aberta com o som ligado?", "options": ["22h10", "21h10", "23h30"], "answer": "22h10" },
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "A que horas a cabine foi deixada aberta com o som ligado?",
+        "options": [
+          "22h10",
+          "21h10",
+          "23h30"
+        ],
+        "answer": "22h10"
+      },
       "reveal": "O som ficou ligado, mas não havia operador registrado na mesa. Alguém estava na cabine sem deixar rastro no controle."
     },
     {
       "number": 4,
-      "clues": ["d3"],
-      "question": { "text": "Sobre o que Juvenal ia falar no ar?", "options": ["Dívida da rádio com a prefeitura", "Campanha eleitoral", "Preço dos anúncios"], "answer": "Dívida da rádio com a prefeitura" },
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "Sobre o que Juvenal ia falar no ar?",
+        "options": [
+          "Dívida da rádio com a prefeitura",
+          "Campanha eleitoral",
+          "Preço dos anúncios"
+        ],
+        "answer": "Dívida da rádio com a prefeitura"
+      },
       "reveal": "A denúncia ameaçava o patrocínio e a sobrevivência da emissora. Sueli foi a única a saber do roteiro antes da noite de sábado."
     },
     {
       "number": 5,
-      "clues": ["d5"],
-      "question": { "text": "Quem jantou com a família das 20h às 23h?", "options": ["Rogério Vasques", "Dilson Prates", "Marta Coutinho"], "answer": "Rogério Vasques" },
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Quem jantou com a família das 20h às 23h?",
+        "options": [
+          "Rogério Vasques",
+          "Dilson Prates",
+          "Marta Coutinho"
+        ],
+        "answer": "Rogério Vasques"
+      },
       "reveal": "Rogério tem álibi sólido, mas o plano de Juvenal só dependia de quem controlava as fitas, e não de quem tinha interesse político."
     },
     {
       "number": 6,
-      "clues": ["d6"],
-      "question": { "text": "Sobre o que Juvenal discutia com o técnico no corredor?", "options": ["Gravações antigas", "Escala de trabalho", "Salário"], "answer": "Gravações antigas" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Sobre o que Juvenal discutia com o técnico no corredor?",
+        "options": [
+          "Gravações antigas",
+          "Escala de trabalho",
+          "Salário"
+        ],
+        "answer": "Gravações antigas"
+      },
       "reveal": "Juvenal acusava o técnico de ter passado fitas para alguém de fora da rádio. A locutora ouviu a acusação e não viu o que aconteceu depois."
     },
     {
       "number": 7,
-      "clues": ["d7"],
-      "question": { "text": "Quem usou a senha para copiar as fitas no sábado?", "options": ["Dilson Prates", "Nilda Brito", "Sueli Meireles"], "answer": "Dilson Prates" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Quem usou a senha para copiar as fitas no sábado?",
+        "options": [
+          "Dilson Prates",
+          "Nilda Brito",
+          "Sueli Meireles"
+        ],
+        "answer": "Dilson Prates"
+      },
       "reveal": "A senha era do técnico, e o sistema registra cópias com essa identificação. A cópia foi feita às 15h de sábado."
     },
     {
       "number": 8,
-      "clues": ["d8"],
-      "question": { "text": "O que Dilson disse ter feito às 21h?", "options": ["Manutenção da mesa", "Gravação de vinheta", "Limpeza da cabine"], "answer": "Manutenção da mesa" },
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "O que Dilson disse ter feito às 21h?",
+        "options": [
+          "Manutenção da mesa",
+          "Gravação de vinheta",
+          "Limpeza da cabine"
+        ],
+        "answer": "Manutenção da mesa"
+      },
       "reveal": "Dilson diz que foi embora depois da manutenção, mas o sistema ainda mostra a cabine ligada por mais de uma hora depois disso."
     },
     {
       "number": 9,
-      "clues": ["d9"],
-      "question": { "text": "Quem saiu pela porta de serviço às 22h40?", "options": ["Homem de camisa preta", "Juvenal Pena", "Marta Coutinho"], "answer": "Homem de camisa preta" },
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Quem saiu pela porta de serviço às 22h40?",
+        "options": [
+          "Homem de camisa preta",
+          "Juvenal Pena",
+          "Marta Coutinho"
+        ],
+        "answer": "Homem de camisa preta"
+      },
       "reveal": "Caetano viu o homem com o cabo no ombro, mas não viu o rosto. Ele descreve uma pessoa da altura de um técnico, e não de um político."
     },
     {
       "number": 10,
-      "clues": ["d10"],
-      "question": { "text": "O que o contrato exigia se houvesse denúncia?", "options": ["Retirar o programa do ar", "Pagar multa", "Trocar de emissora"], "answer": "Retirar o programa do ar" },
+      "clues": [
+        "d10"
+      ],
+      "question": {
+        "text": "O que o contrato exigia se houvesse denúncia?",
+        "options": [
+          "Retirar o programa do ar",
+          "Pagar multa",
+          "Trocar de emissora"
+        ],
+        "answer": "Retirar o programa do ar"
+      },
       "reveal": "Com a denúncia, o programa seria cancelado, e Juvenal sabia que perderia o espaço que tinha conquistado em dezoito anos."
     },
     {
       "number": 11,
-      "clues": ["d11"],
-      "question": { "text": "O que a diretora aprovou sem ouvir?", "options": ["O roteiro com as fitas", "O orçamento", "A grade de sábado"], "answer": "O roteiro com as fitas" },
+      "clues": [
+        "d11"
+      ],
+      "question": {
+        "text": "O que a diretora aprovou sem ouvir?",
+        "options": [
+          "O roteiro com as fitas",
+          "O orçamento",
+          "A grade de sábado"
+        ],
+        "answer": "O roteiro com as fitas"
+      },
       "reveal": "Nilda aprovou o roteiro sem ouvir as fitas. A prova seria apresentada no ar, e ela só soube do conteúdo depois da morte."
     },
     {
       "number": 12,
-      "clues": ["d12"],
-      "question": { "text": "Quem trocou de turno com o operador no sábado?", "options": ["Dilson Prates", "Marta Coutinho", "Caetano Lobo"], "answer": "Dilson Prates" },
+      "clues": [
+        "d12"
+      ],
+      "question": {
+        "text": "Quem trocou de turno com o operador no sábado?",
+        "options": [
+          "Dilson Prates",
+          "Marta Coutinho",
+          "Caetano Lobo"
+        ],
+        "answer": "Dilson Prates"
+      },
       "reveal": "A troca não foi registrada na recepção, e o operador de sábado diz que nunca esteve no estúdio naquela noite."
     },
     {
       "number": 13,
       "clues": [],
-      "question": { "text": "Quem tinha a senha do arquivo de fitas?", "options": ["Dilson Prates", "Sueli Meireles", "Caetano Lobo"], "answer": "Dilson Prates" },
+      "question": {
+        "text": "Quem tinha a senha do arquivo de fitas?",
+        "options": [
+          "Dilson Prates",
+          "Sueli Meireles",
+          "Caetano Lobo"
+        ],
+        "answer": "Dilson Prates"
+      },
       "reveal": "Só o técnico tinha a senha do arquivo de fitas e podia fazer cópias sem chamar a atenção da produção."
     },
     {
       "number": 14,
       "clues": [],
-      "question": { "text": "Quem tinha as chaves do estúdio naquela noite?", "options": ["Dilson Prates", "Marta Coutinho", "Nilda Brito"], "answer": "Dilson Prates" },
+      "question": {
+        "text": "Quem tinha as chaves do estúdio naquela noite?",
+        "options": [
+          "Dilson Prates",
+          "Marta Coutinho",
+          "Nilda Brito"
+        ],
+        "answer": "Dilson Prates"
+      },
       "reveal": "O técnico tinha as chaves do estúdio e sabia onde ficava o cabo do microfone, porque a manutenção passava por ali toda semana."
     },
     {
       "number": 15,
       "clues": [],
-      "question": { "text": "Quem ouviu a discussão no corredor?", "options": ["Marta Coutinho", "Rogério Vasques", "Sueli Meireles"], "answer": "Marta Coutinho" },
+      "question": {
+        "text": "Quem ouviu a discussão no corredor?",
+        "options": [
+          "Marta Coutinho",
+          "Rogério Vasques",
+          "Sueli Meireles"
+        ],
+        "answer": "Marta Coutinho"
+      },
       "reveal": "Marta ouviu a discussão e não sabe mais nada. Ela confirma que o técnico estava nervoso, e que a voz dele estava baixa."
     },
     {
       "number": 16,
       "clues": [],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Exposição de segredo", "Briga de audiência", "Herança da rádio"], "answer": "Exposição de segredo" },
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Exposição de segredo",
+          "Briga de audiência",
+          "Herança da rádio"
+        ],
+        "answer": "Exposição de segredo"
+      },
       "reveal": "Dilson havia copiado as fitas para vender a um concorrente. Juvenal ia expô-lo no ar antes que a venda se concluísse, e o técnico o atacou na cabine."
     }
   ],
   "options": {
-    "motives": ["Exposição de segredo", "Briga de audiência", "Dívida de patrocínio", "Herança da rádio"],
-    "weapons": ["Cabo de microfone", "Haste de pedestal", "Gravador de fita"],
-    "locations": ["Cabine de transmissão", "Corredor técnico", "Estúdio de gravação"]
+    "motives": [
+      "Exposição de segredo",
+      "Briga de audiência",
+      "Dívida de patrocínio",
+      "Herança da rádio"
+    ],
+    "weapons": [
+      "Cabo de microfone",
+      "Haste de pedestal",
+      "Gravador de fita"
+    ],
+    "locations": [
+      "Cabine de transmissão",
+      "Corredor técnico",
+      "Estúdio de gravação"
+    ]
   },
-  "killer": { "deathText": "Você entrou na cabine para pegar a última fita. O microfone ficou aberto, e a sua voz foi a última coisa transmitida." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você entrou na cabine para pegar a última fita. O microfone ficou aberto, e a sua voz foi a última coisa transmitida."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Exposição de segredo",

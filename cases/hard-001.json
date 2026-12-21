@@ -1,11 +1,99 @@
 {
   "id": "hard-001",
-  "schema": 3,
+  "schema": 4,
   "level": "hard",
   "title": "Vigília no Farol",
   "synopsis": "O último faroleiro da Ponta Negra foi achado no alto da lanterna, numa noite sem vento. O diário de bordo do farol tinha sumido da estante.",
   "intro": {
-    "text": "Abel Castro tem 66 anos e foi faroleiro da Ponta Negra por trinta e um anos. Subia os 143 degraus da torre todas as tardes para acender a lanterna manualmente, quando o farol ainda era operado pela casa, e não por um painel eletrônico. Anotava cada embarcação que passava, o clima, a visibilidade e os pedidos de socorro, num caderno de capa preta que ele chamava de diário de bordo. Era respeitado pelos pescadores, mas evitado pela companhia de faróis, que o considerava teimoso.\n\nNo início do ano, a companhia anunciou a automatização de todos os faróis da costa. Abel recusou a mudança em três avisos formais e disse que só deixaria a casa depois de entregar o diário à polícia. Ninguém levou a ameaça a sério até a semana passada, quando uma pesquisadora de naufrágios começou a frequentar a vila com perguntas sobre um barco que afundou doze anos antes.\n\nNa noite de sábado, a luz da lanterna ficou apagada por quase uma hora antes de o sobrinho Ivan subir à torre e encontrar o tio no topo da escada, sem vida, com um cabo de aço do mastro enrolado no pescoço. A estante da sala de comando estava vazia, e o diário não estava em lugar nenhum."
+    "text": "Abel Castro tem 66 anos e foi faroleiro da Ponta Negra por trinta e um anos. Subia os 143 degraus da torre todas as tardes para acender a lanterna manualmente, quando o farol ainda era operado pela casa, e não por um painel eletrônico. Anotava cada embarcação que passava, o clima, a visibilidade e os pedidos de socorro, num caderno de capa preta que ele chamava de diário de bordo. Era respeitado pelos pescadores, mas evitado pela companhia de faróis, que o considerava teimoso.\n\nNo início do ano, a companhia anunciou a automatização de todos os faróis da costa. Abel recusou a mudança em três avisos formais e disse que só deixaria a casa depois de entregar o diário à polícia. Ninguém levou a ameaça a sério até a semana passada, quando uma pesquisadora de naufrágios começou a frequentar a vila com perguntas sobre um barco que afundou doze anos antes.\n\nNa noite de sábado, a luz da lanterna ficou apagada por quase uma hora antes de o sobrinho Ivan subir à torre e encontrar o tio no topo da escada, sem vida, com um cabo de aço do mastro enrolado no pescoço. A estante da sala de comando estava vazia, e o diário não estava em lugar nenhum.",
+    "scene": {
+      "w": 8,
+      "h": 8,
+      "floor": "stone",
+      "light": "night",
+      "walls": [],
+      "items": [
+        {
+          "type": "stairs",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 1.5,
+          "h": 5,
+          "label": "escada de ferro"
+        },
+        {
+          "type": "shelf",
+          "x": 6.2,
+          "y": 2.2,
+          "w": 1.5,
+          "h": 0.8,
+          "label": "estante do diário"
+        },
+        {
+          "type": "rack",
+          "x": 5.4,
+          "y": 0.4,
+          "w": 2.4,
+          "h": 1.4,
+          "label": "suporte de chaves com gancho vazio"
+        },
+        {
+          "type": "lamp",
+          "x": 3.5,
+          "y": 3.5,
+          "w": 1,
+          "h": 1,
+          "label": "lâmpada da lanterna"
+        },
+        {
+          "type": "body",
+          "x": 3.6,
+          "y": 5.2,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "faroleiro",
+          "rot": 10
+        },
+        {
+          "type": "key",
+          "x": 6.5,
+          "y": 0.8,
+          "w": 0.6,
+          "h": 0.6,
+          "label": "chave da lanterna"
+        },
+        {
+          "type": "marker",
+          "x": 2,
+          "y": 6,
+          "w": 1,
+          "h": 1,
+          "label": "cabo de aço"
+        },
+        {
+          "type": "footprints",
+          "points": [
+            [
+              5,
+              6.5
+            ],
+            [
+              3.8,
+              6.2
+            ]
+          ],
+          "label": "pegadas"
+        },
+        {
+          "type": "window",
+          "side": "top",
+          "x": 4,
+          "w": 1.5,
+          "label": "janela da lanterna",
+          "open": true
+        }
+      ]
+    }
   },
   "suspects": [
     {

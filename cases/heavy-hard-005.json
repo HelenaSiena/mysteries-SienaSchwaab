@@ -1,11 +1,100 @@
 {
   "id": "heavy-hard-005",
-  "schema": 3,
+  "schema": 4,
   "level": "heavy-hard",
   "title": "Usina Vale Azul",
   "synopsis": "O engenheiro-chefe de uma usina hidrelétrica foi encontrado na sala de controle, durante uma manutenção de rotina. Um relatório ambiental havia sido refeito naquela semana.",
   "intro": {
-    "text": "Ernani Lacerda tem 61 anos e dirige a operação da Usina Vale Azul há dezesseis anos. Formou-se em engenharia civil e passou a carreira entre barragens, turbinas e comportas, sempre cuidando para que as paradas de manutenção fossem registradas com rigor. Era respeitado pelos operadores, que diziam que ele podia ouvir uma máquina fora do ritmo antes de qualquer alarme soar.\n\nNo último mês, a usina passou por uma inspeção do órgão ambiental, após relatos de manchas oleosas no rio abaixo da barragem. A equipe de operação apresentou relatórios de manutenção das válvulas de pressão, e Ernani assinou o documento final. Dias depois, ele percebeu que alguns registros tinham sido refeitos com horários que não batiam com o painel de controle.\n\nNa madrugada de quinta-feira, durante a troca de uma válvula de pressão, a equipe de turno encontrou Ernani caído na sala de controle, com ferimentos na cabeça causados por um fragmento de metal da própria válvula. O painel de pressão mostrava um vazamento registrado e apagado. A polícia pediu os cadernos de turno e os registros do sistema, e a usina foi parada para perícia."
+    "text": "Ernani Lacerda tem 61 anos e dirige a operação da Usina Vale Azul há dezesseis anos. Formou-se em engenharia civil e passou a carreira entre barragens, turbinas e comportas, sempre cuidando para que as paradas de manutenção fossem registradas com rigor. Era respeitado pelos operadores, que diziam que ele podia ouvir uma máquina fora do ritmo antes de qualquer alarme soar.\n\nNo último mês, a usina passou por uma inspeção do órgão ambiental, após relatos de manchas oleosas no rio abaixo da barragem. A equipe de operação apresentou relatórios de manutenção das válvulas de pressão, e Ernani assinou o documento final. Dias depois, ele percebeu que alguns registros tinham sido refeitos com horários que não batiam com o painel de controle.\n\nNa madrugada de quinta-feira, durante a troca de uma válvula de pressão, a equipe de turno encontrou Ernani caído na sala de controle, com ferimentos na cabeça causados por um fragmento de metal da própria válvula. O painel de pressão mostrava um vazamento registrado e apagado. A polícia pediu os cadernos de turno e os registros do sistema, e a usina foi parada para perícia.",
+    "scene": {
+      "w": 14,
+      "h": 8,
+      "floor": "tile",
+      "light": "night",
+      "walls": [],
+      "items": [
+        {
+          "type": "desk",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 5,
+          "h": 2,
+          "label": "painel de controle"
+        },
+        {
+          "type": "tv",
+          "x": 6,
+          "y": 0.4,
+          "w": 3,
+          "h": 1.2,
+          "label": "tela do painel"
+        },
+        {
+          "type": "chair",
+          "x": 1.5,
+          "y": 3.2,
+          "w": 1.2,
+          "h": 1.2,
+          "label": "cadeira do operador"
+        },
+        {
+          "type": "spill",
+          "x": 4,
+          "y": 4.5,
+          "w": 3,
+          "h": 2,
+          "label": "óleo no piso",
+          "color": "#3b3420"
+        },
+        {
+          "type": "marker",
+          "x": 5,
+          "y": 4.8,
+          "w": 1,
+          "h": 1,
+          "label": "válvula de pressão"
+        },
+        {
+          "type": "body",
+          "x": 7.5,
+          "y": 4.4,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "engenheiro-chefe"
+        },
+        {
+          "type": "rack",
+          "x": 10,
+          "y": 0.5,
+          "w": 3,
+          "h": 1.4,
+          "label": "suporte de ferramentas com vaga vazia"
+        },
+        {
+          "type": "key",
+          "x": 1,
+          "y": 6,
+          "w": 0.6,
+          "h": 0.6,
+          "label": "chave de comando"
+        },
+        {
+          "type": "lamp",
+          "x": 12.5,
+          "y": 6,
+          "w": 1,
+          "h": 1,
+          "label": "luz de emergência"
+        },
+        {
+          "type": "door",
+          "side": "right",
+          "y": 4,
+          "w": 1.6,
+          "label": "porta da sala"
+        }
+      ]
+    }
   },
   "suspects": [
     {

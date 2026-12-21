@@ -1,87 +1,340 @@
 {
   "id": "medium-002",
-  "schema": 3,
+  "schema": 4,
   "level": "medium",
   "title": "Cabine Nº 3",
   "synopsis": "O projecionista foi encontrado morto na cabine do festival, depois da última sessão. A lata do filme raro tinha sumido do cofre.",
   "intro": {
-    "text": "Edgar Tavares trabalhou quarenta anos como projecionista do Cine Serra, o cinema mais antigo da região. Conhecia cada projetor da casa pelo barulho, e foi ele quem restaurou as cópias de três filmes que hoje estão nas listas de cinéfilos. Era casado, não tinha filhos, e costumava dizer que cuidava dos filmes como quem cuida de cartas antigas.\n\nNa noite de sexta-feira, o Festival Cine Serra exibiu a última sessão às 21h30, com o filme A Noite do Farol, de 1958, cuja única lata original pertencia ao acervo do festival. Edgar subiu à cabine às 21h50 com a lata na mão, como determinava o protocolo para projeção de filmes de nitrato. Quando o zelador fez a ronda às 23h, encontrou Edgar caído na cabine número três, sem vida.\n\nA lata original não estava mais no cofre da curadoria, e no lugar havia uma cópia de baixa qualidade. A direção do festival pediu discrição, mas a notícia já circulava entre colecionadores antes do amanhecer."
+    "text": "Edgar Tavares trabalhou quarenta anos como projecionista do Cine Serra, o cinema mais antigo da região. Conhecia cada projetor da casa pelo barulho, e foi ele quem restaurou as cópias de três filmes que hoje estão nas listas de cinéfilos. Era casado, não tinha filhos, e costumava dizer que cuidava dos filmes como quem cuida de cartas antigas.\n\nNa noite de sexta-feira, o Festival Cine Serra exibiu a última sessão às 21h30, com o filme A Noite do Farol, de 1958, cuja única lata original pertencia ao acervo do festival. Edgar subiu à cabine às 21h50 com a lata na mão, como determinava o protocolo para projeção de filmes de nitrato. Quando o zelador fez a ronda às 23h, encontrou Edgar caído na cabine número três, sem vida.\n\nA lata original não estava mais no cofre da curadoria, e no lugar havia uma cópia de baixa qualidade. A direção do festival pediu discrição, mas a notícia já circulava entre colecionadores antes do amanhecer.",
+    "scene": {
+      "w": 8,
+      "h": 6,
+      "floor": "concrete",
+      "light": "dim",
+      "walls": [],
+      "items": [
+        {
+          "type": "table",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 3,
+          "h": 1.4,
+          "label": "mesa do projetor"
+        },
+        {
+          "type": "box",
+          "x": 5,
+          "y": 0.5,
+          "w": 1.5,
+          "h": 1.2,
+          "label": "latas de filme"
+        },
+        {
+          "type": "rack",
+          "x": 0.5,
+          "y": 3.5,
+          "w": 2.5,
+          "h": 1.4,
+          "label": "suporte de carretéis com vaga vazia"
+        },
+        {
+          "type": "safe",
+          "x": 6,
+          "y": 3.8,
+          "w": 1.6,
+          "h": 1.4,
+          "label": "cofre aberto"
+        },
+        {
+          "type": "blood",
+          "x": 2.8,
+          "y": 2.8,
+          "w": 2,
+          "h": 2,
+          "label": "sangue no piso"
+        },
+        {
+          "type": "body",
+          "x": 3.2,
+          "y": 3.2,
+          "w": 1.2,
+          "h": 2.4,
+          "label": "projecionista",
+          "rot": 90
+        },
+        {
+          "type": "marker",
+          "x": 3.6,
+          "y": 0.8,
+          "w": 1,
+          "h": 1,
+          "label": "carretel de metal"
+        },
+        {
+          "type": "window",
+          "side": "top",
+          "x": 6,
+          "w": 1.6,
+          "label": "janela de projeção"
+        },
+        {
+          "type": "door",
+          "side": "right",
+          "y": 4,
+          "w": 1.4,
+          "label": "porta da cabine"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Sérgio Amaral", "role": "Diretor do festival", "alibi": "Diz que jantou com patrocinadores até as 22h e foi para o hotel." },
-    { "id": "s2", "name": "Helena Pires", "role": "Curadora do acervo", "alibi": "Diz que conferiu o acervo com o zelador até as 21h e foi embora." },
-    { "id": "s3", "name": "Duarte Lins", "role": "Crítico de cinema convidado", "alibi": "Diz que assistiu à sessão e foi direto para o hotel." },
-    { "id": "s4", "name": "Rosana Faria", "role": "Bilheteira", "alibi": "Diz que fechou a bilheteria às 22h e saiu pela porta da frente." },
-    { "id": "s5", "name": "Gil Matias", "role": "Técnico de som", "alibi": "Diz que desligou o projetor às 21h40 e foi embora para o hotel." }
+    {
+      "id": "s1",
+      "name": "Sérgio Amaral",
+      "role": "Diretor do festival",
+      "alibi": "Diz que jantou com patrocinadores até as 22h e foi para o hotel."
+    },
+    {
+      "id": "s2",
+      "name": "Helena Pires",
+      "role": "Curadora do acervo",
+      "alibi": "Diz que conferiu o acervo com o zelador até as 21h e foi embora."
+    },
+    {
+      "id": "s3",
+      "name": "Duarte Lins",
+      "role": "Crítico de cinema convidado",
+      "alibi": "Diz que assistiu à sessão e foi direto para o hotel."
+    },
+    {
+      "id": "s4",
+      "name": "Rosana Faria",
+      "role": "Bilheteira",
+      "alibi": "Diz que fechou a bilheteria às 22h e saiu pela porta da frente."
+    },
+    {
+      "id": "s5",
+      "name": "Gil Matias",
+      "role": "Técnico de som",
+      "alibi": "Diz que desligou o projetor às 21h40 e foi embora para o hotel."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo do legista", "body": "Golpe na nuca com peça metálica pesada. Morte entre 22h e 23h." },
-    { "id": "d2", "type": "depoimento", "title": "Depoimento de Rosana Faria", "body": "Vi o Edgar subir para a cabine às 21h50, com a lata do filme na mão. Ele nunca subia sem a lata quando era filme de nitrato." },
-    { "id": "d3", "type": "relatorio", "title": "Caixa-forte da curadoria", "body": "A lata original do filme saiu do cofre às 22h10. No lugar, havia uma cópia de baixa qualidade, com o número de inventário trocado." },
-    { "id": "d4", "type": "foto", "title": "Cabine nº 3", "body": "Carretel de metal no chão, com sangue e uma marca de luva de pano.", "caption": "Cabine, 23h15." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Duarte Lins", "body": "Ouvi o Sérgio falando com o Gil sobre uma lata de nitrato que ninguém mais deveria tocar, enquanto esperávamos a sessão." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento de Gil Matias", "body": "Desliguei o projetor às 21h40 e fui embora. O Sérgio me pediu a chave da cabine na semana passada, e eu dei." },
-    { "id": "d7", "type": "documento", "title": "Pedido da curadoria", "body": "Helena pediu por escrito a restauração da cópia de A Noite do Farol, e a direção recusou no dia 3. Ela deixou o protesto registrado." },
-    { "id": "d8", "type": "documento", "title": "Dívida registrada", "body": "Sérgio Amaral devia R$ 300 mil à produtora do filme, com vencimento marcado para o fim do mês. O documento foi achado no escritório da direção." },
-    { "id": "d9", "type": "relatorio", "title": "Mensagem de Sérgio a um colecionador", "body": "Enviada às 19h de sexta: 'Tenho a lata. Você paga quando eu avisar, e ninguém precisa saber de onde veio.'" }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo do legista",
+      "body": "Golpe na nuca com peça metálica pesada. Morte entre 22h e 23h."
+    },
+    {
+      "id": "d2",
+      "type": "depoimento",
+      "title": "Depoimento de Rosana Faria",
+      "body": "Vi o Edgar subir para a cabine às 21h50, com a lata do filme na mão. Ele nunca subia sem a lata quando era filme de nitrato."
+    },
+    {
+      "id": "d3",
+      "type": "relatorio",
+      "title": "Caixa-forte da curadoria",
+      "body": "A lata original do filme saiu do cofre às 22h10. No lugar, havia uma cópia de baixa qualidade, com o número de inventário trocado."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Cabine nº 3",
+      "body": "Carretel de metal no chão, com sangue e uma marca de luva de pano.",
+      "caption": "Cabine, 23h15."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Duarte Lins",
+      "body": "Ouvi o Sérgio falando com o Gil sobre uma lata de nitrato que ninguém mais deveria tocar, enquanto esperávamos a sessão."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Gil Matias",
+      "body": "Desliguei o projetor às 21h40 e fui embora. O Sérgio me pediu a chave da cabine na semana passada, e eu dei."
+    },
+    {
+      "id": "d7",
+      "type": "documento",
+      "title": "Pedido da curadoria",
+      "body": "Helena pediu por escrito a restauração da cópia de A Noite do Farol, e a direção recusou no dia 3. Ela deixou o protesto registrado."
+    },
+    {
+      "id": "d8",
+      "type": "documento",
+      "title": "Dívida registrada",
+      "body": "Sérgio Amaral devia R$ 300 mil à produtora do filme, com vencimento marcado para o fim do mês. O documento foi achado no escritório da direção."
+    },
+    {
+      "id": "d9",
+      "type": "relatorio",
+      "title": "Mensagem de Sérgio a um colecionador",
+      "body": "Enviada às 19h de sexta: 'Tenho a lata. Você paga quando eu avisar, e ninguém precisa saber de onde veio.'"
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1", "d4"],
-      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Carretel de metal", "Extintor", "Tesoura de projeção"], "answer": "Carretel de metal" },
+      "clues": [
+        "d1",
+        "d4"
+      ],
+      "question": {
+        "text": "Qual objeto foi usado no crime?",
+        "options": [
+          "Carretel de metal",
+          "Extintor",
+          "Tesoura de projeção"
+        ],
+        "answer": "Carretel de metal"
+      },
       "reveal": "A marca de luva de pano é da equipe de manutenção, mas o golpe foi dado por alguém que sabia onde o carretel ficava guardado."
     },
     {
       "number": 2,
-      "clues": ["d2"],
-      "question": { "text": "A que horas Edgar subiu para a cabine?", "options": ["21h50", "22h10", "21h40"], "answer": "21h50" },
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "A que horas Edgar subiu para a cabine?",
+        "options": [
+          "21h50",
+          "22h10",
+          "21h40"
+        ],
+        "answer": "21h50"
+      },
       "reveal": "Edgar levava a lata do filme, e não a cópia. Ele sabia que a lata original estava fora do cofre naquela noite."
     },
     {
       "number": 3,
-      "clues": ["d3"],
-      "question": { "text": "O que sumiu do cofre?", "options": ["Lata original do filme", "Chave da cabine", "Contrato de seguro"], "answer": "Lata original do filme" },
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "O que sumiu do cofre?",
+        "options": [
+          "Lata original do filme",
+          "Chave da cabine",
+          "Contrato de seguro"
+        ],
+        "answer": "Lata original do filme"
+      },
       "reveal": "A cópia deixada no lugar tem o número de inventário trocado. Só quem conferia o acervo sabia da numeração."
     },
     {
       "number": 4,
-      "clues": ["d6"],
-      "question": { "text": "Quem pediu a chave da cabine na semana anterior?", "options": ["Sérgio Amaral", "Helena Pires", "Duarte Lins"], "answer": "Sérgio Amaral" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Quem pediu a chave da cabine na semana anterior?",
+        "options": [
+          "Sérgio Amaral",
+          "Helena Pires",
+          "Duarte Lins"
+        ],
+        "answer": "Sérgio Amaral"
+      },
       "reveal": "Gil entregou a chave sem perguntar para quê. A cabine ficou com acesso para quem tinha a chave da direção."
     },
     {
       "number": 5,
-      "clues": ["d7"],
-      "question": { "text": "Quem pediu a restauração da cópia do filme?", "options": ["Helena Pires", "Sérgio Amaral", "Rosana Faria"], "answer": "Helena Pires" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Quem pediu a restauração da cópia do filme?",
+        "options": [
+          "Helena Pires",
+          "Sérgio Amaral",
+          "Rosana Faria"
+        ],
+        "answer": "Helena Pires"
+      },
       "reveal": "A direção recusou o pedido de Helena. Ela tinha motivo para querer o filme, mas não tinha como abrir o cofre sem a combinação."
     },
     {
       "number": 6,
-      "clues": ["d5"],
-      "question": { "text": "Quem falou sobre a lata de nitrato com Gil?", "options": ["Sérgio Amaral", "Helena Pires", "Edgar Tavares"], "answer": "Sérgio Amaral" },
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Quem falou sobre a lata de nitrato com Gil?",
+        "options": [
+          "Sérgio Amaral",
+          "Helena Pires",
+          "Edgar Tavares"
+        ],
+        "answer": "Sérgio Amaral"
+      },
       "reveal": "A conversa aconteceu antes da sessão começar. A lata de nitrato era justamente a que Edgar carregava para a cabine."
     },
     {
       "number": 7,
-      "clues": ["d8"],
-      "question": { "text": "Quem tinha uma dívida com a produtora do filme?", "options": ["Sérgio Amaral", "Duarte Lins", "Gil Matias"], "answer": "Sérgio Amaral" },
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "Quem tinha uma dívida com a produtora do filme?",
+        "options": [
+          "Sérgio Amaral",
+          "Duarte Lins",
+          "Gil Matias"
+        ],
+        "answer": "Sérgio Amaral"
+      },
       "reveal": "A dívida foi registrada no escritório da direção, e a lata valia mais do que a dívida no mercado de colecionadores."
     },
     {
       "number": 8,
-      "clues": ["d9"],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Roubo de cópia rara", "Briga antiga", "Herança"], "answer": "Roubo de cópia rara" },
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Roubo de cópia rara",
+          "Briga antiga",
+          "Herança"
+        ],
+        "answer": "Roubo de cópia rara"
+      },
       "reveal": "A mensagem confirma que a lata estava com quem queria vendê-la em segredo. Edgar descobriu o plano quando foi buscar a lata para a sessão."
     }
   ],
   "options": {
-    "motives": ["Roubo de cópia rara", "Briga antiga", "Herança", "Vingança de curadoria"],
-    "weapons": ["Carretel de metal", "Extintor", "Tesoura de projeção"],
-    "locations": ["Cabine de projeção", "Caixa-forte da curadoria", "Sala de exibição"]
+    "motives": [
+      "Roubo de cópia rara",
+      "Briga antiga",
+      "Herança",
+      "Vingança de curadoria"
+    ],
+    "weapons": [
+      "Carretel de metal",
+      "Extintor",
+      "Tesoura de projeção"
+    ],
+    "locations": [
+      "Cabine de projeção",
+      "Caixa-forte da curadoria",
+      "Sala de exibição"
+    ]
   },
-  "killer": { "deathText": "Você subiu à cabine com a lata na mão. O projetor ficou ligado, e a última imagem foi a luz no fim do corredor." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você subiu à cabine com a lata na mão. O projetor ficou ligado, e a última imagem foi a luz no fim do corredor."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Roubo de cópia rara",

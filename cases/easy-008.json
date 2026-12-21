@@ -1,59 +1,245 @@
 {
   "id": "easy-008",
-  "schema": 3,
+  "schema": 4,
   "level": "easy",
   "title": "Quadra Vazia",
   "synopsis": "O professor de educação física foi encontrado trancado no depósito da quadra, depois do treino da equipe de vôlei.",
   "intro": {
-    "text": "Nilo Batista dá aulas de educação física no Colégio Santa Clara há quinze anos. Começou como professor substituto e ganhou o apelido de Nilo da Quadra porque conhecia cada aluno pelo nome e organizava os torneios do colégio sem pedir ajuda à direção. Era o professor preferido dos alunos do fundamental.\n\nNa quinta-feira, depois do treino da equipe de vôlei, Nilo disse à técnica que voltaria à quadra para guardar o material. A zeladora fez a última ronda às 19h e encontrou o depósito trancado. Quando a porta foi aberta, o professor estava lá dentro, sem vida, com uma corda de salto enrolada no pescoço.\n\nO colégio tinha um torneio interno com verba de três mil reais, e Nilo era o responsável pela inscrição das equipes. A diretoria, por sua vez, estava com a verba em revisão, e os professores comentavam que a decisão sairia na semana seguinte."
+    "text": "Nilo Batista dá aulas de educação física no Colégio Santa Clara há quinze anos. Começou como professor substituto e ganhou o apelido de Nilo da Quadra porque conhecia cada aluno pelo nome e organizava os torneios do colégio sem pedir ajuda à direção. Era o professor preferido dos alunos do fundamental.\n\nNa quinta-feira, depois do treino da equipe de vôlei, Nilo disse à técnica que voltaria à quadra para guardar o material. A zeladora fez a última ronda às 19h e encontrou o depósito trancado. Quando a porta foi aberta, o professor estava lá dentro, sem vida, com uma corda de salto enrolada no pescoço.\n\nO colégio tinha um torneio interno com verba de três mil reais, e Nilo era o responsável pela inscrição das equipes. A diretoria, por sua vez, estava com a verba em revisão, e os professores comentavam que a decisão sairia na semana seguinte.",
+    "scene": {
+      "w": 10,
+      "h": 7,
+      "floor": "concrete",
+      "light": "dim",
+      "walls": [],
+      "items": [
+        {
+          "type": "shelf",
+          "x": 0.3,
+          "y": 0.3,
+          "w": 2,
+          "h": 5.5,
+          "label": "prateleira de bolas"
+        },
+        {
+          "type": "box",
+          "x": 2.5,
+          "y": 4,
+          "w": 2,
+          "h": 1.5,
+          "label": "caixas de bolas"
+        },
+        {
+          "type": "marker",
+          "x": 5,
+          "y": 4.6,
+          "w": 1,
+          "h": 1,
+          "label": "cone de treino"
+        },
+        {
+          "type": "body",
+          "x": 5.2,
+          "y": 2,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "professor caído"
+        },
+        {
+          "type": "bag",
+          "x": 2.6,
+          "y": 1.2,
+          "w": 1.6,
+          "h": 1,
+          "label": "sacola de coletes"
+        },
+        {
+          "type": "key",
+          "x": 8.6,
+          "y": 5,
+          "w": 0.6,
+          "h": 0.6,
+          "label": "chave"
+        },
+        {
+          "type": "window",
+          "side": "top",
+          "x": 7.8,
+          "w": 1.6,
+          "label": "basculante"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 6.2,
+          "w": 1.4,
+          "label": "porta trancada por fora",
+          "locked": true
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Heloísa Aranha", "role": "Diretora", "alibi": "Diz que saiu do colégio às 18h30 para uma reunião com pais." },
-    { "id": "s2", "name": "Gustavo Leal", "role": "Professor de matemática", "alibi": "Diz que estava corrigindo provas na sala dos professores até as 19h." },
-    { "id": "s3", "name": "Paula Quintão", "role": "Técnica da equipe de vôlei", "alibi": "Diz que levou as alunas para casa de van às 18h." },
-    { "id": "s4", "name": "Adílson Ferraz", "role": "Zelador", "alibi": "Diz que trancou o portão às 19h e não entrou na quadra." }
+    {
+      "id": "s1",
+      "name": "Heloísa Aranha",
+      "role": "Diretora",
+      "alibi": "Diz que saiu do colégio às 18h30 para uma reunião com pais."
+    },
+    {
+      "id": "s2",
+      "name": "Gustavo Leal",
+      "role": "Professor de matemática",
+      "alibi": "Diz que estava corrigindo provas na sala dos professores até as 19h."
+    },
+    {
+      "id": "s3",
+      "name": "Paula Quintão",
+      "role": "Técnica da equipe de vôlei",
+      "alibi": "Diz que levou as alunas para casa de van às 18h."
+    },
+    {
+      "id": "s4",
+      "name": "Adílson Ferraz",
+      "role": "Zelador",
+      "alibi": "Diz que trancou o portão às 19h e não entrou na quadra."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Estrangulamento com corda de borracha. Morte entre 18h30 e 19h15. Sem sinais de defesa." },
-    { "id": "d2", "type": "depoimento", "title": "Depoimento de Gustavo Leal", "body": "Vi a diretora descer para a quadra por volta das 18h40. Ela disse que ia pegar um documento com o Nilo." },
-    { "id": "d3", "type": "relatorio", "title": "Aviso de reunião", "body": "A reunião de pais citada pela diretoria foi cancelada às 17h. Havia aviso no mural da sala dos professores." },
-    { "id": "d4", "type": "depoimento", "title": "Depoimento de Paula Quintão", "body": "O Nilo andava dizendo que a diretoria estava tirando a verba do torneio dele. Era briga antiga, desde o ano passado." },
-    { "id": "d5", "type": "foto", "title": "Depósito da quadra", "body": "Bolas e cones espalhados, corda de salto enrolada no pescoço do professor. Trava da porta por fora.", "caption": "Depósito, 19h30." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento de Adílson Ferraz", "body": "Vi uma senhora de tailleur indo para o depósito. Pensei que fosse ver o material de atletismo." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Estrangulamento com corda de borracha. Morte entre 18h30 e 19h15. Sem sinais de defesa."
+    },
+    {
+      "id": "d2",
+      "type": "depoimento",
+      "title": "Depoimento de Gustavo Leal",
+      "body": "Vi a diretora descer para a quadra por volta das 18h40. Ela disse que ia pegar um documento com o Nilo."
+    },
+    {
+      "id": "d3",
+      "type": "relatorio",
+      "title": "Aviso de reunião",
+      "body": "A reunião de pais citada pela diretoria foi cancelada às 17h. Havia aviso no mural da sala dos professores."
+    },
+    {
+      "id": "d4",
+      "type": "depoimento",
+      "title": "Depoimento de Paula Quintão",
+      "body": "O Nilo andava dizendo que a diretoria estava tirando a verba do torneio dele. Era briga antiga, desde o ano passado."
+    },
+    {
+      "id": "d5",
+      "type": "foto",
+      "title": "Depósito da quadra",
+      "body": "Bolas e cones espalhados, corda de salto enrolada no pescoço do professor. Trava da porta por fora.",
+      "caption": "Depósito, 19h30."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Adílson Ferraz",
+      "body": "Vi uma senhora de tailleur indo para o depósito. Pensei que fosse ver o material de atletismo."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1", "d5"],
-      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Corda de salto", "Apito de metal", "Bola de basquete"], "answer": "Corda de salto" },
+      "clues": [
+        "d1",
+        "d5"
+      ],
+      "question": {
+        "text": "Qual objeto foi usado no crime?",
+        "options": [
+          "Corda de salto",
+          "Apito de metal",
+          "Bola de basquete"
+        ],
+        "answer": "Corda de salto"
+      },
       "reveal": "A corda foi enrolada com um nó de escoteiro, o mesmo nó que os alunos aprendem nas aulas de atividades ao ar livre."
     },
     {
       "number": 2,
-      "clues": ["d2", "d3"],
-      "question": { "text": "Quem disse que havia reunião de pais naquela noite?", "options": ["Heloísa Aranha", "Gustavo Leal", "Paula Quintão"], "answer": "Heloísa Aranha" },
+      "clues": [
+        "d2",
+        "d3"
+      ],
+      "question": {
+        "text": "Quem disse que havia reunião de pais naquela noite?",
+        "options": [
+          "Heloísa Aranha",
+          "Gustavo Leal",
+          "Paula Quintão"
+        ],
+        "answer": "Heloísa Aranha"
+      },
       "reveal": "A reunião de pais foi cancelada às 17h, e o aviso ficou no mural. Quem falou em reunião não tinha lido o aviso, ou sabia que a reunião não existia."
     },
     {
       "number": 3,
-      "clues": ["d4"],
-      "question": { "text": "Quem disputava a verba do torneio com o professor?", "options": ["Heloísa Aranha", "Paula Quintão", "Gustavo Leal"], "answer": "Heloísa Aranha" },
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "Quem disputava a verba do torneio com o professor?",
+        "options": [
+          "Heloísa Aranha",
+          "Paula Quintão",
+          "Gustavo Leal"
+        ],
+        "answer": "Heloísa Aranha"
+      },
       "reveal": "A verba do torneio estava sendo transferida para outro departamento, e a decisão final era da diretoria."
     },
     {
       "number": 4,
-      "clues": ["d6"],
-      "question": { "text": "Quem foi visto indo para o depósito, de tailleur?", "options": ["Heloísa Aranha", "Paula Quintão", "Gustavo Leal"], "answer": "Heloísa Aranha" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Quem foi visto indo para o depósito, de tailleur?",
+        "options": [
+          "Heloísa Aranha",
+          "Paula Quintão",
+          "Gustavo Leal"
+        ],
+        "answer": "Heloísa Aranha"
+      },
       "reveal": "O zelador viu apenas as costas da pessoa. Ele lembra que era uma mulher de tailleur, andando com pressa."
     }
   ],
   "options": {
-    "motives": ["Vingança antiga", "Dívida de jogo", "Herança", "Briga por verba"],
-    "weapons": ["Corda de salto", "Apito de metal", "Bola de basquete"],
-    "locations": ["Depósito da quadra", "Sala dos professores", "Portão da escola"]
+    "motives": [
+      "Vingança antiga",
+      "Dívida de jogo",
+      "Herança",
+      "Briga por verba"
+    ],
+    "weapons": [
+      "Corda de salto",
+      "Apito de metal",
+      "Bola de basquete"
+    ],
+    "locations": [
+      "Depósito da quadra",
+      "Sala dos professores",
+      "Portão da escola"
+    ]
   },
-  "killer": { "deathText": "Você foi até o depósito para pegar o material. A porta bateu, e o barulho das bolas caindo foi a última coisa." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você foi até o depósito para pegar o material. A porta bateu, e o barulho das bolas caindo foi a última coisa."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Vingança antiga",

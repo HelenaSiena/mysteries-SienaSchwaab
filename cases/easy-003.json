@@ -1,60 +1,253 @@
 {
   "id": "easy-003",
-  "schema": 3,
+  "schema": 4,
   "level": "easy",
   "title": "A Festa dos Setenta",
   "synopsis": "Dona Amélia passou mal no próprio aniversário, bem na mesa de frutas do jardim. O copo estava com a marca da família.",
   "intro": {
-    "text": "Dona Amélia Teixeira completou setenta anos num sábado de fevereiro, com festa no jardim da casa de Itaipava, onde morava desde que se casou, há quarenta e seis anos. Ela comandava a família com mãos firmes e um caderno de anotações sobre cada herdeiro. Ninguém discutia com ela em público, mas todos sabiam que ela escrevia o que ouvia.\n\nÀs 21h, Dona Amélia pediu licença a um grupo de convidados e foi até a mesa de frutas, onde havia uma jarra de suco de laranja. Pouco depois, passou mal diante de todos e morreu antes da chegada do socorro. A festa continuou por mais uma hora, até que a polícia pediu que todos ficassem no salão.\n\nO advogado da família, Doutor Osvaldo Frade, confirmou que Dona Amélia tinha procurado o escritório na semana anterior. Ele não disse, de imediato, o que ela queria."
+    "text": "Dona Amélia Teixeira completou setenta anos num sábado de fevereiro, com festa no jardim da casa de Itaipava, onde morava desde que se casou, há quarenta e seis anos. Ela comandava a família com mãos firmes e um caderno de anotações sobre cada herdeiro. Ninguém discutia com ela em público, mas todos sabiam que ela escrevia o que ouvia.\n\nÀs 21h, Dona Amélia pediu licença a um grupo de convidados e foi até a mesa de frutas, onde havia uma jarra de suco de laranja. Pouco depois, passou mal diante de todos e morreu antes da chegada do socorro. A festa continuou por mais uma hora, até que a polícia pediu que todos ficassem no salão.\n\nO advogado da família, Doutor Osvaldo Frade, confirmou que Dona Amélia tinha procurado o escritório na semana anterior. Ele não disse, de imediato, o que ela queria.",
+    "scene": {
+      "w": 12,
+      "h": 8,
+      "floor": "grass",
+      "light": "dim",
+      "walls": [],
+      "items": [
+        {
+          "type": "rug",
+          "x": 3.5,
+          "y": 2,
+          "w": 5,
+          "h": 3,
+          "label": "toalha branca"
+        },
+        {
+          "type": "table",
+          "x": 4,
+          "y": 2.5,
+          "w": 4,
+          "h": 2,
+          "label": "mesa de frutas"
+        },
+        {
+          "type": "glass",
+          "x": 5.2,
+          "y": 2.8,
+          "w": 0.6,
+          "h": 0.6,
+          "label": "copo com suco"
+        },
+        {
+          "type": "chair",
+          "x": 8.4,
+          "y": 2.6,
+          "w": 1,
+          "h": 1,
+          "label": "cadeira"
+        },
+        {
+          "type": "tree",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 2,
+          "h": 2,
+          "label": "árvore"
+        },
+        {
+          "type": "lamp",
+          "x": 10.5,
+          "y": 0.5,
+          "w": 1,
+          "h": 1,
+          "label": "luminária"
+        },
+        {
+          "type": "plant",
+          "x": 10.2,
+          "y": 6,
+          "w": 1.5,
+          "h": 1.5,
+          "label": "vasos"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 2,
+          "w": 1.6,
+          "label": "porta da cozinha"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Paulo Teixeira", "role": "Genro, casado com a filha", "alibi": "Diz que estava na churrasqueira com os convidados o tempo todo." },
-    { "id": "s2", "name": "Carla Teixeira", "role": "Filha", "alibi": "Diz que ficou no salão de festas cuidando dos convidados." },
-    { "id": "s3", "name": "Doutor Osvaldo Frade", "role": "Advogado da família", "alibi": "Diz que foi embora às 21h, depois de entregar um papel à aniversariante." },
-    { "id": "s4", "name": "Joana Prates", "role": "Copeira da casa", "alibi": "Diz que serviu as bebidas no jardim até as 22h." }
+    {
+      "id": "s1",
+      "name": "Paulo Teixeira",
+      "role": "Genro, casado com a filha",
+      "alibi": "Diz que estava na churrasqueira com os convidados o tempo todo."
+    },
+    {
+      "id": "s2",
+      "name": "Carla Teixeira",
+      "role": "Filha",
+      "alibi": "Diz que ficou no salão de festas cuidando dos convidados."
+    },
+    {
+      "id": "s3",
+      "name": "Doutor Osvaldo Frade",
+      "role": "Advogado da família",
+      "alibi": "Diz que foi embora às 21h, depois de entregar um papel à aniversariante."
+    },
+    {
+      "id": "s4",
+      "name": "Joana Prates",
+      "role": "Copeira da casa",
+      "alibi": "Diz que serviu as bebidas no jardim até as 22h."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo toxicológico", "body": "Veneno de rato encontrado no suco de laranja. Dose suficiente para matar em poucos minutos." },
-    { "id": "d2", "type": "depoimento", "title": "Depoimento de Joana Prates", "body": "Preparei a jarra às 20h50. Ela ficou na mesa da churrasqueira, ao lado da mesa de frutas, até a senhora pedir o copo." },
-    { "id": "d3", "type": "relatorio", "title": "Registro de compra", "body": "Veneno de rato comprado na sexta-feira, num depósito de Itaipava, com o cartão de uma empresa de dedetização que funciona no escritório da família." },
-    { "id": "d4", "type": "depoimento", "title": "Depoimento de Carla Teixeira", "body": "Meu marido estava na churrasqueira, mas saiu uns minutos para ligar para o escritório. Não sei se foi às 21h." },
-    { "id": "d5", "type": "documento", "title": "Novo testamento", "body": "Assinado na terça-feira. Retira a parte da filha e deixa a casa de praia para o genro." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento do Doutor Osvaldo", "body": "Eu levei o papel. Dona Amélia disse que ia mudar tudo e que não contaria para a filha. Fui embora às 21h." },
-    { "id": "d7", "type": "foto", "title": "Mesa de frutas", "body": "Copo de vidro com resto de suco, derrubado sobre a toalha branca.", "caption": "Jardim dos fundos, 21h40." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo toxicológico",
+      "body": "Veneno de rato encontrado no suco de laranja. Dose suficiente para matar em poucos minutos."
+    },
+    {
+      "id": "d2",
+      "type": "depoimento",
+      "title": "Depoimento de Joana Prates",
+      "body": "Preparei a jarra às 20h50. Ela ficou na mesa da churrasqueira, ao lado da mesa de frutas, até a senhora pedir o copo."
+    },
+    {
+      "id": "d3",
+      "type": "relatorio",
+      "title": "Registro de compra",
+      "body": "Veneno de rato comprado na sexta-feira, num depósito de Itaipava, com o cartão de uma empresa de dedetização que funciona no escritório da família."
+    },
+    {
+      "id": "d4",
+      "type": "depoimento",
+      "title": "Depoimento de Carla Teixeira",
+      "body": "Meu marido estava na churrasqueira, mas saiu uns minutos para ligar para o escritório. Não sei se foi às 21h."
+    },
+    {
+      "id": "d5",
+      "type": "documento",
+      "title": "Novo testamento",
+      "body": "Assinado na terça-feira. Retira a parte da filha e deixa a casa de praia para o genro."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento do Doutor Osvaldo",
+      "body": "Eu levei o papel. Dona Amélia disse que ia mudar tudo e que não contaria para a filha. Fui embora às 21h."
+    },
+    {
+      "id": "d7",
+      "type": "foto",
+      "title": "Mesa de frutas",
+      "body": "Copo de vidro com resto de suco, derrubado sobre a toalha branca.",
+      "caption": "Jardim dos fundos, 21h40."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1", "d7"],
-      "question": { "text": "Qual foi o veneno usado?", "options": ["Veneno de rato", "Chumbinho", "Soda cáustica"], "answer": "Veneno de rato" },
+      "clues": [
+        "d1",
+        "d7"
+      ],
+      "question": {
+        "text": "Qual foi o veneno usado?",
+        "options": [
+          "Veneno de rato",
+          "Chumbinho",
+          "Soda cáustica"
+        ],
+        "answer": "Veneno de rato"
+      },
       "reveal": "O veneno foi colocado num copo só, e não na jarra inteira. O copo era da mesa de frutas, reservado à aniversariante."
     },
     {
       "number": 2,
-      "clues": ["d2", "d4"],
-      "question": { "text": "Quem esteve perto da mesa de frutas entre 21h e 21h30?", "options": ["Paulo Teixeira", "Carla Teixeira", "Joana Prates"], "answer": "Paulo Teixeira" },
+      "clues": [
+        "d2",
+        "d4"
+      ],
+      "question": {
+        "text": "Quem esteve perto da mesa de frutas entre 21h e 21h30?",
+        "options": [
+          "Paulo Teixeira",
+          "Carla Teixeira",
+          "Joana Prates"
+        ],
+        "answer": "Paulo Teixeira"
+      },
       "reveal": "A jarra ficou sem vigilância por quase meia hora, bem na hora em que Dona Amélia foi buscar o copo."
     },
     {
       "number": 3,
-      "clues": ["d3", "d5"],
-      "question": { "text": "Quem ganhava com a mudança no testamento?", "options": ["Carla Teixeira", "Paulo Teixeira", "Joana Prates"], "answer": "Paulo Teixeira" },
+      "clues": [
+        "d3",
+        "d5"
+      ],
+      "question": {
+        "text": "Quem ganhava com a mudança no testamento?",
+        "options": [
+          "Carla Teixeira",
+          "Paulo Teixeira",
+          "Joana Prates"
+        ],
+        "answer": "Paulo Teixeira"
+      },
       "reveal": "A compra do veneno usou o cartão do escritório da família, que o genro administrava. O novo testamento deixa a casa de praia para ele."
     },
     {
       "number": 4,
-      "clues": ["d6"],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Testamento alterado", "Ciúme antigo", "Dívida de jogo", "Vingança de família"], "answer": "Testamento alterado" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Testamento alterado",
+          "Ciúme antigo",
+          "Dívida de jogo",
+          "Vingança de família"
+        ],
+        "answer": "Testamento alterado"
+      },
       "reveal": "O advogado confirma que Dona Amélia pediu sigilo. Só o escritório e a família sabiam da mudança, e a filha foi deixada de fora."
     }
   ],
   "options": {
-    "motives": ["Testamento alterado", "Ciúme antigo", "Dívida de jogo", "Vingança de família"],
-    "weapons": ["Veneno de rato", "Chumbinho", "Soda cáustica"],
-    "locations": ["Jardim dos fundos", "Cozinha", "Salão de festas"]
+    "motives": [
+      "Testamento alterado",
+      "Ciúme antigo",
+      "Dívida de jogo",
+      "Vingança de família"
+    ],
+    "weapons": [
+      "Veneno de rato",
+      "Chumbinho",
+      "Soda cáustica"
+    ],
+    "locations": [
+      "Jardim dos fundos",
+      "Cozinha",
+      "Salão de festas"
+    ]
   },
-  "killer": { "deathText": "Você pegou o copo que não era seu. A festa continuou, e ninguém percebeu que você já não estava bem." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você pegou o copo que não era seu. A festa continuou, e ninguém percebeu que você já não estava bem."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Testamento alterado",

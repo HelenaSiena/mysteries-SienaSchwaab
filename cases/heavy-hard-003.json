@@ -1,172 +1,585 @@
 {
   "id": "heavy-hard-003",
-  "schema": 3,
+  "schema": 4,
   "level": "heavy-hard",
   "title": "Herdeiros do Castelo",
   "synopsis": "O patriarca de uma família antiga foi encontrado na biblioteca do castelo, junto a um pergaminho que ele pretendia desmascarar na festa de domingo.",
   "intro": {
-    "text": "Fausto Almeida tem 81 anos e é o último herdeiro de uma família que construiu o Castelo Almeida, na serra, no fim do século XIX. O castelo tem quarenta cômodos, uma torre com vista para o vale e uma biblioteca com mais de dez mil volumes, muitos deles com anotações da família. Fausto passou a vida tentando preservar o patrimônio, mesmo quando as dívidas cresceram e a fazenda precisou ser colocada à venda.\n\nNos últimos meses, o sobrinho-neto Lorenzo, advogado da família, ganhou a confiança de Fausto ao organizar o inventário e reunir documentos antigos. Lorenzo apresentou uma carta de 1834 que, segundo ele, comprovava um título de conde ligado à família, um título necessário para que o patrimônio não fosse leiloado. Fausto aceitou a carta por algum tempo, mas começou a desconfiar quando a historiadora Yolanda Peixe pediu para examinar o papel.\n\nNa noite da véspera da festa de domingo, a biblioteca do castelo foi aberta com a chave do acervo. Às 21h, o caseiro Bernardo viu o corpo do patriarca caído entre as estantes, com a espada de cerimônia sobre a mesa e um pergaminho aberto ao lado. A família foi reunida no salão, e a polícia pediu que ninguém saísse do castelo até o fim da perícia."
+    "text": "Fausto Almeida tem 81 anos e é o último herdeiro de uma família que construiu o Castelo Almeida, na serra, no fim do século XIX. O castelo tem quarenta cômodos, uma torre com vista para o vale e uma biblioteca com mais de dez mil volumes, muitos deles com anotações da família. Fausto passou a vida tentando preservar o patrimônio, mesmo quando as dívidas cresceram e a fazenda precisou ser colocada à venda.\n\nNos últimos meses, o sobrinho-neto Lorenzo, advogado da família, ganhou a confiança de Fausto ao organizar o inventário e reunir documentos antigos. Lorenzo apresentou uma carta de 1834 que, segundo ele, comprovava um título de conde ligado à família, um título necessário para que o patrimônio não fosse leiloado. Fausto aceitou a carta por algum tempo, mas começou a desconfiar quando a historiadora Yolanda Peixe pediu para examinar o papel.\n\nNa noite da véspera da festa de domingo, a biblioteca do castelo foi aberta com a chave do acervo. Às 21h, o caseiro Bernardo viu o corpo do patriarca caído entre as estantes, com a espada de cerimônia sobre a mesa e um pergaminho aberto ao lado. A família foi reunida no salão, e a polícia pediu que ninguém saísse do castelo até o fim da perícia.",
+    "scene": {
+      "w": 14,
+      "h": 8,
+      "floor": "wood",
+      "light": "dim",
+      "walls": [],
+      "items": [
+        {
+          "type": "shelf",
+          "x": 0.3,
+          "y": 0.3,
+          "w": 1.8,
+          "h": 7,
+          "label": "estantes de livros"
+        },
+        {
+          "type": "table",
+          "x": 5,
+          "y": 2,
+          "w": 4,
+          "h": 2,
+          "label": "mesa de carvalho"
+        },
+        {
+          "type": "spill",
+          "x": 9.5,
+          "y": 5.2,
+          "w": 2,
+          "h": 1.5,
+          "label": "vinho derramado",
+          "color": "#6b1b2e"
+        },
+        {
+          "type": "paper",
+          "x": 5.4,
+          "y": 2.4,
+          "w": 1.4,
+          "h": 1.2,
+          "label": "pergaminho aberto"
+        },
+        {
+          "type": "marker",
+          "x": 8.3,
+          "y": 2.4,
+          "w": 1,
+          "h": 1,
+          "label": "espada de cerimônia"
+        },
+        {
+          "type": "body",
+          "x": 3.5,
+          "y": 5.4,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "patriarca"
+        },
+        {
+          "type": "chair",
+          "x": 7,
+          "y": 4.5,
+          "w": 1,
+          "h": 1,
+          "label": "cadeira"
+        },
+        {
+          "type": "box",
+          "x": 11,
+          "y": 5,
+          "w": 2.5,
+          "h": 2,
+          "label": "barril de vinho"
+        },
+        {
+          "type": "lamp",
+          "x": 12.5,
+          "y": 0.4,
+          "w": 1,
+          "h": 1,
+          "label": "candelabro"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 10,
+          "w": 1.6,
+          "label": "porta da biblioteca"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Lorenzo Almeida", "role": "Advogado da família e sobrinho-neto", "alibi": "Diz que entrou na biblioteca às 20h45 para pegar o pergaminho da família e que o tio já estava morto." },
-    { "id": "s2", "name": "Clotilde Almeida", "role": "Filha do patriarca", "alibi": "Diz que estava no quarto, com a porta trancada, até as 22h." },
-    { "id": "s3", "name": "Hélio Castanho", "role": "Administrador da fazenda", "alibi": "Diz que estava na sala de contas, revisando a venda das terras, até as 21h30." },
-    { "id": "s4", "name": "Irmã Benedita", "role": "Governanta do castelo", "alibi": "Diz que entregou a chave do acervo às 20h40 e foi dormir no anexo." },
-    { "id": "s5", "name": "Rui Galvão", "role": "Historiador convidado", "alibi": "Diz que estava na sala de leitura, do outro lado do corredor, anotando documentos." },
-    { "id": "s6", "name": "Yolanda Peixe", "role": "Antiquária que examinou o pergaminho", "alibi": "Diz que estava no hotel da vila e só chegou ao castelo na manhã seguinte." },
-    { "id": "s7", "name": "Bernardo Fonseca", "role": "Caseiro", "alibi": "Diz que fazia a ronda do jardim e só entrou no castelo quando viu a luz da biblioteca." }
+    {
+      "id": "s1",
+      "name": "Lorenzo Almeida",
+      "role": "Advogado da família e sobrinho-neto",
+      "alibi": "Diz que entrou na biblioteca às 20h45 para pegar o pergaminho da família e que o tio já estava morto."
+    },
+    {
+      "id": "s2",
+      "name": "Clotilde Almeida",
+      "role": "Filha do patriarca",
+      "alibi": "Diz que estava no quarto, com a porta trancada, até as 22h."
+    },
+    {
+      "id": "s3",
+      "name": "Hélio Castanho",
+      "role": "Administrador da fazenda",
+      "alibi": "Diz que estava na sala de contas, revisando a venda das terras, até as 21h30."
+    },
+    {
+      "id": "s4",
+      "name": "Irmã Benedita",
+      "role": "Governanta do castelo",
+      "alibi": "Diz que entregou a chave do acervo às 20h40 e foi dormir no anexo."
+    },
+    {
+      "id": "s5",
+      "name": "Rui Galvão",
+      "role": "Historiador convidado",
+      "alibi": "Diz que estava na sala de leitura, do outro lado do corredor, anotando documentos."
+    },
+    {
+      "id": "s6",
+      "name": "Yolanda Peixe",
+      "role": "Antiquária que examinou o pergaminho",
+      "alibi": "Diz que estava no hotel da vila e só chegou ao castelo na manhã seguinte."
+    },
+    {
+      "id": "s7",
+      "name": "Bernardo Fonseca",
+      "role": "Caseiro",
+      "alibi": "Diz que fazia a ronda do jardim e só entrou no castelo quando viu a luz da biblioteca."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Golpe na têmpora com lâmina de espada de cerimônia. Morte entre 21h e 22h. A lâmina tinha óleo de móveis, mantida limpa pelo proprietário." },
-    { "id": "d2", "type": "relatorio", "title": "Registro da biblioteca", "body": "A porta da biblioteca foi destrancada às 20h50 com a chave do acervo, que a governanta tinha entregue ao advogado às 20h40." },
-    { "id": "d3", "type": "depoimento", "title": "Depoimento de Clotilde Almeida", "body": "O pai me disse que o Lorenzo tinha levado um documento antigo para um historiador, e que o título de conde era falso. Ele falou isso sem nervosismo." },
-    { "id": "d4", "type": "foto", "title": "Biblioteca", "body": "Espada de cerimônia sobre a mesa de carvalho, com um pergaminho aberto e um selo de cera quebrado ao lado.", "caption": "Biblioteca, 22h05." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Rui Galvão", "body": "Recebi do Lorenzo uma cópia de uma carta de 1834 que comprovava o título. Não verifiquei a tinta, porque ele estava com pressa para o inventário." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento de Yolanda Peixe", "body": "A tinta do pergaminho é do século XX, e o selo foi tirado de outro documento. Eu alertei o Lorenzo na semana passada, por escrito." },
-    { "id": "d7", "type": "depoimento", "title": "Depoimento de Hélio Castanho", "body": "O velho Fausto me pediu para vender a fazenda para cobrir as dívidas, mas o Lorenzo se opôs e disse que o título bastava para salvar tudo." },
-    { "id": "d8", "type": "relatorio", "title": "Registro de herança", "body": "O testamento vigente deixa o castelo para Clotilde. O título de conde era a condição para que o patrimônio não fosse leiloado, segundo a cláusula do inventário." },
-    { "id": "d9", "type": "depoimento", "title": "Depoimento de Irmã Benedita", "body": "Ouvi o Fausto dizer ao Lorenzo que ia desmascarar o título na festa de domingo, diante de todos os parentes da família." },
-    { "id": "d10", "type": "documento", "title": "Carta de Fausto a Rui Galvão", "body": "Não aceito o título. Se o Lorenzo trouxe uma cópia, ela é falsa, e eu vou dizer isso publicamente, com a família presente." },
-    { "id": "d11", "type": "depoimento", "title": "Depoimento de Bernardo Fonseca", "body": "Vi o doutor Lorenzo subir a escada da torre às 20h30, com uma pasta de couro. Ele voltou sem a pasta, quase às 21h, e foi para o salão." },
-    { "id": "d12", "type": "relatorio", "title": "Entrega da chave do acervo", "body": "Chave do acervo entregue pela governanta ao advogado às 20h40, para conferência do inventário, com assinatura no livro da casa." },
-    { "id": "d13", "type": "depoimento", "title": "Depoimento de Lorenzo Almeida", "body": "Eu fui à biblioteca às 20h45 para pegar o pergaminho de família, mas o tio já estava morto quando cheguei. Saí e não toquei na espada." },
-    { "id": "d14", "type": "foto", "title": "Torre do castelo", "body": "Pasta de couro escondida atrás de um barril de vinho, com uma cópia do selo de cera dentro.", "caption": "Torre, 0h10." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Golpe na têmpora com lâmina de espada de cerimônia. Morte entre 21h e 22h. A lâmina tinha óleo de móveis, mantida limpa pelo proprietário."
+    },
+    {
+      "id": "d2",
+      "type": "relatorio",
+      "title": "Registro da biblioteca",
+      "body": "A porta da biblioteca foi destrancada às 20h50 com a chave do acervo, que a governanta tinha entregue ao advogado às 20h40."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Clotilde Almeida",
+      "body": "O pai me disse que o Lorenzo tinha levado um documento antigo para um historiador, e que o título de conde era falso. Ele falou isso sem nervosismo."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Biblioteca",
+      "body": "Espada de cerimônia sobre a mesa de carvalho, com um pergaminho aberto e um selo de cera quebrado ao lado.",
+      "caption": "Biblioteca, 22h05."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Rui Galvão",
+      "body": "Recebi do Lorenzo uma cópia de uma carta de 1834 que comprovava o título. Não verifiquei a tinta, porque ele estava com pressa para o inventário."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Yolanda Peixe",
+      "body": "A tinta do pergaminho é do século XX, e o selo foi tirado de outro documento. Eu alertei o Lorenzo na semana passada, por escrito."
+    },
+    {
+      "id": "d7",
+      "type": "depoimento",
+      "title": "Depoimento de Hélio Castanho",
+      "body": "O velho Fausto me pediu para vender a fazenda para cobrir as dívidas, mas o Lorenzo se opôs e disse que o título bastava para salvar tudo."
+    },
+    {
+      "id": "d8",
+      "type": "relatorio",
+      "title": "Registro de herança",
+      "body": "O testamento vigente deixa o castelo para Clotilde. O título de conde era a condição para que o patrimônio não fosse leiloado, segundo a cláusula do inventário."
+    },
+    {
+      "id": "d9",
+      "type": "depoimento",
+      "title": "Depoimento de Irmã Benedita",
+      "body": "Ouvi o Fausto dizer ao Lorenzo que ia desmascarar o título na festa de domingo, diante de todos os parentes da família."
+    },
+    {
+      "id": "d10",
+      "type": "documento",
+      "title": "Carta de Fausto a Rui Galvão",
+      "body": "Não aceito o título. Se o Lorenzo trouxe uma cópia, ela é falsa, e eu vou dizer isso publicamente, com a família presente."
+    },
+    {
+      "id": "d11",
+      "type": "depoimento",
+      "title": "Depoimento de Bernardo Fonseca",
+      "body": "Vi o doutor Lorenzo subir a escada da torre às 20h30, com uma pasta de couro. Ele voltou sem a pasta, quase às 21h, e foi para o salão."
+    },
+    {
+      "id": "d12",
+      "type": "relatorio",
+      "title": "Entrega da chave do acervo",
+      "body": "Chave do acervo entregue pela governanta ao advogado às 20h40, para conferência do inventário, com assinatura no livro da casa."
+    },
+    {
+      "id": "d13",
+      "type": "depoimento",
+      "title": "Depoimento de Lorenzo Almeida",
+      "body": "Eu fui à biblioteca às 20h45 para pegar o pergaminho de família, mas o tio já estava morto quando cheguei. Saí e não toquei na espada."
+    },
+    {
+      "id": "d14",
+      "type": "foto",
+      "title": "Torre do castelo",
+      "body": "Pasta de couro escondida atrás de um barril de vinho, com uma cópia do selo de cera dentro.",
+      "caption": "Torre, 0h10."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1"],
-      "question": { "text": "Qual foi a causa da morte?", "options": ["Golpe com lâmina de espada", "Queda da escada da torre", "Envenenamento por vinho"], "answer": "Golpe com lâmina de espada" },
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Qual foi a causa da morte?",
+        "options": [
+          "Golpe com lâmina de espada",
+          "Queda da escada da torre",
+          "Envenenamento por vinho"
+        ],
+        "answer": "Golpe com lâmina de espada"
+      },
       "reveal": "O golpe veio de frente, e o óleo na lâmina mostra que a espada era mantida limpa pelo próprio dono, o que restringe quem a manipulava."
     },
     {
       "number": 2,
       "clues": [],
-      "question": { "text": "Qual objeto foi usado?", "options": ["Espada de cerimônia", "Candelabro de prata", "Atiçador de lareira"], "answer": "Espada de cerimônia" },
+      "question": {
+        "text": "Qual objeto foi usado?",
+        "options": [
+          "Espada de cerimônia",
+          "Candelabro de prata",
+          "Atiçador de lareira"
+        ],
+        "answer": "Espada de cerimônia"
+      },
       "reveal": "A espada estava exposta sobre a mesa, como peça de museu, e não foi buscada de outra sala pelo agressor."
     },
     {
       "number": 3,
-      "clues": ["d2"],
-      "question": { "text": "Quem tinha a chave do acervo naquela noite?", "options": ["Lorenzo Almeida", "Clotilde Almeida", "Irmã Benedita"], "answer": "Lorenzo Almeida" },
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "Quem tinha a chave do acervo naquela noite?",
+        "options": [
+          "Lorenzo Almeida",
+          "Clotilde Almeida",
+          "Irmã Benedita"
+        ],
+        "answer": "Lorenzo Almeida"
+      },
       "reveal": "A governanta entregou a chave ao advogado às 20h40, e a porta da biblioteca foi destrancada dez minutos depois."
     },
     {
       "number": 4,
-      "clues": ["d12"],
-      "question": { "text": "A que horas a chave foi entregue ao advogado?", "options": ["20h40", "20h", "21h30"], "answer": "20h40" },
+      "clues": [
+        "d12"
+      ],
+      "question": {
+        "text": "A que horas a chave foi entregue ao advogado?",
+        "options": [
+          "20h40",
+          "20h",
+          "21h30"
+        ],
+        "answer": "20h40"
+      },
       "reveal": "A entrega foi feita para o inventário, o que dava ao advogado uma razão oficial para estar com a chave naquela noite."
     },
     {
       "number": 5,
-      "clues": ["d11"],
-      "question": { "text": "Para onde o advogado subiu com a pasta?", "options": ["Torre", "Biblioteca", "Adega"], "answer": "Torre" },
+      "clues": [
+        "d11"
+      ],
+      "question": {
+        "text": "Para onde o advogado subiu com a pasta?",
+        "options": [
+          "Torre",
+          "Biblioteca",
+          "Adega"
+        ],
+        "answer": "Torre"
+      },
       "reveal": "Bernardo viu o advogado subir a torre com a pasta e voltar sem ela, quase às 21h. A pasta não era da biblioteca."
     },
     {
       "number": 6,
-      "clues": ["d14"],
-      "question": { "text": "Onde estava a pasta de couro?", "options": ["Atrás de um barril de vinho na torre", "Na biblioteca", "No carro do advogado"], "answer": "Atrás de um barril de vinho na torre" },
+      "clues": [
+        "d14"
+      ],
+      "question": {
+        "text": "Onde estava a pasta de couro?",
+        "options": [
+          "Atrás de um barril de vinho na torre",
+          "Na biblioteca",
+          "No carro do advogado"
+        ],
+        "answer": "Atrás de um barril de vinho na torre"
+      },
       "reveal": "A pasta tinha uma cópia do selo de cera, que combinava com o selo quebrado sobre a mesa da biblioteca."
     },
     {
       "number": 7,
-      "clues": ["d4"],
-      "question": { "text": "Que objeto estava sobre a mesa da biblioteca?", "options": ["Espada de cerimônia", "Livro de registros", "Garrafa de vinho"], "answer": "Espada de cerimônia" },
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "Que objeto estava sobre a mesa da biblioteca?",
+        "options": [
+          "Espada de cerimônia",
+          "Livro de registros",
+          "Garrafa de vinho"
+        ],
+        "answer": "Espada de cerimônia"
+      },
       "reveal": "O pergaminho aberto e o selo quebrado estavam ao lado da espada, como se alguém tivesse feito uma comparação antes do golpe."
     },
     {
       "number": 8,
-      "clues": ["d3"],
-      "question": { "text": "O que o patriarca dizia sobre o título?", "options": ["Que era falso", "Que era verdadeiro", "Que era caro"], "answer": "Que era falso" },
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "O que o patriarca dizia sobre o título?",
+        "options": [
+          "Que era falso",
+          "Que era verdadeiro",
+          "Que era caro"
+        ],
+        "answer": "Que era falso"
+      },
       "reveal": "Fausto tinha dúvidas sobre o documento desde a semana anterior e havia dito à filha que ia desmascarar o título."
     },
     {
       "number": 9,
-      "clues": ["d5"],
-      "question": { "text": "Quem entregou a cópia da carta de 1834 a Rui?", "options": ["Lorenzo Almeida", "Clotilde Almeida", "Hélio Castanho"], "answer": "Lorenzo Almeida" },
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Quem entregou a cópia da carta de 1834 a Rui?",
+        "options": [
+          "Lorenzo Almeida",
+          "Clotilde Almeida",
+          "Hélio Castanho"
+        ],
+        "answer": "Lorenzo Almeida"
+      },
       "reveal": "Rui não verificou a tinta porque o advogado tinha pressa. A carta chegou de forma apressada, com um pedido de sigilo."
     },
     {
       "number": 10,
-      "clues": ["d6"],
-      "question": { "text": "De que século é a tinta do pergaminho?", "options": ["Século XX", "Século XIX", "Século XVIII"], "answer": "Século XX" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "De que século é a tinta do pergaminho?",
+        "options": [
+          "Século XX",
+          "Século XIX",
+          "Século XVIII"
+        ],
+        "answer": "Século XX"
+      },
       "reveal": "A tinta e o selo não combinam com 1834. Yolanda alertou Lorenzo por escrito antes da festa, e ele não respondeu."
     },
     {
       "number": 11,
-      "clues": ["d7"],
-      "question": { "text": "O que o administrador queria vender?", "options": ["A fazenda", "O castelo", "A biblioteca"], "answer": "A fazenda" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "O que o administrador queria vender?",
+        "options": [
+          "A fazenda",
+          "O castelo",
+          "A biblioteca"
+        ],
+        "answer": "A fazenda"
+      },
       "reveal": "Hélio conta que o patriarca queria vender a fazenda para cobrir dívidas, e que Lorenzo se opôs usando o título como argumento."
     },
     {
       "number": 12,
-      "clues": ["d8"],
-      "question": { "text": "Quem herda o castelo pelo testamento vigente?", "options": ["Clotilde Almeida", "Lorenzo Almeida", "Irmã Benedita"], "answer": "Clotilde Almeida" },
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "Quem herda o castelo pelo testamento vigente?",
+        "options": [
+          "Clotilde Almeida",
+          "Lorenzo Almeida",
+          "Irmã Benedita"
+        ],
+        "answer": "Clotilde Almeida"
+      },
       "reveal": "O título era a condição para que o patrimônio não fosse leiloado. Pelo testamento, Lorenzo não herdava o castelo, mas dependia do título para controlar o inventário."
     },
     {
       "number": 13,
-      "clues": ["d9"],
-      "question": { "text": "Onde Fausto pretendia desmascarar o título?", "options": ["Na festa de domingo", "No conselho", "Na imprensa"], "answer": "Na festa de domingo" },
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Onde Fausto pretendia desmascarar o título?",
+        "options": [
+          "Na festa de domingo",
+          "No conselho",
+          "Na imprensa"
+        ],
+        "answer": "Na festa de domingo"
+      },
       "reveal": "A governanta ouviu a ameaça, feita diante de toda a família. Lorenzo sabia que o tempo estava acabando."
     },
     {
       "number": 14,
-      "clues": ["d10"],
-      "question": { "text": "O que Fausto escreveu a Rui sobre a cópia?", "options": ["Que a cópia era falsa", "Que aceitava o título", "Que venderia o castelo"], "answer": "Que a cópia era falsa" },
+      "clues": [
+        "d10"
+      ],
+      "question": {
+        "text": "O que Fausto escreveu a Rui sobre a cópia?",
+        "options": [
+          "Que a cópia era falsa",
+          "Que aceitava o título",
+          "Que venderia o castelo"
+        ],
+        "answer": "Que a cópia era falsa"
+      },
       "reveal": "A carta confirma que Fausto já sabia do documento falso e pretendia dizer isso publicamente, diante da família reunida."
     },
     {
       "number": 15,
-      "clues": ["d13"],
-      "question": { "text": "Que horas Lorenzo disse ter entrado na biblioteca?", "options": ["20h45", "21h30", "22h"], "answer": "20h45" },
+      "clues": [
+        "d13"
+      ],
+      "question": {
+        "text": "Que horas Lorenzo disse ter entrado na biblioteca?",
+        "options": [
+          "20h45",
+          "21h30",
+          "22h"
+        ],
+        "answer": "20h45"
+      },
       "reveal": "Lorenzo afirma que o tio já estava morto, mas a perícia coloca a morte depois das 21h. O depoimento não resiste aos horários."
     },
     {
       "number": 16,
       "clues": [],
-      "question": { "text": "Quem tinha acesso às caixas de documentos antigos da família?", "options": ["Lorenzo Almeida", "Rui Galvão", "Yolanda Peixe"], "answer": "Lorenzo Almeida" },
+      "question": {
+        "text": "Quem tinha acesso às caixas de documentos antigos da família?",
+        "options": [
+          "Lorenzo Almeida",
+          "Rui Galvão",
+          "Yolanda Peixe"
+        ],
+        "answer": "Lorenzo Almeida"
+      },
       "reveal": "Só o advogado tinha as caixas de documentos da família durante o inventário, e a carta de 1834 saiu delas."
     },
     {
       "number": 17,
       "clues": [],
-      "question": { "text": "Quem conhece a tinta e os selos de época?", "options": ["Yolanda Peixe", "Hélio Castanho", "Bernardo Fonseca"], "answer": "Yolanda Peixe" },
+      "question": {
+        "text": "Quem conhece a tinta e os selos de época?",
+        "options": [
+          "Yolanda Peixe",
+          "Hélio Castanho",
+          "Bernardo Fonseca"
+        ],
+        "answer": "Yolanda Peixe"
+      },
       "reveal": "Yolanda é antiquária e identificou a tinta do século XX. Ela não tinha motivo para mentir sobre o documento."
     },
     {
       "number": 18,
       "clues": [],
-      "question": { "text": "Quem ajudou Lorenzo a preparar o falso selo?", "options": ["Ninguém", "Hélio Castanho", "Irmã Benedita"], "answer": "Ninguém" },
+      "question": {
+        "text": "Quem ajudou Lorenzo a preparar o falso selo?",
+        "options": [
+          "Ninguém",
+          "Hélio Castanho",
+          "Irmã Benedita"
+        ],
+        "answer": "Ninguém"
+      },
       "reveal": "Lorenzo agiu sozinho, usando um selo que havia guardado no escritório antes do inventário começar."
     },
     {
       "number": 19,
       "clues": [],
-      "question": { "text": "Quem viu movimentação na torre durante a noite?", "options": ["Bernardo Fonseca", "Hélio Castanho", "Yolanda Peixe"], "answer": "Bernardo Fonseca" },
+      "question": {
+        "text": "Quem viu movimentação na torre durante a noite?",
+        "options": [
+          "Bernardo Fonseca",
+          "Hélio Castanho",
+          "Yolanda Peixe"
+        ],
+        "answer": "Bernardo Fonseca"
+      },
       "reveal": "Bernardo viu a movimentação, mas não contou a ninguém por medo do advogado, que tinha influência sobre o emprego dele."
     },
     {
       "number": 20,
       "clues": [],
-      "question": { "text": "Quem usava a torre como esconderijo de documentos?", "options": ["Lorenzo Almeida", "Clotilde Almeida", "Rui Galvão"], "answer": "Lorenzo Almeida" },
+      "question": {
+        "text": "Quem usava a torre como esconderijo de documentos?",
+        "options": [
+          "Lorenzo Almeida",
+          "Clotilde Almeida",
+          "Rui Galvão"
+        ],
+        "answer": "Lorenzo Almeida"
+      },
       "reveal": "Ele guardava papéis na torre desde o início do inventário, e a pasta com o selo estava escondida lá, como ele sempre fazia."
     },
     {
       "number": 21,
       "clues": [],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Título de nobreza falso", "Briga de família", "Dívida de hotel"], "answer": "Título de nobreza falso"},
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Título de nobreza falso",
+          "Briga de família",
+          "Dívida de hotel"
+        ],
+        "answer": "Título de nobreza falso"
+      },
       "reveal": "Lorenzo fraudou o título para controlar o inventário e o patrimônio. Quando Fausto ia desmascará-lo na festa, ele o atacou na biblioteca com a espada de cerimônia."
     }
   ],
   "options": {
-    "motives": ["Título de nobreza falso", "Briga de família", "Dívida de hotel", "Venda da fazenda"],
-    "weapons": ["Espada de cerimônia", "Candelabro de prata", "Atiçador de lareira"],
-    "locations": ["Biblioteca do castelo", "Torre do castelo", "Jardim da festa"]
+    "motives": [
+      "Título de nobreza falso",
+      "Briga de família",
+      "Dívida de hotel",
+      "Venda da fazenda"
+    ],
+    "weapons": [
+      "Espada de cerimônia",
+      "Candelabro de prata",
+      "Atiçador de lareira"
+    ],
+    "locations": [
+      "Biblioteca do castelo",
+      "Torre do castelo",
+      "Jardim da festa"
+    ]
   },
-  "killer": { "deathText": "Você subiu à torre para pegar o pergaminho antes da festa. A escada rangeu, e o vale inteiro ficou às escuras." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você subiu à torre para pegar o pergaminho antes da festa. A escada rangeu, e o vale inteiro ficou às escuras."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Título de nobreza falso",

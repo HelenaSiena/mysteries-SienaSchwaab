@@ -1,11 +1,84 @@
 {
   "id": "hard-004",
-  "schema": 3,
+  "schema": 4,
   "level": "hard",
   "title": "Hangar Dois",
   "synopsis": "O mecânico-chefe de uma companhia regional foi encontrado no hangar, ao lado da ferramenta que usava todos os dias. Uma auditoria estava marcada para segunda.",
   "intro": {
-    "text": "Mauro Teixeira trabalha há vinte e seis anos com manutenção de aeronaves. Começou como aprendiz num hangar de cidade pequena, passou por três companhias e chegou à Aerovale como mecânico-chefe do turno da noite. Era exigente com a documentação e dizia que um avião não se preocupa com o orgulho de quem o consertou, mas que quem o assina deve responder pelo que assinou.\n\nNa semana anterior, Mauro percebeu que três conjuntos de peças do trem de pouso, marcados como sucata, não estavam no sistema do depósito. Ele confrontou a chefia de manutenção, mas a resposta foi que a sucata seria descartada na semana seguinte. A auditoria da agência reguladora estava marcada para segunda-feira, e Mauro tinha separado uma lista com as peças e as datas.\n\nNa quinta-feira, às 19h, a equipe do turno encontrou Mauro caído no piso do Hangar 2, ao lado de um carrinho de ferramentas. A chave de torque usada na última revisão estava no chão. A companhia suspendeu os voos programados para o dia seguinte, e a perícia pediu o registro de todas as portas do hangar."
+    "text": "Mauro Teixeira trabalha há vinte e seis anos com manutenção de aeronaves. Começou como aprendiz num hangar de cidade pequena, passou por três companhias e chegou à Aerovale como mecânico-chefe do turno da noite. Era exigente com a documentação e dizia que um avião não se preocupa com o orgulho de quem o consertou, mas que quem o assina deve responder pelo que assinou.\n\nNa semana anterior, Mauro percebeu que três conjuntos de peças do trem de pouso, marcados como sucata, não estavam no sistema do depósito. Ele confrontou a chefia de manutenção, mas a resposta foi que a sucata seria descartada na semana seguinte. A auditoria da agência reguladora estava marcada para segunda-feira, e Mauro tinha separado uma lista com as peças e as datas.\n\nNa quinta-feira, às 19h, a equipe do turno encontrou Mauro caído no piso do Hangar 2, ao lado de um carrinho de ferramentas. A chave de torque usada na última revisão estava no chão. A companhia suspendeu os voos programados para o dia seguinte, e a perícia pediu o registro de todas as portas do hangar.",
+    "scene": {
+      "w": 14,
+      "h": 8,
+      "floor": "concrete",
+      "light": "night",
+      "walls": [],
+      "items": [
+        {
+          "type": "car",
+          "x": 1,
+          "y": 1,
+          "w": 4,
+          "h": 2.4,
+          "label": "aeronave de pequeno porte"
+        },
+        {
+          "type": "spill",
+          "x": 4.8,
+          "y": 4.2,
+          "w": 3,
+          "h": 2,
+          "label": "lubrificante no piso",
+          "color": "#b28a2e"
+        },
+        {
+          "type": "body",
+          "x": 5.5,
+          "y": 4.5,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "mecânico-chefe"
+        },
+        {
+          "type": "marker",
+          "x": 8.4,
+          "y": 4.6,
+          "w": 1,
+          "h": 1,
+          "label": "chave de torque"
+        },
+        {
+          "type": "rack",
+          "x": 9,
+          "y": 0.5,
+          "w": 3,
+          "h": 1.4,
+          "label": "carrinho de ferramentas com vaga vazia"
+        },
+        {
+          "type": "box",
+          "x": 11,
+          "y": 5.5,
+          "w": 2,
+          "h": 2,
+          "label": "caixas de peças"
+        },
+        {
+          "type": "lamp",
+          "x": 12.5,
+          "y": 0.3,
+          "w": 1,
+          "h": 1,
+          "label": "luz do hangar"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 7,
+          "w": 1.8,
+          "label": "porta do hangar"
+        }
+      ]
+    }
   },
   "suspects": [
     {

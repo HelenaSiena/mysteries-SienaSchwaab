@@ -1,60 +1,255 @@
 {
   "id": "easy-001",
-  "schema": 3,
+  "schema": 4,
   "level": "easy",
   "title": "A Câmara Fria",
   "synopsis": "Seu Hélio foi trancado na câmara fria do próprio mercado, e alguém ligou o frio no máximo. Quem tinha acesso ao painel?",
   "intro": {
-    "text": "Hélio Nogueira tem 64 anos e administra o Mercado Nogueira há 31 anos, desde que assumiu o ponto que era do pai, na esquina da Rua Itapeva com a Avenida Central. Ele abre a loja às 6h, confere os estoques com caneta na mão e costuma ser o último a sair, sempre passando pela câmara fria antes de fechar as portas.\n\nNa quinta-feira, o mercado fechou às 19h, mas a luz dos fundos continuou acesa. Por volta das 21h, a vizinha Dona Zezé, que mora no sobrado em frente, estranhou o barulho do compressor e viu vapor saindo pela porta de serviço. Quando a polícia chegou, a porta da câmara fria estava travada por fora, e Seu Hélio estava lá dentro, sem vida.\n\nO sobrinho Beto cuida das contas da loja há três anos. A família ainda não sabe se o tio tinha algum inimigo, e a loja, que sustenta três famílias, agora depende de quem tiver a chave do cofre."
+    "text": "Hélio Nogueira tem 64 anos e administra o Mercado Nogueira há 31 anos, desde que assumiu o ponto que era do pai, na esquina da Rua Itapeva com a Avenida Central. Ele abre a loja às 6h, confere os estoques com caneta na mão e costuma ser o último a sair, sempre passando pela câmara fria antes de fechar as portas.\n\nNa quinta-feira, o mercado fechou às 19h, mas a luz dos fundos continuou acesa. Por volta das 21h, a vizinha Dona Zezé, que mora no sobrado em frente, estranhou o barulho do compressor e viu vapor saindo pela porta de serviço. Quando a polícia chegou, a porta da câmara fria estava travada por fora, e Seu Hélio estava lá dentro, sem vida.\n\nO sobrinho Beto cuida das contas da loja há três anos. A família ainda não sabe se o tio tinha algum inimigo, e a loja, que sustenta três famílias, agora depende de quem tiver a chave do cofre.",
+    "scene": {
+      "w": 12,
+      "h": 8,
+      "floor": "concrete",
+      "light": "dim",
+      "walls": [],
+      "items": [
+        {
+          "type": "rack",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 3,
+          "h": 1.2,
+          "label": "suporte de ferramentas com vaga vazia"
+        },
+        {
+          "type": "box",
+          "x": 1,
+          "y": 5,
+          "w": 2,
+          "h": 1.5,
+          "label": "caixas de hortifruti"
+        },
+        {
+          "type": "box",
+          "x": 3.5,
+          "y": 5.5,
+          "w": 1.5,
+          "h": 1.5,
+          "label": "caixas vazias"
+        },
+        {
+          "type": "spill",
+          "x": 5,
+          "y": 3,
+          "w": 2,
+          "h": 1.2,
+          "label": "água do degelo",
+          "color": "#6b8fb0"
+        },
+        {
+          "type": "marker",
+          "x": 5.4,
+          "y": 3.2,
+          "w": 1,
+          "h": 1,
+          "label": "barra de ferro"
+        },
+        {
+          "type": "counter",
+          "x": 8,
+          "y": 0.5,
+          "w": 3,
+          "h": 1,
+          "label": "painel da câmara fria"
+        },
+        {
+          "type": "key",
+          "x": 8.8,
+          "y": 2.2,
+          "w": 0.6,
+          "h": 0.6,
+          "label": "chave do painel"
+        },
+        {
+          "type": "door",
+          "side": "right",
+          "y": 6,
+          "w": 1.6,
+          "label": "porta da câmara fria, trava por fora",
+          "locked": true
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Marlene Lopes", "role": "Caixa, 20 anos de casa", "alibi": "Diz que fechou o caixa às 19h e foi para casa de ônibus." },
-    { "id": "s2", "name": "Caio Freitas", "role": "Entregador", "alibi": "Diz que saiu às 19h30, depois de descarregar as caixas de refrigerante." },
-    { "id": "s3", "name": "Beto Nogueira", "role": "Sobrinho e responsável pelas contas", "alibi": "Diz que estava no cinema, na sessão das 19h50." },
-    { "id": "s4", "name": "Dona Zezé", "role": "Vizinha e cliente antiga", "alibi": "Diz que estava em casa, vendo novela." }
+    {
+      "id": "s1",
+      "name": "Marlene Lopes",
+      "role": "Caixa, 20 anos de casa",
+      "alibi": "Diz que fechou o caixa às 19h e foi para casa de ônibus."
+    },
+    {
+      "id": "s2",
+      "name": "Caio Freitas",
+      "role": "Entregador",
+      "alibi": "Diz que saiu às 19h30, depois de descarregar as caixas de refrigerante."
+    },
+    {
+      "id": "s3",
+      "name": "Beto Nogueira",
+      "role": "Sobrinho e responsável pelas contas",
+      "alibi": "Diz que estava no cinema, na sessão das 19h50."
+    },
+    {
+      "id": "s4",
+      "name": "Dona Zezé",
+      "role": "Vizinha e cliente antiga",
+      "alibi": "Diz que estava em casa, vendo novela."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo preliminar", "body": "Morte por hipotermia. Ferimento na nuca, anterior ao confinamento. A porta da câmara fria só trava pelo lado de fora." },
-    { "id": "d2", "type": "depoimento", "title": "Depoimento de Marlene Lopes", "body": "Fechei o caixa às 19h. Seu Hélio ficou conferindo a câmara, como sempre. O Caio saiu antes de mim." },
-    { "id": "d3", "type": "relatorio", "title": "Painel do sistema de frio", "body": "O termostato da câmara foi ligado no máximo às 20h14, pelo painel da sala de carga, com a senha do gerente." },
-    { "id": "d4", "type": "depoimento", "title": "Depoimento de Caio Freitas", "body": "Saí às 19h30. Passei pela sala de carga e vi o carro do Beto parado na rua de trás." },
-    { "id": "d5", "type": "foto", "title": "Carrinho de carga", "body": "Barra de ferro caída ao lado do carrinho, com sangue seco na ponta.", "caption": "Depósito dos fundos, 21h10." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento de Dona Zezé", "body": "Ouvi um barulho de metal no beco por volta das 20h. Achei que fosse o caminhão de entrega." },
-    { "id": "d7", "type": "relatorio", "title": "Registro do cinema", "body": "A namorada de Beto disse que ele saiu no intervalo. O ingresso foi validado às 19h50, mas a sala tem saída de emergência que dá no beco dos fundos do mercado." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo preliminar",
+      "body": "Morte por hipotermia. Ferimento na nuca, anterior ao confinamento. A porta da câmara fria só trava pelo lado de fora."
+    },
+    {
+      "id": "d2",
+      "type": "depoimento",
+      "title": "Depoimento de Marlene Lopes",
+      "body": "Fechei o caixa às 19h. Seu Hélio ficou conferindo a câmara, como sempre. O Caio saiu antes de mim."
+    },
+    {
+      "id": "d3",
+      "type": "relatorio",
+      "title": "Painel do sistema de frio",
+      "body": "O termostato da câmara foi ligado no máximo às 20h14, pelo painel da sala de carga, com a senha do gerente."
+    },
+    {
+      "id": "d4",
+      "type": "depoimento",
+      "title": "Depoimento de Caio Freitas",
+      "body": "Saí às 19h30. Passei pela sala de carga e vi o carro do Beto parado na rua de trás."
+    },
+    {
+      "id": "d5",
+      "type": "foto",
+      "title": "Carrinho de carga",
+      "body": "Barra de ferro caída ao lado do carrinho, com sangue seco na ponta.",
+      "caption": "Depósito dos fundos, 21h10."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Dona Zezé",
+      "body": "Ouvi um barulho de metal no beco por volta das 20h. Achei que fosse o caminhão de entrega."
+    },
+    {
+      "id": "d7",
+      "type": "relatorio",
+      "title": "Registro do cinema",
+      "body": "A namorada de Beto disse que ele saiu no intervalo. O ingresso foi validado às 19h50, mas a sala tem saída de emergência que dá no beco dos fundos do mercado."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1", "d2"],
-      "question": { "text": "Qual foi a causa principal da morte?", "options": ["Hipotermia", "Afogamento", "Envenenamento"], "answer": "Hipotermia" },
+      "clues": [
+        "d1",
+        "d2"
+      ],
+      "question": {
+        "text": "Qual foi a causa principal da morte?",
+        "options": [
+          "Hipotermia",
+          "Afogamento",
+          "Envenenamento"
+        ],
+        "answer": "Hipotermia"
+      },
       "reveal": "O laudo confirma que Seu Hélio morreu de frio, mas ele já tinha sido atingido na nuca antes de ser trancado. Quem o trancou não queria apenas que ele morresse de frio."
     },
     {
       "number": 2,
-      "clues": ["d3", "d4"],
-      "question": { "text": "A que horas alguém ligou o frio no máximo da câmara?", "options": ["19h30", "20h14", "21h10"], "answer": "20h14" },
+      "clues": [
+        "d3",
+        "d4"
+      ],
+      "question": {
+        "text": "A que horas alguém ligou o frio no máximo da câmara?",
+        "options": [
+          "19h30",
+          "20h14",
+          "21h10"
+        ],
+        "answer": "20h14"
+      },
       "reveal": "O painel exige a senha do gerente, e só três pessoas a conheciam. Caio passou pela sala de carga antes de sair e não parou lá."
     },
     {
       "number": 3,
-      "clues": ["d5", "d6"],
-      "question": { "text": "Qual objeto foi usado para ferir Seu Hélio?", "options": ["Barra de ferro do carrinho", "Faca de corte", "Chave de roda"], "answer": "Barra de ferro do carrinho" },
+      "clues": [
+        "d5",
+        "d6"
+      ],
+      "question": {
+        "text": "Qual objeto foi usado para ferir Seu Hélio?",
+        "options": [
+          "Barra de ferro do carrinho",
+          "Faca de corte",
+          "Chave de roda"
+        ],
+        "answer": "Barra de ferro do carrinho"
+      },
       "reveal": "A barra de ferro tem fita azul enrolada no cabo, a mesma fita usada para fechar as caixas que chegam à sala de carga."
     },
     {
       "number": 4,
-      "clues": ["d7"],
-      "question": { "text": "Quem mentiu sobre onde estava naquela noite?", "options": ["Beto Nogueira", "Caio Freitas", "Marlene Lopes", "Dona Zezé"], "answer": "Beto Nogueira" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Quem mentiu sobre onde estava naquela noite?",
+        "options": [
+          "Beto Nogueira",
+          "Caio Freitas",
+          "Marlene Lopes",
+          "Dona Zezé"
+        ],
+        "answer": "Beto Nogueira"
+      },
       "reveal": "O cinema mostra que Beto saiu pela porta de emergência e voltou pelo beco, a tempo de ligar o frio. A loja passaria para ele se o tio morresse antes de mudar o testamento."
     }
   ],
   "options": {
-    "motives": ["Herança antecipada", "Dívida com fornecedor", "Roubo do caixa", "Briga antiga"],
-    "weapons": ["Barra de ferro do carrinho", "Faca de corte", "Chave de roda"],
-    "locations": ["Câmara fria", "Depósito dos fundos", "Sala de carga"]
+    "motives": [
+      "Herança antecipada",
+      "Dívida com fornecedor",
+      "Roubo do caixa",
+      "Briga antiga"
+    ],
+    "weapons": [
+      "Barra de ferro do carrinho",
+      "Faca de corte",
+      "Chave de roda"
+    ],
+    "locations": [
+      "Câmara fria",
+      "Depósito dos fundos",
+      "Sala de carga"
+    ]
   },
-  "killer": { "deathText": "Você ficou tempo demais perto do painel de frio. O ar gelado chegou antes de você perceber." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você ficou tempo demais perto do painel de frio. O ar gelado chegou antes de você perceber."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s3",
     "motive": "Herança antecipada",

@@ -1,172 +1,593 @@
 {
   "id": "heavy-hard-006",
-  "schema": 3,
+  "schema": 4,
   "level": "heavy-hard",
   "title": "Fazenda Três Pinheiros",
   "synopsis": "O fazendeiro mais antigo da região foi encontrado no curral, na madrugada em que a madeira de uma reserva foi retirada sem licença.",
   "intro": {
-    "text": "Anacleto Rodrigues tem 70 anos e administra a Fazenda Três Pinheiros desde a morte do pai, há quarenta e um anos. A propriedade tem gado de corte, uma área de mata nativa e uma pequena represa que abastece a vila vizinha. Anacleto era conhecido por cuidar das cercas pessoalmente e por dizer aos vizinhos que a floresta da fazenda era mais antiga que o próprio nome da família.\n\nNos últimos meses, um comprador de madeira da cidade passou a visitar a fazenda com frequência. Anacleto recusou três ofertas e disse que a reserva só seria cortada depois da sua morte, conforme o testamento. Ele também contratou um engenheiro florestal para medir a área, e o relatório chegou com a informação de que parte da mata tinha sido derrubada à noite.\n\nNa madrugada de domingo, o capataz Lázaro encontrou Anacleto caído no curral, com um facão de roça ao lado e ferimentos no peito e no braço. Havia caminhões de madeira estacionados na estrada de terra que leva à reserva, e a administradora Dinorá tinha saído da sede pouco antes do amanhecer. A polícia pediu a lista de cartões de acesso da porteira."
+    "text": "Anacleto Rodrigues tem 70 anos e administra a Fazenda Três Pinheiros desde a morte do pai, há quarenta e um anos. A propriedade tem gado de corte, uma área de mata nativa e uma pequena represa que abastece a vila vizinha. Anacleto era conhecido por cuidar das cercas pessoalmente e por dizer aos vizinhos que a floresta da fazenda era mais antiga que o próprio nome da família.\n\nNos últimos meses, um comprador de madeira da cidade passou a visitar a fazenda com frequência. Anacleto recusou três ofertas e disse que a reserva só seria cortada depois da sua morte, conforme o testamento. Ele também contratou um engenheiro florestal para medir a área, e o relatório chegou com a informação de que parte da mata tinha sido derrubada à noite.\n\nNa madrugada de domingo, o capataz Lázaro encontrou Anacleto caído no curral, com um facão de roça ao lado e ferimentos no peito e no braço. Havia caminhões de madeira estacionados na estrada de terra que leva à reserva, e a administradora Dinorá tinha saído da sede pouco antes do amanhecer. A polícia pediu a lista de cartões de acesso da porteira.",
+    "scene": {
+      "w": 14,
+      "h": 10,
+      "floor": "grass",
+      "light": "night",
+      "walls": [
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ],
+      "items": [
+        {
+          "type": "box",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 2,
+          "h": 2,
+          "label": "fardos de feno"
+        },
+        {
+          "type": "box",
+          "x": 11.5,
+          "y": 0.5,
+          "w": 2,
+          "h": 2,
+          "label": "fardos de feno"
+        },
+        {
+          "type": "lamp",
+          "x": 7,
+          "y": 0.3,
+          "w": 1,
+          "h": 1,
+          "label": "lampião do curral"
+        },
+        {
+          "type": "spill",
+          "x": 4.5,
+          "y": 6.3,
+          "w": 3,
+          "h": 2,
+          "label": "terra revolvida",
+          "color": "#5a3f25"
+        },
+        {
+          "type": "body",
+          "x": 5.2,
+          "y": 6.4,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "fazendeiro"
+        },
+        {
+          "type": "marker",
+          "x": 3,
+          "y": 7.5,
+          "w": 1,
+          "h": 1,
+          "label": "facão de roça"
+        },
+        {
+          "type": "footprints",
+          "points": [
+            [
+              9,
+              8.3
+            ],
+            [
+              10.5,
+              7.2
+            ],
+            [
+              11.2,
+              5.8
+            ]
+          ],
+          "label": "marcas de bota de borracha"
+        },
+        {
+          "type": "bag",
+          "x": 1.5,
+          "y": 4,
+          "w": 1.6,
+          "h": 1.2,
+          "label": "corda de laço cortada"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 7,
+          "w": 2,
+          "label": "porteira do curral"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Dinorá Mendes", "role": "Administradora da fazenda, sobrinha de Anacleto", "alibi": "Diz que saiu da sede às 4h para buscar remédios na cidade e voltou depois do amanhecer." },
-    { "id": "s2", "name": "Lázaro Cruz", "role": "Capataz", "alibi": "Diz que fazia a ronda do gado no pasto de cima até as 3h, depois foi para o galpão." },
-    { "id": "s3", "name": "Otílio Rangel", "role": "Vizinho de divisa", "alibi": "Diz que dormiu cedo, em casa, e não ouviu os caminhões." },
-    { "id": "s4", "name": "Gertrudes Lima", "role": "Cozinheira da sede", "alibi": "Diz que preparou o café da manhã às 5h e não saiu da cozinha." },
-    { "id": "s5", "name": "Sérgio Tavares", "role": "Engenheiro florestal contratado", "alibi": "Diz que dormiu no alojamento da vila, do outro lado da represa, até o amanhecer." },
-    { "id": "s6", "name": "Nestor Freitas", "role": "Comprador de madeira", "alibi": "Diz que estava num hotel da cidade, sem sair até as 6h." },
-    { "id": "s7", "name": "Isaura Pimenta", "role": "Neta de Anacleto, estudante", "alibi": "Diz que estava na sede, no quarto, e não viu nada." }
+    {
+      "id": "s1",
+      "name": "Dinorá Mendes",
+      "role": "Administradora da fazenda, sobrinha de Anacleto",
+      "alibi": "Diz que saiu da sede às 4h para buscar remédios na cidade e voltou depois do amanhecer."
+    },
+    {
+      "id": "s2",
+      "name": "Lázaro Cruz",
+      "role": "Capataz",
+      "alibi": "Diz que fazia a ronda do gado no pasto de cima até as 3h, depois foi para o galpão."
+    },
+    {
+      "id": "s3",
+      "name": "Otílio Rangel",
+      "role": "Vizinho de divisa",
+      "alibi": "Diz que dormiu cedo, em casa, e não ouviu os caminhões."
+    },
+    {
+      "id": "s4",
+      "name": "Gertrudes Lima",
+      "role": "Cozinheira da sede",
+      "alibi": "Diz que preparou o café da manhã às 5h e não saiu da cozinha."
+    },
+    {
+      "id": "s5",
+      "name": "Sérgio Tavares",
+      "role": "Engenheiro florestal contratado",
+      "alibi": "Diz que dormiu no alojamento da vila, do outro lado da represa, até o amanhecer."
+    },
+    {
+      "id": "s6",
+      "name": "Nestor Freitas",
+      "role": "Comprador de madeira",
+      "alibi": "Diz que estava num hotel da cidade, sem sair até as 6h."
+    },
+    {
+      "id": "s7",
+      "name": "Isaura Pimenta",
+      "role": "Neta de Anacleto, estudante",
+      "alibi": "Diz que estava na sede, no quarto, e não viu nada."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Ferimentos de facão no peito e no braço. Morte entre 2h e 3h30. Facão com sangue na lâmina e cabo de madeira sem digitais." },
-    { "id": "d2", "type": "relatorio", "title": "Registro da porteira", "body": "Cartão de acesso da administração usado às 3h10 para abrir a porteira da estrada da reserva, com retorno às 4h05." },
-    { "id": "d3", "type": "depoimento", "title": "Depoimento de Dinorá Mendes", "body": "Saí às 4h para buscar remédios na cidade, porque o tio estava com febre. Voltei depois do amanhecer, pela estrada principal." },
-    { "id": "d4", "type": "foto", "title": "Curral", "body": "Facão de roça caído na terra batida, com marca de bota de borracha e uma corda de laço cortada.", "caption": "Curral, 6h." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Lázaro Cruz", "body": "Fiz a ronda do pasto de cima até as 3h. Depois passei pelo curral e vi a luz acesa, mas não entrei. Achei que fosse o tio no curral." },
-    { "id": "d6", "type": "relatorio", "title": "Laudo do engenheiro florestal", "body": "Derrubada de mata nativa na reserva, com toras empilhadas na estrada, feita entre a meia-noite e as 4h, com maquinário de grande porte." },
-    { "id": "d7", "type": "depoimento", "title": "Depoimento de Otílio Rangel", "body": "Ouvi caminhões passando na estrada de divisa por volta das 2h30, mas achei que fossem da madeireira da cidade, que sempre passa por ali." },
-    { "id": "d8", "type": "depoimento", "title": "Depoimento de Gertrudes Lima", "body": "Ouvi a Dinorá sair pela porta da cozinha às 3h45, falando que ia pegar a estrada e que não queria acordar o tio." },
-    { "id": "d9", "type": "documento", "title": "Contrato de compra de madeira", "body": "Proposta de compra de madeira da reserva, assinada por Nestor Freitas, com cláusula de entrega antes do inventário e assinatura da administradora." },
-    { "id": "d10", "type": "depoimento", "title": "Depoimento de Sérgio Tavares", "body": "O Anacleto me contratou para medir a reserva e pediu para o relatório ficar com ele, sem circular. Ele disse que o testamento não permitia corte." },
-    { "id": "d11", "type": "depoimento", "title": "Depoimento de Nestor Freitas", "body": "Eu só comprei madeira de quem tinha autorização. A administradora me garantiu que a fazenda estava liberada para o corte na madrugada." },
-    { "id": "d12", "type": "depoimento", "title": "Depoimento de Isaura Pimenta", "body": "Meu avô tinha dito que ia rasgar o contrato da madeira na segunda. Ele falou isso no almoço, e a tia Dinorá ficou muito calada." },
-    { "id": "d13", "type": "relatorio", "title": "Testamento de Anacleto", "body": "A reserva da mata foi deixada para Isaura, com cláusula de preservação. Dinorá aparece como administradora temporária até a maioridade da neta." },
-    { "id": "d14", "type": "depoimento", "title": "Depoimento de Dinorá sobre a madrugada", "body": "Eu vi o tio no curral quando passei pela porteira, às 3h20, mas não parei. Ele estava de pé, gritando com alguém que eu não reconheci." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Ferimentos de facão no peito e no braço. Morte entre 2h e 3h30. Facão com sangue na lâmina e cabo de madeira sem digitais."
+    },
+    {
+      "id": "d2",
+      "type": "relatorio",
+      "title": "Registro da porteira",
+      "body": "Cartão de acesso da administração usado às 3h10 para abrir a porteira da estrada da reserva, com retorno às 4h05."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Dinorá Mendes",
+      "body": "Saí às 4h para buscar remédios na cidade, porque o tio estava com febre. Voltei depois do amanhecer, pela estrada principal."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Curral",
+      "body": "Facão de roça caído na terra batida, com marca de bota de borracha e uma corda de laço cortada.",
+      "caption": "Curral, 6h."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Lázaro Cruz",
+      "body": "Fiz a ronda do pasto de cima até as 3h. Depois passei pelo curral e vi a luz acesa, mas não entrei. Achei que fosse o tio no curral."
+    },
+    {
+      "id": "d6",
+      "type": "relatorio",
+      "title": "Laudo do engenheiro florestal",
+      "body": "Derrubada de mata nativa na reserva, com toras empilhadas na estrada, feita entre a meia-noite e as 4h, com maquinário de grande porte."
+    },
+    {
+      "id": "d7",
+      "type": "depoimento",
+      "title": "Depoimento de Otílio Rangel",
+      "body": "Ouvi caminhões passando na estrada de divisa por volta das 2h30, mas achei que fossem da madeireira da cidade, que sempre passa por ali."
+    },
+    {
+      "id": "d8",
+      "type": "depoimento",
+      "title": "Depoimento de Gertrudes Lima",
+      "body": "Ouvi a Dinorá sair pela porta da cozinha às 3h45, falando que ia pegar a estrada e que não queria acordar o tio."
+    },
+    {
+      "id": "d9",
+      "type": "documento",
+      "title": "Contrato de compra de madeira",
+      "body": "Proposta de compra de madeira da reserva, assinada por Nestor Freitas, com cláusula de entrega antes do inventário e assinatura da administradora."
+    },
+    {
+      "id": "d10",
+      "type": "depoimento",
+      "title": "Depoimento de Sérgio Tavares",
+      "body": "O Anacleto me contratou para medir a reserva e pediu para o relatório ficar com ele, sem circular. Ele disse que o testamento não permitia corte."
+    },
+    {
+      "id": "d11",
+      "type": "depoimento",
+      "title": "Depoimento de Nestor Freitas",
+      "body": "Eu só comprei madeira de quem tinha autorização. A administradora me garantiu que a fazenda estava liberada para o corte na madrugada."
+    },
+    {
+      "id": "d12",
+      "type": "depoimento",
+      "title": "Depoimento de Isaura Pimenta",
+      "body": "Meu avô tinha dito que ia rasgar o contrato da madeira na segunda. Ele falou isso no almoço, e a tia Dinorá ficou muito calada."
+    },
+    {
+      "id": "d13",
+      "type": "relatorio",
+      "title": "Testamento de Anacleto",
+      "body": "A reserva da mata foi deixada para Isaura, com cláusula de preservação. Dinorá aparece como administradora temporária até a maioridade da neta."
+    },
+    {
+      "id": "d14",
+      "type": "depoimento",
+      "title": "Depoimento de Dinorá sobre a madrugada",
+      "body": "Eu vi o tio no curral quando passei pela porteira, às 3h20, mas não parei. Ele estava de pé, gritando com alguém que eu não reconheci."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1"],
-      "question": { "text": "Qual foi a causa da morte?", "options": ["Ferimentos de facão", "Queda de cavalo", "Picada de cobra"], "answer": "Ferimentos de facão" },
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Qual foi a causa da morte?",
+        "options": [
+          "Ferimentos de facão",
+          "Queda de cavalo",
+          "Picada de cobra"
+        ],
+        "answer": "Ferimentos de facão"
+      },
       "reveal": "Os ferimentos vieram de frente, com o fazendeiro de pé, e o facão tinha sangue na lâmina, o que mostra que a arma foi usada e depois limpa pela metade."
     },
     {
       "number": 2,
-      "clues": ["d4"],
-      "question": { "text": "Qual objeto foi usado no ataque?", "options": ["Facão de roça", "Laço de couro", "Forcado de ferro"], "answer": "Facão de roça"},
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "Qual objeto foi usado no ataque?",
+        "options": [
+          "Facão de roça",
+          "Laço de couro",
+          "Forcado de ferro"
+        ],
+        "answer": "Facão de roça"
+      },
       "reveal": "O facão estava na terra batida do curral. A corda de laço cortada indica que o gado foi solto antes da chegada do agressor."
     },
     {
       "number": 3,
-      "clues": ["d2"],
-      "question": { "text": "Que cartão foi usado para abrir a porteira às 3h10?", "options": ["Da administração", "Do capataz", "Do comprador"], "answer": "Da administração"},
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "Que cartão foi usado para abrir a porteira às 3h10?",
+        "options": [
+          "Da administração",
+          "Do capataz",
+          "Do comprador"
+        ],
+        "answer": "Da administração"
+      },
       "reveal": "O registro mostra que a porteira da estrada de reserva foi aberta com o cartão da administração, e o retorno foi às 4h05."
     },
     {
       "number": 4,
-      "clues": ["d3"],
-      "question": { "text": "A que horas a administradora saiu da sede?", "options": ["4h", "3h", "6h"], "answer": "4h"},
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "A que horas a administradora saiu da sede?",
+        "options": [
+          "4h",
+          "3h",
+          "6h"
+        ],
+        "answer": "4h"
+      },
       "reveal": "Dinorá diz que saiu às 4h para buscar remédios, mas a cozinheira ouviu a porta da cozinha às 3h45, antes dessa hora."
     },
     {
       "number": 5,
-      "clues": ["d5"],
-      "question": { "text": "O que Lázaro viu no curral às 3h?", "options": ["A luz acesa", "O gado solto", "Um caminhão"], "answer": "A luz acesa"},
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "O que Lázaro viu no curral às 3h?",
+        "options": [
+          "A luz acesa",
+          "O gado solto",
+          "Um caminhão"
+        ],
+        "answer": "A luz acesa"
+      },
       "reveal": "O capataz viu a luz do curral, mas não entrou. Ele pensou que fosse o patrão, o que faz a hora da morte ficar entre o capataz e a administradora."
     },
     {
       "number": 6,
-      "clues": ["d6"],
-      "question": { "text": "Em que horário a derrubada da mata foi feita?", "options": ["Entre meia-noite e 4h", "Durante o dia", "Ao amanhecer"], "answer": "Entre meia-noite e 4h"},
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Em que horário a derrubada da mata foi feita?",
+        "options": [
+          "Entre meia-noite e 4h",
+          "Durante o dia",
+          "Ao amanhecer"
+        ],
+        "answer": "Entre meia-noite e 4h"
+      },
       "reveal": "O engenheiro mediu a área e concluiu que a derrubada usou maquinário de grande porte, o que exigia uma equipe e uma autorização."
     },
     {
       "number": 7,
-      "clues": ["d7"],
-      "question": { "text": "Que caminhões Otílio ouviu passar às 2h30?", "options": ["Caminhões de madeira", "Caminhões de leite", "Caminhões de gado"], "answer": "Caminhões de madeira"},
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Que caminhões Otílio ouviu passar às 2h30?",
+        "options": [
+          "Caminhões de madeira",
+          "Caminhões de leite",
+          "Caminhões de gado"
+        ],
+        "answer": "Caminhões de madeira"
+      },
       "reveal": "Otílio achou que fossem da madeireira da cidade, mas o horário e a estrada indicam uma carga que saía da reserva, e não da vila."
     },
     {
       "number": 8,
-      "clues": ["d8"],
-      "question": { "text": "A que horas Gertrudes ouviu a administradora sair pela cozinha?", "options": ["3h45", "4h30", "2h"], "answer": "3h45"},
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "A que horas Gertrudes ouviu a administradora sair pela cozinha?",
+        "options": [
+          "3h45",
+          "4h30",
+          "2h"
+        ],
+        "answer": "3h45"
+      },
       "reveal": "A cozinheira ouviu a sobrinha falar sobre não acordar o tio. A saída pela cozinha, e não pela sede, mostra que ela queria passar despercebida."
     },
     {
       "number": 9,
-      "clues": ["d9"],
-      "question": { "text": "Quem assinou a proposta de compra de madeira?", "options": ["Nestor Freitas", "Lázaro Cruz", "Sérgio Tavares"], "answer": "Nestor Freitas"},
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Quem assinou a proposta de compra de madeira?",
+        "options": [
+          "Nestor Freitas",
+          "Lázaro Cruz",
+          "Sérgio Tavares"
+        ],
+        "answer": "Nestor Freitas"
+      },
       "reveal": "A proposta tinha cláusula de entrega antes do inventário e assinatura da administradora, o que colocava Dinorá no centro do negócio."
     },
     {
       "number": 10,
-      "clues": ["d10"],
-      "question": { "text": "O que Anacleto pediu sobre o relatório da reserva?", "options": ["Que ficasse com ele, sem circular", "Que fosse publicado", "Que fosse enviado à madeireira"], "answer": "Que ficasse com ele, sem circular"},
+      "clues": [
+        "d10"
+      ],
+      "question": {
+        "text": "O que Anacleto pediu sobre o relatório da reserva?",
+        "options": [
+          "Que ficasse com ele, sem circular",
+          "Que fosse publicado",
+          "Que fosse enviado à madeireira"
+        ],
+        "answer": "Que ficasse com ele, sem circular"
+      },
       "reveal": "Anacleto disse que o testamento não permitia corte. O relatório era a prova de que a reserva deveria ser preservada."
     },
     {
       "number": 11,
-      "clues": ["d11"],
-      "question": { "text": "O que a administradora garantiu ao comprador?", "options": ["Que a fazenda estava liberada para o corte", "Que o preço era justo", "Que o gado seria vendido"], "answer": "Que a fazenda estava liberada para o corte"},
+      "clues": [
+        "d11"
+      ],
+      "question": {
+        "text": "O que a administradora garantiu ao comprador?",
+        "options": [
+          "Que a fazenda estava liberada para o corte",
+          "Que o preço era justo",
+          "Que o gado seria vendido"
+        ],
+        "answer": "Que a fazenda estava liberada para o corte"
+      },
       "reveal": "Nestor confiou na administradora, que sabia que o testamento não permitia o corte. Ela tinha a senha da porteira e a chave da cerca."
     },
     {
       "number": 12,
-      "clues": ["d12"],
-      "question": { "text": "O que Anacleto disse que faria na segunda-feira?", "options": ["Rasgar o contrato da madeira", "Vender o gado", "Fechar a porteira"], "answer": "Rasgar o contrato da madeira"},
+      "clues": [
+        "d12"
+      ],
+      "question": {
+        "text": "O que Anacleto disse que faria na segunda-feira?",
+        "options": [
+          "Rasgar o contrato da madeira",
+          "Vender o gado",
+          "Fechar a porteira"
+        ],
+        "answer": "Rasgar o contrato da madeira"
+      },
       "reveal": "Isaura lembra que a tia ficou calada no almoço. A ameaça ao contrato era a razão pela qual Dinorá tinha pressa de cortar a reserva."
     },
     {
       "number": 13,
-      "clues": ["d13"],
-      "question": { "text": "Quem administra a fazenda até a maioridade da neta?", "options": ["Dinorá Mendes", "Lázaro Cruz", "Nestor Freitas"], "answer": "Dinorá Mendes"},
+      "clues": [
+        "d13"
+      ],
+      "question": {
+        "text": "Quem administra a fazenda até a maioridade da neta?",
+        "options": [
+          "Dinorá Mendes",
+          "Lázaro Cruz",
+          "Nestor Freitas"
+        ],
+        "answer": "Dinorá Mendes"
+      },
       "reveal": "A reserva ficaria para Isaura, com cláusula de preservação. Mas Dinorá, como administradora, tinha poder sobre a porteira e os contratos até lá."
     },
     {
       "number": 14,
-      "clues": ["d14"],
-      "question": { "text": "O que Dinorá disse ter visto no curral às 3h20?", "options": ["O tio gritando com alguém", "O gado solto", "Um caminhão parado"], "answer": "O tio gritando com alguém"},
+      "clues": [
+        "d14"
+      ],
+      "question": {
+        "text": "O que Dinorá disse ter visto no curral às 3h20?",
+        "options": [
+          "O tio gritando com alguém",
+          "O gado solto",
+          "Um caminhão parado"
+        ],
+        "answer": "O tio gritando com alguém"
+      },
       "reveal": "Ela diz que não parou. Mas quem passa pela porteira às 3h20 é quem abriu a porteira às 3h10, com o cartão da administração."
     },
     {
       "number": 15,
       "clues": [],
-      "question": { "text": "Quem tinha o cartão da administração naquela noite?", "options": ["Dinorá Mendes", "Isaura Pimenta", "Gertrudes Lima"], "answer": "Dinorá Mendes"},
+      "question": {
+        "text": "Quem tinha o cartão da administração naquela noite?",
+        "options": [
+          "Dinorá Mendes",
+          "Isaura Pimenta",
+          "Gertrudes Lima"
+        ],
+        "answer": "Dinorá Mendes"
+      },
       "reveal": "O cartão ficava com a administradora, e a porteira só registra quem abre com cartão. Não havia outra forma de passar sem alarme."
     },
     {
       "number": 16,
       "clues": [],
-      "question": { "text": "Quem sabia que o facão ficava no curral?", "options": ["Lázaro Cruz", "Otílio Rangel", "Nestor Freitas"], "answer": "Lázaro Cruz"},
+      "question": {
+        "text": "Quem sabia que o facão ficava no curral?",
+        "options": [
+          "Lázaro Cruz",
+          "Otílio Rangel",
+          "Nestor Freitas"
+        ],
+        "answer": "Lázaro Cruz"
+      },
       "reveal": "O capataz guardava o facão no curral para o trabalho de manejo, e também era o único a usá-lo nas manhãs de ronda."
     },
     {
       "number": 17,
       "clues": [],
-      "question": { "text": "Quem estava no alojamento da vila naquela noite?", "options": ["Sérgio Tavares", "Dinorá Mendes", "Lázaro Cruz"], "answer": "Sérgio Tavares"},
+      "question": {
+        "text": "Quem estava no alojamento da vila naquela noite?",
+        "options": [
+          "Sérgio Tavares",
+          "Dinorá Mendes",
+          "Lázaro Cruz"
+        ],
+        "answer": "Sérgio Tavares"
+      },
       "reveal": "O engenheiro dormiu na vila, do outro lado da represa, e não viu nenhuma movimentação na estrada da reserva."
     },
     {
       "number": 18,
       "clues": [],
-      "question": { "text": "Quem comprou a madeira antes do corte?", "options": ["Nestor Freitas", "Otílio Rangel", "Gertrudes Lima"], "answer": "Nestor Freitas"},
+      "question": {
+        "text": "Quem comprou a madeira antes do corte?",
+        "options": [
+          "Nestor Freitas",
+          "Otílio Rangel",
+          "Gertrudes Lima"
+        ],
+        "answer": "Nestor Freitas"
+      },
       "reveal": "Nestor já tinha pago um sinal, e a compra dependia da entrega antes do inventário. Ele não sabia da morte até a manhã."
     },
     {
       "number": 19,
       "clues": [],
-      "question": { "text": "Quem ganharia a reserva se a fazenda fosse vendida?", "options": ["Isaura Pimenta", "Lázaro Cruz", "Otílio Rangel"], "answer": "Isaura Pimenta"},
+      "question": {
+        "text": "Quem ganharia a reserva se a fazenda fosse vendida?",
+        "options": [
+          "Isaura Pimenta",
+          "Lázaro Cruz",
+          "Otílio Rangel"
+        ],
+        "answer": "Isaura Pimenta"
+      },
       "reveal": "A reserva estava em nome da neta, mas a administração da venda ficava com Dinorá, que controlava os papéis até a maioridade."
     },
     {
       "number": 20,
       "clues": [],
-      "question": { "text": "Quem tinha motivo para impedir que Anacleto rasgasse o contrato?", "options": ["Dinorá Mendes", "Gertrudes Lima", "Sérgio Tavares"], "answer": "Dinorá Mendes"},
+      "question": {
+        "text": "Quem tinha motivo para impedir que Anacleto rasgasse o contrato?",
+        "options": [
+          "Dinorá Mendes",
+          "Gertrudes Lima",
+          "Sérgio Tavares"
+        ],
+        "answer": "Dinorá Mendes"
+      },
       "reveal": "O contrato de compra dependia da assinatura da administradora. Sem a madeira vendida, a dívida de Dinorá com o comprador ficaria exposta."
     },
     {
       "number": 21,
       "clues": [],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Desmatamento ilegal", "Briga de herança", "Dívida de gado"], "answer": "Desmatamento ilegal"},
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Desmatamento ilegal",
+          "Briga de herança",
+          "Dívida de gado"
+        ],
+        "answer": "Desmatamento ilegal"
+      },
       "reveal": "Dinorá cortou a reserva sem autorização, com o comprador, e Anacleto ia desfazer o acordo na segunda. Ela o atacou no curral com o facão e fugiu pela porteira."
     }
   ],
   "options": {
-    "motives": ["Desmatamento ilegal", "Briga de herança", "Dívida de gado", "Ciúme de vizinho"],
-    "weapons": ["Facão de roça", "Laço de couro", "Forcado de ferro"],
-    "locations": ["Curral", "Estrada da reserva", "Sede da fazenda"]
+    "motives": [
+      "Desmatamento ilegal",
+      "Briga de herança",
+      "Dívida de gado",
+      "Ciúme de vizinho"
+    ],
+    "weapons": [
+      "Facão de roça",
+      "Laço de couro",
+      "Forcado de ferro"
+    ],
+    "locations": [
+      "Curral",
+      "Estrada da reserva",
+      "Sede da fazenda"
+    ]
   },
-  "killer": { "deathText": "Você foi até o curral antes do amanhecer. O gado se mexeu no escuro, e o facão brilhou só por um instante." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você foi até o curral antes do amanhecer. O gado se mexeu no escuro, e o facão brilhou só por um instante."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Desmatamento ilegal",

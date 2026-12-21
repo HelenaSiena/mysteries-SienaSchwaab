@@ -1,87 +1,342 @@
 {
   "id": "medium-001",
-  "schema": 3,
+  "schema": 4,
   "level": "medium",
   "title": "O Plantão da Ala Norte",
   "synopsis": "Um cirurgião foi encontrado morto na sala de plantão do hospital, numa madrugada em que ele queria abrir uma ficha antiga.",
   "intro": {
-    "text": "Ênio Castro tem 61 anos e é cirurgião-chefe da Ala Norte do Hospital Santa Luzia há vinte e três anos. Formado em uma faculdade do interior, chegou à capital com a fama de cirurgião rápido e de poucas palavras. Os residentes diziam que ele era o único que ainda lia todos os prontuários à mão, e os enfermeiros o respeitavam pela calma nas emergências.\n\nHá três semanas, a paciente Lívia Souto, de 34 anos, morreu durante uma cirurgia de hérnia. A família recebeu a notícia de uma intercorrência cardíaca, mas o pai, Walter Souto, passou a questionar a versão oficial. Ênio pediu para revisar a ficha dela, e a administração marcou uma reunião de equipe para a sexta-feira seguinte.\n\nNa madrugada da segunda-feira, o plantão da Ala Norte registrou uma parada na sala de descanso. Quando a equipe chegou, Ênio estava caído no chão, sem resposta, e a seringa de ar estava sobre a mesa. A polícia chegou às 2h, e o hospital passou a madrugada inteira em silêncio, tentando manter os pacientes calmos."
+    "text": "Ênio Castro tem 61 anos e é cirurgião-chefe da Ala Norte do Hospital Santa Luzia há vinte e três anos. Formado em uma faculdade do interior, chegou à capital com a fama de cirurgião rápido e de poucas palavras. Os residentes diziam que ele era o único que ainda lia todos os prontuários à mão, e os enfermeiros o respeitavam pela calma nas emergências.\n\nHá três semanas, a paciente Lívia Souto, de 34 anos, morreu durante uma cirurgia de hérnia. A família recebeu a notícia de uma intercorrência cardíaca, mas o pai, Walter Souto, passou a questionar a versão oficial. Ênio pediu para revisar a ficha dela, e a administração marcou uma reunião de equipe para a sexta-feira seguinte.\n\nNa madrugada da segunda-feira, o plantão da Ala Norte registrou uma parada na sala de descanso. Quando a equipe chegou, Ênio estava caído no chão, sem resposta, e a seringa de ar estava sobre a mesa. A polícia chegou às 2h, e o hospital passou a madrugada inteira em silêncio, tentando manter os pacientes calmos.",
+    "scene": {
+      "w": 10,
+      "h": 7,
+      "floor": "tile",
+      "light": "dim",
+      "walls": [],
+      "items": [
+        {
+          "type": "bed",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 3,
+          "h": 2,
+          "label": "maca de plantão"
+        },
+        {
+          "type": "desk",
+          "x": 4,
+          "y": 1,
+          "w": 3,
+          "h": 1.6,
+          "label": "mesa de plantão"
+        },
+        {
+          "type": "glass",
+          "x": 4.6,
+          "y": 1.2,
+          "w": 0.6,
+          "h": 0.6,
+          "label": "seringa de 20 ml"
+        },
+        {
+          "type": "paper",
+          "x": 1.5,
+          "y": 4,
+          "w": 1.2,
+          "h": 1.5,
+          "label": "ficha antiga"
+        },
+        {
+          "type": "chair",
+          "x": 4.6,
+          "y": 2.9,
+          "w": 1,
+          "h": 1,
+          "label": "cadeira"
+        },
+        {
+          "type": "body",
+          "x": 7,
+          "y": 3.2,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "cirurgião"
+        },
+        {
+          "type": "phone",
+          "x": 7.5,
+          "y": 0.5,
+          "w": 0.8,
+          "h": 0.6,
+          "label": "telefone interno"
+        },
+        {
+          "type": "clock",
+          "x": 8.7,
+          "y": 0.2,
+          "w": 1,
+          "h": 1,
+          "label": "relógio da parede"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 2,
+          "w": 1.4,
+          "label": "porta do corredor"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Carmem Lobo", "role": "Anestesista-chefe", "alibi": "Diz que estava na sala de cirurgia da ala sul, conferindo o próximo caso." },
-    { "id": "s2", "name": "Felipe Abreu", "role": "Médico residente", "alibi": "Diz que saiu do plantão às 23h, depois de discutir com Ênio, e foi para casa." },
-    { "id": "s3", "name": "Joelma Pires", "role": "Enfermeira-chefe da noite", "alibi": "Diz que passou o plantão inteiro na enfermaria, com a equipe." },
-    { "id": "s4", "name": "Walter Souto", "role": "Pai de uma paciente que morreu no hospital", "alibi": "Diz que estava na recepção esperando notícias de um parente." },
-    { "id": "s5", "name": "Vânia Torres", "role": "Administradora do hospital", "alibi": "Diz que estava no escritório, revisando o relatório da reunião de sexta." }
+    {
+      "id": "s1",
+      "name": "Carmem Lobo",
+      "role": "Anestesista-chefe",
+      "alibi": "Diz que estava na sala de cirurgia da ala sul, conferindo o próximo caso."
+    },
+    {
+      "id": "s2",
+      "name": "Felipe Abreu",
+      "role": "Médico residente",
+      "alibi": "Diz que saiu do plantão às 23h, depois de discutir com Ênio, e foi para casa."
+    },
+    {
+      "id": "s3",
+      "name": "Joelma Pires",
+      "role": "Enfermeira-chefe da noite",
+      "alibi": "Diz que passou o plantão inteiro na enfermaria, com a equipe."
+    },
+    {
+      "id": "s4",
+      "name": "Walter Souto",
+      "role": "Pai de uma paciente que morreu no hospital",
+      "alibi": "Diz que estava na recepção esperando notícias de um parente."
+    },
+    {
+      "id": "s5",
+      "name": "Vânia Torres",
+      "role": "Administradora do hospital",
+      "alibi": "Diz que estava no escritório, revisando o relatório da reunião de sexta."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Embolia gasosa na veia. Morte rápida, entre 1h e 1h40. Sinais de injeção de ar por via intravenosa." },
-    { "id": "d2", "type": "relatorio", "title": "Prontuário da paciente Lívia Souto", "body": "Anestesia registrada às 14h do dia 3, com nota de intercorrência cardíaca assinada pela anestesista. O campo de hora foi preenchido com caneta diferente das demais anotações." },
-    { "id": "d3", "type": "depoimento", "title": "Depoimento de Joelma Pires", "body": "Vi a doutora Carmem sair da sala de plantão, à meia-noite, com uma pasta na mão." },
-    { "id": "d4", "type": "depoimento", "title": "Depoimento de Felipe Abreu", "body": "Ouvi o doutor Ênio dizer que ia abrir a ficha da Lívia para a família. Ele estava nervoso, mas não disse com quem tinha falado." },
-    { "id": "d5", "type": "foto", "title": "Sala de plantão", "body": "Seringa de 20 ml vazia, com resto de ar, em cima da mesa. Luva de látex sem marca ao lado.", "caption": "Plantão, 1h30." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento de Walter Souto", "body": "Vi uma mulher de jaleco branco saindo do corredor da ala norte às 0h40, com uma pasta. Não vi o rosto, ela estava de costas." },
-    { "id": "d7", "type": "relatorio", "title": "Crachás e escala", "body": "O crachá de Carmem registra entrada na ala norte às 0h35 e saída às 1h50. Ela pediu a troca de plantão para aquela noite duas semanas antes." },
-    { "id": "d8", "type": "documento", "title": "Recado à administração", "body": "Ênio escreveu à administração: 'Quero a Lívia Souto na pauta da reunião de sexta. A nota de intercorrência não bate com a anestesia.'" },
-    { "id": "d9", "type": "relatorio", "title": "Painel de plantão", "body": "Pedido registrado às 22h de segunda: a troca de plantão de Carmem não deve aparecer no painel da enfermaria." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Embolia gasosa na veia. Morte rápida, entre 1h e 1h40. Sinais de injeção de ar por via intravenosa."
+    },
+    {
+      "id": "d2",
+      "type": "relatorio",
+      "title": "Prontuário da paciente Lívia Souto",
+      "body": "Anestesia registrada às 14h do dia 3, com nota de intercorrência cardíaca assinada pela anestesista. O campo de hora foi preenchido com caneta diferente das demais anotações."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Joelma Pires",
+      "body": "Vi a doutora Carmem sair da sala de plantão, à meia-noite, com uma pasta na mão."
+    },
+    {
+      "id": "d4",
+      "type": "depoimento",
+      "title": "Depoimento de Felipe Abreu",
+      "body": "Ouvi o doutor Ênio dizer que ia abrir a ficha da Lívia para a família. Ele estava nervoso, mas não disse com quem tinha falado."
+    },
+    {
+      "id": "d5",
+      "type": "foto",
+      "title": "Sala de plantão",
+      "body": "Seringa de 20 ml vazia, com resto de ar, em cima da mesa. Luva de látex sem marca ao lado.",
+      "caption": "Plantão, 1h30."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Walter Souto",
+      "body": "Vi uma mulher de jaleco branco saindo do corredor da ala norte às 0h40, com uma pasta. Não vi o rosto, ela estava de costas."
+    },
+    {
+      "id": "d7",
+      "type": "relatorio",
+      "title": "Crachás e escala",
+      "body": "O crachá de Carmem registra entrada na ala norte às 0h35 e saída às 1h50. Ela pediu a troca de plantão para aquela noite duas semanas antes."
+    },
+    {
+      "id": "d8",
+      "type": "documento",
+      "title": "Recado à administração",
+      "body": "Ênio escreveu à administração: 'Quero a Lívia Souto na pauta da reunião de sexta. A nota de intercorrência não bate com a anestesia.'"
+    },
+    {
+      "id": "d9",
+      "type": "relatorio",
+      "title": "Painel de plantão",
+      "body": "Pedido registrado às 22h de segunda: a troca de plantão de Carmem não deve aparecer no painel da enfermaria."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1"],
-      "question": { "text": "Qual foi a causa da morte?", "options": ["Embolia gasosa", "Infarto", "Overdose de sedativo"], "answer": "Embolia gasosa" },
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Qual foi a causa da morte?",
+        "options": [
+          "Embolia gasosa",
+          "Infarto",
+          "Overdose de sedativo"
+        ],
+        "answer": "Embolia gasosa"
+      },
       "reveal": "O ar entrou pela veia, não por um ferimento. Ênio foi injetado enquanto ainda estava consciente, o que indica alguém em quem ele confiava."
     },
     {
       "number": 2,
-      "clues": ["d2"],
-      "question": { "text": "Qual documento foi alterado na noite?", "options": ["Prontuário da paciente Lívia", "Escala do plantão", "Laudo de óbito"], "answer": "Prontuário da paciente Lívia" },
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "Qual documento foi alterado na noite?",
+        "options": [
+          "Prontuário da paciente Lívia",
+          "Escala do plantão",
+          "Laudo de óbito"
+        ],
+        "answer": "Prontuário da paciente Lívia"
+      },
       "reveal": "A nota de intercorrência foi escrita com outra caneta. A hora foi preenchida depois do fato, e não no momento da anestesia."
     },
     {
       "number": 3,
-      "clues": ["d5"],
-      "question": { "text": "Onde o ar foi injetado?", "options": ["Sala de plantão", "Corredor da ala norte", "Recepção"], "answer": "Sala de plantão" },
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Onde o ar foi injetado?",
+        "options": [
+          "Sala de plantão",
+          "Corredor da ala norte",
+          "Recepção"
+        ],
+        "answer": "Sala de plantão"
+      },
       "reveal": "A luva sem marca estava ao lado da seringa, mas há uma segunda luva igual no bolso de um jaleco que não estava na sala."
     },
     {
       "number": 4,
-      "clues": ["d3", "d4"],
-      "question": { "text": "Quem esteve com Ênio antes da morte?", "options": ["Carmem Lobo", "Felipe Abreu", "Joelma Pires", "Vânia Torres"], "answer": "Felipe Abreu" },
+      "clues": [
+        "d3",
+        "d4"
+      ],
+      "question": {
+        "text": "Quem esteve com Ênio antes da morte?",
+        "options": [
+          "Carmem Lobo",
+          "Felipe Abreu",
+          "Joelma Pires",
+          "Vânia Torres"
+        ],
+        "answer": "Felipe Abreu"
+      },
       "reveal": "Felipe discutiu com Ênio às 23h e saiu do hospital. Ele não voltou ao plantão, mas o que ele ouviu sobre a ficha ficou com ele."
     },
     {
       "number": 5,
-      "clues": ["d6"],
-      "question": { "text": "Quem foi visto no corredor da ala norte com uma pasta, à meia-noite e quarenta?", "options": ["Carmem Lobo", "Felipe Abreu", "Joelma Pires"], "answer": "Carmem Lobo" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Quem foi visto no corredor da ala norte com uma pasta, à meia-noite e quarenta?",
+        "options": [
+          "Carmem Lobo",
+          "Felipe Abreu",
+          "Joelma Pires"
+        ],
+        "answer": "Carmem Lobo"
+      },
       "reveal": "Walter viu apenas o jaleco e a pasta. Ele estava no corredor para ver o médico, e não entrou na sala de plantão."
     },
     {
       "number": 6,
-      "clues": ["d7"],
-      "question": { "text": "Quem pediu a troca de plantão para aquela noite?", "options": ["Carmem Lobo", "Joelma Pires", "Vânia Torres"], "answer": "Carmem Lobo" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Quem pediu a troca de plantão para aquela noite?",
+        "options": [
+          "Carmem Lobo",
+          "Joelma Pires",
+          "Vânia Torres"
+        ],
+        "answer": "Carmem Lobo"
+      },
       "reveal": "O crachá prova que a pessoa esteve na ala norte no horário da morte. A troca foi pedida antes de Ênio anunciar a revisão da ficha."
     },
     {
       "number": 7,
-      "clues": ["d8"],
-      "question": { "text": "O que Ênio pretendia fazer na reunião de sexta?", "options": ["Expor o erro na paciente Lívia", "Pedir demissão da equipe", "Vender a clínica"], "answer": "Expor o erro na paciente Lívia" },
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "O que Ênio pretendia fazer na reunião de sexta?",
+        "options": [
+          "Expor o erro na paciente Lívia",
+          "Pedir demissão da equipe",
+          "Vender a clínica"
+        ],
+        "answer": "Expor o erro na paciente Lívia"
+      },
       "reveal": "O recado mostra que Ênio tinha certeza de que a anestesia não batia com a nota. A pressão vinha de quem tinha assinado a nota."
     },
     {
       "number": 8,
-      "clues": ["d9"],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Erro médico encoberto", "Briga por plantão", "Herança", "Dívida com o hospital"], "answer": "Erro médico encoberto" },
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Erro médico encoberto",
+          "Briga por plantão",
+          "Herança",
+          "Dívida com o hospital"
+        ],
+        "answer": "Erro médico encoberto"
+      },
       "reveal": "O painel mostra o pedido para esconder a troca de plantão. A pessoa que o fez queria esconder o erro para manter o cargo de chefe."
     }
   ],
   "options": {
-    "motives": ["Erro médico encoberto", "Briga por plantão", "Herança", "Dívida com o hospital"],
-    "weapons": ["Seringa de ar", "Bisturi", "Frasco de morfina"],
-    "locations": ["Sala de plantão", "Corredor da ala norte", "Recepção"]
+    "motives": [
+      "Erro médico encoberto",
+      "Briga por plantão",
+      "Herança",
+      "Dívida com o hospital"
+    ],
+    "weapons": [
+      "Seringa de ar",
+      "Bisturi",
+      "Frasco de morfina"
+    ],
+    "locations": [
+      "Sala de plantão",
+      "Corredor da ala norte",
+      "Recepção"
+    ]
   },
-  "killer": { "deathText": "Você leu a ficha até o fim. A última página ainda estava na sua mão quando o plantão ficou em silêncio." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você leu a ficha até o fim. A última página ainda estava na sua mão quando o plantão ficou em silêncio."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Erro médico encoberto",

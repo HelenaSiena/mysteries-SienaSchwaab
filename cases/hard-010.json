@@ -1,11 +1,92 @@
 {
   "id": "hard-010",
-  "schema": 3,
+  "schema": 4,
   "level": "hard",
   "title": "A Redação",
   "synopsis": "A editora-chefe de um jornal do interior foi encontrada na sala de impressão, horas antes de publicar uma reportagem sobre contratos da prefeitura.",
   "intro": {
-    "text": "Ludmila Carvalho é editora-chefe do Jornal da Serra desde 2011. Começou como revisora num jornal de bairro, passou a repórter de polícia e depois a editora, sempre com a fama de ser teimosa com os fatos e rigorosa com as fontes. Dizia à equipe que um jornal sobrevive aos anunciantes, mas não aos leitores que descobrem uma mentira publicada.\n\nNo mês passado, a repórter investigativa Rosa Machado trouxe a Ludmila documentos sobre contratos de limpeza urbana firmados pela prefeitura, com notas de pagamento para uma empresa de fachada. A reportagem atingia um vereador da região e também a direção do próprio jornal, que dependia de anúncios da prefeitura. Ludmila passou semanas conferindo os nomes e as datas antes de decidir publicar.\n\nNa noite de sexta, a redação fechou a edição de sábado por volta das 22h. Às 23h, a fotógrafa Duda encontrou Ludmila caída na sala de impressão, com a cabeça ferida. Uma chapa de chumbo estava ao lado da prensa, e as notas de pagamento tinham desaparecido da pasta de apuração."
+    "text": "Ludmila Carvalho é editora-chefe do Jornal da Serra desde 2011. Começou como revisora num jornal de bairro, passou a repórter de polícia e depois a editora, sempre com a fama de ser teimosa com os fatos e rigorosa com as fontes. Dizia à equipe que um jornal sobrevive aos anunciantes, mas não aos leitores que descobrem uma mentira publicada.\n\nNo mês passado, a repórter investigativa Rosa Machado trouxe a Ludmila documentos sobre contratos de limpeza urbana firmados pela prefeitura, com notas de pagamento para uma empresa de fachada. A reportagem atingia um vereador da região e também a direção do próprio jornal, que dependia de anúncios da prefeitura. Ludmila passou semanas conferindo os nomes e as datas antes de decidir publicar.\n\nNa noite de sexta, a redação fechou a edição de sábado por volta das 22h. Às 23h, a fotógrafa Duda encontrou Ludmila caída na sala de impressão, com a cabeça ferida. Uma chapa de chumbo estava ao lado da prensa, e as notas de pagamento tinham desaparecido da pasta de apuração.",
+    "scene": {
+      "w": 10,
+      "h": 7,
+      "floor": "concrete",
+      "light": "night",
+      "walls": [],
+      "items": [
+        {
+          "type": "spill",
+          "x": 4,
+          "y": 2.8,
+          "w": 2.5,
+          "h": 1.6,
+          "label": "tinta fresca",
+          "color": "#2a2a2a"
+        },
+        {
+          "type": "counter",
+          "x": 6,
+          "y": 0.5,
+          "w": 3,
+          "h": 2,
+          "label": "prensa de impressão"
+        },
+        {
+          "type": "marker",
+          "x": 4.5,
+          "y": 1.2,
+          "w": 1,
+          "h": 1,
+          "label": "chapa de chumbo"
+        },
+        {
+          "type": "body",
+          "x": 5,
+          "y": 4.4,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "editora-chefe"
+        },
+        {
+          "type": "box",
+          "x": 0.5,
+          "y": 4.5,
+          "w": 2,
+          "h": 2,
+          "label": "pilhas de jornal"
+        },
+        {
+          "type": "paper",
+          "x": 1,
+          "y": 1,
+          "w": 1.5,
+          "h": 1.4,
+          "label": "reportagem impressa"
+        },
+        {
+          "type": "lamp",
+          "x": 9,
+          "y": 4.5,
+          "w": 1,
+          "h": 1,
+          "label": "luz do corredor"
+        },
+        {
+          "type": "clock",
+          "x": 8.5,
+          "y": 0.2,
+          "w": 1,
+          "h": 1,
+          "label": "relógio da redação"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 2,
+          "w": 1.4,
+          "label": "porta de serviço"
+        }
+      ]
+    }
   },
   "suspects": [
     {

@@ -1,172 +1,585 @@
 {
   "id": "heavy-hard-008",
-  "schema": 3,
+  "schema": 4,
   "level": "heavy-hard",
   "title": "Universidade Fênix",
   "synopsis": "O reitor de uma grande universidade foi encontrado no palco do auditório, horas depois de anunciar a descoberta mais importante da instituição.",
   "intro": {
-    "text": "Aurélio Mota tem 58 anos e comanda a Universidade Fênix há nove. Ele construiu a reputação da instituição em torno de um projeto de pesquisa em materiais para células solares, financiado por empresas e pelo governo. Foi o rosto da universidade em entrevistas, congressos e comissões, e seu nome estava em quase todas as placas do campus.\n\nNa quinta-feira à noite, o auditório Magno recebeu o anúncio do resultado final do projeto. Havia jornalistas, professores e representantes de patrocinadores. A apresentação contava com slides, tabelas de resultados e um vídeo gravado durante os testes, filmado por uma equipe de audiovisual contratada para o evento.\n\nPouco depois das nove e meia, a plateia foi convidada a sair para o coquetel. Quando a equipe voltou ao palco para desmontar os equipamentos, encontrou o reitor caído ao pé do púlpito. Havia sangue na têmpora e um tripé de câmera caído ao lado. O comitê científico, que deveria ler o artigo na semana seguinte, pediu que ninguém mexesse nos arquivos da apresentação."
+    "text": "Aurélio Mota tem 58 anos e comanda a Universidade Fênix há nove. Ele construiu a reputação da instituição em torno de um projeto de pesquisa em materiais para células solares, financiado por empresas e pelo governo. Foi o rosto da universidade em entrevistas, congressos e comissões, e seu nome estava em quase todas as placas do campus.\n\nNa quinta-feira à noite, o auditório Magno recebeu o anúncio do resultado final do projeto. Havia jornalistas, professores e representantes de patrocinadores. A apresentação contava com slides, tabelas de resultados e um vídeo gravado durante os testes, filmado por uma equipe de audiovisual contratada para o evento.\n\nPouco depois das nove e meia, a plateia foi convidada a sair para o coquetel. Quando a equipe voltou ao palco para desmontar os equipamentos, encontrou o reitor caído ao pé do púlpito. Havia sangue na têmpora e um tripé de câmera caído ao lado. O comitê científico, que deveria ler o artigo na semana seguinte, pediu que ninguém mexesse nos arquivos da apresentação.",
+    "scene": {
+      "w": 14,
+      "h": 8,
+      "floor": "wood",
+      "light": "night",
+      "walls": [],
+      "items": [
+        {
+          "type": "stairs",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 1.2,
+          "h": 3,
+          "label": "escada do palco"
+        },
+        {
+          "type": "canvas",
+          "x": 3,
+          "y": 0.5,
+          "w": 6,
+          "h": 2.4,
+          "label": "tela de projeção"
+        },
+        {
+          "type": "table",
+          "x": 6,
+          "y": 3,
+          "w": 2,
+          "h": 1.4,
+          "label": "púlpito"
+        },
+        {
+          "type": "blood",
+          "x": 5.2,
+          "y": 4.2,
+          "w": 2.4,
+          "h": 1.8,
+          "label": "sangue no palco"
+        },
+        {
+          "type": "marker",
+          "x": 8.6,
+          "y": 3.4,
+          "w": 1,
+          "h": 1,
+          "label": "tripé de câmera"
+        },
+        {
+          "type": "body",
+          "x": 5.6,
+          "y": 5.1,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "reitor"
+        },
+        {
+          "type": "chair",
+          "x": 10,
+          "y": 5,
+          "w": 1,
+          "h": 1,
+          "label": "poltrona"
+        },
+        {
+          "type": "paper",
+          "x": 1,
+          "y": 6,
+          "w": 1.2,
+          "h": 1.2,
+          "label": "folha do anúncio"
+        },
+        {
+          "type": "lamp",
+          "x": 13,
+          "y": 0.4,
+          "w": 1,
+          "h": 1,
+          "label": "luz do palco"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 12,
+          "w": 1.6,
+          "label": "porta lateral"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Cecília Aguiar", "role": "Pró-reitora de pesquisa", "alibi": "Diz que deixou o auditório às 20h45, pela porta lateral, e foi para a sala da pró-reitoria revisar um relatório." },
-    { "id": "s2", "name": "Hélio Varela", "role": "Professor de física e coautor do projeto", "alibi": "Diz que revisou os dados com o reitor até as 19h e depois foi para casa, voltando só para pegar o guarda-chuva." },
-    { "id": "s3", "name": "Rosângela Pires", "role": "Secretária do reitor", "alibi": "Diz que saiu do campus às 19h30, depois de organizar a agenda da noite." },
-    { "id": "s4", "name": "Tomás Bezerra", "role": "Bolsista de pós-graduação", "alibi": "Diz que ficou no laboratório até meia-noite, refazendo testes que não batiam." },
-    { "id": "s5", "name": "Vinícius Moura", "role": "Técnico de audiovisual", "alibi": "Diz que ficou na cabine de projeção e saiu só para buscar cabos no depósito." },
-    { "id": "s6", "name": "Dona Olga", "role": "Zeladora do prédio", "alibi": "Diz que estava na portaria, do outro lado do corredor, e não viu ninguém sair pelo palco." },
-    { "id": "s7", "name": "Gustavo Ribas", "role": "Jornalista do boletim da universidade", "alibi": "Diz que saiu do auditório com a plateia, às 21h30, e escreveu a matéria no carro." }
+    {
+      "id": "s1",
+      "name": "Cecília Aguiar",
+      "role": "Pró-reitora de pesquisa",
+      "alibi": "Diz que deixou o auditório às 20h45, pela porta lateral, e foi para a sala da pró-reitoria revisar um relatório."
+    },
+    {
+      "id": "s2",
+      "name": "Hélio Varela",
+      "role": "Professor de física e coautor do projeto",
+      "alibi": "Diz que revisou os dados com o reitor até as 19h e depois foi para casa, voltando só para pegar o guarda-chuva."
+    },
+    {
+      "id": "s3",
+      "name": "Rosângela Pires",
+      "role": "Secretária do reitor",
+      "alibi": "Diz que saiu do campus às 19h30, depois de organizar a agenda da noite."
+    },
+    {
+      "id": "s4",
+      "name": "Tomás Bezerra",
+      "role": "Bolsista de pós-graduação",
+      "alibi": "Diz que ficou no laboratório até meia-noite, refazendo testes que não batiam."
+    },
+    {
+      "id": "s5",
+      "name": "Vinícius Moura",
+      "role": "Técnico de audiovisual",
+      "alibi": "Diz que ficou na cabine de projeção e saiu só para buscar cabos no depósito."
+    },
+    {
+      "id": "s6",
+      "name": "Dona Olga",
+      "role": "Zeladora do prédio",
+      "alibi": "Diz que estava na portaria, do outro lado do corredor, e não viu ninguém sair pelo palco."
+    },
+    {
+      "id": "s7",
+      "name": "Gustavo Ribas",
+      "role": "Jornalista do boletim da universidade",
+      "alibi": "Diz que saiu do auditório com a plateia, às 21h30, e escreveu a matéria no carro."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Traumatismo craniano por golpe com base metálica, provavelmente de tripé. Ferimento na têmpora direita. Morte entre 21h e 21h30." },
-    { "id": "d2", "type": "foto", "title": "Palco do Auditório Magno", "body": "Tripé de câmera caído ao lado do púlpito. Na tela de projeção, o gráfico final do artigo ainda aparece, com a tabela 3 em destaque.", "caption": "Palco, 22h." },
-    { "id": "d3", "type": "relatorio", "title": "Registro da cabine de projeção", "body": "Arquivo da apresentação alterado às 20h58 por um usuário de administração, com dados substituídos nas tabelas 2 e 3." },
-    { "id": "d4", "type": "depoimento", "title": "Depoimento de Hélio Varela", "body": "Revisei os dados com o reitor até as 19h. Ele me disse que a tabela 3 estava correta e que não mexeria mais nela." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Rosângela Pires", "body": "Vi a pró-reitora entrar no auditório pela porta lateral às 20h40, com uma pasta na mão. Disse que ia pegar o pen drive do reitor." },
-    { "id": "d6", "type": "relatorio", "title": "Parecer da revista", "body": "O artigo foi recusado em setembro por inconsistências na tabela 3. O reitor pediu que fosse reenviado com novos dados, sem revisão externa." },
-    { "id": "d7", "type": "depoimento", "title": "Depoimento de Tomás Bezerra", "body": "Rodei os experimentos da tabela 3 e os resultados não batiam. Falei com a professora Cecília, e ela disse que eu devia ficar quieto." },
-    { "id": "d8", "type": "foto", "title": "Sala de projeção", "body": "Uma mulher de costas, de blazer escuro, mexendo no notebook do técnico. A porta de acesso à cabine está entreaberta.", "caption": "Câmera 4, 20h56." },
-    { "id": "d9", "type": "depoimento", "title": "Depoimento de Vinícius Moura", "body": "Deixei a cabine às 20h50 para buscar cabos no depósito. Quando voltei, o computador estava com outra pasta aberta e alguém tinha mexido nele." },
-    { "id": "d10", "type": "documento", "title": "Mensagem impressa do reitor", "body": "Se o comitê ler a tabela 3 como está, você responde pela fraude. Não me obrigue a contar isso ao conselho." },
-    { "id": "d11", "type": "depoimento", "title": "Depoimento de Gustavo Ribas", "body": "O reitor tinha me dito que o anúncio não teria perguntas sobre a tabela 3. Ele pediu que eu cortasse qualquer dúvida sobre o assunto." },
-    { "id": "d12", "type": "depoimento", "title": "Depoimento de Dona Olga", "body": "Por volta das nove, ouvi uma discussão no auditório. Uma voz de mulher disse: você não vai me destruir." },
-    { "id": "d13", "type": "relatorio", "title": "Registro de acessos", "body": "Cartão de acesso usado na porta lateral às 20h39, com registro da pró-reitoria e sem registro de saída." },
-    { "id": "d14", "type": "depoimento", "title": "Depoimento de Hélio sobre a noite", "body": "Voltei ao prédio às 21h10 para buscar meu guarda-chuva. A porta lateral estava aberta, e o reitor já não respondia ao celular." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Traumatismo craniano por golpe com base metálica, provavelmente de tripé. Ferimento na têmpora direita. Morte entre 21h e 21h30."
+    },
+    {
+      "id": "d2",
+      "type": "foto",
+      "title": "Palco do Auditório Magno",
+      "body": "Tripé de câmera caído ao lado do púlpito. Na tela de projeção, o gráfico final do artigo ainda aparece, com a tabela 3 em destaque.",
+      "caption": "Palco, 22h."
+    },
+    {
+      "id": "d3",
+      "type": "relatorio",
+      "title": "Registro da cabine de projeção",
+      "body": "Arquivo da apresentação alterado às 20h58 por um usuário de administração, com dados substituídos nas tabelas 2 e 3."
+    },
+    {
+      "id": "d4",
+      "type": "depoimento",
+      "title": "Depoimento de Hélio Varela",
+      "body": "Revisei os dados com o reitor até as 19h. Ele me disse que a tabela 3 estava correta e que não mexeria mais nela."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Rosângela Pires",
+      "body": "Vi a pró-reitora entrar no auditório pela porta lateral às 20h40, com uma pasta na mão. Disse que ia pegar o pen drive do reitor."
+    },
+    {
+      "id": "d6",
+      "type": "relatorio",
+      "title": "Parecer da revista",
+      "body": "O artigo foi recusado em setembro por inconsistências na tabela 3. O reitor pediu que fosse reenviado com novos dados, sem revisão externa."
+    },
+    {
+      "id": "d7",
+      "type": "depoimento",
+      "title": "Depoimento de Tomás Bezerra",
+      "body": "Rodei os experimentos da tabela 3 e os resultados não batiam. Falei com a professora Cecília, e ela disse que eu devia ficar quieto."
+    },
+    {
+      "id": "d8",
+      "type": "foto",
+      "title": "Sala de projeção",
+      "body": "Uma mulher de costas, de blazer escuro, mexendo no notebook do técnico. A porta de acesso à cabine está entreaberta.",
+      "caption": "Câmera 4, 20h56."
+    },
+    {
+      "id": "d9",
+      "type": "depoimento",
+      "title": "Depoimento de Vinícius Moura",
+      "body": "Deixei a cabine às 20h50 para buscar cabos no depósito. Quando voltei, o computador estava com outra pasta aberta e alguém tinha mexido nele."
+    },
+    {
+      "id": "d10",
+      "type": "documento",
+      "title": "Mensagem impressa do reitor",
+      "body": "Se o comitê ler a tabela 3 como está, você responde pela fraude. Não me obrigue a contar isso ao conselho."
+    },
+    {
+      "id": "d11",
+      "type": "depoimento",
+      "title": "Depoimento de Gustavo Ribas",
+      "body": "O reitor tinha me dito que o anúncio não teria perguntas sobre a tabela 3. Ele pediu que eu cortasse qualquer dúvida sobre o assunto."
+    },
+    {
+      "id": "d12",
+      "type": "depoimento",
+      "title": "Depoimento de Dona Olga",
+      "body": "Por volta das nove, ouvi uma discussão no auditório. Uma voz de mulher disse: você não vai me destruir."
+    },
+    {
+      "id": "d13",
+      "type": "relatorio",
+      "title": "Registro de acessos",
+      "body": "Cartão de acesso usado na porta lateral às 20h39, com registro da pró-reitoria e sem registro de saída."
+    },
+    {
+      "id": "d14",
+      "type": "depoimento",
+      "title": "Depoimento de Hélio sobre a noite",
+      "body": "Voltei ao prédio às 21h10 para buscar meu guarda-chuva. A porta lateral estava aberta, e o reitor já não respondia ao celular."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1"],
-      "question": { "text": "Com o que o reitor foi atingido?", "options": ["Golpe com tripé de câmera", "Queda do palco", "Envenenamento por café"], "answer": "Golpe com tripé de câmera" },
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Com o que o reitor foi atingido?",
+        "options": [
+          "Golpe com tripé de câmera",
+          "Queda do palco",
+          "Envenenamento por café"
+        ],
+        "answer": "Golpe com tripé de câmera"
+      },
       "reveal": "O formato do ferimento combina com a base metálica do tripé. A morte foi rápida, e o golpe foi dado de frente, com a vítima de pé."
     },
     {
       "number": 2,
-      "clues": ["d2"],
-      "question": { "text": "O que a tela de projeção mostrava?", "options": ["O gráfico final do artigo", "Um mapa do campus", "A lista de presença"], "answer": "O gráfico final do artigo" },
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "O que a tela de projeção mostrava?",
+        "options": [
+          "O gráfico final do artigo",
+          "Um mapa do campus",
+          "A lista de presença"
+        ],
+        "answer": "O gráfico final do artigo"
+      },
       "reveal": "A tela mostrava a tabela 3 em destaque, a mesma que estava sendo questionada pelo comitê. A apresentação ainda estava na tela depois do crime."
     },
     {
       "number": 3,
-      "clues": ["d3"],
-      "question": { "text": "A que horas o arquivo da apresentação foi alterado?", "options": ["20h58", "21h30", "19h"], "answer": "20h58" },
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "A que horas o arquivo da apresentação foi alterado?",
+        "options": [
+          "20h58",
+          "21h30",
+          "19h"
+        ],
+        "answer": "20h58"
+      },
       "reveal": "Os dados das tabelas 2 e 3 foram substituídos com usuário de administração. A alteração foi feita antes do início da apresentação, e não durante ela."
     },
     {
       "number": 4,
-      "clues": ["d4"],
-      "question": { "text": "Até que horas Hélio disse ter revisado os dados?", "options": ["19h", "21h", "20h58"], "answer": "19h" },
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "Até que horas Hélio disse ter revisado os dados?",
+        "options": [
+          "19h",
+          "21h",
+          "20h58"
+        ],
+        "answer": "19h"
+      },
       "reveal": "Hélio afirma que o reitor disse que a tabela 3 estava correta. Isso significa que a mudança foi feita depois da revisão dele."
     },
     {
       "number": 5,
-      "clues": ["d5"],
-      "question": { "text": "Por onde Rosângela viu a pró-reitora entrar?", "options": ["A porta lateral", "A porta principal", "A saída de emergência"], "answer": "A porta lateral" },
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Por onde Rosângela viu a pró-reitora entrar?",
+        "options": [
+          "A porta lateral",
+          "A porta principal",
+          "A saída de emergência"
+        ],
+        "answer": "A porta lateral"
+      },
       "reveal": "A pró-reitora entrou pela porta lateral com uma pasta, às 20h40, dizendo que ia buscar o pen drive do reitor. Esse horário vem antes da alteração do arquivo."
     },
     {
       "number": 6,
-      "clues": ["d6"],
-      "question": { "text": "Por que o artigo foi recusado pela revista?", "options": ["Inconsistências na tabela 3", "Falta de assinatura", "Atraso no prazo"], "answer": "Inconsistências na tabela 3" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Por que o artigo foi recusado pela revista?",
+        "options": [
+          "Inconsistências na tabela 3",
+          "Falta de assinatura",
+          "Atraso no prazo"
+        ],
+        "answer": "Inconsistências na tabela 3"
+      },
       "reveal": "A revista apontou problemas na tabela 3 em setembro. O reitor pediu o reenvio com novos dados, sem revisão externa."
     },
     {
       "number": 7,
-      "clues": ["d7"],
-      "question": { "text": "O que Cecília disse para Tomás fazer?", "options": ["Que ficasse quieto", "Que refizesse os testes", "Que pedisse bolsa"], "answer": "Que ficasse quieto" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "O que Cecília disse para Tomás fazer?",
+        "options": [
+          "Que ficasse quieto",
+          "Que refizesse os testes",
+          "Que pedisse bolsa"
+        ],
+        "answer": "Que ficasse quieto"
+      },
       "reveal": "Tomás refez os testes e não bateu os números. Quando reclamou à professora, ouviu que devia ficar quieto. Isso sugere que alguém já sabia do problema."
     },
     {
       "number": 8,
-      "clues": ["d8"],
-      "question": { "text": "Que peça de roupa a mulher da foto usava?", "options": ["Blazer escuro", "Vestido branco", "Jaleco azul"], "answer": "Blazer escuro" },
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "Que peça de roupa a mulher da foto usava?",
+        "options": [
+          "Blazer escuro",
+          "Vestido branco",
+          "Jaleco azul"
+        ],
+        "answer": "Blazer escuro"
+      },
       "reveal": "A mulher da foto estava na sala de projeção, às 20h56, mexendo no notebook do técnico. A porta estava entreaberta, o que indica que ela não queria ser vista."
     },
     {
       "number": 9,
-      "clues": ["d9"],
-      "question": { "text": "Quanto tempo Vinícius ficou fora da cabine?", "options": ["Cerca de vinte minutos", "Cinco minutos", "Uma hora"], "answer": "Cerca de vinte minutos" },
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Quanto tempo Vinícius ficou fora da cabine?",
+        "options": [
+          "Cerca de vinte minutos",
+          "Cinco minutos",
+          "Uma hora"
+        ],
+        "answer": "Cerca de vinte minutos"
+      },
       "reveal": "Vinícius saiu às 20h50 e voltou a tempo de encontrar a pasta aberta. Quem mexeu no computador tinha pelo menos vinte minutos sozinho ali."
     },
     {
       "number": 10,
-      "clues": ["d10"],
-      "question": { "text": "O que o reitor ameaçou fazer?", "options": ["Contar a fraude ao conselho", "Demitir a secretária", "Cancelar o congresso"], "answer": "Contar a fraude ao conselho" },
+      "clues": [
+        "d10"
+      ],
+      "question": {
+        "text": "O que o reitor ameaçou fazer?",
+        "options": [
+          "Contar a fraude ao conselho",
+          "Demitir a secretária",
+          "Cancelar o congresso"
+        ],
+        "answer": "Contar a fraude ao conselho"
+      },
       "reveal": "A mensagem mostra que o reitor sabia dos dados falsos e ameaçava expor a pró-reitora. Quem recebeu a mensagem tinha um motivo forte para impedir a revelação."
     },
     {
       "number": 11,
-      "clues": ["d11"],
-      "question": { "text": "Sobre o que o reitor não aceitaria perguntas?", "options": ["Sobre a tabela 3", "Sobre o orçamento", "Sobre a greve"], "answer": "Sobre a tabela 3" },
+      "clues": [
+        "d11"
+      ],
+      "question": {
+        "text": "Sobre o que o reitor não aceitaria perguntas?",
+        "options": [
+          "Sobre a tabela 3",
+          "Sobre o orçamento",
+          "Sobre a greve"
+        ],
+        "answer": "Sobre a tabela 3"
+      },
       "reveal": "O reitor queria que o anúncio passasse sem questionamentos. Ele sabia que a tabela 3 não se sustentava diante de uma pergunta direta."
     },
     {
       "number": 12,
-      "clues": ["d12"],
-      "question": { "text": "O que Olga ouviu dizer na discussão?", "options": ["Você não vai me destruir", "Eu vou chamar a polícia", "Me devolva a chave"], "answer": "Você não vai me destruir" },
+      "clues": [
+        "d12"
+      ],
+      "question": {
+        "text": "O que Olga ouviu dizer na discussão?",
+        "options": [
+          "Você não vai me destruir",
+          "Eu vou chamar a polícia",
+          "Me devolva a chave"
+        ],
+        "answer": "Você não vai me destruir"
+      },
       "reveal": "A voz era de mulher, e a frase foi dita às nove, quando a plateia já tinha saído. A discussão aconteceu no auditório, perto do palco."
     },
     {
       "number": 13,
-      "clues": ["d13"],
-      "question": { "text": "De qual setor era o cartão usado na porta lateral?", "options": ["Pró-reitoria", "Reitoria", "Biblioteca"], "answer": "Pró-reitoria" },
+      "clues": [
+        "d13"
+      ],
+      "question": {
+        "text": "De qual setor era o cartão usado na porta lateral?",
+        "options": [
+          "Pró-reitoria",
+          "Reitoria",
+          "Biblioteca"
+        ],
+        "answer": "Pró-reitoria"
+      },
       "reveal": "O cartão foi usado às 20h39 e não tem registro de saída. Quem entrou pela porta lateral com esse cartão ficou no prédio depois da apresentação."
     },
     {
       "number": 14,
-      "clues": ["d14"],
-      "question": { "text": "Que horas Hélio disse ter voltado ao prédio?", "options": ["21h10", "20h", "22h30"], "answer": "21h10" },
+      "clues": [
+        "d14"
+      ],
+      "question": {
+        "text": "Que horas Hélio disse ter voltado ao prédio?",
+        "options": [
+          "21h10",
+          "20h",
+          "22h30"
+        ],
+        "answer": "21h10"
+      },
       "reveal": "Hélio voltou às 21h10 e encontrou a porta lateral aberta. O reitor já não atendia ao celular, o que indica que o ataque tinha acontecido antes."
     },
     {
       "number": 15,
       "clues": [],
-      "question": { "text": "Quem cuidava do cabo e do tripé do auditório?", "options": ["Vinícius Moura", "Gustavo Ribas", "Dona Olga"], "answer": "Vinícius Moura" },
+      "question": {
+        "text": "Quem cuidava do cabo e do tripé do auditório?",
+        "options": [
+          "Vinícius Moura",
+          "Gustavo Ribas",
+          "Dona Olga"
+        ],
+        "answer": "Vinícius Moura"
+      },
       "reveal": "O tripé fazia parte do equipamento da equipe de audiovisual, e Vinícius era o responsável pela montagem. Quem o levou ao palco sabia onde ele estava."
     },
     {
       "number": 16,
       "clues": [],
-      "question": { "text": "Qual era o prazo para reenviar o artigo à revista?", "options": ["Até a sexta-feira seguinte", "No mesmo dia", "Em um ano"], "answer": "Até a sexta-feira seguinte" },
+      "question": {
+        "text": "Qual era o prazo para reenviar o artigo à revista?",
+        "options": [
+          "Até a sexta-feira seguinte",
+          "No mesmo dia",
+          "Em um ano"
+        ],
+        "answer": "Até a sexta-feira seguinte"
+      },
       "reveal": "O prazo era curto, e o reitor pressionava pela publicação antes do congresso. A pressão de tempo aparece em todas as mensagens do período."
     },
     {
       "number": 17,
       "clues": [],
-      "question": { "text": "Quem tinha o pen drive com os dados originais?", "options": ["Tomás Bezerra", "Rosângela Pires", "Cecília Aguiar"], "answer": "Tomás Bezerra" },
+      "question": {
+        "text": "Quem tinha o pen drive com os dados originais?",
+        "options": [
+          "Tomás Bezerra",
+          "Rosângela Pires",
+          "Cecília Aguiar"
+        ],
+        "answer": "Tomás Bezerra"
+      },
       "reveal": "Tomás guardava uma cópia dos dados originais, feita antes das mudanças. O pen drive que a pró-reitora procurava era a cópia dele, e não a do reitor."
     },
     {
       "number": 18,
       "clues": [],
-      "question": { "text": "Quem ganharia mais prestígio com o anúncio do artigo?", "options": ["Cecília Aguiar", "Gustavo Ribas", "Dona Olga"], "answer": "Cecília Aguiar" },
+      "question": {
+        "text": "Quem ganharia mais prestígio com o anúncio do artigo?",
+        "options": [
+          "Cecília Aguiar",
+          "Gustavo Ribas",
+          "Dona Olga"
+        ],
+        "answer": "Cecília Aguiar"
+      },
       "reveal": "Cecília era a responsável pela pesquisa e seria apresentada como a nova liderança do projeto, caso o reitor se afastasse por causa do artigo."
     },
     {
       "number": 19,
       "clues": [],
-      "question": { "text": "Quem seria responsabilizado pela fraude na tabela 3?", "options": ["Cecília Aguiar", "Hélio Varela", "Tomás Bezerra"], "answer": "Cecília Aguiar" },
+      "question": {
+        "text": "Quem seria responsabilizado pela fraude na tabela 3?",
+        "options": [
+          "Cecília Aguiar",
+          "Hélio Varela",
+          "Tomás Bezerra"
+        ],
+        "answer": "Cecília Aguiar"
+      },
       "reveal": "Como pró-reitora, Cecília aprovava os dados finais antes do envio. Se a fraude viesse à tona, a responsabilidade cairia sobre ela."
     },
     {
       "number": 20,
       "clues": [],
-      "question": { "text": "Onde estava o tripé antes do ensaio?", "options": ["No depósito de equipamentos", "Na cabine", "No carro da reitoria"], "answer": "No depósito de equipamentos" },
+      "question": {
+        "text": "Onde estava o tripé antes do ensaio?",
+        "options": [
+          "No depósito de equipamentos",
+          "Na cabine",
+          "No carro da reitoria"
+        ],
+        "answer": "No depósito de equipamentos"
+      },
       "reveal": "O tripé estava guardado no depósito e foi levado ao palco por quem sabia onde pegá-lo. A cena do crime mostra que o golpe não foi premeditado."
     },
     {
       "number": 21,
       "clues": [],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Fraude de pesquisa", "Briga por verba", "Assédio no trabalho", "Vingança pessoal"], "answer": "Fraude de pesquisa" },
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Fraude de pesquisa",
+          "Briga por verba",
+          "Assédio no trabalho",
+          "Vingança pessoal"
+        ],
+        "answer": "Fraude de pesquisa"
+      },
       "reveal": "Cecília alterou os dados da tabela 3 para salvar o artigo. Ao confrontá-la, o reitor ameaçou expor tudo ao conselho. Ela pegou o tripé no palco e o atingiu na têmpora."
     }
   ],
   "options": {
-    "motives": ["Fraude de pesquisa", "Briga por verba", "Assédio no trabalho", "Vingança pessoal"],
-    "weapons": ["Tripé de câmera", "Atiçador de lareira", "Taça de vidro"],
-    "locations": ["Auditório Magno", "Cabine de projeção", "Pró-reitoria"]
+    "motives": [
+      "Fraude de pesquisa",
+      "Briga por verba",
+      "Assédio no trabalho",
+      "Vingança pessoal"
+    ],
+    "weapons": [
+      "Tripé de câmera",
+      "Atiçador de lareira",
+      "Taça de vidro"
+    ],
+    "locations": [
+      "Auditório Magno",
+      "Cabine de projeção",
+      "Pró-reitoria"
+    ]
   },
-  "killer": { "deathText": "Você subiu ao palco depois da plateia. A tela ainda mostrava o gráfico, e o tripé estava ao alcance da mão." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você subiu ao palco depois da plateia. A tela ainda mostrava o gráfico, e o tripé estava ao alcance da mão."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Fraude de pesquisa",

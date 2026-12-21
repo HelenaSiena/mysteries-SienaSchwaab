@@ -1,172 +1,573 @@
 {
   "id": "heavy-hard-001",
-  "schema": 3,
+  "schema": 4,
   "level": "heavy-hard",
   "title": "Sanatório Monte Alegre",
   "synopsis": "O diretor clínico de um sanatório da serra foi encontrado no corredor da Ala 4, numa madrugada em que o gerador ficou desligado por nove minutos.",
   "intro": {
-    "text": "Leopoldo Serra tem 67 anos e dirige o Sanatório Monte Alegre há vinte e cinco anos. Formou-se em psiquiatria numa época em que a internação prolongada era a regra, e passou a carreira tentando mudar essa realidade. Criou um programa de acolhimento para pacientes com depressão grave, reduziu a sedação e implantou sessões de leitura e jardinagem. Era querido pelos pacientes antigos, mas a equipe de enfermagem o via como um sonhador que nunca lidava com a rotina da noite.\n\nNos últimos doze meses, oito pacientes da Ala 4 morreram durante a madrugada, com diagnósticos de parada cardíaca. Leopoldo começou a desconfiar dos registros de sedação feitos pela chefia da ala e pediu uma auditoria de prontuários para a segunda-feira seguinte. Na quinta, ele chegou em casa mais calado que o normal e disse à mulher que precisava confessar algo ao conselho.\n\nNa madrugada de sexta, o gerador do sanatório desligou por nove minutos, e a Ala 4 ficou no escuro. Quando as luzes voltaram, a equipe encontrou Leopoldo caído no corredor, em frente ao quarto 12, com um tubo de oxigênio do carrinho ao lado. A diretoria pediu que a imprensa fosse mantida longe, e a polícia isolou a ala."
+    "text": "Leopoldo Serra tem 67 anos e dirige o Sanatório Monte Alegre há vinte e cinco anos. Formou-se em psiquiatria numa época em que a internação prolongada era a regra, e passou a carreira tentando mudar essa realidade. Criou um programa de acolhimento para pacientes com depressão grave, reduziu a sedação e implantou sessões de leitura e jardinagem. Era querido pelos pacientes antigos, mas a equipe de enfermagem o via como um sonhador que nunca lidava com a rotina da noite.\n\nNos últimos doze meses, oito pacientes da Ala 4 morreram durante a madrugada, com diagnósticos de parada cardíaca. Leopoldo começou a desconfiar dos registros de sedação feitos pela chefia da ala e pediu uma auditoria de prontuários para a segunda-feira seguinte. Na quinta, ele chegou em casa mais calado que o normal e disse à mulher que precisava confessar algo ao conselho.\n\nNa madrugada de sexta, o gerador do sanatório desligou por nove minutos, e a Ala 4 ficou no escuro. Quando as luzes voltaram, a equipe encontrou Leopoldo caído no corredor, em frente ao quarto 12, com um tubo de oxigênio do carrinho ao lado. A diretoria pediu que a imprensa fosse mantida longe, e a polícia isolou a ala.",
+    "scene": {
+      "w": 16,
+      "h": 5,
+      "floor": "tile",
+      "light": "night",
+      "walls": [],
+      "items": [
+        {
+          "type": "lamp",
+          "x": 0.5,
+          "y": 0.3,
+          "w": 1,
+          "h": 1,
+          "label": "luz de emergência"
+        },
+        {
+          "type": "shelf",
+          "x": 13,
+          "y": 0.3,
+          "w": 2,
+          "h": 4,
+          "label": "armário de medicamentos"
+        },
+        {
+          "type": "marker",
+          "x": 4.5,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "label": "tubo de oxigênio"
+        },
+        {
+          "type": "glass",
+          "x": 6.5,
+          "y": 3.2,
+          "w": 0.6,
+          "h": 0.6,
+          "label": "frasco de sedativo"
+        },
+        {
+          "type": "footprints",
+          "points": [
+            [
+              7,
+              3.7
+            ],
+            [
+              8.4,
+              3.5
+            ]
+          ],
+          "label": "pegadas"
+        },
+        {
+          "type": "body",
+          "x": 9,
+          "y": 2.9,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "diretor clínico"
+        },
+        {
+          "type": "door",
+          "side": "top",
+          "x": 3,
+          "w": 1.2,
+          "label": "porta do quarto 12"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 12,
+          "w": 1.2,
+          "label": "porta da escada"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Irene Tomaz", "role": "Enfermeira-chefe da Ala 4", "alibi": "Diz que deixou a medicação das 23h pronta e foi ao refeitório, onde ficou até a meia-noite." },
-    { "id": "s2", "name": "Heitor Lanza", "role": "Psiquiatra residente", "alibi": "Diz que estava no refeitório, lendo prontuários, desde as 22h30." },
-    { "id": "s3", "name": "Nair Bastos", "role": "Paciente voluntária, ex-professora", "alibi": "Diz que estava no quarto, ouvindo rádio, e não saiu até a manhã." },
-    { "id": "s4", "name": "Plínio Arruda", "role": "Administrador do sanatório", "alibi": "Diz que estava no escritório, revisando o orçamento da auditoria." },
-    { "id": "s5", "name": "Olívia Serra", "role": "Mulher do diretor", "alibi": "Diz que estava em casa, na cidade baixa, e não soube da morte até a manhã." },
-    { "id": "s6", "name": "Tomás Quirino", "role": "Segurança noturno", "alibi": "Diz que fazia a ronda do estacionamento, do lado de fora, até a meia-noite." },
-    { "id": "s7", "name": "Amanda Ruiz", "role": "Técnica de enfermagem da noite", "alibi": "Diz que ajudou Irene com a medicação do plantão e foi embora às 23h." }
+    {
+      "id": "s1",
+      "name": "Irene Tomaz",
+      "role": "Enfermeira-chefe da Ala 4",
+      "alibi": "Diz que deixou a medicação das 23h pronta e foi ao refeitório, onde ficou até a meia-noite."
+    },
+    {
+      "id": "s2",
+      "name": "Heitor Lanza",
+      "role": "Psiquiatra residente",
+      "alibi": "Diz que estava no refeitório, lendo prontuários, desde as 22h30."
+    },
+    {
+      "id": "s3",
+      "name": "Nair Bastos",
+      "role": "Paciente voluntária, ex-professora",
+      "alibi": "Diz que estava no quarto, ouvindo rádio, e não saiu até a manhã."
+    },
+    {
+      "id": "s4",
+      "name": "Plínio Arruda",
+      "role": "Administrador do sanatório",
+      "alibi": "Diz que estava no escritório, revisando o orçamento da auditoria."
+    },
+    {
+      "id": "s5",
+      "name": "Olívia Serra",
+      "role": "Mulher do diretor",
+      "alibi": "Diz que estava em casa, na cidade baixa, e não soube da morte até a manhã."
+    },
+    {
+      "id": "s6",
+      "name": "Tomás Quirino",
+      "role": "Segurança noturno",
+      "alibi": "Diz que fazia a ronda do estacionamento, do lado de fora, até a meia-noite."
+    },
+    {
+      "id": "s7",
+      "name": "Amanda Ruiz",
+      "role": "Técnica de enfermagem da noite",
+      "alibi": "Diz que ajudou Irene com a medicação do plantão e foi embora às 23h."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Traumatismo craniano com cilindro de metal. Morte entre 23h e 0h30. Sedativo em alta dose encontrado no sangue." },
-    { "id": "d2", "type": "relatorio", "title": "Registro do gerador", "body": "O gerador do sanatório desligou às 22h50 por nove minutos, por comando manual no painel da Ala 4, e não pela central." },
-    { "id": "d3", "type": "depoimento", "title": "Depoimento de Irene Tomaz", "body": "Fiz a ronda da Ala 4 às 22h30 e deixei a medicação das 23h pronta na sala. Depois fui para o refeitório, e fiquei lá até a meia-noite." },
-    { "id": "d4", "type": "foto", "title": "Corredor da Ala 4", "body": "Tubo de oxigênio caído ao lado da porta do quarto 12, com marca de luva branca na válvula.", "caption": "Ala 4, 0h15." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Heitor Lanza", "body": "Vi o doutor Leopoldo discutindo com a Irene sobre as doses de sedativo dos pacientes da ala. Ele queria mudar o protocolo e reduzir a sedação." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento de Nair Bastos", "body": "Ouvi passos de salto na ala às 22h45 e alguém chamando o doutor pelo nome de uma paciente antiga, que morreu há cinco anos." },
-    { "id": "d7", "type": "relatorio", "title": "Prontuários da Ala 4", "body": "Doses de sedativo registradas sem assinatura em oito prontuários de pacientes que morreram na ala no último ano." },
-    { "id": "d8", "type": "depoimento", "title": "Depoimento de Plínio Arruda", "body": "O doutor havia pedido uma auditoria de prontuários para segunda, e eu já tinha avisado a diretoria de saúde do estado." },
-    { "id": "d9", "type": "depoimento", "title": "Depoimento de Olívia Serra", "body": "O Leopoldo chegou em casa às 18h e estava diferente. Falava em confessar algo ao conselho. Não quis me contar o quê." },
-    { "id": "d10", "type": "depoimento", "title": "Depoimento de Tomás Quirino", "body": "Às 22h50 o painel do gerador estava aberto. Só a equipe de enfermagem tem a senha de manutenção, e a senha fica num cartão de acesso." },
-    { "id": "d11", "type": "depoimento", "title": "Depoimento de Amanda Ruiz", "body": "Eu ajudei a Irene com a medicação do plantão. Ela pediu que eu não entrasse no quarto 12 naquela noite, e eu obedeci." },
-    { "id": "d12", "type": "relatorio", "title": "Registro de senhas do painel", "body": "Senha de manutenção do painel usada às 22h48 com o login da técnica da noite, Amanda Ruiz." },
-    { "id": "d13", "type": "documento", "title": "Carta do doutor à diretoria", "body": "Pedido de afastamento da chefia de enfermagem da Ala 4 até a conclusão da auditoria, enviado na quinta à tarde." },
-    { "id": "d14", "type": "foto", "title": "Quarto 12", "body": "Cama desarrumada, gaveta aberta, e um frasco de sedativo vazio na pia, com a etiqueta rasgada.", "caption": "Quarto 12, 1h." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Traumatismo craniano com cilindro de metal. Morte entre 23h e 0h30. Sedativo em alta dose encontrado no sangue."
+    },
+    {
+      "id": "d2",
+      "type": "relatorio",
+      "title": "Registro do gerador",
+      "body": "O gerador do sanatório desligou às 22h50 por nove minutos, por comando manual no painel da Ala 4, e não pela central."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Irene Tomaz",
+      "body": "Fiz a ronda da Ala 4 às 22h30 e deixei a medicação das 23h pronta na sala. Depois fui para o refeitório, e fiquei lá até a meia-noite."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Corredor da Ala 4",
+      "body": "Tubo de oxigênio caído ao lado da porta do quarto 12, com marca de luva branca na válvula.",
+      "caption": "Ala 4, 0h15."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Heitor Lanza",
+      "body": "Vi o doutor Leopoldo discutindo com a Irene sobre as doses de sedativo dos pacientes da ala. Ele queria mudar o protocolo e reduzir a sedação."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Nair Bastos",
+      "body": "Ouvi passos de salto na ala às 22h45 e alguém chamando o doutor pelo nome de uma paciente antiga, que morreu há cinco anos."
+    },
+    {
+      "id": "d7",
+      "type": "relatorio",
+      "title": "Prontuários da Ala 4",
+      "body": "Doses de sedativo registradas sem assinatura em oito prontuários de pacientes que morreram na ala no último ano."
+    },
+    {
+      "id": "d8",
+      "type": "depoimento",
+      "title": "Depoimento de Plínio Arruda",
+      "body": "O doutor havia pedido uma auditoria de prontuários para segunda, e eu já tinha avisado a diretoria de saúde do estado."
+    },
+    {
+      "id": "d9",
+      "type": "depoimento",
+      "title": "Depoimento de Olívia Serra",
+      "body": "O Leopoldo chegou em casa às 18h e estava diferente. Falava em confessar algo ao conselho. Não quis me contar o quê."
+    },
+    {
+      "id": "d10",
+      "type": "depoimento",
+      "title": "Depoimento de Tomás Quirino",
+      "body": "Às 22h50 o painel do gerador estava aberto. Só a equipe de enfermagem tem a senha de manutenção, e a senha fica num cartão de acesso."
+    },
+    {
+      "id": "d11",
+      "type": "depoimento",
+      "title": "Depoimento de Amanda Ruiz",
+      "body": "Eu ajudei a Irene com a medicação do plantão. Ela pediu que eu não entrasse no quarto 12 naquela noite, e eu obedeci."
+    },
+    {
+      "id": "d12",
+      "type": "relatorio",
+      "title": "Registro de senhas do painel",
+      "body": "Senha de manutenção do painel usada às 22h48 com o login da técnica da noite, Amanda Ruiz."
+    },
+    {
+      "id": "d13",
+      "type": "documento",
+      "title": "Carta do doutor à diretoria",
+      "body": "Pedido de afastamento da chefia de enfermagem da Ala 4 até a conclusão da auditoria, enviado na quinta à tarde."
+    },
+    {
+      "id": "d14",
+      "type": "foto",
+      "title": "Quarto 12",
+      "body": "Cama desarrumada, gaveta aberta, e um frasco de sedativo vazio na pia, com a etiqueta rasgada.",
+      "caption": "Quarto 12, 1h."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1"],
-      "question": { "text": "Qual foi a causa da morte?", "options": ["Traumatismo com cilindro de metal", "Overdose de sedativo", "Queda da cama"], "answer": "Traumatismo com cilindro de metal" },
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Qual foi a causa da morte?",
+        "options": [
+          "Traumatismo com cilindro de metal",
+          "Overdose de sedativo",
+          "Queda da cama"
+        ],
+        "answer": "Traumatismo com cilindro de metal"
+      },
       "reveal": "O sedativo estava no sangue, mas o golpe veio antes de a dose fazer efeito. A vítima ainda estava consciente quando foi atingida."
     },
     {
       "number": 2,
-      "clues": ["d4"],
-      "question": { "text": "Qual objeto foi usado no golpe?", "options": ["Tubo de oxigênio", "Abajur de metal", "Pedestal de soro"], "answer": "Tubo de oxigênio" },
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "Qual objeto foi usado no golpe?",
+        "options": [
+          "Tubo de oxigênio",
+          "Abajur de metal",
+          "Pedestal de soro"
+        ],
+        "answer": "Tubo de oxigênio"
+      },
       "reveal": "O tubo era de uso comum na ala, e estava na porta do quarto 12. A luva branca na válvula é de modelo usado apenas pela enfermagem."
     },
     {
       "number": 3,
-      "clues": ["d2"],
-      "question": { "text": "Por quanto tempo o gerador ficou desligado?", "options": ["9 minutos", "30 minutos", "2 minutos"], "answer": "9 minutos" },
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "Por quanto tempo o gerador ficou desligado?",
+        "options": [
+          "9 minutos",
+          "30 minutos",
+          "2 minutos"
+        ],
+        "answer": "9 minutos"
+      },
       "reveal": "O desligamento foi feito no painel da Ala 4, e não na central. Quem o fez sabia exatamente onde ficava o comando."
     },
     {
       "number": 4,
-      "clues": ["d3"],
-      "question": { "text": "Que horas foi a última ronda da Ala 4 registrada?", "options": ["22h30", "21h", "23h30"], "answer": "22h30" },
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "Que horas foi a última ronda da Ala 4 registrada?",
+        "options": [
+          "22h30",
+          "21h",
+          "23h30"
+        ],
+        "answer": "22h30"
+      },
       "reveal": "Irene diz ter deixado a medicação pronta e saído para o refeitório. A ronda não registra saída, e o refeitório só tem uma porta."
     },
     {
       "number": 5,
-      "clues": ["d5"],
-      "question": { "text": "Sobre o que Leopoldo e Irene discutiam?", "options": ["Doses de sedativo", "Escala de folgas", "Compras de remédios"], "answer": "Doses de sedativo" },
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Sobre o que Leopoldo e Irene discutiam?",
+        "options": [
+          "Doses de sedativo",
+          "Escala de folgas",
+          "Compras de remédios"
+        ],
+        "answer": "Doses de sedativo"
+      },
       "reveal": "Leopoldo queria reduzir a sedação, e Irene se opunha com firmeza. A discussão foi ouvida por um residente que não era da ala."
     },
     {
       "number": 6,
-      "clues": ["d6"],
-      "question": { "text": "Que som Nair ouviu às 22h45?", "options": ["Passos de salto", "Gerador", "Porta de vidro"], "answer": "Passos de salto" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Que som Nair ouviu às 22h45?",
+        "options": [
+          "Passos de salto",
+          "Gerador",
+          "Porta de vidro"
+        ],
+        "answer": "Passos de salto"
+      },
       "reveal": "Alguém chamou o doutor pelo nome de uma paciente que morreu há cinco anos. Quem sabia esse nome tinha acesso ao prontuário antigo."
     },
     {
       "number": 7,
-      "clues": ["d7"],
-      "question": { "text": "Quantos prontuários tinham doses de sedativo sem assinatura?", "options": ["Oito", "Dois", "Quinze"], "answer": "Oito" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Quantos prontuários tinham doses de sedativo sem assinatura?",
+        "options": [
+          "Oito",
+          "Dois",
+          "Quinze"
+        ],
+        "answer": "Oito"
+      },
       "reveal": "Os oito pacientes morreram no último ano, e todos estavam na Ala 4 durante a madrugada. A coincidência não é acaso."
     },
     {
       "number": 8,
       "clues": [],
-      "question": { "text": "Quem tinha o cargo de chefe de enfermagem na Ala 4?", "options": ["Irene Tomaz", "Amanda Ruiz", "Heitor Lanza"], "answer": "Irene Tomaz" },
+      "question": {
+        "text": "Quem tinha o cargo de chefe de enfermagem na Ala 4?",
+        "options": [
+          "Irene Tomaz",
+          "Amanda Ruiz",
+          "Heitor Lanza"
+        ],
+        "answer": "Irene Tomaz"
+      },
       "reveal": "A chefia da ala concentrava a medicação e os registros, e a própria Irene assinava as doses que aparecem nos prontuários."
     },
     {
       "number": 9,
-      "clues": ["d8"],
-      "question": { "text": "O que o doutor tinha pedido para segunda-feira?", "options": ["Auditoria de prontuários", "Visita da imprensa", "Troca do gerador"], "answer": "Auditoria de prontuários" },
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "O que o doutor tinha pedido para segunda-feira?",
+        "options": [
+          "Auditoria de prontuários",
+          "Visita da imprensa",
+          "Troca do gerador"
+        ],
+        "answer": "Auditoria de prontuários"
+      },
       "reveal": "A diretoria de saúde já tinha sido avisada, o que tornava a morte do doutor uma forma de atrasar a auditoria, e não de encerrá-la."
     },
     {
       "number": 10,
-      "clues": ["d9"],
-      "question": { "text": "O que Leopoldo pretendia dizer ao conselho?", "options": ["Confessar algo sobre a ala", "Pedir aposentadoria", "Vender o sanatório"], "answer": "Confessar algo sobre a ala" },
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "O que Leopoldo pretendia dizer ao conselho?",
+        "options": [
+          "Confessar algo sobre a ala",
+          "Pedir aposentadoria",
+          "Vender o sanatório"
+        ],
+        "answer": "Confessar algo sobre a ala"
+      },
       "reveal": "Ele estava disposto a admitir o que sabia sobre a Ala 4. Isso o colocaria em rota de colisão com a chefia de enfermagem."
     },
     {
       "number": 11,
-      "clues": ["d10"],
-      "question": { "text": "Quem tinha a senha de manutenção do painel?", "options": ["Equipe de enfermagem", "Segurança", "Administração"], "answer": "Equipe de enfermagem" },
+      "clues": [
+        "d10"
+      ],
+      "question": {
+        "text": "Quem tinha a senha de manutenção do painel?",
+        "options": [
+          "Equipe de enfermagem",
+          "Segurança",
+          "Administração"
+        ],
+        "answer": "Equipe de enfermagem"
+      },
       "reveal": "A senha ficava num cartão de acesso, compartilhado por quem trabalhava na ala, e quem a usava conseguia desligar o gerador sem alarme."
     },
     {
       "number": 12,
-      "clues": ["d11"],
-      "question": { "text": "O que Irene pediu a Amanda durante o plantão?", "options": ["Não entrar no quarto 12", "Trocar de turno", "Pegar o carro"], "answer": "Não entrar no quarto 12" },
+      "clues": [
+        "d11"
+      ],
+      "question": {
+        "text": "O que Irene pediu a Amanda durante o plantão?",
+        "options": [
+          "Não entrar no quarto 12",
+          "Trocar de turno",
+          "Pegar o carro"
+        ],
+        "answer": "Não entrar no quarto 12"
+      },
       "reveal": "Amanda cumpriu o pedido, mas lembra que a chefe estava com pressa e saiu do posto de enfermagem sem registrar o horário."
     },
     {
       "number": 13,
-      "clues": ["d12"],
-      "question": { "text": "Com qual login o painel foi acessado às 22h48?", "options": ["Amanda Ruiz", "Irene Tomaz", "Heitor Lanza"], "answer": "Amanda Ruiz" },
+      "clues": [
+        "d12"
+      ],
+      "question": {
+        "text": "Com qual login o painel foi acessado às 22h48?",
+        "options": [
+          "Amanda Ruiz",
+          "Irene Tomaz",
+          "Heitor Lanza"
+        ],
+        "answer": "Amanda Ruiz"
+      },
       "reveal": "O login era de Amanda, mas ela diz que nunca usou o painel naquela noite e que deixava a senha no armário da ala, junto com o cartão."
     },
     {
       "number": 14,
-      "clues": ["d13"],
-      "question": { "text": "O que a carta do doutor pedia?", "options": ["Afastamento da chefia da Ala 4", "Aumento de equipe", "Fechamento do quarto 12"], "answer": "Afastamento da chefia da Ala 4" },
+      "clues": [
+        "d13"
+      ],
+      "question": {
+        "text": "O que a carta do doutor pedia?",
+        "options": [
+          "Afastamento da chefia da Ala 4",
+          "Aumento de equipe",
+          "Fechamento do quarto 12"
+        ],
+        "answer": "Afastamento da chefia da Ala 4"
+      },
       "reveal": "A carta chegou à diretoria na quinta à tarde. A chefe da ala soube do pedido antes de o doutor morrer, pelo próprio corredor."
     },
     {
       "number": 15,
-      "clues": ["d14"],
-      "question": { "text": "O que estava na pia do quarto 12?", "options": ["Frasco de sedativo vazio", "Escova de dente", "Uma pulseira"], "answer": "Frasco de sedativo vazio" },
+      "clues": [
+        "d14"
+      ],
+      "question": {
+        "text": "O que estava na pia do quarto 12?",
+        "options": [
+          "Frasco de sedativo vazio",
+          "Escova de dente",
+          "Uma pulseira"
+        ],
+        "answer": "Frasco de sedativo vazio"
+      },
       "reveal": "A etiqueta rasgada era da farmácia da ala. O frasco tinha a dose das noites em que os pacientes morreram."
     },
     {
       "number": 16,
       "clues": [],
-      "question": { "text": "Quem tinha a chave do armário de medicação?", "options": ["Irene Tomaz", "Plínio Arruda", "Olívia Serra"], "answer": "Irene Tomaz" },
+      "question": {
+        "text": "Quem tinha a chave do armário de medicação?",
+        "options": [
+          "Irene Tomaz",
+          "Plínio Arruda",
+          "Olívia Serra"
+        ],
+        "answer": "Irene Tomaz"
+      },
       "reveal": "Irene tinha a chave do armário e sabia onde Amanda deixava o cartão de acesso. Não havia outra forma de pegar o sedativo."
     },
     {
       "number": 17,
       "clues": [],
-      "question": { "text": "Quem estava no refeitório às 23h?", "options": ["Heitor Lanza", "Irene Tomaz", "Plínio Arruda"], "answer": "Heitor Lanza" },
+      "question": {
+        "text": "Quem estava no refeitório às 23h?",
+        "options": [
+          "Heitor Lanza",
+          "Irene Tomaz",
+          "Plínio Arruda"
+        ],
+        "answer": "Heitor Lanza"
+      },
       "reveal": "Heitor viu Irene no refeitório às 23h, mas ela saiu logo depois, sem dizer para onde. Ela voltou ao corredor da ala."
     },
     {
       "number": 18,
       "clues": [],
-      "question": { "text": "Quem Leopoldo chamou antes de morrer?", "options": ["Uma paciente antiga", "Um médico colega", "A esposa"], "answer": "Uma paciente antiga" },
+      "question": {
+        "text": "Quem Leopoldo chamou antes de morrer?",
+        "options": [
+          "Uma paciente antiga",
+          "Um médico colega",
+          "A esposa"
+        ],
+        "answer": "Uma paciente antiga"
+      },
       "reveal": "A paciente antiga era a que morrera cinco anos antes, sem que a causa fosse esclarecida. Leopoldo voltou a pensar nela na última semana."
     },
     {
       "number": 19,
       "clues": [],
-      "question": { "text": "Quem tinha acesso ao quarto 12 naquela noite?", "options": ["Irene Tomaz", "Nair Bastos", "Tomás Quirino"], "answer": "Irene Tomaz" },
+      "question": {
+        "text": "Quem tinha acesso ao quarto 12 naquela noite?",
+        "options": [
+          "Irene Tomaz",
+          "Nair Bastos",
+          "Tomás Quirino"
+        ],
+        "answer": "Irene Tomaz"
+      },
       "reveal": "A chave-mestra da ala estava com Irene, e o quarto 12 só podia ser aberto por quem tinha essa chave ou pela chefe de enfermagem."
     },
     {
       "number": 20,
       "clues": [],
-      "question": { "text": "Quem sabia a senha que Amanda guardava no armário?", "options": ["Irene Tomaz", "Plínio Arruda", "Olívia Serra"], "answer": "Irene Tomaz" },
+      "question": {
+        "text": "Quem sabia a senha que Amanda guardava no armário?",
+        "options": [
+          "Irene Tomaz",
+          "Plínio Arruda",
+          "Olívia Serra"
+        ],
+        "answer": "Irene Tomaz"
+      },
       "reveal": "A senha estava escrita num papel dentro do armário, e a chefe de enfermagem era a única que conferia o armário todas as noites."
     },
     {
       "number": 21,
       "clues": [],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Mortes sob sedação escondidas", "Briga por salário", "Herança da família"], "answer": "Mortes sob sedação escondidas"},
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Mortes sob sedação escondidas",
+          "Briga por salário",
+          "Herança da família"
+        ],
+        "answer": "Mortes sob sedação escondidas"
+      },
       "reveal": "Irene aplicava sedação em excesso nos pacientes mais difíceis, registrava as doses com a senha de Amanda e encobria as mortes. Leopoldo ia expô-la na auditoria, e ela o atacou no corredor da ala."
     }
   ],
   "options": {
-    "motives": ["Mortes sob sedação escondidas", "Briga por salário", "Herança da família", "Ciúme de equipe"],
-    "weapons": ["Tubo de oxigênio", "Abajur de metal", "Pedestal de soro"],
-    "locations": ["Ala 4", "Refeitório", "Escritório da diretoria"]
+    "motives": [
+      "Mortes sob sedação escondidas",
+      "Briga por salário",
+      "Herança da família",
+      "Ciúme de equipe"
+    ],
+    "weapons": [
+      "Tubo de oxigênio",
+      "Abajur de metal",
+      "Pedestal de soro"
+    ],
+    "locations": [
+      "Ala 4",
+      "Refeitório",
+      "Escritório da diretoria"
+    ]
   },
-  "killer": { "deathText": "Você foi até a Ala 4 com o prontuário na mão. As luzes se apagaram, e a última coisa que ouviu foi o som do gerador parando." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você foi até a Ala 4 com o prontuário na mão. As luzes se apagaram, e a última coisa que ouviu foi o som do gerador parando."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Mortes sob sedação escondidas",

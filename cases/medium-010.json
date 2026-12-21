@@ -1,86 +1,331 @@
 {
   "id": "medium-010",
-  "schema": 3,
+  "schema": 4,
   "level": "medium",
   "title": "Cartório do Morro",
   "synopsis": "O tabelião do cartório da cidade alta foi encontrado na sala de registros, com um livro aberto e uma página faltando.",
   "intro": {
-    "text": "Otacílio Brás é tabelião do Cartório do Morro havia trinta e um anos. Assumiu o ofício depois do pai, num prédio de pedra, com um arquivo de livros de registro que começam em 1896. Era conhecido como um homem rigoroso com prazos e com a grafia de cada nome, e costumava dizer que um cartório sem cuidado é uma cidade sem memória.\n\nNa terça-feira, um advogado de inventário pediu uma certidão de nascimento para a partilha de uma herança. O escrevente Ivo, que atende a maior parte das certidões, recebeu o pedido e disse que o livro estava em manutenção. Otacílio, que estava numa audiência naquela tarde, foi avisado pelo telefone e pediu que a certidão fosse conferida no dia seguinte.\n\nNa manhã seguinte, a recepcionista Dulce chegou às 8h e encontrou o tabelião caído na sala de registros, com um carimbo de metal ao lado e a página 214 do livro de nascimentos rasgada. A polícia lacrou a sala e pediu o livro de visitas do cartório."
+    "text": "Otacílio Brás é tabelião do Cartório do Morro havia trinta e um anos. Assumiu o ofício depois do pai, num prédio de pedra, com um arquivo de livros de registro que começam em 1896. Era conhecido como um homem rigoroso com prazos e com a grafia de cada nome, e costumava dizer que um cartório sem cuidado é uma cidade sem memória.\n\nNa terça-feira, um advogado de inventário pediu uma certidão de nascimento para a partilha de uma herança. O escrevente Ivo, que atende a maior parte das certidões, recebeu o pedido e disse que o livro estava em manutenção. Otacílio, que estava numa audiência naquela tarde, foi avisado pelo telefone e pediu que a certidão fosse conferida no dia seguinte.\n\nNa manhã seguinte, a recepcionista Dulce chegou às 8h e encontrou o tabelião caído na sala de registros, com um carimbo de metal ao lado e a página 214 do livro de nascimentos rasgada. A polícia lacrou a sala e pediu o livro de visitas do cartório.",
+    "scene": {
+      "w": 10,
+      "h": 7,
+      "floor": "wood",
+      "light": "dim",
+      "walls": [],
+      "items": [
+        {
+          "type": "shelf",
+          "x": 0.3,
+          "y": 0.3,
+          "w": 1.8,
+          "h": 6,
+          "label": "estantes de livros"
+        },
+        {
+          "type": "desk",
+          "x": 3.5,
+          "y": 1.2,
+          "w": 4,
+          "h": 2,
+          "label": "mesa de registro"
+        },
+        {
+          "type": "paper",
+          "x": 4.4,
+          "y": 1.6,
+          "w": 1.4,
+          "h": 1.2,
+          "label": "papel rasgado"
+        },
+        {
+          "type": "marker",
+          "x": 6.8,
+          "y": 2.6,
+          "w": 1,
+          "h": 1,
+          "label": "carimbo de metal"
+        },
+        {
+          "type": "body",
+          "x": 4.5,
+          "y": 4.3,
+          "w": 2.4,
+          "h": 1.2,
+          "label": "tabelião caído"
+        },
+        {
+          "type": "chair",
+          "x": 7.5,
+          "y": 4.5,
+          "w": 1,
+          "h": 1,
+          "label": "cadeira"
+        },
+        {
+          "type": "lamp",
+          "x": 8.5,
+          "y": 0.3,
+          "w": 1,
+          "h": 1,
+          "label": "luminária"
+        },
+        {
+          "type": "window",
+          "side": "top",
+          "x": 7,
+          "w": 1.6,
+          "label": "janela"
+        },
+        {
+          "type": "door",
+          "side": "bottom",
+          "x": 2,
+          "w": 1.6,
+          "label": "porta do cartório"
+        }
+      ]
+    }
   },
   "suspects": [
-    { "id": "s1", "name": "Ivo Brasil", "role": "Escrevente, atende a maior parte das certidões", "alibi": "Diz que saiu do cartório às 18h, depois de fechar o arquivo, e foi para casa de ônibus." },
-    { "id": "s2", "name": "Dulce Maia", "role": "Recepcionista", "alibi": "Diz que saiu às 17h, depois de entregar a chave do armário de carimbos." },
-    { "id": "s3", "name": "Agnaldo Penha", "role": "Advogado de inventário", "alibi": "Diz que esteve no cartório às 17h30 e foi embora sem entrar na sala de registros." },
-    { "id": "s4", "name": "Rosário Teles", "role": "Herdeira do inventário", "alibi": "Diz que estava em casa, na cidade baixa, com a família." },
-    { "id": "s5", "name": "Vicente Lacerda", "role": "Vizinho do cartório", "alibi": "Diz que estava na varanda de casa e viu um rapaz de camisa azul saindo pela porta lateral." }
+    {
+      "id": "s1",
+      "name": "Ivo Brasil",
+      "role": "Escrevente, atende a maior parte das certidões",
+      "alibi": "Diz que saiu do cartório às 18h, depois de fechar o arquivo, e foi para casa de ônibus."
+    },
+    {
+      "id": "s2",
+      "name": "Dulce Maia",
+      "role": "Recepcionista",
+      "alibi": "Diz que saiu às 17h, depois de entregar a chave do armário de carimbos."
+    },
+    {
+      "id": "s3",
+      "name": "Agnaldo Penha",
+      "role": "Advogado de inventário",
+      "alibi": "Diz que esteve no cartório às 17h30 e foi embora sem entrar na sala de registros."
+    },
+    {
+      "id": "s4",
+      "name": "Rosário Teles",
+      "role": "Herdeira do inventário",
+      "alibi": "Diz que estava em casa, na cidade baixa, com a família."
+    },
+    {
+      "id": "s5",
+      "name": "Vicente Lacerda",
+      "role": "Vizinho do cartório",
+      "alibi": "Diz que estava na varanda de casa e viu um rapaz de camisa azul saindo pela porta lateral."
+    }
   ],
   "dossier": [
-    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Golpe na têmpora com objeto de metal e cabo curto. Morte entre 18h e 19h. Papel rasgado sobre a mesa." },
-    { "id": "d2", "type": "documento", "title": "Certidão de nascimento de Heitor Teles", "body": "Certidão apresentada no inventário, com carimbo do cartório e número de registro que não existe no livro de nascimentos." },
-    { "id": "d3", "type": "depoimento", "title": "Depoimento de Dulce Maia", "body": "Às 17h, o Ivo pediu a chave do armário de carimbos, dizendo que o doutor Otacílio tinha mandado. Entreguei a chave." },
-    { "id": "d4", "type": "foto", "title": "Sala de registros", "body": "Carimbo de metal caído perto da mesa, com tinta fresca na base.", "caption": "Sala, 19h." },
-    { "id": "d5", "type": "depoimento", "title": "Depoimento de Agnaldo Penha", "body": "Pedi a certidão de nascimento para o inventário, mas o Otacílio disse que havia um problema no livro, e que ia resolver." },
-    { "id": "d6", "type": "depoimento", "title": "Depoimento de Vicente Lacerda", "body": "Vi um rapaz de camisa azul saindo pela porta lateral do cartório às 18h10. Parecia apressado, com uma pasta debaixo do braço." },
-    { "id": "d7", "type": "relatorio", "title": "Livro de registro", "body": "Página 214 do livro de nascimentos foi retirada. A folha restante tem o número do carimbo da sala." },
-    { "id": "d8", "type": "depoimento", "title": "Depoimento de Rosário Teles", "body": "O Ivo me ofereceu uma certidão para o inventário, por cinco mil reais. Eu recusei e fui embora." }
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Golpe na têmpora com objeto de metal e cabo curto. Morte entre 18h e 19h. Papel rasgado sobre a mesa."
+    },
+    {
+      "id": "d2",
+      "type": "documento",
+      "title": "Certidão de nascimento de Heitor Teles",
+      "body": "Certidão apresentada no inventário, com carimbo do cartório e número de registro que não existe no livro de nascimentos."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Dulce Maia",
+      "body": "Às 17h, o Ivo pediu a chave do armário de carimbos, dizendo que o doutor Otacílio tinha mandado. Entreguei a chave."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Sala de registros",
+      "body": "Carimbo de metal caído perto da mesa, com tinta fresca na base.",
+      "caption": "Sala, 19h."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Agnaldo Penha",
+      "body": "Pedi a certidão de nascimento para o inventário, mas o Otacílio disse que havia um problema no livro, e que ia resolver."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Vicente Lacerda",
+      "body": "Vi um rapaz de camisa azul saindo pela porta lateral do cartório às 18h10. Parecia apressado, com uma pasta debaixo do braço."
+    },
+    {
+      "id": "d7",
+      "type": "relatorio",
+      "title": "Livro de registro",
+      "body": "Página 214 do livro de nascimentos foi retirada. A folha restante tem o número do carimbo da sala."
+    },
+    {
+      "id": "d8",
+      "type": "depoimento",
+      "title": "Depoimento de Rosário Teles",
+      "body": "O Ivo me ofereceu uma certidão para o inventário, por cinco mil reais. Eu recusei e fui embora."
+    }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": ["d1", "d4"],
-      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Carimbo de metal", "Caneta-tinteiro", "Pesa-papel de mármore"], "answer": "Carimbo de metal" },
+      "clues": [
+        "d1",
+        "d4"
+      ],
+      "question": {
+        "text": "Qual objeto foi usado no crime?",
+        "options": [
+          "Carimbo de metal",
+          "Caneta-tinteiro",
+          "Pesa-papel de mármore"
+        ],
+        "answer": "Carimbo de metal"
+      },
       "reveal": "A tinta do carimbo ainda está fresca, e o cabo tem marca de mão de quem estava com tinta nos dedos. Não era o tabelião, que estava na audiência."
     },
     {
       "number": 2,
-      "clues": ["d2"],
-      "question": { "text": "Qual documento era falso?", "options": ["Certidão de nascimento de Heitor Teles", "Testamento de Ernesto", "Procuração de Agnaldo"], "answer": "Certidão de nascimento de Heitor Teles" },
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "Qual documento era falso?",
+        "options": [
+          "Certidão de nascimento de Heitor Teles",
+          "Testamento de Ernesto",
+          "Procuração de Agnaldo"
+        ],
+        "answer": "Certidão de nascimento de Heitor Teles"
+      },
       "reveal": "O número de registro não existe no livro. Alguém copiou o formato de um registro antigo, com o mesmo carimbo da sala."
     },
     {
       "number": 3,
-      "clues": ["d3"],
-      "question": { "text": "Quem pediu a chave do armário de carimbos?", "options": ["Ivo Brasil", "Dulce Maia", "Agnaldo Penha"], "answer": "Ivo Brasil" },
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "Quem pediu a chave do armário de carimbos?",
+        "options": [
+          "Ivo Brasil",
+          "Dulce Maia",
+          "Agnaldo Penha"
+        ],
+        "answer": "Ivo Brasil"
+      },
       "reveal": "Ivo disse que o tabelião tinha mandado, mas Otacílio estava numa audiência naquela tarde e não falou com ninguém do cartório."
     },
     {
       "number": 4,
-      "clues": ["d6"],
-      "question": { "text": "Quem saiu pela porta lateral às 18h10?", "options": ["Um rapaz de camisa azul", "Agnaldo Penha", "Rosário Teles"], "answer": "Um rapaz de camisa azul" },
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Quem saiu pela porta lateral às 18h10?",
+        "options": [
+          "Um rapaz de camisa azul",
+          "Agnaldo Penha",
+          "Rosário Teles"
+        ],
+        "answer": "Um rapaz de camisa azul"
+      },
       "reveal": "A camisa azul é comum entre os funcionários do cartório, e a pasta mostra que não era um visitante. Isso põe mais de uma pessoa no caso."
     },
     {
       "number": 5,
-      "clues": ["d5"],
-      "question": { "text": "O que Otacílio disse ao advogado sobre o livro?", "options": ["Havia um problema no livro", "Que estava de férias", "Que o caso estava fechado"], "answer": "Havia um problema no livro" },
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "O que Otacílio disse ao advogado sobre o livro?",
+        "options": [
+          "Havia um problema no livro",
+          "Que estava de férias",
+          "Que o caso estava fechado"
+        ],
+        "answer": "Havia um problema no livro"
+      },
       "reveal": "Otacílio tinha descoberto a fraude e pretendia comunicar à corregedoria assim que voltasse da audiência."
     },
     {
       "number": 6,
-      "clues": ["d7"],
-      "question": { "text": "Qual página do livro foi retirada?", "options": ["Página 214", "Página 41", "Página 241"], "answer": "Página 214" },
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Qual página do livro foi retirada?",
+        "options": [
+          "Página 214",
+          "Página 41",
+          "Página 241"
+        ],
+        "answer": "Página 214"
+      },
       "reveal": "A folha retirada tinha o número do carimbo da sala, o que mostra que a fraude partiu de dentro do cartório."
     },
     {
       "number": 7,
-      "clues": ["d8"],
-      "question": { "text": "Quem ofereceu a certidão a Rosário?", "options": ["Ivo Brasil", "Dulce Maia", "Vicente Lacerda"], "answer": "Ivo Brasil" },
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "Quem ofereceu a certidão a Rosário?",
+        "options": [
+          "Ivo Brasil",
+          "Dulce Maia",
+          "Vicente Lacerda"
+        ],
+        "answer": "Ivo Brasil"
+      },
       "reveal": "Rosário recusou, mas o nome de Heitor já aparecia no inventário, porque a certidão falsa tinha sido enviada por outra via antes da oferta."
     },
     {
       "number": 8,
       "clues": [],
-      "question": { "text": "Qual foi o motivo principal?", "options": ["Falsificação de certidão", "Briga de vizinhança", "Herança disputada"], "answer": "Falsificação de certidão" },
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Falsificação de certidão",
+          "Briga de vizinhança",
+          "Herança disputada"
+        ],
+        "answer": "Falsificação de certidão"
+      },
       "reveal": "Ivo sabia que seria desmascarado pela corregedoria. Matou Otacílio e tentou sumir com a página 214 para apagar a prova da fraude."
     }
   ],
   "options": {
-    "motives": ["Falsificação de certidão", "Briga de vizinhança", "Herança disputada", "Dívida de escrevente"],
-    "weapons": ["Carimbo de metal", "Caneta-tinteiro", "Pesa-papel de mármore"],
-    "locations": ["Sala de registros", "Porta lateral do cartório", "Arquivo de livros"]
+    "motives": [
+      "Falsificação de certidão",
+      "Briga de vizinhança",
+      "Herança disputada",
+      "Dívida de escrevente"
+    ],
+    "weapons": [
+      "Carimbo de metal",
+      "Caneta-tinteiro",
+      "Pesa-papel de mármore"
+    ],
+    "locations": [
+      "Sala de registros",
+      "Porta lateral do cartório",
+      "Arquivo de livros"
+    ]
   },
-  "killer": { "deathText": "Você abriu o livro na página errada. O cartório fechou em silêncio, e a tinta do carimbo ainda estava úmida." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "killer": {
+    "deathText": "Você abriu o livro na página errada. O cartório fechou em silêncio, e a tinta do carimbo ainda estava úmida."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
   "solution": {
     "culprit": "s1",
     "motive": "Falsificação de certidão",
