@@ -1,0 +1,144 @@
+{
+  "id": "hard-002",
+  "schema": 3,
+  "level": "hard",
+  "title": "Concurso de Confeitaria",
+  "synopsis": "A jurada mais temida da cidade foi encontrada na cozinha de provas, horas antes da final. Seu caderno de receitas tinha sumido.",
+  "intro": {
+    "text": "Gilda Varela tem 61 anos e confeita há quarenta. Sua padaria, na rua de cima da praça, é conhecida pela torta Ouro Negro, uma receita de chocolate com caramelo queimado que ela nunca publicou. Foi jurada do Concurso Doce Serra por cinco edições seguidas e era temida pelos concorrentes, que diziam que ela provava cada fatia como se procurasse um crime.\n\nNa edição deste ano, Gilda aceitou ser jurada de novo, mas avisou a organização que tinha uma denúncia para fazer antes da final. Ela passou a tarde na cozinha de provas, separando as receitas inscritas e conferindo os ingredientes que cada participante havia comprado. A assistente Beatriz notou que Gilda estava muito abatida, e que vinha conversando baixo com um dos finalistas.\n\nNa noite de quinta, a cozinha de provas foi trancada às 20h30. Na sexta de manhã, a equipe de limpeza encontrou Gilda caída perto da bancada, com uma forma de bolo de ferro fundido ao lado. Os finalistas foram chamados para depor, e a organização suspendeu a premiação até a polícia terminar a perícia."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Helton Brandão", "role": "Finalista, ex-aprendiz de Gilda", "alibi": "Diz que chegou à cozinha às 19h40 para pegar a bandeja da torta, mas que saiu sem tocar em nada." },
+    { "id": "s2", "name": "Marisa Cunha", "role": "Finalista, concorrente com a torta de pistache", "alibi": "Diz que estava no hotel, ensaiando a apresentação, desde as 19h." },
+    { "id": "s3", "name": "Beatriz Lima", "role": "Assistente de Gilda", "alibi": "Diz que saiu da cozinha às 19h e foi para casa, pegar um remédio." },
+    { "id": "s4", "name": "Fábio Duarte", "role": "Fotógrafo oficial do concurso", "alibi": "Diz que fotografou o salão até as 20h e depois foi para o estacionamento." },
+    { "id": "s5", "name": "Ingrid Stein", "role": "Jurada convidada", "alibi": "Diz que jantou com a organização até as 21h." },
+    { "id": "s6", "name": "Samuel Reis", "role": "Organizador do concurso", "alibi": "Diz que estava na sala de regras, conferindo os nomes dos finalistas." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Pancada na têmpora com objeto de ferro fundido. Morte entre 19h30 e 20h30. Restos de massa cristalizada na forma." },
+    { "id": "d2", "type": "depoimento", "title": "Depoimento de Beatriz Lima", "body": "Ouvi a dona Gilda dizendo ao Helton que sabia de onde vinha a torta dele, e que contaria tudo aos jurados antes da final." },
+    { "id": "d3", "type": "relatorio", "title": "Lista de ingredientes", "body": "Ingredientes da Ouro Negro entregues na cozinha às 18h, em nome de Marisa Cunha, com a receita escrita à mão do lado." },
+    { "id": "d4", "type": "foto", "title": "Bancada da cozinha de provas", "body": "Caderno de receitas aberto no balcão, sem as três últimas páginas.", "caption": "Cozinha, 21h." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Fábio Duarte", "body": "Fotografei o Helton na bancada às 19h45. Ele trabalhava com um caderno de capa azul que não era dele." },
+    { "id": "d6", "type": "depoimento", "title": "Depoimento de Marisa Cunha", "body": "Comprei os ingredientes para a minha torta. A receita da Ouro Negro não é minha, e eu nunca consegui a textura, por mais que tentasse." },
+    { "id": "d7", "type": "relatorio", "title": "Registro da porta de serviço", "body": "Porta da cozinha de provas aberta com chave às 19h40 e fechada às 20h15." },
+    { "id": "d8", "type": "depoimento", "title": "Depoimento de Ingrid Stein", "body": "A Gilda me disse que ia anunciar uma denúncia de plágio antes do resultado. Ela tinha provas, segundo ela mesma." },
+    { "id": "d9", "type": "depoimento", "title": "Depoimento de Samuel Reis", "body": "Recebi o pedido da Gilda para suspender a premiação, por motivo de plágio, na sexta de manhã. Foi por escrito." },
+    { "id": "d10", "type": "documento", "title": "Caderno de capa vermelha", "body": "Receita original da Ouro Negro, datada de 2009, com um desenho da torta e a nota: 'Quem copiar isso não consegue o toque final.'" },
+    { "id": "d11", "type": "depoimento", "title": "Depoimento de Helton Brandão", "body": "Cheguei à cozinha às 19h40 para pegar a minha bandeja, mas a Gilda já estava morta. Saí sem tocar em nada e não chamei ninguém." },
+    { "id": "d12", "type": "relatorio", "title": "Lista de chaves do concurso", "body": "A chave da cozinha de provas estava com Gilda e com um estagiário que trabalhou no concurso dois anos antes, o Helton, que nunca devolveu a cópia." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1"],
+      "question": { "text": "Qual foi a causa da morte?", "options": ["Pancada com forma de ferro", "Envenenamento por corante", "Queda do balcão"], "answer": "Pancada com forma de ferro" },
+      "reveal": "O golpe foi dado de frente, com a vítima ainda de avental. Quem chegou à cozinha foi recebido por ela, sem sinal de briga física."
+    },
+    {
+      "number": 2,
+      "clues": ["d2"],
+      "question": { "text": "O que Gilda disse ao finalista?", "options": ["Que sabia de onde vinha a torta", "Que ia demiti-lo", "Que aceitava a parceria"], "answer": "Que sabia de onde vinha a torta" },
+      "reveal": "A assistente ouviu a frase e acha que ela se referia a uma receita antiga. A frase, porém, colocava a Ouro Negro no centro da disputa."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "Quem comprou os ingredientes da Ouro Negro?", "options": ["Marisa Cunha", "Helton Brandão", "Fábio Duarte"], "answer": "Marisa Cunha" },
+      "reveal": "A compra foi feita no nome de Marisa, mas a receita escrita ao lado não é dela. Quem escreveu conhecia a torta por dentro."
+    },
+    {
+      "number": 4,
+      "clues": ["d4"],
+      "question": { "text": "O que estava faltando na bancada?", "options": ["Três páginas do caderno de receitas", "A forma de bolo", "Uma balança digital"], "answer": "Três páginas do caderno de receitas" },
+      "reveal": "Quem levou as páginas sabia exatamente quais eram. Não foi alguém que só queria copiar a torta por curiosidade."
+    },
+    {
+      "number": 5,
+      "clues": ["d5"],
+      "question": { "text": "Quem usava um caderno de capa azul na bancada?", "options": ["Helton Brandão", "Marisa Cunha", "Ingrid Stein"], "answer": "Helton Brandão" },
+      "reveal": "O caderno azul não era dele, mas Helton copiava anotações de outra pessoa. Ele diz que só foi buscar a bandeja da torta."
+    },
+    {
+      "number": 6,
+      "clues": ["d6"],
+      "question": { "text": "Quem disse que nunca conseguiu a textura da Ouro Negro?", "options": ["Marisa Cunha", "Beatriz Lima", "Samuel Reis"], "answer": "Marisa Cunha" },
+      "reveal": "Marisa tentou copiar a torta antes, sem sucesso. Isso a deixa como suspeita de ter comprado os ingredientes, mas não de ter a receita."
+    },
+    {
+      "number": 7,
+      "clues": ["d7"],
+      "question": { "text": "Até que horas a porta da cozinha ficou aberta?", "options": ["20h15", "19h40", "21h"], "answer": "20h15" },
+      "reveal": "A porta foi aberta às 19h40, a mesma hora em que Helton disse ter chegado. Ele não chegou depois de Gilda já estar morta."
+    },
+    {
+      "number": 8,
+      "clues": ["d8"],
+      "question": { "text": "Sobre o que Gilda ia falar à jurada?", "options": ["Plágio", "Preço dos ingredientes", "Atraso do concurso"], "answer": "Plágio" },
+      "reveal": "A jurada confirma que Gilda tinha provas e ia anunciar a denúncia antes da premiação, mais do que uma suspeita."
+    },
+    {
+      "number": 9,
+      "clues": ["d9"],
+      "question": { "text": "Quando Gilda pediu a suspensão da premiação?", "options": ["Na sexta de manhã", "Na noite anterior", "No dia da final"], "answer": "Na sexta de manhã" },
+      "reveal": "O pedido foi por escrito, e a organização o recebeu depois que a morte já tinha acontecido, o que deixa claro que a denúncia era conhecida."
+    },
+    {
+      "number": 10,
+      "clues": ["d10"],
+      "question": { "text": "Em que ano foi escrita a receita original?", "options": ["2009", "2015", "2001"], "answer": "2009" },
+      "reveal": "O caderno vermelho tem a receita original com a nota de Gilda. A nota diz que copiar o ingrediente não basta para repetir a torta."
+    },
+    {
+      "number": 11,
+      "clues": ["d11"],
+      "question": { "text": "O que Helton disse ter feito ao chegar à cozinha?", "options": ["Pegou a bandeja e saiu", "Ajudou a limpar o balcão", "Ligou para a polícia"], "answer": "Pegou a bandeja e saiu" },
+      "reveal": "Helton diz que encontrou Gilda morta, mas não chamou ninguém. Ele também não explica por que a porta ficou aberta por mais de meia hora."
+    },
+    {
+      "number": 12,
+      "clues": ["d12"],
+      "question": { "text": "Quem tinha uma cópia da chave da cozinha desde o estágio?", "options": ["Helton Brandão", "Beatriz Lima", "Fábio Duarte"], "answer": "Helton Brandão" },
+      "reveal": "Helton nunca devolveu a cópia da chave que ganhou no estágio. O chaveiro confirma que a fechadura não foi trocada depois."
+    },
+    {
+      "number": 13,
+      "clues": [],
+      "question": { "text": "Quem entrou na cozinha de provas às 19h40?", "options": ["Helton Brandão", "Marisa Cunha", "Fábio Duarte"], "answer": "Helton Brandão" },
+      "reveal": "Quem entrou às 19h40 usou a chave certa e não arrombou a porta. Ele mesmo admite ter estado na cozinha naquele horário."
+    },
+    {
+      "number": 14,
+      "clues": [],
+      "question": { "text": "Onde estava a receita original, segundo o desenho?", "options": ["No caderno vermelho", "Na caixa de ingredientes", "No computador da confeitaria"], "answer": "No caderno vermelho" },
+      "reveal": "O caderno vermelho foi achado no armário da cozinha, com a última página marcada pelo desenho da torta."
+    },
+    {
+      "number": 15,
+      "clues": [],
+      "question": { "text": "Quem manuseava a forma de bolo de ferro nos testes?", "options": ["Helton Brandão", "Marisa Cunha", "Samuel Reis"], "answer": "Helton Brandão" },
+      "reveal": "A forma tinha marcas recentes de ferro e massa, e Helton era o único que a manuseava no último teste da semana."
+    },
+    {
+      "number": 16,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Receita roubada", "Vingança de concurso", "Dívida de aprendiz"], "answer": "Receita roubada" },
+      "reveal": "Helton pretendia vencer com a receita de Gilda, e a jurada estava prestes a revelar o plágio diante de todos na final."
+    }
+  ],
+  "options": {
+    "motives": ["Receita roubada", "Vingança de concurso", "Dívida de aprendiz", "Ciúme de confeiteira"],
+    "weapons": ["Forma de bolo de ferro", "Batedeira de aço", "Rolo de massa"],
+    "locations": ["Cozinha de provas", "Salão de jurados", "Depósito de ingredientes"]
+  },
+  "killer": { "deathText": "Você foi até a cozinha de provas para pegar o caderno vermelho. A porta fechou sozinha, e o cheiro de caramelo queimado tomou conta do corredor." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Receita roubada",
+    "weapon": "Forma de bolo de ferro",
+    "location": "Cozinha de provas",
+    "explanation": "Helton copiou a receita de Gilda durante o estágio e manteve a cópia da chave. Gilda ia denunciá-lo na final. Ele voltou à cozinha às 19h40 com a chave que nunca devolveu, discutiu com ela e a atingiu com a forma de ferro. Levou as três últimas páginas do caderno e deixou a porta aberta para parecer que alguém tinha entrado depois."
+  }
+}

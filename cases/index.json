@@ -146,6 +146,41 @@
       "file": "medium-010.json",
       "level": "medium",
       "rounds": 8
+    },
+    {
+      "id": "hard-001",
+      "title": "Vigília no Farol",
+      "file": "hard-001.json",
+      "level": "hard",
+      "rounds": 16
+    },
+    {
+      "id": "hard-002",
+      "title": "Concurso de Confeitaria",
+      "file": "hard-002.json",
+      "level": "hard",
+      "rounds": 16
+    },
+    {
+      "id": "hard-003",
+      "title": "Estufa 4",
+      "file": "hard-003.json",
+      "level": "hard",
+      "rounds": 16
+    },
+    {
+      "id": "hard-004",
+      "title": "Hangar Dois",
+      "file": "hard-004.json",
+      "level": "hard",
+      "rounds": 16
+    },
+    {
+      "id": "hard-005",
+      "title": "Leilão da Casa Ferraz",
+      "file": "hard-005.json",
+      "level": "hard",
+      "rounds": 16
     }
   ]
 }

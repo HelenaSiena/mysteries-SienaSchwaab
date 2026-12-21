@@ -1,0 +1,409 @@
+{
+  "id": "hard-001",
+  "schema": 3,
+  "level": "hard",
+  "title": "Vigília no Farol",
+  "synopsis": "O último faroleiro da Ponta Negra foi achado no alto da lanterna, numa noite sem vento. O diário de bordo do farol tinha sumido da estante.",
+  "intro": {
+    "text": "Abel Castro tem 66 anos e foi faroleiro da Ponta Negra por trinta e um anos. Subia os 143 degraus da torre todas as tardes para acender a lanterna manualmente, quando o farol ainda era operado pela casa, e não por um painel eletrônico. Anotava cada embarcação que passava, o clima, a visibilidade e os pedidos de socorro, num caderno de capa preta que ele chamava de diário de bordo. Era respeitado pelos pescadores, mas evitado pela companhia de faróis, que o considerava teimoso.\n\nNo início do ano, a companhia anunciou a automatização de todos os faróis da costa. Abel recusou a mudança em três avisos formais e disse que só deixaria a casa depois de entregar o diário à polícia. Ninguém levou a ameaça a sério até a semana passada, quando uma pesquisadora de naufrágios começou a frequentar a vila com perguntas sobre um barco que afundou doze anos antes.\n\nNa noite de sábado, a luz da lanterna ficou apagada por quase uma hora antes de o sobrinho Ivan subir à torre e encontrar o tio no topo da escada, sem vida, com um cabo de aço do mastro enrolado no pescoço. A estante da sala de comando estava vazia, e o diário não estava em lugar nenhum."
+  },
+  "suspects": [
+    {
+      "id": "s1",
+      "name": "Yara Simões",
+      "role": "Pesquisadora de naufrágios, hóspede da vila",
+      "alibi": "Diz que foi ao farol às 21h para copiar páginas do diário e saiu às 22h30."
+    },
+    {
+      "id": "s2",
+      "name": "Sidnei Porto",
+      "role": "Capitão do barco de pesca Maré Alta",
+      "alibi": "Diz que passou o sábado em alto-mar e voltou ao porto às 19h."
+    },
+    {
+      "id": "s3",
+      "name": "Lourdes Castro",
+      "role": "Irmã de Abel",
+      "alibi": "Diz que estava na casa da vila com o marido, assistindo à televisão."
+    },
+    {
+      "id": "s4",
+      "name": "Otto Rangel",
+      "role": "Funcionário da companhia de faróis",
+      "alibi": "Diz que estava em reunião por videochamada até as 22h."
+    },
+    {
+      "id": "s5",
+      "name": "Rafael Esteves",
+      "role": "Guarda-costeiro",
+      "alibi": "Diz que esteve no posto da guarda até meia-noite, sem sair."
+    },
+    {
+      "id": "s6",
+      "name": "Ivan Castro",
+      "role": "Sobrinho que cuidava da casa do farol",
+      "alibi": "Diz que estava num bar da vila até a madrugada."
+    }
+  ],
+  "dossier": [
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Estrangulamento com cabo de aço. Morte entre 23h e 1h. Sem marcas de luta corporal além de arranhões nas mãos."
+    },
+    {
+      "id": "d2",
+      "type": "relatorio",
+      "title": "Estante da sala de comando",
+      "body": "O diário de bordo desapareceu. A última anotação legível, de doze anos atrás, fala de um barco com a luz apagada perto dos recifes."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Yara Simões",
+      "body": "Fui ao farol às 21h para copiar páginas do diário. Abel estava bem e disse que a cópia ficaria pronta no domingo. Saí às 22h30 pela escada."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Corrimão da escada",
+      "body": "Cabo de aço preso no corrimão, com marca de luva de borracha de pesca nos elos.",
+      "caption": "Lanterna, 6h."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Sidnei Porto",
+      "body": "Passei o sábado em alto-mar com a Maré Alta e voltei às 19h. Não fui ao farol. Não tenho motivo para ir."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Lourdes Castro",
+      "body": "Meu irmão tinha medo de um homem do barco desde o naufrágio. Ele não quis me dizer o nome, só disse que a verdade ia sair no domingo."
+    },
+    {
+      "id": "d7",
+      "type": "relatorio",
+      "title": "Registro do píer",
+      "body": "O barco Maré Alta abasteceu no píer às 23h30 de sábado, com a mangueira de diesel de emergência, e chegou ao porto depois das 23h45."
+    },
+    {
+      "id": "d8",
+      "type": "documento",
+      "title": "Mapa do naufrágio",
+      "body": "Coordenadas marcadas à mão no diário de Abel, com a sigla S.C., perto dos recifes da Ponta Negra."
+    },
+    {
+      "id": "d9",
+      "type": "depoimento",
+      "title": "Depoimento de Rafael Esteves",
+      "body": "Às 22h50 ouvi pelo rádio um pedido de rotina do barco Maré Alta, pedindo a posição exata do farol. Achei estranho, porque ele já conhecia a posição."
+    },
+    {
+      "id": "d10",
+      "type": "depoimento",
+      "title": "Depoimento de Ivan Castro",
+      "body": "Tio Abel dizia que ia entregar um caderno para a polícia. Eu não sabia o que tinha nele, só que era sobre um barco que afundou."
+    },
+    {
+      "id": "d11",
+      "type": "relatorio",
+      "title": "Registro da companhia de faróis",
+      "body": "Abel recusou a automatização em três avisos. A companhia já tinha decidido demiti-lo e retomar a casa do farol na segunda-feira."
+    },
+    {
+      "id": "d12",
+      "type": "foto",
+      "title": "Chave da lanterna",
+      "body": "Chave da lanterna pendurada no gancho da sala de comando, com a tranca de cima forçada e riscos de alicate.",
+      "caption": "Sala de comando, 7h."
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Qual foi a causa da morte?",
+        "options": [
+          "Estrangulamento",
+          "Afogamento",
+          "Queda da lanterna"
+        ],
+        "answer": "Estrangulamento"
+      },
+      "reveal": "Abel foi surpreendido no alto da escada, e os arranhões nas mãos mostram que ele tentou afastar o cabo. Quem o atacou sabia a rotina da torre."
+    },
+    {
+      "number": 2,
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "Qual objeto foi usado?",
+        "options": [
+          "Cabo de aço do mastro",
+          "Corda de nylon",
+          "Chave de lanterna"
+        ],
+        "answer": "Cabo de aço do mastro"
+      },
+      "reveal": "O cabo era do guincho do barco, e não da torre. Quem o trouxe sabia usá-lo e tinha acesso ao píer."
+    },
+    {
+      "number": 3,
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "Quem esteve no farol antes das 23h?",
+        "options": [
+          "Yara Simões",
+          "Sidnei Porto",
+          "Otto Rangel"
+        ],
+        "answer": "Yara Simões"
+      },
+      "reveal": "Yara confirma a visita e a saída às 22h30. A versão dela só se sustenta se ninguém voltou ao farol depois dela."
+    },
+    {
+      "number": 4,
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "O que sumiu da estante da sala de comando?",
+        "options": [
+          "O diário de bordo",
+          "A lente de reserva",
+          "O rádio portátil"
+        ],
+        "answer": "O diário de bordo"
+      },
+      "reveal": "A última anotação legível fala de um barco com a luz apagada, doze anos antes. O diário era um registro de tudo o que Abel viu no mar."
+    },
+    {
+      "number": 5,
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Quem pediu a posição do farol pelo rádio às 22h50?",
+        "options": [
+          "Barco Maré Alta",
+          "Estação da guarda",
+          "Companhia de faróis"
+        ],
+        "answer": "Barco Maré Alta"
+      },
+      "reveal": "O pedido era desnecessário, porque o barco já conhecia a posição. Quem pede posição sem precisar tem outro motivo para se aproximar."
+    },
+    {
+      "number": 6,
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Qual barco abasteceu no píer naquela noite?",
+        "options": [
+          "Maré Alta",
+          "Santa Clara",
+          "Estrela do Norte"
+        ],
+        "answer": "Maré Alta"
+      },
+      "reveal": "O barco voltou ao porto depois das 23h45, bem depois do horário que o capitão declarou. Quem abasteceu não estava em alto-mar."
+    },
+    {
+      "number": 7,
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "Em que região estava marcado o naufrágio?",
+        "options": [
+          "Recifes da Ponta Negra",
+          "Baía do Sul",
+          "Canal da Companhia"
+        ],
+        "answer": "Recifes da Ponta Negra"
+      },
+      "reveal": "A sigla S.C. no diário bate com o nome do barco que afundou naquela região, há doze anos."
+    },
+    {
+      "number": 8,
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Que medo Abel tinha, segundo a irmã?",
+        "options": [
+          "Um homem do barco",
+          "Um vizinho do farol",
+          "A própria companhia"
+        ],
+        "answer": "Um homem do barco"
+      },
+      "reveal": "Lourdes não sabe o nome, mas lembra que o irmão falava do naufrágio em voz baixa, e sempre com alguém do mar."
+    },
+    {
+      "number": 9,
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Onde o capitão disse que esteve no sábado?",
+        "options": [
+          "Em alto-mar",
+          "No porto",
+          "Na vila"
+        ],
+        "answer": "Em alto-mar"
+      },
+      "reveal": "O capitão diz ter voltado às 19h. O registro de diesel aponta para a madrugada, e a versão dele começa a não fechar."
+    },
+    {
+      "number": 10,
+      "clues": [
+        "d10"
+      ],
+      "question": {
+        "text": "O que Abel ia entregar à polícia no domingo?",
+        "options": [
+          "O caderno de anotações",
+          "Uma carta de demissão",
+          "Um mapa de pesca"
+        ],
+        "answer": "O caderno de anotações"
+      },
+      "reveal": "Ivan não sabia o conteúdo, mas Abel disse que o caderno comprovaria um fato antigo, ligado a um barco que afundou."
+    },
+    {
+      "number": 11,
+      "clues": [
+        "d11"
+      ],
+      "question": {
+        "text": "Qual era a ameaça da companhia a Abel?",
+        "options": [
+          "Demissão na segunda",
+          "Mudança de farol",
+          "Multa"
+        ],
+        "answer": "Demissão na segunda"
+      },
+      "reveal": "A companhia já tinha decidido, e Abel ia perder o emprego e a casa do farol. Isso dava a alguém um prazo curto para agir."
+    },
+    {
+      "number": 12,
+      "clues": [
+        "d12"
+      ],
+      "question": {
+        "text": "Em que estado estava a tranca da lanterna?",
+        "options": [
+          "Tranca forçada",
+          "Chave original",
+          "Cadeado novo"
+        ],
+        "answer": "Tranca forçada"
+      },
+      "reveal": "Ninguém arrombou a porta de baixo. A tranca de cima foi forçada por alguém que já estava na torre, com a chave de Abel."
+    },
+    {
+      "number": 13,
+      "clues": [],
+      "question": {
+        "text": "Qual barco afundou doze anos atrás?",
+        "options": [
+          "Santa Clara",
+          "Maré Alta",
+          "Estrela do Norte"
+        ],
+        "answer": "Santa Clara"
+      },
+      "reveal": "O naufrágio da Santa Clara ficou sem investigação oficial. O diário de Abel era a única testemunha que a companhia não controlava."
+    },
+    {
+      "number": 14,
+      "clues": [],
+      "question": {
+        "text": "Quem mentiu sobre o paradeiro no sábado?",
+        "options": [
+          "Sidnei Porto",
+          "Otto Rangel",
+          "Ivan Castro"
+        ],
+        "answer": "Sidnei Porto"
+      },
+      "reveal": "O capitão mentiu sobre a hora da volta. O barco esteve perto da lanterna na madrugada, com a luz apagada."
+    },
+    {
+      "number": 15,
+      "clues": [],
+      "question": {
+        "text": "De onde veio o cabo de aço usado no crime?",
+        "options": [
+          "Guincho do barco Maré Alta",
+          "Mastro do farol",
+          "Cerca da vila"
+        ],
+        "answer": "Guincho do barco Maré Alta"
+      },
+      "reveal": "O cabo era do guincho do Maré Alta, e quem cuidava do guincho era o capitão, que o guardava no convés."
+    },
+    {
+      "number": 16,
+      "clues": [],
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Naufrágio encoberto",
+          "Dívida com a companhia",
+          "Herança da lanterna"
+        ],
+        "answer": "Naufrágio encoberto"
+      },
+      "reveal": "A ligação entre o barco Santa Clara e uma carga ilegal aparece nas páginas que Abel guardava. O capitão estava no barco naquela época."
+    }
+  ],
+  "options": {
+    "motives": [
+      "Naufrágio encoberto",
+      "Dívida com a companhia",
+      "Herança da lanterna",
+      "Vingança de pesca"
+    ],
+    "weapons": [
+      "Cabo de aço do mastro",
+      "Corda de nylon",
+      "Chave de lanterna"
+    ],
+    "locations": [
+      "Lanterna do farol",
+      "Escada de serviço",
+      "Píer da vila"
+    ]
+  },
+  "killer": {
+    "deathText": "Você subiu a torre com a chave do tio na mão. A lanterna se apagou, e a escada começou a girar ao seu redor."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
+  "solution": {
+    "culprit": "s2",
+    "motive": "Naufrágio encoberto",
+    "weapon": "Cabo de aço do mastro",
+    "location": "Lanterna do farol",
+    "explanation": "Sidnei afundou a Santa Clara com carga ilegal doze anos atrás, e Abel anotou o naufrágio no diário. Quando soube que o caderno iria à polícia, Sidnei voltou ao farol com o cabo do guincho, usou a chave de Abel para subir e o estrangulou no alto da escada. Ele levou o diário e tentou fazer parecer que a visita de Yara era a última."
+  }
+}

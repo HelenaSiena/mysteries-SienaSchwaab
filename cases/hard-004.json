@@ -1,0 +1,408 @@
+{
+  "id": "hard-004",
+  "schema": 3,
+  "level": "hard",
+  "title": "Hangar Dois",
+  "synopsis": "O mecânico-chefe de uma companhia regional foi encontrado no hangar, ao lado da ferramenta que usava todos os dias. Uma auditoria estava marcada para segunda.",
+  "intro": {
+    "text": "Mauro Teixeira trabalha há vinte e seis anos com manutenção de aeronaves. Começou como aprendiz num hangar de cidade pequena, passou por três companhias e chegou à Aerovale como mecânico-chefe do turno da noite. Era exigente com a documentação e dizia que um avião não se preocupa com o orgulho de quem o consertou, mas que quem o assina deve responder pelo que assinou.\n\nNa semana anterior, Mauro percebeu que três conjuntos de peças do trem de pouso, marcados como sucata, não estavam no sistema do depósito. Ele confrontou a chefia de manutenção, mas a resposta foi que a sucata seria descartada na semana seguinte. A auditoria da agência reguladora estava marcada para segunda-feira, e Mauro tinha separado uma lista com as peças e as datas.\n\nNa quinta-feira, às 19h, a equipe do turno encontrou Mauro caído no piso do Hangar 2, ao lado de um carrinho de ferramentas. A chave de torque usada na última revisão estava no chão. A companhia suspendeu os voos programados para o dia seguinte, e a perícia pediu o registro de todas as portas do hangar."
+  },
+  "suspects": [
+    {
+      "id": "s1",
+      "name": "Gerson Lopes",
+      "role": "Chefe de manutenção",
+      "alibi": "Diz que ficou na sala da chefia, revisando escalas, até as 20h."
+    },
+    {
+      "id": "s2",
+      "name": "Pâmela Reis",
+      "role": "Inspetora de qualidade",
+      "alibi": "Diz que estava no escritório de qualidade, fechando relatórios, até as 19h30."
+    },
+    {
+      "id": "s3",
+      "name": "Abílio Campos",
+      "role": "Piloto de linha",
+      "alibi": "Diz que saiu do hangar às 18h30, depois de discutir com Mauro, e foi para o hotel."
+    },
+    {
+      "id": "s4",
+      "name": "Hugo Fagundes",
+      "role": "Comprador de peças",
+      "alibi": "Diz que estava em casa, em outra cidade, por videochamada com o fornecedor."
+    },
+    {
+      "id": "s5",
+      "name": "Iuri Serra",
+      "role": "Técnico de turno",
+      "alibi": "Diz que estava na área de hangares 1 e 3, conferindo ferramentas."
+    },
+    {
+      "id": "s6",
+      "name": "Judite Nogueira",
+      "role": "Auxiliar de limpeza",
+      "alibi": "Diz que limpava o hangar 3 até as 19h30 e depois foi embora."
+    }
+  ],
+  "dossier": [
+    {
+      "id": "d1",
+      "type": "documento",
+      "title": "Laudo da perícia",
+      "body": "Golpe na nuca com chave de torque. Morte entre 19h e 20h. Ferramenta encontrada ao lado do carrinho de ferramentas."
+    },
+    {
+      "id": "d2",
+      "type": "relatorio",
+      "title": "Lista de peças em estoque",
+      "body": "Três conjuntos de peças de trem de pouso, certificados como sucata, sumiram do depósito na semana passada, sem baixa no sistema."
+    },
+    {
+      "id": "d3",
+      "type": "depoimento",
+      "title": "Depoimento de Pâmela Reis",
+      "body": "Assinei as liberações de inspeção do PR-SOL nesta semana sem ver as peças, porque o Gerson disse que era rotina e que estava tudo no sistema."
+    },
+    {
+      "id": "d4",
+      "type": "foto",
+      "title": "Hangar 2",
+      "body": "Chave de torque no piso de concreto, com lubrificante e marca de luva de couro.",
+      "caption": "Hangar 2, 20h30."
+    },
+    {
+      "id": "d5",
+      "type": "depoimento",
+      "title": "Depoimento de Abílio Campos",
+      "body": "Discuti com o Mauro às 18h, porque o avião atrasou e eu precisava liberar o voo. Ele disse que não ia assinar nada sem conferir."
+    },
+    {
+      "id": "d6",
+      "type": "depoimento",
+      "title": "Depoimento de Iuri Serra",
+      "body": "Às 19h vi o Gerson no hangar 2 com uma caixa de peças, saindo pelo portão de carga. Achei que era material de descarte."
+    },
+    {
+      "id": "d7",
+      "type": "relatorio",
+      "title": "Registro de compras",
+      "body": "Compras de peças de reposição feitas por Hugo Fagundes, mas as notas fiscais de recebimento têm assinatura do chefe de manutenção."
+    },
+    {
+      "id": "d8",
+      "type": "depoimento",
+      "title": "Depoimento de Hugo Fagundes",
+      "body": "Eu só compro o que a manutenção pede. Não tenho como saber se as peças foram vendidas depois que chegaram ao depósito."
+    },
+    {
+      "id": "d9",
+      "type": "documento",
+      "title": "Mensagem de Mauro Teixeira",
+      "body": "Enviada às 16h à equipe de auditoria: 'As peças do trem de pouso não estão no sistema. Vou levar a lista à agência na segunda.'"
+    },
+    {
+      "id": "d10",
+      "type": "depoimento",
+      "title": "Depoimento de Judite Nogueira",
+      "body": "Às 19h30 vi uma peça de metal no carrinho do Gerson, com etiqueta de peça aeronáutica. Ele pediu que eu não mexesse naquilo."
+    },
+    {
+      "id": "d11",
+      "type": "relatorio",
+      "title": "Registro de acesso",
+      "body": "Cartão de Gerson registrou saída do hangar às 19h40 pelo portão de carga, sem registro de passagem pela recepção."
+    },
+    {
+      "id": "d12",
+      "type": "depoimento",
+      "title": "Depoimento de Gerson Lopes",
+      "body": "Fiquei na sala da chefia até as 20h, revisando escalas. Não entrei no hangar depois das 18h, porque o Mauro e eu tínhamos nos desentendido."
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": [
+        "d1"
+      ],
+      "question": {
+        "text": "Qual foi a causa da morte?",
+        "options": [
+          "Golpe com chave de torque",
+          "Queda do cavalete",
+          "Intoxicação por solvente"
+        ],
+        "answer": "Golpe com chave de torque"
+      },
+      "reveal": "O golpe foi dado por trás, com força suficiente para derrubar Mauro no piso. Ele não teve tempo de se virar."
+    },
+    {
+      "number": 2,
+      "clues": [
+        "d4"
+      ],
+      "question": {
+        "text": "Qual ferramenta foi usada?",
+        "options": [
+          "Chave de torque",
+          "Martelo de bico",
+          "Alicate de pressão"
+        ],
+        "answer": "Chave de torque"
+      },
+      "reveal": "A chave pertencia ao carrinho do hangar. Quem a pegou sabia onde ela ficava guardada e a usava com frequência."
+    },
+    {
+      "number": 3,
+      "clues": [
+        "d5"
+      ],
+      "question": {
+        "text": "Com quem Mauro discutiu às 18h?",
+        "options": [
+          "Abílio Campos",
+          "Pâmela Reis",
+          "Iuri Serra"
+        ],
+        "answer": "Abílio Campos"
+      },
+      "reveal": "A discussão foi sobre a liberação do voo, e não sobre as peças. Abílio saiu do hangar antes das 19h, segundo ele mesmo."
+    },
+    {
+      "number": 4,
+      "clues": [
+        "d2"
+      ],
+      "question": {
+        "text": "O que sumiu do depósito?",
+        "options": [
+          "Peças de trem de pouso",
+          "Ferramentas de torque",
+          "Combustível de aviação"
+        ],
+        "answer": "Peças de trem de pouso"
+      },
+      "reveal": "As peças estavam certificadas como sucata, e a liberação dependia de uma inspeção que ninguém tinha feito de fato."
+    },
+    {
+      "number": 5,
+      "clues": [
+        "d3"
+      ],
+      "question": {
+        "text": "Quem assinou as liberações sem ver as peças?",
+        "options": [
+          "Pâmela Reis",
+          "Mauro Teixeira",
+          "Hugo Fagundes"
+        ],
+        "answer": "Pâmela Reis"
+      },
+      "reveal": "Pâmela assinou porque confiou no chefe. Ela será ouvida, mas a assinatura dela não explica o desvio das peças."
+    },
+    {
+      "number": 6,
+      "clues": [
+        "d6"
+      ],
+      "question": {
+        "text": "Quem foi visto com uma caixa de peças às 19h?",
+        "options": [
+          "Gerson Lopes",
+          "Abílio Campos",
+          "Hugo Fagundes"
+        ],
+        "answer": "Gerson Lopes"
+      },
+      "reveal": "A caixa saiu pelo portão de carga, que só a chefia e a equipe de manutenção podem usar sem registro na recepção."
+    },
+    {
+      "number": 7,
+      "clues": [
+        "d7"
+      ],
+      "question": {
+        "text": "Quem assinou as notas fiscais de reposição?",
+        "options": [
+          "Gerson Lopes",
+          "Hugo Fagundes",
+          "Pâmela Reis"
+        ],
+        "answer": "Gerson Lopes"
+      },
+      "reveal": "As notas foram emitidas em nome da manutenção, mas as peças nunca chegaram ao depósito. A assinatura é do chefe."
+    },
+    {
+      "number": 8,
+      "clues": [
+        "d8"
+      ],
+      "question": {
+        "text": "Quem disse que só compra o que a manutenção pede?",
+        "options": [
+          "Hugo Fagundes",
+          "Iuri Serra",
+          "Judite Nogueira"
+        ],
+        "answer": "Hugo Fagundes"
+      },
+      "reveal": "Hugo não tem como saber o destino das peças depois da compra. A pergunta é quem as recebeu e quem as liberou para descarte."
+    },
+    {
+      "number": 9,
+      "clues": [
+        "d9"
+      ],
+      "question": {
+        "text": "Para quem Mauro ia levar a lista de peças?",
+        "options": [
+          "Agência reguladora",
+          "Imprensa",
+          "Fornecedor"
+        ],
+        "answer": "Agência reguladora"
+      },
+      "reveal": "A auditoria foi avisada por mensagem, e a denúncia dependia de uma lista que só Mauro tinha. Quem soubesse da lista ganharia tempo."
+    },
+    {
+      "number": 10,
+      "clues": [
+        "d10"
+      ],
+      "question": {
+        "text": "O que havia no carrinho de Gerson?",
+        "options": [
+          "Sucata de metal",
+          "Ferramentas novas",
+          "Uniformes"
+        ],
+        "answer": "Sucata de metal"
+      },
+      "reveal": "Judite viu a peça com a etiqueta de aeronáutica e Gerson pediu que ela não mexesse. Ele já sabia que alguém tinha visto."
+    },
+    {
+      "number": 11,
+      "clues": [
+        "d11"
+      ],
+      "question": {
+        "text": "Por qual portão a saída de Gerson foi registrada?",
+        "options": [
+          "Portão de carga",
+          "Portão principal",
+          "Portão da recepção"
+        ],
+        "answer": "Portão de carga"
+      },
+      "reveal": "A saída foi registrada sem passar pela recepção, o que confirma o caminho que Iuri e Judite viram naquela noite."
+    },
+    {
+      "number": 12,
+      "clues": [
+        "d12"
+      ],
+      "question": {
+        "text": "Onde Gerson disse que estava até as 20h?",
+        "options": [
+          "Sala da chefia",
+          "No hangar",
+          "No pátio"
+        ],
+        "answer": "Sala da chefia"
+      },
+      "reveal": "O cartão mostra que ele saiu do hangar às 19h40, e a versão de Gerson não bate com a hora do registro."
+    },
+    {
+      "number": 13,
+      "clues": [],
+      "question": {
+        "text": "Quem lia o sistema de estoque naquela semana?",
+        "options": [
+          "Mauro Teixeira",
+          "Gerson Lopes",
+          "Abílio Campos"
+        ],
+        "answer": "Mauro Teixeira"
+      },
+      "reveal": "Mauro percebeu que as peças estavam fora do sistema e passou a conferir os registros de baixa, o que o colocou no caminho do chefe."
+    },
+    {
+      "number": 14,
+      "clues": [],
+      "question": {
+        "text": "Qual avião tinha a inspeção pendente?",
+        "options": [
+          "PR-SOL",
+          "PR-LUA",
+          "PR-MAR"
+        ],
+        "answer": "PR-SOL"
+      },
+      "reveal": "A inspeção do PR-SOL foi assinada sem conferência, e as peças do trem de pouso seriam usadas nele na próxima semana."
+    },
+    {
+      "number": 15,
+      "clues": [],
+      "question": {
+        "text": "Quem tinha acesso ao armário das ferramentas especiais?",
+        "options": [
+          "Gerson Lopes",
+          "Iuri Serra",
+          "Judite Nogueira"
+        ],
+        "answer": "Gerson Lopes"
+      },
+      "reveal": "Só a chefia tinha a chave desse armário. A chave de torque usada no golpe era da mesma série das ferramentas especiais."
+    },
+    {
+      "number": 16,
+      "clues": [],
+      "question": {
+        "text": "Qual foi o motivo principal?",
+        "options": [
+          "Peças desviadas",
+          "Briga por horário",
+          "Dívida de hangar"
+        ],
+        "answer": "Peças desviadas"
+      },
+      "reveal": "O desvio das peças rendia dinheiro com sucateiros. Mauro ia denunciar antes que o esquema fosse descoberto pela agência."
+    }
+  ],
+  "options": {
+    "motives": [
+      "Peças desviadas",
+      "Briga por horário",
+      "Dívida de hangar",
+      "Ciúme de equipe"
+    ],
+    "weapons": [
+      "Chave de torque",
+      "Martelo de bico",
+      "Alicate de pressão"
+    ],
+    "locations": [
+      "Hangar 2",
+      "Depósito de peças",
+      "Pista de taxiamento"
+    ]
+  },
+  "killer": {
+    "deathText": "Você desceu ao hangar para pegar a última peça. A porta de carga bateu, e o som do motor ficou longe demais para ser ouvido."
+  },
+  "scoring": {
+    "round": 10,
+    "culprit": 40,
+    "motive": 20,
+    "weapon": 20,
+    "location": 20
+  },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Peças desviadas",
+    "weapon": "Chave de torque",
+    "location": "Hangar 2",
+    "explanation": "Gerson desviava peças de trem de pouso para sucateiros e usava assinaturas de compra para encobrir o desvio. Mauro ia levar a lista à agência na segunda. Gerson o encontrou no Hangar 2 depois do turno e o atingiu com a chave de torque do armário da chefia, depois saiu pelo portão de carga com uma caixa de peças."
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "hard-003",
+  "schema": 3,
+  "level": "hard",
+  "title": "Estufa 4",
+  "synopsis": "O geneticista do instituto foi encontrado na estufa de pesquisa, cercado de vasos com milho. Uma patente estava prestes a mudar de nome.",
+  "intro": {
+    "text": "Rubens Aguiar tem 58 anos e dirige o programa de genética vegetal do Instituto Agrícola Campos Verdes há doze anos. Formou-se em uma universidade do sul, passou dois anos em pesquisa no exterior e voltou para a região com a missão de criar variedades de milho resistentes à seca. Era um cientista de poucas palavras, mas generoso com os alunos, e costumava dizer que pesquisa boa é aquela que sobrevive ao orgulho de quem a fez.\n\nNa primeira semana de março, o instituto recebeu um protocolo de patente para uma linhagem de milho resistente à seca, desenvolvida ao longo de dois anos pela equipe da estufa. O protocolo foi registrado em nome de Rubens, com coinventores da direção. A assistente de pesquisa Nádia Souza, que fez a maior parte dos cruzamentos, não aparecia na lista de autores.\n\nNa quinta-feira, às 20h30, o técnico de estufa Júnior Caldas encontrou Rubens caído na Estufa 4, com a cabeça ferida e uma pipeta de vidro quebrada ao lado. As amostras da linhagem em análise tinham sido retiradas do banco de sementes horas antes, e a polícia pediu que o instituto ficasse fechado até a manhã seguinte."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Nádia Souza", "role": "Assistente de pesquisa, três anos no programa", "alibi": "Diz que saiu do laboratório às 19h e foi para casa, com o noivo." },
+    { "id": "s2", "name": "Fernando Abreu", "role": "Pesquisador sênior e coinventor", "alibi": "Diz que estava na sala de reuniões revisando o relatório até as 21h." },
+    { "id": "s3", "name": "Clarice Moura", "role": "Diretora do instituto", "alibi": "Diz que jantou com a equipe de financiamento e voltou para casa às 22h." },
+    { "id": "s4", "name": "Júnior Caldas", "role": "Técnico de estufa", "alibi": "Diz que estava trocando os sensores da Estufa 2 até as 20h30." },
+    { "id": "s5", "name": "Tânia Brito", "role": "Pesquisadora de solos", "alibi": "Diz que estava no campo experimental, longe da sede, até o anoitecer." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Golpe na têmpora com objeto de vidro fino, que se quebrou no impacto. Morte entre 20h e 21h30. Fragmentos de vidro na mão direita." },
+    { "id": "d2", "type": "relatorio", "title": "Acesso ao banco de amostras", "body": "Login de Nádia usado às 19h50 para retirar amostras da linhagem marcada como 'Patente em análise'." },
+    { "id": "d3", "type": "depoimento", "title": "Depoimento de Fernando Abreu", "body": "Rubens ia registrar a linhagem em nome dele como pesquisador principal. Eu avisei a diretora, e ela aprovou sem discutir." },
+    { "id": "d4", "type": "documento", "title": "Protocolo de patente", "body": "Protocolo em nome de Rubens Aguiar, com coinventores Fernando Abreu e Clarice Moura. O nome da assistente não aparece em nenhuma página." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Júnior Caldas", "body": "Às 20h vi uma moça de jaleco com crachá da assistência entrando na Estufa 4, carregando uma caixa de tubos. Não vi o rosto." },
+    { "id": "d6", "type": "foto", "title": "Estufa 4", "body": "Caixa de tubos de amostra virada no chão, com fita azul e nome de linhagem riscado à mão.", "caption": "Estufa 4, 22h." },
+    { "id": "d7", "type": "depoimento", "title": "Depoimento de Tânia Brito", "body": "A linhagem de milho resistente à seca foi ideia da Nádia no primeiro ano. Ela fazia todos os cruzamentos sozinha, dia e noite." },
+    { "id": "d8", "type": "relatorio", "title": "Caderno de laboratório de Nádia", "body": "Anotações de dois anos atrás com as mesmas sequências de cruzamento que foram registradas no protocolo como trabalho da equipe da direção." },
+    { "id": "d9", "type": "depoimento", "title": "Depoimento de Clarice Moura", "body": "Nádia me procurou no mês passado, pedindo que o nome dela estivesse no protocolo. Eu disse que não era possível, por questões de cargo." },
+    { "id": "d10", "type": "documento", "title": "Email de Rubens Aguiar", "body": "Enviado às 17h de quarta: 'Vou tirar a Nádia do protocolo amanhã. Ela só fez a parte braçal, e isso não vale autoria.'" },
+    { "id": "d11", "type": "depoimento", "title": "Depoimento de Nádia Souza", "body": "Saí do laboratório às 19h. Estive em casa com meu noivo. Não voltei à estufa depois disso." },
+    { "id": "d12", "type": "relatorio", "title": "Registro do crachá", "body": "Crachá de Nádia registrado na saída do prédio às 19h10 e na entrada da área de estufas às 19h55." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1"],
+      "question": { "text": "Qual foi a causa da morte?", "options": ["Golpe com pipeta de vidro", "Envenenamento", "Choque elétrico"], "answer": "Golpe com pipeta de vidro" },
+      "reveal": "O vidro se quebrou no golpe, e o corte na mão mostra que Rubens tentou se proteger. Ele viu a pessoa se aproximar."
+    },
+    {
+      "number": 2,
+      "clues": [],
+      "question": { "text": "Qual objeto de laboratório foi usado?", "options": ["Pipeta de vidro", "Pinça metálica", "Tubo de ensaio"], "answer": "Pipeta de vidro" },
+      "reveal": "A pipeta era de uso comum na bancada da estufa, então quem atacou estava familiarizado com o local e com a rotina de trabalho."
+    },
+    {
+      "number": 3,
+      "clues": ["d5"],
+      "question": { "text": "Quem entrou na Estufa 4 às 20h?", "options": ["Uma moça de jaleco", "Um técnico", "Uma diretora"], "answer": "Uma moça de jaleco" },
+      "reveal": "Júnior viu a moça e o crachá, mas não o rosto. Ele lembra apenas do carrinho de tubos, que era empurrado com cuidado."
+    },
+    {
+      "number": 4,
+      "clues": ["d2"],
+      "question": { "text": "Quem retirou amostras da linhagem em análise às 19h50?", "options": ["Nádia Souza", "Fernando Abreu", "Tânia Brito"], "answer": "Nádia Souza" },
+      "reveal": "O login foi feito com a senha de Nádia, mas quem sabia essa senha além dela? O sistema do banco de sementes não tem outra forma de acesso."
+    },
+    {
+      "number": 5,
+      "clues": ["d3"],
+      "question": { "text": "Quem informou a diretora sobre o protocolo?", "options": ["Fernando Abreu", "Júnior Caldas", "Tânia Brito"], "answer": "Fernando Abreu" },
+      "reveal": "Fernando diz que a diretora aprovou o nome dele, e ele se colocou como o principal interessado na patente, sem ter feito os cruzamentos."
+    },
+    {
+      "number": 6,
+      "clues": ["d4"],
+      "question": { "text": "Em nome de quem estava o protocolo de patente?", "options": ["Rubens Aguiar", "Nádia Souza", "Tânia Brito"], "answer": "Rubens Aguiar" },
+      "reveal": "O nome da assistente não aparecia. Quem estava no protocolo tinha, no máximo, direito a um agradecimento nos agradecimentos finais."
+    },
+    {
+      "number": 7,
+      "clues": ["d6"],
+      "question": { "text": "O que estava no chão da estufa?", "options": ["Caixa de tubos com linhagem riscada", "Uma luva", "Um relatório"], "answer": "Caixa de tubos com linhagem riscada" },
+      "reveal": "O nome da linhagem foi riscado à mão, e as amostras estavam fora da caixa, como se alguém quisesse levá-las rapidamente."
+    },
+    {
+      "number": 8,
+      "clues": ["d7"],
+      "question": { "text": "Quem fazia os cruzamentos da linhagem sozinha?", "options": ["Nádia Souza", "Fernando Abreu", "Clarice Moura"], "answer": "Nádia Souza" },
+      "reveal": "A técnica diz que a parte prática era toda da assistente, dia e noite. O pesquisador sênior só aparecia para as reuniões de resultados."
+    },
+    {
+      "number": 9,
+      "clues": ["d8"],
+      "question": { "text": "Quais anotações batem com o protocolo?", "options": ["Cruzamentos do caderno de Nádia", "Relatório da direção", "Lista de compras"], "answer": "Cruzamentos do caderno de Nádia" },
+      "reveal": "O caderno de dois anos atrás prova a autoria do trabalho de campo. Isso dá a Nádia um motivo forte, e a diretora sabia disso."
+    },
+    {
+      "number": 10,
+      "clues": ["d9"],
+      "question": { "text": "O que Nádia pediu à diretora no mês passado?", "options": ["Ter o nome no protocolo", "Uma viagem de estudos", "Um aumento"], "answer": "Ter o nome no protocolo" },
+      "reveal": "A diretora recusou, e foi a última conversa séria entre as duas antes da morte de Rubens."
+    },
+    {
+      "number": 11,
+      "clues": ["d10"],
+      "question": { "text": "O que Rubens disse no email de quarta-feira?", "options": ["Que tiraria Nádia do protocolo", "Que pediria demissão", "Que aceitava a patente conjunta"], "answer": "Que tiraria Nádia do protocolo" },
+      "reveal": "O email chegou ao fim do dia de quarta, e a caixa de envio mostra que Nádia o abriu antes das 19h de quinta."
+    },
+    {
+      "number": 12,
+      "clues": ["d11"],
+      "question": { "text": "Onde Nádia disse estar às 20h?", "options": ["Em casa com o noivo", "Na biblioteca", "No estacionamento"], "answer": "Em casa com o noivo" },
+      "reveal": "Nádia diz que saiu às 19h. Mas a versão dela depende de quem pode confirmar que ela ficou em casa, e o noivo só chegou às 21h."
+    },
+    {
+      "number": 13,
+      "clues": ["d12"],
+      "question": { "text": "Quando o crachá de Nádia entrou na área das estufas?", "options": ["19h55", "19h10", "21h30"], "answer": "19h55" },
+      "reveal": "O crachá mostra que ela voltou ao prédio das estufas depois de dizer que saiu, e bem antes da hora em que Rubens foi encontrado."
+    },
+    {
+      "number": 14,
+      "clues": [],
+      "question": { "text": "Qual era a linhagem em disputa?", "options": ["Milho resistente à seca", "Soja transgênica", "Feijão de sombra"], "answer": "Milho resistente à seca" },
+      "reveal": "A linhagem era a base de dois anos de trabalho, e seria registrada como produto da direção, sem o nome de quem a criou."
+    },
+    {
+      "number": 15,
+      "clues": [],
+      "question": { "text": "Quem tinha a chave da Estufa 4 naquela noite?", "options": ["Júnior Caldas", "Clarice Moura", "Fernando Abreu"], "answer": "Júnior Caldas" },
+      "reveal": "Júnior emprestou a chave ao laboratório na sexta anterior, e ela foi devolvida com o cartão da assistente, que estava na mesma pilha de chaves."
+    },
+    {
+      "number": 16,
+      "clues": [],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Patente roubada", "Briga por promoção", "Dívida de bolsa"], "answer": "Patente roubada" },
+      "reveal": "Nádia ia perder a autoria de dois anos de trabalho. Rubens tentou tirá-la do protocolo, e ela o atacou na estufa com a pipeta."
+    }
+  ],
+  "options": {
+    "motives": ["Patente roubada", "Briga por promoção", "Dívida de bolsa", "Ciúme de laboratório"],
+    "weapons": ["Pipeta de vidro", "Pinça metálica", "Tubo de ensaio"],
+    "locations": ["Estufa 4", "Laboratório de amostras", "Sala da direção"]
+  },
+  "killer": { "deathText": "Você voltou à estufa com a caixa de tubos. A luz de crescimento foi desligada, e o milho ficou em silêncio à sua volta." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Patente roubada",
+    "weapon": "Pipeta de vidro",
+    "location": "Estufa 4",
+    "explanation": "Nádia fez os cruzamentos e tinha o caderno que provava a autoria. Quando soube que seria tirada do protocolo, voltou ao laboratório com o crachá e a senha que conhecia, e confrontou Rubens na Estufa 4. Ele se virou, ela pegou a pipeta e o atingiu. Depois saiu com a caixa de tubos, que deixou cair ao fugir."
+  }
+}
