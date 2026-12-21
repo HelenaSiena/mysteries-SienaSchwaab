@@ -1,0 +1,64 @@
+{
+  "id": "easy-006",
+  "schema": 3,
+  "level": "easy",
+  "title": "O Bistrô Serrano",
+  "synopsis": "O chef do bistrô foi encontrado na cozinha, depois do último pedido da noite. A equipe jura que ele estava bem quando saiu.",
+  "intro": {
+    "text": "Rafael Motta comanda a cozinha do Bistrô Serrano havia doze anos. Começou como ajudante em um restaurante de hotel, passou por três cidades e chegou ao bistrô com a fama de ser exigente com a equipe e rigoroso com o cardápio. Os clientes gostavam do molho de manteiga com ervas, que ele fazia pessoalmente todos os dias.\n\nNa noite de sábado, o bistrô serviu o último pedido às 23h. Rafael pediu que todos saíssem e disse que fecharia a cozinha sozinho, como costumava fazer nas noites de movimento. Na manhã seguinte, a faxineira encontrou o chef caído perto da bancada de corte, com uma faca de cozinha ao lado.\n\nO sócio, que mora fora do país, só responde por mensagem. A equipe não sabe se Rafael tinha inimigos no salão, mas sabe que ele andava preocupado com as contas da cozinha nas últimas semanas."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Bianca Moraes", "role": "Sous-chef, 6 anos na casa", "alibi": "Diz que saiu da cozinha às 23h e foi pegar o último ônibus." },
+    { "id": "s2", "name": "Tomás Reis", "role": "Garçom", "alibi": "Diz que estava servindo mesas no salão até meia-noite." },
+    { "id": "s3", "name": "Hugo Campos", "role": "Lavador de pratos", "alibi": "Diz que foi embora com o turno, às 22h." },
+    { "id": "s4", "name": "Lorena Dias", "role": "Sommelier", "alibi": "Diz que trancou a adega às 22h45 e foi embora." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Corte profundo no antebraço e na garganta. Morte por hemorragia entre 23h e meia-noite." },
+    { "id": "d2", "type": "depoimento", "title": "Depoimento de Tomás Reis", "body": "Levei a última conta às 23h15. O Rafael estava na porta da câmara com a Bianca, discutindo em voz baixa." },
+    { "id": "d3", "type": "relatorio", "title": "Mensagem no celular de Rafael", "body": "Enviada às 23h20 ao sócio: 'Ela sabe da planilha. Vou contar amanhã para todos.'" },
+    { "id": "d4", "type": "depoimento", "title": "Depoimento de Bianca Moraes", "body": "Saí às 23h, depois de discutir com ele sobre o pedido de peixe. Nunca encostei nele." },
+    { "id": "d5", "type": "foto", "title": "Bancada de corte", "body": "Faca de cozinha no chão, com cabo de madeira envelhecida e marcas de limpeza.", "caption": "Cozinha, 7h10 de domingo." },
+    { "id": "d6", "type": "depoimento", "title": "Depoimento de Lorena Dias", "body": "Tranquei a adega às 22h45. Vi a Bianca entrando na despensa com um caderninho na mão. Não sei o que ela guardava lá." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d5"],
+      "question": { "text": "Qual foi o instrumento do crime?", "options": ["Faca de cozinha", "Frigideira de ferro", "Pinça de aço"], "answer": "Faca de cozinha" },
+      "reveal": "O cabo da faca tem marcas de quem a segurou com força, e não há sinais de que Rafael tenha se defendido."
+    },
+    {
+      "number": 2,
+      "clues": ["d2", "d4"],
+      "question": { "text": "Quem esteve com Rafael perto da câmara às 23h15?", "options": ["Bianca Moraes", "Tomás Reis", "Hugo Campos"], "answer": "Bianca Moraes" },
+      "reveal": "A discussão terminou com a porta da despensa batendo. Bianca disse que foi embora às 23h, mas ainda estava na cozinha depois disso."
+    },
+    {
+      "number": 3,
+      "clues": ["d3"],
+      "question": { "text": "Qual segredo Rafael ia revelar no dia seguinte?", "options": ["Desvio de dinheiro da planilha", "Caso com a sócia", "Receita roubada"], "answer": "Desvio de dinheiro da planilha" },
+      "reveal": "A mensagem mostra que Rafael já tinha descoberto o problema e ia contar a todos na reunião de domingo."
+    },
+    {
+      "number": 4,
+      "clues": ["d6"],
+      "question": { "text": "Quem estava na despensa com um caderno?", "options": ["Bianca Moraes", "Lorena Dias", "Hugo Campos"], "answer": "Bianca Moraes" },
+      "reveal": "O caderno da despensa tem as mesmas contas da planilha. Quem fazia os pedidos da cozinha era a pessoa que guardava esse caderno."
+    }
+  ],
+  "options": {
+    "motives": ["Encobrir desvio na cozinha", "Briga por promoção", "Dívida de jogo", "Ciúme profissional"],
+    "weapons": ["Faca de cozinha", "Frigideira de ferro", "Pinça de aço"],
+    "locations": ["Cozinha", "Adega", "Salão"]
+  },
+  "killer": { "deathText": "Você ficou na cozinha depois de todos. A última coisa que viu foi a planilha aberta na tela." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Encobrir desvio na cozinha",
+    "weapon": "Faca de cozinha",
+    "location": "Cozinha",
+    "explanation": "Bianca desviava dinheiro dos pedidos e mantinha as contas num caderno na despensa. Rafael descobriu e avisou que contaria aos sócios. Ela o confrontou na cozinha, depois de sair de mentira, e usou a faca da bancada."
+  }
+}

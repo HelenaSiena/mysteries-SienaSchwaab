@@ -6,6 +6,76 @@
       "file": "caso-teste-001.json",
       "level": "easy",
       "rounds": 3
+    },
+    {
+      "id": "easy-001",
+      "title": "A Câmara Fria",
+      "file": "easy-001.json",
+      "level": "easy",
+      "rounds": 4
+    },
+    {
+      "id": "easy-002",
+      "title": "O Último Ônibus",
+      "file": "easy-002.json",
+      "level": "easy",
+      "rounds": 4
+    },
+    {
+      "id": "easy-003",
+      "title": "A Festa dos Setenta",
+      "file": "easy-003.json",
+      "level": "easy",
+      "rounds": 4
+    },
+    {
+      "id": "easy-004",
+      "title": "Vale do Sol",
+      "file": "easy-004.json",
+      "level": "easy",
+      "rounds": 4
+    },
+    {
+      "id": "easy-005",
+      "title": "O Cachorro Não Latiu",
+      "file": "easy-005.json",
+      "level": "easy",
+      "rounds": 4
+    },
+    {
+      "id": "easy-006",
+      "title": "O Bistrô Serrano",
+      "file": "easy-006.json",
+      "level": "easy",
+      "rounds": 4
+    },
+    {
+      "id": "easy-007",
+      "title": "O Hotel Solar",
+      "file": "easy-007.json",
+      "level": "easy",
+      "rounds": 4
+    },
+    {
+      "id": "easy-008",
+      "title": "Quadra Vazia",
+      "file": "easy-008.json",
+      "level": "easy",
+      "rounds": 4
+    },
+    {
+      "id": "easy-009",
+      "title": "Cartas Marcadas",
+      "file": "easy-009.json",
+      "level": "easy",
+      "rounds": 4
+    },
+    {
+      "id": "easy-010",
+      "title": "Villa Girassol",
+      "file": "easy-010.json",
+      "level": "easy",
+      "rounds": 4
     }
   ]
 }

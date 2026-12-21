@@ -1,0 +1,65 @@
+{
+  "id": "easy-005",
+  "schema": 3,
+  "level": "easy",
+  "title": "O Cachorro Não Latiu",
+  "synopsis": "O veterinário foi encontrado na sala de cirurgia da própria clínica. O cão de guarda estava calmo no canil.",
+  "intro": {
+    "text": "Gil Castanho tem 58 anos e dirige a Clínica Patas Felizes, no bairro da Penha, há dezenove anos. Antes de abrir a clínica, trabalhou em hospitais de animais de grande porte e ficou conhecido por operar com a mesma calma em qualquer caso. Os clientes o chamavam de Doutor Gil, e os funcionários diziam que ele era exigente, mas justo.\n\nNa terça-feira, a clínica fechou às 20h, depois do último atendimento. Na manhã seguinte, o faxineiro chegou às 7h e encontrou o veterinário caído na sala de cirurgia, com o corpo ainda ligado a um monitor desligado. Os funcionários foram chamados, e a polícia encontrou o cão de guarda, Bento, deitado no canil dos fundos, sem sinal de agitação.\n\nA clínica tem alarme na porta dos fundos, e o código de desligamento é conhecido pela equipe. Os sócios estão fora da cidade e só respondem por mensagem."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Fernanda Costa", "role": "Assistente veterinária, 4 anos na clínica", "alibi": "Diz que foi embora às 19h, depois do último atendimento." },
+    { "id": "s2", "name": "Ricardo Pinho", "role": "Tutor de um cão em tratamento", "alibi": "Diz que esteve no ponto de ônibus com a filha até as 22h." },
+    { "id": "s3", "name": "Lúcia Moura", "role": "Recepcionista", "alibi": "Diz que ficou na recepção até as 20h e foi para casa de carro." },
+    { "id": "s4", "name": "Helder Marques", "role": "Sócio da clínica", "alibi": "Diz que estava viajando, no interior, sem sinal de celular." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo do legista", "body": "Overdose de anestésico injetável. Morte por parada cardíaca, por volta das 21h. Sem sinais de luta." },
+    { "id": "d2", "type": "relatorio", "title": "Registro do alarme", "body": "O alarme da porta dos fundos foi desligado às 20h40 com o código da clínica. Só três funcionários conhecem o código." },
+    { "id": "d3", "type": "depoimento", "title": "Depoimento de Lúcia Moura", "body": "Saí às 20h. O Gil estava na sala de cirurgia com a porta fechada, e a Fernanda ficou com ele." },
+    { "id": "d4", "type": "depoimento", "title": "Depoimento de Fernanda Costa", "body": "Fui embora às 19h. Não passei pelos fundos. O Gil vivia me dando bronca na frente de todos, mas era só isso." },
+    { "id": "d5", "type": "foto", "title": "Canil dos fundos", "body": "Bento, o cão de guarda, deitado calmo na caixa, sem latir. A gaiola foi aberta por dentro.", "caption": "Canil, 22h." },
+    { "id": "d6", "type": "depoimento", "title": "Depoimento de Ricardo Pinho", "body": "Vi uma moça de jaleco saindo pelo portão dos fundos quando eu voltava do ponto, por volta das 21h. Não vi o rosto." },
+    { "id": "d7", "type": "relatorio", "title": "Mensagem do celular de Gil", "body": "Mensagem enviada às 18h ao sócio: 'Dei uma bronca na Fernanda na frente de todos de novo. Não aguento mais.'" }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1"],
+      "question": { "text": "Qual foi a causa da morte?", "options": ["Overdose de anestésico", "Envenenamento por comida", "Queda da mesa de cirurgia"], "answer": "Overdose de anestésico" },
+      "reveal": "A dose foi aplicada com seringa, sem sinais de luta. Gil não foi forçado, e a porta dos fundos não foi arrombada."
+    },
+    {
+      "number": 2,
+      "clues": ["d2", "d3"],
+      "question": { "text": "Até que horas o alarme ficou desligado?", "options": ["20h", "20h40", "21h"], "answer": "20h40" },
+      "reveal": "O alarme foi desligado com o código da clínica, que só três pessoas conhecem. Lúcia já tinha saído quando isso aconteceu."
+    },
+    {
+      "number": 3,
+      "clues": ["d4", "d6"],
+      "question": { "text": "Quem voltou à clínica depois das 20h?", "options": ["Fernanda Costa", "Lúcia Moura", "Helder Marques"], "answer": "Fernanda Costa" },
+      "reveal": "Fernanda disse que tinha ido embora às 19h, mas o relato de Ricardo a coloca no portão dos fundos às 21h."
+    },
+    {
+      "number": 4,
+      "clues": ["d5", "d7"],
+      "question": { "text": "Qual era o motivo principal?", "options": ["Vingança por humilhação", "Dívida de clínica", "Herança"], "answer": "Vingança por humilhação" },
+      "reveal": "A mensagem de Gil ao sócio mostra que ele vinha humilhando a assistente na frente da equipe, e o cão nunca latia para quem já conhecia."
+    }
+  ],
+  "options": {
+    "motives": ["Vingança por humilhação", "Dívida de clínica", "Herança"],
+    "weapons": ["Seringa com anestésico", "Bisturi", "Garrote de tecido"],
+    "locations": ["Sala de cirurgia", "Canil dos fundos", "Recepção"]
+  },
+  "killer": { "deathText": "Você conhecia o código do alarme. O cão não latiu, e a última coisa que ouviu foi o silêncio da clínica." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Vingança por humilhação",
+    "weapon": "Seringa com anestésico",
+    "location": "Sala de cirurgia",
+    "explanation": "Fernanda sabia o código do alarme e voltou pelos fundos depois de dizer que tinha ido embora. Gil a humilhava em público, e ela aplicou uma dose de anestésico na sala de cirurgia. O cão não latiu porque a conhecia."
+  }
+}

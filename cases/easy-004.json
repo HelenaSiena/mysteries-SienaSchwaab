@@ -1,0 +1,64 @@
+{
+  "id": "easy-004",
+  "schema": 3,
+  "level": "easy",
+  "title": "Vale do Sol",
+  "synopsis": "O guia de pesca da pousada foi achado na pedra, abaixo do mirante, numa manhã de domingo. Ele deveria estar no barco.",
+  "intro": {
+    "text": "Vitor Amaral tem 38 anos e trabalha há onze anos na Pousada Vale do Sol, numa estrada de terra da serra de Santa Clara. Começou como caseiro, cuidando da horta e da casa de máquinas, e depois virou guia de pesca, levando hóspedes para o rio Verde antes do sol nascer. Ele conhecia cada pedra do rio e era querido pelos hóspedes que voltavam todo ano.\n\nNa madrugada de domingo, um hóspede ouviu um grito vindo do mirante, por volta das 3h45, e voltou a dormir achando que era brincadeira. Quando o dia clareou, a pousada descobriu Vitor caído na pedra abaixo do mirante, com o colete de pesca ainda preso no corpo. O barco estava amarrado no píer, como se ninguém tivesse saído com ele.\n\nOs sócios diziam que Vitor saía cedo aos domingos para arrumar o barco. Ninguém tinha visto ele sair naquela manhã, e a pousada ficou em silêncio até a chegada da perícia."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Ronaldo Brito", "role": "Sócio e administrador", "alibi": "Diz que dormiu sozinho no quarto da administração." },
+    { "id": "s2", "name": "Marta Lins", "role": "Cozinheira", "alibi": "Diz que saiu às 4h para buscar pão na cidade." },
+    { "id": "s3", "name": "Tiago Novaes", "role": "Hóspede de fim de semana", "alibi": "Diz que ficou no quarto ouvindo música e não ouviu nada." },
+    { "id": "s4", "name": "Dona Ivone Brito", "role": "Dona da pousada, mãe de Ronaldo", "alibi": "Diz que dormiu cedo e acordou às 7h." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Fratura no crânio por golpe de objeto de metal curvo. Morte por queda após o golpe. Hora da morte entre 3h30 e 4h30." },
+    { "id": "d2", "type": "depoimento", "title": "Depoimento de Tiago Novaes", "body": "Ouvi um grito por volta das 3h45. Achei que era alguém brincando lá fora, então voltei a dormir." },
+    { "id": "d3", "type": "foto", "title": "Barranco do mirante", "body": "Gancho de pesca preso na rocha, com fio de nylon enrolado.", "caption": "Mirante, 9h." },
+    { "id": "d4", "type": "depoimento", "title": "Depoimento de Marta Lins", "body": "Saí às 4h para buscar pão. Ao passar pela varanda, vi o carro do Ronaldo estacionado de volta no pátio, com lama da estrada de terra." },
+    { "id": "d5", "type": "documento", "title": "Caderno de apostas", "body": "Anotações de Ronaldo com dívidas de jogo de R$ 40 mil na cidade, com vencimento no domingo." },
+    { "id": "d6", "type": "depoimento", "title": "Depoimento de Dona Ivone", "body": "Ronaldo passou a semana nervoso ao telefone. Não sei com quem, mas gritava." }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d2"],
+      "question": { "text": "Qual foi a hora provável da morte?", "options": ["3h30 às 4h30", "6h", "2h"], "answer": "3h30 às 4h30" },
+      "reveal": "O grito ouvido pelo hóspede bate com a hora da morte. O corpo também mostra que a queda veio depois do golpe, e não antes."
+    },
+    {
+      "number": 2,
+      "clues": ["d3"],
+      "question": { "text": "Qual objeto foi usado para ferir Vitor?", "options": ["Gancho de pesca", "Remo de madeira", "Pedra do rio"], "answer": "Gancho de pesca" },
+      "reveal": "O gancho foi encontrado preso na rocha do mirante, e não no barco. O barco ainda tinha o gancho original no lugar."
+    },
+    {
+      "number": 3,
+      "clues": ["d4", "d6"],
+      "question": { "text": "Quem voltou para a pousada no meio da madrugada?", "options": ["Ronaldo Brito", "Marta Lins", "Tiago Novaes"], "answer": "Ronaldo Brito" },
+      "reveal": "O carro de Ronaldo estava com lama fresca da estrada que leva ao mirante, e ele mentiu sobre ter dormido sozinho no quarto da administração."
+    },
+    {
+      "number": 4,
+      "clues": ["d5"],
+      "question": { "text": "Qual era o motivo principal?", "options": ["Dívida de jogo", "Briga pelo barco", "Vingança de pesca"], "answer": "Dívida de jogo" },
+      "reveal": "A dívida era com um agiota da cidade e vencia no domingo. A administração da pousada tinha sido dada como garantia."
+    }
+  ],
+  "options": {
+    "motives": ["Dívida de jogo", "Briga pelo barco", "Vingança de pesca", "Herança da pousada"],
+    "weapons": ["Gancho de pesca", "Remo de madeira", "Pedra do rio"],
+    "locations": ["Mirante", "Barco no rio", "Varanda da pousada"]
+  },
+  "killer": { "deathText": "Você foi até o mirante antes do sol. A névoa do rio escondeu a pedra, e a queda foi silenciosa." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Dívida de jogo",
+    "weapon": "Gancho de pesca",
+    "location": "Mirante",
+    "explanation": "Ronaldo devia dinheiro a um agiota e tinha a pousada como garantia. Vitor descobriu o acordo e o confrontou no mirante. Ronaldo o atingiu com o gancho e o empurrou para a pedra, depois voltou pela estrada e mentiu sobre a noite."
+  }
+}

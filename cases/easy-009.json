@@ -1,0 +1,64 @@
+{
+  "id": "easy-009",
+  "schema": 3,
+  "level": "easy",
+  "title": "Cartas Marcadas",
+  "synopsis": "O colecionador de cartas foi encontrado na sala de jogos do clube, com um objeto de marfim cravado no peito. Quatro sócios estavam no clube naquela noite.",
+  "intro": {
+    "text": "Otto Lemos frequenta o Clube dos Quatro havia trinta anos. Era conhecido como o melhor jogador de bridge da cidade, mas também como quem cobrava cada dívida com juros. Mantinha o baralho de competição no cofre do clube e fazia questão de revisar cada carta antes das partidas.\n\nNa sexta-feira, o grupo jogou até tarde na sala dos fundos. Otto ficou para ajudar a fechar o clube, e os sócios saíram aos poucos entre 22h e meia-noite. Quando a copeira chegou no sábado, encontrou Otto caído perto da mesa de jogo, com um abridor de cartas de marfim no peito.\n\nO clube tem uma sala de cofre, uma sala de jogos, um bar e uma área de serviço. A polícia ainda não sabe em que horário exato Otto foi atingido, mas os sócios juram que não viram nada."
+  },
+  "suspects": [
+    { "id": "s1", "name": "Marcos Aragão", "role": "Sócio e parceiro de mesa de Otto", "alibi": "Diz que saiu para fumar às 23h e voltou à meia-noite." },
+    { "id": "s2", "name": "Teresa Brandão", "role": "Parceira de mesa de Marcos", "alibi": "Diz que ficou no bar até o fim da noite." },
+    { "id": "s3", "name": "Bento Queiroz", "role": "Ex-sócio", "alibi": "Diz que foi embora às 22h, logo depois do segundo jogo." },
+    { "id": "s4", "name": "Irene Vasques", "role": "Funcionária do clube", "alibi": "Diz que estava arrumando a cozinha até meia-noite." }
+  ],
+  "dossier": [
+    { "id": "d1", "type": "documento", "title": "Laudo da perícia", "body": "Ferimento de perfuração no peito, com objeto estreito e pontiagudo. Morte entre 23h e 0h." },
+    { "id": "d2", "type": "relatorio", "title": "Registro do cofre", "body": "O cofre do clube foi aberto às 22h50. Só Otto e o sócio Marcos tinham a combinação." },
+    { "id": "d3", "type": "depoimento", "title": "Depoimento de Teresa Brandão", "body": "Voltei do bar à meia-noite e o Marcos estava parado na porta da sala de jogos, muito pálido. Disse que tinha ido fumar." },
+    { "id": "d4", "type": "foto", "title": "Mesa de jogo", "body": "Cartas espalhadas, uma delas marcada com um risco de unha. Abridor de cartas de marfim no chão.", "caption": "Sala de jogos, 8h de sábado." },
+    { "id": "d5", "type": "depoimento", "title": "Depoimento de Bento Queiroz", "body": "O Otto tinha me passado a perna numa partida, anos atrás, e me ameaçou com a sociedade. Mas fui embora às 22h." },
+    { "id": "d6", "type": "documento", "title": "Caderno de apostas", "body": "Anotação de Otto: 'O Marcos trapaceou nas cartas. Vou mostrar as marcas para os outros sócios no sábado.'" }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "clues": ["d1", "d4"],
+      "question": { "text": "Qual objeto foi usado no crime?", "options": ["Abridor de cartas", "Taco de bilhar", "Ponteiro de metal"], "answer": "Abridor de cartas" },
+      "reveal": "O abridor de marfim tem as iniciais do clube. Ele estava na mesa de jogo, e não na vitrine onde fica guardado."
+    },
+    {
+      "number": 2,
+      "clues": ["d2", "d3"],
+      "question": { "text": "Quem tinha acesso ao cofre e estava perto da sala de jogos à meia-noite?", "options": ["Marcos Aragão", "Teresa Brandão", "Bento Queiroz"], "answer": "Marcos Aragão" },
+      "reveal": "Só Otto e Marcos tinham a combinação do cofre. Marcos disse que estava fumando, mas o cofre foi aberto antes da meia-noite."
+    },
+    {
+      "number": 3,
+      "clues": ["d5"],
+      "question": { "text": "Quem tinha outra briga antiga com Otto?", "options": ["Bento Queiroz", "Irene Vasques", "Teresa Brandão"], "answer": "Bento Queiroz" },
+      "reveal": "Bento foi embora às 22h, mas a briga dele com Otto vem de anos antes e era sobre honra, não sobre dinheiro."
+    },
+    {
+      "number": 4,
+      "clues": ["d6"],
+      "question": { "text": "Qual foi o motivo principal?", "options": ["Trapaça descoberta", "Dívida de jogo", "Herança"], "answer": "Trapaça descoberta" },
+      "reveal": "O caderno de Otto mostra que ele já tinha juntado provas e ia expor o sócio na reunião de sábado."
+    }
+  ],
+  "options": {
+    "motives": ["Trapaça descoberta", "Dívida de jogo", "Herança", "Ciúme antigo"],
+    "weapons": ["Abridor de cartas", "Taco de bilhar", "Ponteiro de metal"],
+    "locations": ["Sala de jogos", "Cofre do clube", "Bar"]
+  },
+  "killer": { "deathText": "Você olhou as cartas marcadas e percebeu tarde demais que havia alguém atrás de você." },
+  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
+  "solution": {
+    "culprit": "s1",
+    "motive": "Trapaça descoberta",
+    "weapon": "Abridor de cartas",
+    "location": "Sala de jogos",
+    "explanation": "Marcos marcava as cartas com a combinação do cofre. Otto descobriu e ia expor o sócio na reunião de sábado. Marcos voltou à sala depois de fumar e usou o abridor da mesa para silenciar o colega."
+  }
+}

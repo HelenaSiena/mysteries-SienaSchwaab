@@ -1,5 +1,7 @@
 {
   "id": "caso-teste-001",
+  "schema": 3,
+  "level": "easy",
   "title": "O Ateliê Azul",
   "synopsis": "Um restaurador morto no próprio ateliê, um relógio parado e uma tela que não deveria estar ali.",
   "intro": {
@@ -95,7 +97,7 @@
         ],
         "answer": "Lia Prado"
       },
-      "reveal": "Descoberta: o motorista de táxi confirma que pegou Lia Prado na porta do prédio às 22h20, e não às 21h30. Ela ficou quase uma hora a mais no ateliê do que disse."
+      "reveal": "O laudo fixa a hora da morte, e o registro da portaria mostra que alguém saiu do prédio bem depois do que a história contava. Lia não era a única com uma mentira na história."
     },
     {
       "number": 2,
@@ -113,7 +115,7 @@
         ],
         "answer": "22h40"
       },
-      "reveal": "Descoberta: o vizinho de baixo também ouviu a queda e conferiu o horário no celular: 22h41. O laudo final confirma que a morte foi poucos minutos antes disso. A mulher da câmera saiu 14 minutos depois."
+      "reveal": "O relógio parou com a queda, e o vizinho ouviu a batida antes de qualquer outro barulho. Quem saiu com a sacola não voltou para o ateliê."
     },
     {
       "number": 3,
@@ -130,7 +132,7 @@
         ],
         "answer": "Estilete de restauração"
       },
-      "reveal": "Descoberta: na sacola de tecido apreendida mais tarde, havia restos de pigmento azul nas costuras. A janela aberta dava para a escada de incêndio, mas a escada estava trancada com cadeado por fora."
+      "reveal": "O inventário mostra que o estilete sumiu, enquanto a tela azul é falsa. A sacola que saiu do prédio tinha o que estava faltando."
     }
   ],
   "options": {
@@ -151,6 +153,9 @@
       "Sala de exposição"
     ]
   },
+  "killer": {
+    "deathText": "Você viu a tela azul antes de todos. Quando percebeu, o ateliê já estava trancado."
+  },
   "scoring": {
     "round": 10,
     "culprit": 40,
@@ -164,10 +169,5 @@
     "weapon": "Estilete de restauração",
     "location": "Sala dos pigmentos",
     "explanation": "Vera Salles vendia telas falsas pela galeria, e Otávio ia denunciá-la. Ela entrou pelo ateliê depois que Lia saiu, discutiu com Otávio na sala dos pigmentos e o atingiu com o estilete de restauração por volta das 22h40. Passou o ferrolho por dentro e saiu pela porta da cozinha do ateliê, levando o estilete na sacola de tecido. Lia mentiu sobre a hora por causa da briga com Otávio, não por causa do crime. A janela aberta era uma pista falsa."
-  },
-  "schema": 3,
-  "level": "easy",
-  "killer": {
-    "deathText": "A luz da sala se apaga. Um cheiro de terebintina, um passo leve atrás de você. Você chegou perto demais da verdade."
   }
 }
