@@ -4,6 +4,20 @@ import { sceneDataUrl } from './scene.js';
 /* ---------- constantes ---------- */
 
 const PLAYERS = ['Siena', 'Schwaab'];
+// Nome e logo do app: trocar aqui muda o cabeçalho, o login e o título da aba.
+const BRAND = { name: 'Mystress', sub: 'Siena & Schwaab' };
+const TAGLINES = [
+  'Todo mundo mente. As pistas, não.',
+  'Dois detetives. Um culpado.',
+  'Nenhum detalhe é inocente.',
+  'O crime perfeito não existe. Só o detetive distraído.',
+  'Leia nas entrelinhas. O assassino escreveu nelas.',
+];
+const brandLogo = (size = '') => `
+  <span class="brand ${size}" aria-label="${BRAND.name} - ${BRAND.sub}">
+    <span class="brand-name">${BRAND.name}</span>
+    <span class="brand-sub"><span class="brand-ss">S&amp;S</span>${size ? ` ${BRAND.sub}` : ''}</span>
+  </span>`;
 const FINAL_KEYS = ['culprit', 'motive', 'weapon', 'location'];
 const RULES = { round: 10, culprit: 40, motive: 20, weapon: 20, location: 20 };
 const LEVELS = [
@@ -25,6 +39,8 @@ const APP_URL = `${location.origin}${location.pathname}`;
 const app = document.getElementById('app');
 const nav = document.getElementById('nav');
 const toastEl = document.getElementById('toast');
+document.getElementById('logo').innerHTML = brandLogo();
+document.title = `${BRAND.name} - ${BRAND.sub}`;
 
 const st = {
   view: 'mode',
@@ -671,16 +687,19 @@ function renderLogin() {
     form.querySelector('.error').textContent = st.error || '';
     return;
   }
+  const tape = ' CENA DO CRIME · NÃO ULTRAPASSE ·'.repeat(6);
   app.innerHTML = `
-    <section class="login">
-      <div>${icon('policy').replace('material-symbols-outlined', 'material-symbols-outlined big')}</div>
-      <h1>Acesso restrito</h1>
-      <p class="muted">Só Siena e Schwaab entram aqui.</p>
-      <form id="login-form" class="card">
-        <label class="field"><span>PIN de acesso</span>
-          <input name="pin" type="password" autocomplete="off" enterkeyhint="go" required>
+    <section class="hero">
+      <div class="tape-strip t1" aria-hidden="true">${tape}</div>
+      <div class="tape-strip t2" aria-hidden="true">${tape}</div>
+      <div class="hero-mark">${brandLogo('xl')}</div>
+      <p class="hero-tag">${TAGLINES[Math.floor(Math.random() * TAGLINES.length)]}</p>
+      <form id="login-form" class="access-card">
+        <p class="access-head">${icon('fingerprint')} Acesso restrito a investigadores</p>
+        <label class="field"><span>Código de acesso</span>
+          <input name="pin" type="password" autocomplete="off" enterkeyhint="go" placeholder="••••••" required>
         </label>
-        <button class="btn primary" type="submit">Entrar</button>
+        <button class="btn primary big-btn" type="submit">${icon('lock_open')} Abrir o dossiê</button>
         <p class="error">${esc(st.error)}</p>
       </form>
     </section>`;
@@ -688,11 +707,12 @@ function renderLogin() {
 
 function renderPlayer() {
   app.innerHTML = `
-    <section class="login">
-      <h1>Quem está jogando?</h1>
+    <section class="hero hero-sm">
+      <div class="hero-mark">${brandLogo('lg')}</div>
+      <h1 class="hero-title">Identifique-se, detetive.</h1>
       <p class="muted">Fica salvo neste aparelho. Dá para trocar nas configurações.</p>
       <div class="players">
-        ${PLAYERS.map((p) => `<button class="player" data-player="${p}"><span class="avatar" style="--h:${hue(p)}">${initials(p)}</span> ${p}</button>`).join('')}
+        ${PLAYERS.map((p) => `<button class="player badge-card" data-player="${p}"><span class="avatar" style="--h:${hue(p)}">${initials(p)}</span><span><small>Detetive</small><br>${p}</span></button>`).join('')}
       </div>
     </section>`;
 }
@@ -736,7 +756,9 @@ function renderSettings() {
 function renderPick() {
   const played = new Set(st.history.map((h) => h.caseId));
   const sections = LEVELS.map((l) => {
-    const list = st.registry.filter((c) => (c.level || 'easy') === l.id);
+    // Do caso mais curto ao mais longo; empate mantém a ordem do index.
+    const list = st.registry.filter((c) => (c.level || 'easy') === l.id)
+      .map((c, i) => [c, i]).sort((a, b) => ((a[0].rounds ?? 99) - (b[0].rounds ?? 99)) || a[1] - b[1]).map(([c]) => c);
     const open = st.openLevel === l.id;
     return `
       <section class="panel level ${open ? 'open' : ''}">
@@ -762,7 +784,8 @@ function renderPick() {
       <p class="muted">Escolha um caso para começar.${st.match ? ' Começar outro caso substitui a partida atual.' : ''}</p>
       ${st.match ? `
         <button class="btn primary" data-act="continue">${icon('play_arrow')} Voltar para a partida atual</button>
-        <button class="btn danger" data-act="restart">${icon('restart_alt')} Reiniciar esta história</button>` : ''}
+        <button class="btn danger" data-act="restart">${icon('restart_alt')} Reiniciar esta história</button>
+        <button class="btn" data-act="end-match">${icon('folder_off')} Encerrar partida atual</button>` : ''}
       ${isRemote() ? callButtons() : ''}
     </section>
     <p class="muted small mode-line">Modo: <strong>${isRemote() ? 'Jogar a distância' : 'Jogando juntinhos'}</strong> · <button class="link" data-go="mode">trocar</button></p>
@@ -789,11 +812,14 @@ function renderMode() {
   app.innerHTML = `
     ${testBar()}
     <section class="panel mode-hero">
-      <p class="q-label">Olá, ${esc(player)}</p>
-      <h2>Como vamos jogar hoje?</h2>
+      <span class="case-no">Arquivo aberto · ${new Date().toLocaleDateString('pt-BR')}</span>
+      <p class="q-label">Detetive ${esc(player)},</p>
+      <h2>Tem um caso esperando por vocês.</h2>
+      <p class="hero-tag left">${TAGLINES[Math.floor(Math.random() * TAGLINES.length)]}</p>
+      <p class="muted">Como vai ser a investigação de hoje?</p>
       <div class="mode-grid">
-        ${card('together', 'wine_bar', 'Jogando juntinhos', 'Lado a lado, cada um no seu celular. Vocês conversam ao vivo.')}
-        ${card('remote', 'wifi', 'Jogar a distância', 'Cada um em um lugar: conversa no app, emojis e chamar o outro.')}
+        ${card('together', 'wine_bar', 'Jogando juntinhos', 'Na mesma sala, um celular cada. As teorias são discutidas ao vivo.')}
+        ${card('remote', 'radio', 'Jogar a distância', 'Cada um no seu esconderijo: conversa no app, emojis e chamar o parceiro.')}
       </div>
       ${st.match && mode ? `<button class="btn primary big-btn" data-act="continue">${icon('play_arrow')} Voltar para a partida atual</button>` : ''}
     </section>
@@ -1046,6 +1072,7 @@ function renderHistory() {
 }
 
 async function render() {
+  document.body.classList.toggle('is-gate', !unlocked || !player);
   const navItems = [['mode', 'home', 'Início'], ['pick', 'folder_open', 'Casos'], ['history', 'history', 'Histórico'], ['settings', 'settings', 'Configurações']];
   nav.innerHTML = unlocked && player
     ? navItems.map(([v, i, t]) => `<button class="icon-btn ${st.view === v ? 'on' : ''}" data-go="${v}" title="${t}" aria-label="${t}">${icon(i)}</button>`).join('')
@@ -1109,6 +1136,19 @@ async function startMatch(caseId, opts) {
   history.pushState({ view: 'game' }, '');
   window.scrollTo(0, 0);
   await saveWhole();
+}
+
+// Fecha a partida em andamento sem guardar no histórico (some o "Voltar para a partida atual").
+async function endMatch() {
+  if (!st.match) return;
+  if (!confirm('Encerrar a partida atual? Ela é apagada para os dois e não vai para o histórico.')) return;
+  await st.backend.remove(matchDocId());
+  st.match = null;
+  st.caseData = null;
+  st.draft = null;
+  st.finalDraft = {};
+  toast('Partida encerrada.');
+  render();
 }
 
 async function restartMatch() {
@@ -1293,6 +1333,7 @@ async function onClick(e) {
       return toast(`Chamada de atenção enviada para ${partnerOf(me())}. ⏰`);
     }
     case 'restart': return restartMatch();
+    case 'end-match': return endMatch();
     case 'start':
       return startMatch(st.pendingCase, {
         killer: document.getElementById('killer-toggle')?.checked,
