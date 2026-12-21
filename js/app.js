@@ -251,7 +251,8 @@ function renderPick() {
       <h2>${icon('folder_open')} Casos</h2>
       <p class="muted">Escolha um caso para começar uma nova partida.${st.match ? ' A partida atual será substituída.' : ''}</p>
       ${list}
-      ${st.match ? `<button class="btn" data-act="continue">${icon('arrow_back')} Voltar para a partida atual</button>` : ''}
+      ${st.match ? `<button class="btn" data-act="continue">${icon('arrow_back')} Voltar para a partida atual</button>
+        <button class="btn danger" data-act="restart">${icon('restart_alt')} Reiniciar esta história</button>` : ''}
     </section>
     <section class="panel">
       <h3>Gerar uma história extra</h3>
@@ -494,6 +495,16 @@ async function startMatch(caseId) {
   await commit();
 }
 
+// Reinicia o mesmo caso: volta para a introdução e apaga respostas e acusações.
+// Os destaques de cada jogador continuam no aparelho.
+async function restartMatch() {
+  if (!st.match) return;
+  if (!confirm('Reiniciar esta história apaga as respostas dos dois e volta para a introdução. Continuar?')) return;
+  st.match = { ...newMatch(st.match.caseId), restarts: (st.match.restarts || 0) + 1 };
+  st.view = 'game';
+  await commit();
+}
+
 async function nextRound() {
   const m = st.match;
   const ans = (m.answers || {})[m.round] || {};
@@ -567,6 +578,7 @@ async function onClick(e) {
     case 'continue': st.view = 'game'; return render();
     case 'settings': st.view = 'settings'; return render();
     case 'next-round': return nextRound();
+    case 'restart': return restartMatch();
     case 'ack-intro': {
       const m = st.match;
       m.answers ||= {};
