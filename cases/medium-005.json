@@ -195,12 +195,12 @@
       "id": "d7",
       "type": "relatorio",
       "title": "Registro do alarme",
-      "body": "A porta dos fundos foi desarmada às 19h55 com um cartão de funcionário, o cartão de Silas Prado."
+      "body": "A porta dos fundos foi desarmada às 19h55 com um cartão de funcionário, o cartão do aprendiz."
     },
     {
       "id": "d8",
       "type": "depoimento",
-      "title": "Depoimento de Silas Prado",
+      "title": "Depoimento do aprendiz",
       "body": "Emprestei o cartão na semana passada ao Nilson, que estava cuidando da papelada da apólice. Ele devia ter devolvido."
     }
   ],
@@ -352,7 +352,7 @@
         "Quem tinha acesso ao cartão?",
         "Um cartão emprestado ainda conta como acesso?"
       ],
-      "reveal": "O cartão era de Silas Prado, e o registro foi feito com ele."
+      "reveal": "O cartão era do aprendiz da loja, e o registro foi feito com ele."
     },
     {
       "number": 8,

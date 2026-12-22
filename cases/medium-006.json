@@ -176,7 +176,7 @@
       "id": "d3",
       "type": "relatorio",
       "title": "Lista de peças",
-      "body": "Peças de motor importadas, registradas como sucata, em nome da empresa Nóbrega & Brum. Valor declarado: R$ 310 mil."
+      "body": "Peças de motor importadas, registradas como sucata, em nome da empresa Comercial Atlântica Ltda. Valor declarado: R$ 310 mil."
     },
     {
       "id": "d4",
@@ -292,7 +292,7 @@
       "phase": "laboratorio",
       "title": "A lista de peças",
       "when": "Sexta, 11h00",
-      "text": "A lista de peças mostra que as peças importadas estavam em nome da empresa Nóbrega & Brum, com valor declarado de R$ 310 mil.",
+      "text": "A lista de peças mostra que as peças importadas estavam em nome da empresa Comercial Atlântica Ltda, com valor declarado de R$ 310 mil.",
       "timeline": [],
       "clues": [
         "d3"
@@ -301,7 +301,7 @@
         "Quem tinha o nome da empresa nos papéis?",
         "Peça registrada como sucata pode ser um disfarce?"
       ],
-      "reveal": "A empresa Nóbrega & Brum tem como sócia a administradora da marina."
+      "reveal": "A empresa Comercial Atlântica Ltda tem como sócia a administradora da marina."
     },
     {
       "number": 5,
@@ -464,7 +464,7 @@
     "motive": "Contrabando de peças",
     "weapon": "Âncora de bolso",
     "location": "Convés do barco",
-    "explanation": "Patrícia montou o contrabando das peças com a empresa da família, em nome de Nóbrega & Brum. Usou a senha do depósito para retirar a sacola às 22h20 e levou a carga ao barco de manutenção. Hélcio ia denunciar o esquema na segunda. Ela o encontrou no convés e o atingiu com a âncora de bolso."
+    "explanation": "Patrícia montou o contrabando das peças com a empresa da família, em nome de Comercial Atlântica Ltda. Usou a senha do depósito para retirar a sacola às 22h20 e levou a carga ao barco de manutenção. Hélcio ia denunciar o esquema na segunda. Ela o encontrou no convés e o atingiu com a âncora de bolso."
   },
   "closing": {
     "debate": [
@@ -473,7 +473,7 @@
     ],
     "recap": [
       "A sacola de peças saiu do depósito às 22h20, com uma senha.",
-      "As peças estavam registradas como sucata, em nome da empresa Nóbrega & Brum.",
+      "As peças estavam registradas como sucata, em nome da empresa Comercial Atlântica Ltda.",
       "Hélcio queria denunciar o esquema na segunda.",
       "Uma pessoa de colete amarelo andou pelo cais às 22h30."
     ]
