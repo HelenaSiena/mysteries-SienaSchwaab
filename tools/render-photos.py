@@ -1258,6 +1258,8 @@ def build(scene, focus, seed, path):
             long, wide = (6.2 * small, 2.3 * small) if prop else (4.2, 1.9)
             dx, dy = (long, wide) if w > h else (wide, long)
             cx, cy = min(max(cx, dx / 2 + 0.1), max(W - dx / 2 - 0.1, dx / 2 + 0.1)), max(min(cy, -dy / 2 - 0.1), -D + dy / 2 - 1.2)
+        if t == 'rack' and y < 2 and w > h:
+            cy = -h * U / 2 - 0.06  # encostado na parede do fundo
         k.root.location = (cx, cy, z)
         k.root.rotation_euler = (0, 0, rot)
         if k.root.get('glow'):
@@ -1268,6 +1270,8 @@ def build(scene, focus, seed, path):
             bpy.context.collection.objects.link(lo)
         size = {'body': 1.9, 'car': 4.5}.get(t, 0.42 if t in SMALL and t not in ('box', 'plant', 'tv') else max(w, h) * U)
         placed[id(it)] = (Vector((cx, cy, z)), size, z)
+        if t == 'rack':
+            placed[id(it)] = (Vector((cx, cy, 1.35)), size, 1.35)
         roots[id(it)] = k.root
         if z:
             anchors.append((it, Vector((cx + 0.17, cy - 0.05, z))))

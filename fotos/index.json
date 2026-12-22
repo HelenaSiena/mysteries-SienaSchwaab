@@ -114,7 +114,39 @@
  },
  "heavy-hard-004": {
   "cena": "78ff34b33c",
+  "d15": "8ac2e1f62b",
   "d3": "75ba0b9866"
+ },
+ "heavy-hard-005": {
+  "cena": "6321e6e25c",
+  "d15": "2c10ee23b5",
+  "d4": "7fb91c8e28"
+ },
+ "heavy-hard-006": {
+  "cena": "2c219b5e95",
+  "d15": "606c0579dd",
+  "d4": "ac507fbe41"
+ },
+ "heavy-hard-007": {
+  "cena": "d98a5eeaa5",
+  "d2": "1472a2011f",
+  "d8": "20ff759494"
+ },
+ "heavy-hard-008": {
+  "cena": "df320db4ab",
+  "d2": "4650e3565f",
+  "d8": "7732d35a0e"
+ },
+ "heavy-hard-009": {
+  "cena": "bf40281eb6",
+  "d15": "fafdaa053b",
+  "d2": "0d7223872a"
+ },
+ "heavy-hard-010": {
+  "cena": "8f6cd38466",
+  "d15": "756836e2a4",
+  "d2": "f0fba09c68",
+  "d8": "6d27044f69"
  },
  "medium-001": {
   "cena": "d075d66bfd",
@@ -130,7 +162,8 @@
   "d4": "2818aed69d"
  },
  "medium-004": {
-  "cena": "dbd56f090a"
+  "cena": "dbd56f090a",
+  "d5": "2417475e1c"
  },
  "medium-005": {
   "cena": "2b56143c11",
@@ -145,5 +178,19 @@
   "d4": "43f54e07c9",
   "d9": "73c26c1233"
  },
- "medium-008": {}
+ "medium-008": {
+  "cena": "ae48ddbdbc",
+  "d4": "082c58c1bc",
+  "d9": "278b853ab0"
+ },
+ "medium-009": {
+  "cena": "85bfa92c2e",
+  "d4": "c94505aa7f",
+  "d9": "7889e3710b"
+ },
+ "medium-010": {
+  "cena": "5cb56441cf",
+  "d4": "682f756bbc",
+  "d9": "a3665b4e2d"
+ }
 }
