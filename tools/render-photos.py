@@ -1092,6 +1092,25 @@ def look(cam, target):
     cam.rotation_euler = (Vector(target) - cam.location).to_track_quat('-Z', 'Y').to_euler()
 
 
+def clear_view(eye, aim, size, own):
+    """Esconde na foto de perto os móveis que ficam entre a câmera e o objeto."""
+    s = bpy.context.scene
+    up = Vector((0, 0, 1))
+    side = (aim - eye).cross(up).normalized()
+    half = min(size, 1.0) * 0.45
+    for dx, dz in [(0, 0), (1, 0), (-1, 0), (0.6, -0.6), (-0.6, -0.6), (0, 1)]:
+        goal = aim + side * dx * half + up * (0.03 + max(0, dz) * half * 0.4) + (eye - aim).normalized() * max(0, -dz) * half * 0.5
+        for _ in range(12):
+            bpy.context.view_layer.update()
+            way = goal - eye
+            hit, _p, _n, _i, ob, _m = s.ray_cast(bpy.context.evaluated_depsgraph_get(), eye, way.normalized(), distance=way.length - 0.02)
+            root = ob.parent if hit else None
+            if not root or root == own:
+                break
+            for o in [root, *root.children_recursive]:
+                o.hide_render = o.hide_viewport = True
+
+
 ALIASES = {'cadaver': 'body', 'corpo': 'body', 'mesa': 'table', 'cadeira': 'chair', 'faca': 'knife', 'arma': 'gun', 'sangue': 'blood'}
 
 
@@ -1152,9 +1171,10 @@ def build(scene, focus, seed, path):
 
     supports = []
     for it in items:
-        if it['type'] in TOPS and it['type'] not in SMALL | {'rug'}:
+        if it['type'] == 'box' and prop_for('box', it.get('label')) is None or it['type'] in TOPS and it['type'] not in SMALL | {'rug'}:
             supports.append(it)
     placed = {}
+    roots = {}
     anchors = []
     order = sorted(items, key=lambda it: 0 if it['type'] in FLAT else 1)
     canv = [it for it in items if it['type'] == 'canvas']
@@ -1233,7 +1253,9 @@ def build(scene, focus, seed, path):
                 anchors.append((it, Vector((cx, -0.3, 0))))
                 continue
         if t == 'car':
-            long, wide = (6.2, 2.3) if prop else (4.2, 1.9)
+            small = 0.65 if prop is pr_truck else 1
+            k.root.scale = (small,) * 3
+            long, wide = (6.2 * small, 2.3 * small) if prop else (4.2, 1.9)
             dx, dy = (long, wide) if w > h else (wide, long)
             cx, cy = min(max(cx, dx / 2 + 0.1), max(W - dx / 2 - 0.1, dx / 2 + 0.1)), max(min(cy, -dy / 2 - 0.1), -D + dy / 2 - 1.2)
         k.root.location = (cx, cy, z)
@@ -1246,6 +1268,7 @@ def build(scene, focus, seed, path):
             bpy.context.collection.objects.link(lo)
         size = {'body': 1.9, 'car': 4.5}.get(t, 0.42 if t in SMALL and t not in ('box', 'plant', 'tv') else max(w, h) * U)
         placed[id(it)] = (Vector((cx, cy, z)), size, z)
+        roots[id(it)] = k.root
         if z:
             anchors.append((it, Vector((cx + 0.17, cy - 0.05, z))))
         elif t in FLAT:
@@ -1272,6 +1295,7 @@ def build(scene, focus, seed, path):
         cam_d.lens = 42
         aim = p + Vector((0, 0, 0 if wallish or size < 0.5 else size * 0.12))
         look(cam, aim)
+        clear_view(cam.location, aim, size, roots.get(id(target)))
         cam_d.dof.use_dof = True
         cam_d.dof.focus_distance = (cam.location - aim).length
         cam_d.dof.aperture_fstop = 4.5
@@ -1284,7 +1308,7 @@ def build(scene, focus, seed, path):
             kk.root.location = p + Vector((0, -0.2, 0.0005))
             kk.root.rotation_euler = (0, 0, r.uniform(-.06, .06))
         if target['n']:
-            pos = p + Vector((0.2 if size < 0.6 else size * 0.45, 0.06 if size < 0.6 else -0.2, 0))
+            pos = p + Vector((0.2 if size < 0.6 else size * 0.45, 0.17 if size < 0.6 else -0.2, 0))
             if not wallish:
                 tent(target['n'], pos.x, pos.y, p.z, cam.location, 0.6 if size < 0.6 else 1)
     else:
