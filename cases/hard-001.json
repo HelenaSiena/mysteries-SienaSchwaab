@@ -1,9 +1,14 @@
 {
   "id": "hard-001",
-  "schema": 4,
+  "schema": 5,
   "level": "hard",
   "title": "Vigília no Farol",
-  "synopsis": "O último faroleiro da Ponta Negra foi achado no alto da lanterna, numa noite sem vento. O diário de bordo do farol tinha sumido da estante.",
+  "synopsis": "O faroleiro mais antigo da costa foi encontrado sem vida no alto da torre, com o diário de bordo desaparecido e a lanterna forçada.",
+  "victim": {
+    "name": "Abel Castro",
+    "age": 66,
+    "role": "Faroleiro da Ponta Negra"
+  },
   "intro": {
     "text": "Abel Castro tem 66 anos e foi faroleiro da Ponta Negra por trinta e um anos. Subia os 143 degraus da torre todas as tardes para acender a lanterna manualmente, quando o farol ainda era operado pela casa, e não por um painel eletrônico. Anotava cada embarcação que passava, o clima, a visibilidade e os pedidos de socorro, num caderno de capa preta que ele chamava de diário de bordo. Era respeitado pelos pescadores, mas evitado pela companhia de faróis, que o considerava teimoso.\n\nNo início do ano, a companhia anunciou a automatização de todos os faróis da costa. Abel recusou a mudança em três avisos formais e disse que só deixaria a casa depois de entregar o diário à polícia. Ninguém levou a ameaça a sério até a semana passada, quando uma pesquisadora de naufrágios começou a frequentar a vila com perguntas sobre um barco que afundou doze anos antes.\n\nNa noite de sábado, a luz da lanterna ficou apagada por quase uma hora antes de o sobrinho Ivan subir à torre e encontrar o tio no topo da escada, sem vida, com um cabo de aço do mastro enrolado no pescoço. A estante da sala de comando estava vazia, e o diário não estava em lugar nenhum.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 1.5,
           "h": 5,
-          "label": "escada de ferro"
+          "label": "escada de ferro",
+          "id": "i0"
         },
         {
           "type": "shelf",
@@ -27,7 +33,8 @@
           "y": 2.2,
           "w": 1.5,
           "h": 0.8,
-          "label": "estante do diário"
+          "label": "estante do diário",
+          "id": "i1"
         },
         {
           "type": "rack",
@@ -35,7 +42,8 @@
           "y": 0.4,
           "w": 2.4,
           "h": 1.4,
-          "label": "suporte de chaves com gancho vazio"
+          "label": "suporte de chaves com gancho vazio",
+          "id": "i2"
         },
         {
           "type": "lamp",
@@ -43,7 +51,8 @@
           "y": 3.5,
           "w": 1,
           "h": 1,
-          "label": "lâmpada da lanterna"
+          "label": "lâmpada da lanterna",
+          "id": "i3"
         },
         {
           "type": "body",
@@ -52,7 +61,8 @@
           "w": 2.4,
           "h": 1.2,
           "label": "faroleiro",
-          "rot": 10
+          "rot": 10,
+          "id": "i4"
         },
         {
           "type": "key",
@@ -60,7 +70,8 @@
           "y": 0.8,
           "w": 0.6,
           "h": 0.6,
-          "label": "chave da lanterna"
+          "label": "chave da lanterna",
+          "id": "i5"
         },
         {
           "type": "marker",
@@ -68,7 +79,8 @@
           "y": 6,
           "w": 1,
           "h": 1,
-          "label": "cabo de aço"
+          "label": "cabo de aço",
+          "id": "i6"
         },
         {
           "type": "footprints",
@@ -82,7 +94,8 @@
               6.2
             ]
           ],
-          "label": "pegadas"
+          "label": "pegadas",
+          "id": "i7"
         },
         {
           "type": "window",
@@ -90,7 +103,8 @@
           "x": 4,
           "w": 1.5,
           "label": "janela da lanterna",
-          "open": true
+          "open": true,
+          "id": "i8"
         }
       ]
     }
@@ -99,38 +113,56 @@
     {
       "id": "s1",
       "name": "Yara Simões",
+      "age": 34,
       "role": "Pesquisadora de naufrágios, hóspede da vila",
-      "alibi": "Diz que foi ao farol às 21h para copiar páginas do diário e saiu às 22h30."
+      "bio": "Chegou à vila há duas semanas com perguntas sobre um barco que afundou doze anos atrás.",
+      "alibi": "Diz que foi ao farol às 21h para copiar páginas do diário e saiu às 22h30.",
+      "truth": "Copiava páginas do diário sem saber do que ele tratava de fato. Saiu pela escada às 22h30, com Abel vivo e bem."
     },
     {
       "id": "s2",
       "name": "Sidnei Porto",
+      "age": 52,
       "role": "Capitão do barco de pesca Maré Alta",
-      "alibi": "Diz que passou o sábado em alto-mar e voltou ao porto às 19h."
+      "bio": "Conhece a costa há vinte anos e navega os recifes da Ponta Negra desde jovem.",
+      "alibi": "Diz que passou o sábado em alto-mar e voltou ao porto às 19h.",
+      "truth": "Afundou a Santa Clara com carga ilegal doze anos atrás. No sábado voltou ao farol com o cabo do guincho e estrangulou Abel."
     },
     {
       "id": "s3",
       "name": "Lourdes Castro",
+      "age": 62,
       "role": "Irmã de Abel",
-      "alibi": "Diz que estava na casa da vila com o marido, assistindo à televisão."
+      "bio": "Mora na vila com o marido e conhece bem o temperamento do irmão.",
+      "alibi": "Diz que estava na casa da vila com o marido, assistindo à televisão.",
+      "truth": "Sabia que o irmão tinha medo de um homem do barco, mas não sabia o conteúdo do diário."
     },
     {
       "id": "s4",
       "name": "Otto Rangel",
+      "age": 45,
       "role": "Funcionário da companhia de faróis",
-      "alibi": "Diz que estava em reunião por videochamada até as 22h."
+      "bio": "Cuida da automatização dos faróis da costa e da agenda de demissões.",
+      "alibi": "Diz que estava em reunião por videochamada até as 22h.",
+      "truth": "Estava na reunião por vídeo. Tinha a agenda da demissão de Abel, mas não esteve no farol."
     },
     {
       "id": "s5",
       "name": "Rafael Esteves",
+      "age": 38,
       "role": "Guarda-costeiro",
-      "alibi": "Diz que esteve no posto da guarda até meia-noite, sem sair."
+      "bio": "Cuida do posto de rádio da guarda e registra os pedidos de socorro da noite.",
+      "alibi": "Diz que esteve no posto da guarda até meia-noite, sem sair.",
+      "truth": "Recebeu o pedido de rádio às 22h50 e achou estranho, sem saber do caso do naufrágio."
     },
     {
       "id": "s6",
       "name": "Ivan Castro",
+      "age": 26,
       "role": "Sobrinho que cuidava da casa do farol",
-      "alibi": "Diz que estava num bar da vila até a madrugada."
+      "bio": "Cuida da casa do farol desde o ano passado e sobe à torre todas as tardes.",
+      "alibi": "Diz que estava num bar da vila até a madrugada.",
+      "truth": "Estava no bar. Não sabia do conteúdo do diário, só que era sobre um barco que afundou."
     }
   ],
   "dossier": [
@@ -157,12 +189,15 @@
       "type": "foto",
       "title": "Corrimão da escada",
       "body": "Cabo de aço preso no corrimão, com marca de luva de borracha de pesca nos elos.",
-      "caption": "Lanterna, 6h."
+      "caption": "Lanterna, 6h.",
+      "photo": {
+        "focus": "i6"
+      }
     },
     {
       "id": "d5",
       "type": "depoimento",
-      "title": "Depoimento de Sidnei Porto",
+      "title": "Depoimento do capitão",
       "body": "Passei o sábado em alto-mar com a Maré Alta e voltei às 19h. Não fui ao farol. Não tenho motivo para ir."
     },
     {
@@ -206,257 +241,314 @@
       "type": "foto",
       "title": "Chave da lanterna",
       "body": "Chave da lanterna pendurada no gancho da sala de comando, com a tranca de cima forçada e riscos de alicate.",
-      "caption": "Sala de comando, 7h."
+      "caption": "Sala de comando, 7h.",
+      "photo": {
+        "focus": "i5"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "A lanterna apagada",
+      "when": "Sábado, 23h00",
+      "text": "A luz da lanterna ficou apagada por quase uma hora. Quando o sobrinho subiu à torre, encontrou o faroleiro no topo da escada, sem vida, com um cabo de aço enrolado no pescoço.",
+      "timeline": [
+        {
+          "at": "2026-03-14T22:50",
+          "when": "Sábado, 22h50",
+          "what": "Um pedido de rádio pede a posição exata do farol."
+        },
+        {
+          "at": "2026-03-14T23:00",
+          "when": "Sábado, 23h00",
+          "what": "A lanterna do farol se apaga."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Estrangulamento",
-          "Afogamento",
-          "Queda da lanterna"
-        ],
-        "answer": "Estrangulamento"
-      },
-      "reveal": "Abel foi surpreendido no alto da escada, e os arranhões nas mãos mostram que ele tentou afastar o cabo. Quem o atacou sabia a rotina da torre."
+      "debate": [
+        "Por que a lanterna se apagou?",
+        "Quem sabia que Abel estaria sozinho na torre?"
+      ],
+      "reveal": "O laudo aponta estrangulamento com cabo de aço, e morte entre 23h e 1h."
     },
     {
       "number": 2,
+      "phase": "cena",
+      "title": "O cabo no corrimão",
+      "when": "Domingo, 6h00",
+      "text": "A perícia encontrou um cabo de aço preso no corrimão da escada, com marcas de luva de borracha de pesca nos elos. A escada de ferro estava molhada e com pegadas no degrau de baixo.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído no topo da escada, com o cabo de aço ainda preso ao pescoço."
+        },
+        {
+          "label": "Objetos",
+          "text": "Cabo de aço no corrimão, marcas de luva nos elos."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Sala de comando com estante vazia, lâmpada da lanterna apagada, janela da lanterna trancada por dentro."
+        }
+      ],
+      "timeline": [],
       "clues": [
         "d4"
       ],
-      "question": {
-        "text": "Qual objeto foi usado?",
-        "options": [
-          "Cabo de aço do mastro",
-          "Corda de nylon",
-          "Chave de lanterna"
-        ],
-        "answer": "Cabo de aço do mastro"
-      },
-      "reveal": "O cabo era do guincho do barco, e não da torre. Quem o trouxe sabia usá-lo e tinha acesso ao píer."
+      "debate": [
+        "O cabo de aço era do farol?",
+        "Uma luva de pesca diz quem estava na torre?"
+      ],
+      "reveal": "O cabo de aço tem marcas de luva de borracha, e não é o cabo usado no mastro da torre."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "A visita de Yara",
+      "when": "Domingo, 9h00",
+      "text": "A pesquisadora disse que foi ao farol às 21h para copiar páginas do diário e que saiu às 22h30, pela escada, com Abel bem e falando da cópia.",
+      "timeline": [
+        {
+          "at": "2026-03-14T21:00",
+          "when": "Sábado, 21h00",
+          "what": "A pesquisadora chega ao farol para copiar páginas."
+        },
+        {
+          "at": "2026-03-14T22:30",
+          "when": "Sábado, 22h30",
+          "what": "A pesquisadora sai pela escada."
+        }
+      ],
       "clues": [
         "d3"
       ],
-      "question": {
-        "text": "Quem esteve no farol antes das 23h?",
-        "options": [
-          "Yara Simões",
-          "Sidnei Porto",
-          "Otto Rangel"
-        ],
-        "answer": "Yara Simões"
-      },
-      "reveal": "Yara confirma a visita e a saída às 22h30. A versão dela só se sustenta se ninguém voltou ao farol depois dela."
+      "debate": [
+        "Quem viu Abel com vida depois das 22h30?",
+        "Uma cópia pronta no domingo muda o que?"
+      ],
+      "reveal": "Abel estava vivo às 22h30, e falou de um caderno que iria à polícia."
     },
     {
       "number": 4,
+      "phase": "testemunhas",
+      "title": "O diário sumido",
+      "when": "Domingo, 11h00",
+      "text": "A estante da sala de comando estava vazia. A última anotação legível do diário, de doze anos atrás, fala de um barco com a luz apagada perto dos recifes.",
+      "timeline": [],
       "clues": [
         "d2"
       ],
-      "question": {
-        "text": "O que sumiu da estante da sala de comando?",
-        "options": [
-          "O diário de bordo",
-          "A lente de reserva",
-          "O rádio portátil"
-        ],
-        "answer": "O diário de bordo"
-      },
-      "reveal": "A última anotação legível fala de um barco com a luz apagada, doze anos antes. O diário era um registro de tudo o que Abel viu no mar."
+      "debate": [
+        "Por que o diário sumiu?",
+        "Quem sabia o que estava escrito nele?"
+      ],
+      "reveal": "O diário era o registro de anos de avisos, e a última anotação fala de um naufrágio."
     },
     {
       "number": 5,
+      "phase": "rastreamento",
+      "title": "O rádio da guarda",
+      "when": "Domingo, 13h00",
+      "text": "O guarda-costeiro disse que às 22h50 recebeu pelo rádio um pedido de rotina de um barco, pedindo a posição exata do farol.",
+      "timeline": [
+        {
+          "at": "2026-03-14T22:50",
+          "when": "Sábado, 22h50",
+          "what": "O guarda recebe o pedido de posição do farol pelo rádio."
+        }
+      ],
       "clues": [
         "d9"
       ],
-      "question": {
-        "text": "Quem pediu a posição do farol pelo rádio às 22h50?",
-        "options": [
-          "Barco Maré Alta",
-          "Estação da guarda",
-          "Companhia de faróis"
-        ],
-        "answer": "Barco Maré Alta"
-      },
-      "reveal": "O pedido era desnecessário, porque o barco já conhecia a posição. Quem pede posição sem precisar tem outro motivo para se aproximar."
+      "debate": [
+        "Por que pedir a posição de um farol que o barco já conhece?",
+        "Quem estava no rádio naquela hora?"
+      ],
+      "reveal": "O pedido de posição foi feito por um barco que conhecia bem os recifes."
     },
     {
       "number": 6,
+      "phase": "laboratorio",
+      "title": "O píer às 23h30",
+      "when": "Segunda, 9h00",
+      "text": "O registro do píer mostra que um barco abasteceu com diesel de emergência às 23h30 de sábado, e chegou ao porto depois das 23h45.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:30",
+          "when": "Sábado, 23h30",
+          "what": "Um barco abastece no píer com diesel de emergência."
+        }
+      ],
       "clues": [
         "d7"
       ],
-      "question": {
-        "text": "Qual barco abasteceu no píer naquela noite?",
-        "options": [
-          "Maré Alta",
-          "Santa Clara",
-          "Estrela do Norte"
-        ],
-        "answer": "Maré Alta"
-      },
-      "reveal": "O barco voltou ao porto depois das 23h45, bem depois do horário que o capitão declarou. Quem abasteceu não estava em alto-mar."
+      "debate": [
+        "Por que abastecer com diesel de emergência?",
+        "Quem estava no píer naquela noite?"
+      ],
+      "reveal": "O barco que abasteceu é o mesmo que pediu a posição do farol."
     },
     {
       "number": 7,
+      "phase": "interrogatorio",
+      "title": "O mapa do naufrágio",
+      "when": "Segunda, 11h00",
+      "text": "O diário de Abel tinha coordenadas marcadas à mão com a sigla S.C., perto dos recifes da Ponta Negra.",
+      "timeline": [],
       "clues": [
         "d8"
       ],
-      "question": {
-        "text": "Em que região estava marcado o naufrágio?",
-        "options": [
-          "Recifes da Ponta Negra",
-          "Baía do Sul",
-          "Canal da Companhia"
-        ],
-        "answer": "Recifes da Ponta Negra"
-      },
-      "reveal": "A sigla S.C. no diário bate com o nome do barco que afundou naquela região, há doze anos."
+      "debate": [
+        "O que significa a sigla S.C.?",
+        "Quem conhece os recifes da Ponta Negra?"
+      ],
+      "reveal": "A sigla S.C. aparece em outras anotações sobre um barco que afundou."
     },
     {
       "number": 8,
+      "phase": "interrogatorio",
+      "title": "O medo da irmã",
+      "when": "Segunda, 14h00",
+      "text": "A irmã de Abel disse que ele tinha medo de um homem do barco desde o naufrágio, mas que não quis dar o nome.",
+      "timeline": [],
       "clues": [
         "d6"
       ],
-      "question": {
-        "text": "Que medo Abel tinha, segundo a irmã?",
-        "options": [
-          "Um homem do barco",
-          "Um vizinho do farol",
-          "A própria companhia"
-        ],
-        "answer": "Um homem do barco"
-      },
-      "reveal": "Lourdes não sabe o nome, mas lembra que o irmão falava do naufrágio em voz baixa, e sempre com alguém do mar."
+      "debate": [
+        "Que homem do barco era esse?",
+        "O medo tinha relação com a companhia?"
+      ],
+      "reveal": "O medo era de alguém ligado ao barco que afundou, e não de alguém da companhia."
     },
     {
       "number": 9,
+      "phase": "interrogatorio",
+      "title": "Alto-mar",
+      "when": "Terça, 9h00",
+      "text": "O capitão disse que passou o sábado em alto-mar, voltou ao porto às 19h e não foi ao farol, sem motivo para ir.",
+      "timeline": [],
       "clues": [
         "d5"
       ],
-      "question": {
-        "text": "Onde o capitão disse que esteve no sábado?",
-        "options": [
-          "Em alto-mar",
-          "No porto",
-          "Na vila"
-        ],
-        "answer": "Em alto-mar"
-      },
-      "reveal": "O capitão diz ter voltado às 19h. O registro de diesel aponta para a madrugada, e a versão dele começa a não fechar."
+      "debate": [
+        "Quem confirma o paradeiro no alto-mar?",
+        "Um barco pode voltar sem ser visto?"
+      ],
+      "reveal": "Não há testemunha do barco entre 19h e 23h."
     },
     {
       "number": 10,
+      "phase": "testemunhas",
+      "title": "O caderno para a polícia",
+      "when": "Terça, 11h00",
+      "text": "O sobrinho disse que Abel ia entregar um caderno à polícia no domingo, sobre um barco que afundou.",
+      "timeline": [],
       "clues": [
         "d10"
       ],
-      "question": {
-        "text": "O que Abel ia entregar à polícia no domingo?",
-        "options": [
-          "O caderno de anotações",
-          "Uma carta de demissão",
-          "Um mapa de pesca"
-        ],
-        "answer": "O caderno de anotações"
-      },
-      "reveal": "Ivan não sabia o conteúdo, mas Abel disse que o caderno comprovaria um fato antigo, ligado a um barco que afundou."
+      "debate": [
+        "O caderno ameaçava quem?",
+        "Quem sabia da entrega antes do domingo?"
+      ],
+      "reveal": "O caderno falava de um naufrágio, e Abel tinha marcado a entrega para o domingo."
     },
     {
       "number": 11,
+      "phase": "reviravolta",
+      "title": "Os avisos da companhia",
+      "when": "Terça, 14h00",
+      "text": "A companhia de faróis confirma os três avisos de Abel e a decisão de demiti-lo e retomar a casa do farol na segunda.",
+      "timeline": [],
       "clues": [
         "d11"
       ],
-      "question": {
-        "text": "Qual era a ameaça da companhia a Abel?",
-        "options": [
-          "Demissão na segunda",
-          "Mudança de farol",
-          "Multa"
-        ],
-        "answer": "Demissão na segunda"
-      },
-      "reveal": "A companhia já tinha decidido, e Abel ia perder o emprego e a casa do farol. Isso dava a alguém um prazo curto para agir."
+      "debate": [
+        "Quem ganhava com a demissão de Abel?",
+        "A companhia sabia do caderno?"
+      ],
+      "reveal": "A companhia não sabia do caderno, mas tinha pressa em retomar a casa do farol."
     },
     {
       "number": 12,
+      "phase": "rastreamento",
+      "title": "A tranca forçada",
+      "when": "Quarta, 9h00",
+      "text": "A perícia examinou a chave da lanterna, pendurada no gancho da sala de comando, com a tranca de cima forçada e riscos de alicate.",
+      "timeline": [],
       "clues": [
         "d12"
       ],
-      "question": {
-        "text": "Em que estado estava a tranca da lanterna?",
-        "options": [
-          "Tranca forçada",
-          "Chave original",
-          "Cadeado novo"
-        ],
-        "answer": "Tranca forçada"
-      },
-      "reveal": "Ninguém arrombou a porta de baixo. A tranca de cima foi forçada por alguém que já estava na torre, com a chave de Abel."
+      "debate": [
+        "Quem forçou a tranca?",
+        "A chave pendurada indica alguém que ia subir?"
+      ],
+      "reveal": "A tranca foi forçada por quem tinha pressa para subir e sair da torre."
     },
     {
       "number": 13,
+      "phase": "reviravolta",
+      "title": "O naufrágio da Santa Clara",
+      "when": "Quarta, 11h00",
+      "text": "A guarda confirma que um barco chamado Santa Clara afundou nos recifes da Ponta Negra doze anos atrás, com carga que não foi declarada.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual barco afundou doze anos atrás?",
-        "options": [
-          "Santa Clara",
-          "Maré Alta",
-          "Estrela do Norte"
-        ],
-        "answer": "Santa Clara"
-      },
-      "reveal": "O naufrágio da Santa Clara ficou sem investigação oficial. O diário de Abel era a única testemunha que a companhia não controlava."
+      "debate": [
+        "Quem sobreviveu ao naufrágio?",
+        "Por que a carga nunca foi declarada?"
+      ],
+      "reveal": "A carga da Santa Clara não estava nos registros da companhia nem da guarda."
     },
     {
       "number": 14,
+      "phase": "reviravolta",
+      "title": "Os horários do sábado",
+      "when": "Quarta, 14h00",
+      "text": "Os horários de saída e chegada dos barcos do porto são confrontados com o registro do píer e o pedido de rádio.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem mentiu sobre o paradeiro no sábado?",
-        "options": [
-          "Sidnei Porto",
-          "Otto Rangel",
-          "Ivan Castro"
-        ],
-        "answer": "Sidnei Porto"
-      },
-      "reveal": "O capitão mentiu sobre a hora da volta. O barco esteve perto da lanterna na madrugada, com a luz apagada."
+      "debate": [
+        "Quem mentiu sobre o horário de chegada?",
+        "Quanto tempo leva de alto-mar ao píer?"
+      ],
+      "reveal": "Um dos barcos declarou um horário de chegada que não bate com o registro do píer."
     },
     {
       "number": 15,
+      "phase": "reconstituicao",
+      "title": "O cabo do guincho",
+      "when": "Quinta, 9h00",
+      "text": "A perícia comparou o cabo de aço do corrimão com o cabo do guincho do barco abastecido no píer.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "De onde veio o cabo de aço usado no crime?",
-        "options": [
-          "Guincho do barco Maré Alta",
-          "Mastro do farol",
-          "Cerca da vila"
-        ],
-        "answer": "Guincho do barco Maré Alta"
-      },
-      "reveal": "O cabo era do guincho do Maré Alta, e quem cuidava do guincho era o capitão, que o guardava no convés."
+      "debate": [
+        "De onde veio o cabo de aço?",
+        "Quem tinha acesso ao guincho?"
+      ],
+      "reveal": "O cabo do corrimão combina com o cabo de reserva do guincho do barco."
     },
     {
       "number": 16,
+      "phase": "reconstituicao",
+      "title": "A escada do farol",
+      "when": "Quinta, 11h00",
+      "text": "A reconstituição sobe a escada de ferro com o cabo do guincho e mostra o caminho entre o píer, a torre e o porto.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:15",
+          "when": "Sábado, 23h15",
+          "what": "Tempo estimado de subida à torre, com o cabo do guincho."
+        }
+      ],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Naufrágio encoberto",
-          "Dívida com a companhia",
-          "Herança da lanterna"
-        ],
-        "answer": "Naufrágio encoberto"
-      },
-      "reveal": "A ligação entre o barco Santa Clara e uma carga ilegal aparece nas páginas que Abel guardava. O capitão estava no barco naquela época."
+      "debate": [
+        "Quanto tempo leva do píer à torre?",
+        "Quem teria tempo de voltar ao porto?"
+      ],
+      "reveal": "O caso se fecha no píer, no cabo do guincho e na tranca da lanterna."
     }
   ],
   "options": {
@@ -469,29 +561,36 @@
     "weapons": [
       "Cabo de aço do mastro",
       "Corda de nylon",
-      "Chave de lanterna"
+      "Chave de lanterna",
+      "Guincho de barco"
     ],
     "locations": [
       "Lanterna do farol",
       "Escada de serviço",
-      "Píer da vila"
+      "Píer da vila",
+      "Sala de comando"
     ]
   },
   "killer": {
-    "deathText": "Você subiu a torre com a chave do tio na mão. A lanterna se apagou, e a escada começou a girar ao seu redor."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você subiu os 143 degraus e encontrou a lanterna apagada. Lá embaixo, o mar batia nos recifes como se contasse alguma coisa."
   },
   "solution": {
     "culprit": "s2",
     "motive": "Naufrágio encoberto",
     "weapon": "Cabo de aço do mastro",
     "location": "Lanterna do farol",
-    "explanation": "Sidnei afundou a Santa Clara com carga ilegal doze anos atrás, e Abel anotou o naufrágio no diário. Quando soube que o caderno iria à polícia, Sidnei voltou ao farol com o cabo do guincho, usou a chave de Abel para subir e o estrangulou no alto da escada. Ele levou o diário e tentou fazer parecer que a visita de Yara era a última."
+    "explanation": "Sidnei afundou a Santa Clara com carga ilegal doze anos atrás, e Abel anotou o naufrágio no diário. Quando soube que o caderno iria à polícia, voltou ao farol com o cabo do guincho, usou a chave de Abel para subir e o estrangulou no alto da escada. Levou o diário e tentou fazer parecer que a visita de Yara era a última."
+  },
+  "closing": {
+    "debate": [
+      "Quem sabia que o caderno seria entregue no domingo?",
+      "Quem conhecia a posição exata dos recifes?"
+    ],
+    "recap": [
+      "Às 22h50, um barco pediu a posição do farol pelo rádio.",
+      "Às 23h30, um barco abasteceu no píer com diesel de emergência.",
+      "O diário sumiu, e a última anotação fala de um naufrágio.",
+      "A tranca da lanterna foi forçada por quem subiu com pressa."
+    ]
   }
 }

@@ -192,7 +192,9 @@
       "title": "Vigília no Farol",
       "file": "hard-001.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 16,
+      "schema": 5,
+      "synopsis": "O faroleiro mais antigo da costa foi encontrado sem vida no alto da torre, com o diário de bordo desaparecido e a lanterna forçada."
     },
     {
       "id": "hard-002",
