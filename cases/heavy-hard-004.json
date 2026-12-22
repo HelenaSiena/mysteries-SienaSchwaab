@@ -1,11 +1,16 @@
 {
   "id": "heavy-hard-004",
-  "schema": 4,
+  "schema": 5,
   "level": "heavy-hard",
   "title": "Festival de Inverno",
-  "synopsis": "O produtor que fez a carreira de três cantoras foi encontrado no camarim principal, depois do último show do festival de inverno.",
+  "synopsis": "O produtor de uma gravadora foi encontrado ferido no camarim do festival, no fim da noite em que pressionava uma cantora a assinar um contrato.",
+  "victim": {
+    "name": "Gaspar Lemos",
+    "age": 58,
+    "role": "Produtor da gravadora"
+  },
   "intro": {
-    "text": "Gaspar Lemos tem 58 anos e produz música há trinta. Descobriu talentos em bares de bairro, levou para estúdios grandes e transformou várias cantoras em nomes conhecidos do país. Era famoso pelo faro para hits e pela dureza nos contratos, onde costumava incluir cláusulas que concentravam os direitos das músicas na gravadora. Os músicos diziam que ele tinha paciência com o talento, mas nenhuma com quem queria negociar.\n\nNo último dia do Festival de Inverno de Serra Verde, a cantora Dalila Monte fechou o show principal com um repertório de canções que ela mesma compôs. No mesmo dia, Gaspar apresentou um contrato com uma cláusula que transferia os direitos de todas as músicas dela para a gravadora, com prazo de assinatura até a meia-noite. Dalila pediu uma semana para ler, e o produtor recusou.\n\nQuando o show terminou, Gaspar pediu a Dalila que voltasse ao camarim principal para uma última conversa. Às 23h50, a produção encontrou o produtor caído perto da poltrona, com o pedestal de bronze do cenário ao lado e a placa de metal rachada. O contrato estava sobre a mesa, sem assinatura.",
+    "text": "Gaspar Lemos tem 58 anos e produz música há trinta. Descobriu talentos em bares de bairro, levou para estúdios grandes e transformou várias cantoras em nomes conhecidos do país. Era famoso pelo faro para hits e pela dureza nos contratos, onde costumava incluir cláusulas que concentravam os direitos das músicas na gravadora. Os músicos diziam que ele tinha paciência com o talento, mas nenhuma com quem queria negociar.\n\nNo último dia do Festival de Inverno de Serra Verde, uma cantora fechou o show principal com um repertório de canções que ela mesma compôs. No mesmo dia, Gaspar apresentou um contrato com uma cláusula que transferia os direitos de todas as músicas dela para a gravadora, com prazo de assinatura até a meia-noite. Ela pediu uma semana para ler, e o produtor recusou.\n\nQuando o show terminou, Gaspar pediu que ela voltasse ao camarim principal para uma última conversa. Às 23h50, a produção encontrou o produtor caído perto da poltrona, com o pedestal de bronze do cenário ao lado e a placa de metal rachada. O contrato estava sobre a mesa, sem assinatura.",
     "scene": {
       "w": 12,
       "h": 8,
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 5,
           "h": 1.6,
-          "label": "bancada de maquiagem"
+          "label": "bancada de maquiagem",
+          "id": "i0"
         },
         {
           "type": "candle",
@@ -27,7 +33,8 @@
           "y": 2.6,
           "w": 0.8,
           "h": 0.8,
-          "label": "velas"
+          "label": "velas",
+          "id": "i1"
         },
         {
           "type": "sofa",
@@ -35,7 +42,8 @@
           "y": 5,
           "w": 3,
           "h": 1.6,
-          "label": "sofá"
+          "label": "sofá",
+          "id": "i2"
         },
         {
           "type": "blood",
@@ -43,7 +51,8 @@
           "y": 4,
           "w": 2.4,
           "h": 2,
-          "label": "rastro de sangue"
+          "label": "rastro de sangue",
+          "id": "i3"
         },
         {
           "type": "body",
@@ -51,7 +60,8 @@
           "y": 4.6,
           "w": 2.4,
           "h": 1.2,
-          "label": "produtor"
+          "label": "produtor",
+          "id": "i4"
         },
         {
           "type": "chair",
@@ -59,7 +69,8 @@
           "y": 2.6,
           "w": 1,
           "h": 1,
-          "label": "poltrona"
+          "label": "poltrona",
+          "id": "i5"
         },
         {
           "type": "marker",
@@ -67,7 +78,8 @@
           "y": 3.2,
           "w": 1,
           "h": 1,
-          "label": "pedestal de bronze"
+          "label": "pedestal de bronze",
+          "id": "i6"
         },
         {
           "type": "piano",
@@ -75,7 +87,8 @@
           "y": 0.4,
           "w": 2.5,
           "h": 1.8,
-          "label": "piano do camarim"
+          "label": "piano do camarim",
+          "id": "i7"
         },
         {
           "type": "clock",
@@ -83,14 +96,16 @@
           "y": 6,
           "w": 1,
           "h": 1,
-          "label": "relógio de cena"
+          "label": "relógio de cena",
+          "id": "i8"
         },
         {
           "type": "door",
           "side": "right",
           "y": 6,
           "w": 1.4,
-          "label": "porta do camarim"
+          "label": "porta do camarim",
+          "id": "i9"
         }
       ]
     }
@@ -99,44 +114,65 @@
     {
       "id": "s1",
       "name": "Dalila Monte",
+      "age": 31,
       "role": "Cantora principal, autora das músicas",
-      "alibi": "Diz que saiu do camarim às 23h20, com o produtor vivo, e não voltou."
+      "bio": "Compôs todo o repertório do show principal e tem contrato em negociação com a gravadora.",
+      "alibi": "Diz que saiu do camarim às 23h20 porque o produtor estava vivo e disse que ela podia pensar até o dia seguinte.",
+      "truth": "Voltou pela porta lateral com a chave que pegou na troca de figurino. Gaspar recusou a cláusula e ela o atingiu com o pedestal de bronze antes de devolver a chave."
     },
     {
       "id": "s2",
       "name": "Ênio Brito",
-      "role": "Guitarrista, ex-parceiro de Dalila",
-      "alibi": "Diz que ficou no palco, guardando os instrumentos, até as 23h40."
+      "age": 37,
+      "role": "Guitarrista, ex-parceiro da cantora",
+      "bio": "Tocou com a cantora nos primeiros discos e agora toca na banda de apoio.",
+      "alibi": "Diz que estava no palco, desmontando a guitarra, até as 23h30.",
+      "truth": "Ouviu a cantora e o produtor discutindo sobre a cláusula. O tom era firme, e ela disse que rasgaria o contrato."
     },
     {
       "id": "s3",
       "name": "Tatiane Romero",
+      "age": 44,
       "role": "Empresária da cantora",
-      "alibi": "Diz que estava no bar de frente ao festival até as 23h45."
+      "bio": "Negocia os shows e os contratos da cantora há oito anos.",
+      "alibi": "Diz que estava no bar de frente, com os produtores, até as 23h45.",
+      "truth": "Viu a cantora voltar ao palco com o cabelo solto, depois do show, como quem tinha saído às pressas."
     },
     {
       "id": "s4",
       "name": "Vicente Sarmento",
+      "age": 48,
       "role": "Técnico de palco",
-      "alibi": "Diz que levou o pedestal de volta ao depósito às 23h05 e ficou na mesa de som."
+      "bio": "Cuida do cenário, dos pedestais e do depósito de equipamentos.",
+      "alibi": "Diz que levou o pedestal ao depósito às 23h05 e ficou lá até as 23h40.",
+      "truth": "Levou o pedestal de volta ao depósito, mas o encontrou no camarim às 23h30. Alguém o levou de volta depois dele."
     },
     {
       "id": "s5",
       "name": "Madalena Pires",
+      "age": 52,
       "role": "Figurinista da equipe",
-      "alibi": "Diz que ajudou a cantora a trocar de figurino às 22h30 e foi para a barraca de costura."
+      "bio": "Cuida dos figurinos da cantora e acompanha as trocas de roupa no palco.",
+      "alibi": "Diz que estava no guarda-roupa, guardando os figurinos, até as 23h30.",
+      "truth": "Ajudou a cantora a trocar o figurino às 22h30. Ela pediu uma tesoura e saiu com o casaco de lã por cima."
     },
     {
       "id": "s6",
       "name": "Ricardo Malta",
+      "age": 55,
       "role": "Advogado da gravadora",
-      "alibi": "Diz que esperava o contrato no hotel da cidade, em videochamada com a sede."
+      "bio": "Redige e revisa os contratos da gravadora, incluindo a cláusula de direitos.",
+      "alibi": "Diz que estava no hotel, revisando o contrato por videochamada, até as 23h.",
+      "truth": "O produtor disse que ia chamar a cantora ao camarim para uma última conversa, sem a presença de mais ninguém."
     },
     {
       "id": "s7",
       "name": "Joana Lessa",
+      "age": 26,
       "role": "Vocalista de apoio",
-      "alibi": "Diz que estava no corredor dos camarins, com o celular, até as 23h30."
+      "bio": "Canta nos coros do festival e passa pelos corredores dos camarins durante os shows.",
+      "alibi": "Diz que estava no corredor dos camarins, esperando a banda, até as 23h30.",
+      "truth": "Viu uma sombra no corredor dos camarins, perto das 23h30, usando uma capa de chuva azul."
     }
   ],
   "dossier": [
@@ -149,33 +185,36 @@
     {
       "id": "d2",
       "type": "depoimento",
-      "title": "Depoimento de Dalila Monte",
-      "body": "Subi ao camarim às 23h10 para o encontro com o Gaspar, e saí às 23h20, quando ele ainda estava vivo e sentado na poltrona."
+      "title": "Depoimento da cantora",
+      "body": "Subi ao camarim às 23h10 para o encontro com o produtor, e saí às 23h20, quando ele ainda estava vivo e sentado na poltrona."
     },
     {
       "id": "d3",
       "type": "foto",
       "title": "Camarim principal",
       "body": "Pedestal de bronze caído ao lado da poltrona, com a placa de metal rachada e um rastro de sangue até a porta.",
-      "caption": "Camarim, 23h50."
+      "caption": "Camarim, 23h55.",
+      "photo": {
+        "focus": "i6"
+      }
     },
     {
       "id": "d4",
       "type": "relatorio",
       "title": "Cláusula de contrato",
-      "body": "Cláusula que transferia os direitos das músicas de Dalila para a gravadora, com exigência de assinatura até a meia-noite do dia do festival."
+      "body": "Cláusula que transferia os direitos das músicas da cantora para a gravadora, com exigência de assinatura até a meia-noite do dia do festival."
     },
     {
       "id": "d5",
       "type": "depoimento",
       "title": "Depoimento de Ênio Brito",
-      "body": "Ouvi a Dalila e o Gaspar discutindo sobre a cláusula. Ela disse que ia rasgar o contrato se ele não recuasse. O tom era firme."
+      "body": "Ouvi a cantora e o Gaspar discutindo sobre a cláusula. Ela disse que ia rasgar o contrato se ele não recuasse. O tom era firme."
     },
     {
       "id": "d6",
       "type": "depoimento",
       "title": "Depoimento de Tatiane Romero",
-      "body": "Eu estava no bar de frente até as 23h45. Vi a Dalila voltar ao palco de cabelo solto, depois do show, como quem tinha saído às pressas."
+      "body": "Eu estava no bar de frente até as 23h45. Vi a cantora voltar ao palco de cabelo solto, depois do show, como quem tinha saído às pressas."
     },
     {
       "id": "d7",
@@ -193,19 +232,19 @@
       "id": "d9",
       "type": "depoimento",
       "title": "Depoimento de Madalena Pires",
-      "body": "Ajudei a Dalila a trocar o figurino às 22h30. Ela me pediu uma tesoura para cortar uma costura e saiu com o casaco de lã por cima."
+      "body": "Ajudei a cantora a trocar o figurino às 22h30. Ela me pediu uma tesoura para cortar uma costura e saiu com o casaco de lã por cima."
     },
     {
       "id": "d10",
       "type": "documento",
       "title": "Mensagem de Gaspar",
-      "body": "Enviada às 21h à gravadora: 'Vou dar a última chance à Dalila. Se não assinar até meia-noite, a gravadora fica com as músicas, com ou sem ela.'"
+      "body": "Enviada às 21h à gravadora: 'Vou dar a última chance à cantora. Se não assinar até meia-noite, a gravadora fica com as músicas, com ou sem ela.'"
     },
     {
       "id": "d11",
       "type": "depoimento",
       "title": "Depoimento de Ricardo Malta",
-      "body": "O Gaspar me disse que ia chamar a Dalila ao camarim para uma última conversa depois do show, sem a presença de mais ninguém."
+      "body": "O Gaspar me disse que ia chamar a cantora ao camarim para uma última conversa depois do show, sem a presença de mais ninguém."
     },
     {
       "id": "d12",
@@ -217,351 +256,459 @@
       "id": "d13",
       "type": "relatorio",
       "title": "Registro da porta lateral",
-      "body": "Dalila saiu pela porta lateral às 23h20 e voltou ao palco às 23h40 pelo mesmo caminho. A porta lateral dá acesso direto ao corredor dos camarins."
+      "body": "A cantora saiu pela porta lateral às 23h20 e voltou ao palco às 23h40 pelo mesmo caminho. A porta lateral dá acesso direto ao corredor dos camarins."
     },
     {
       "id": "d14",
       "type": "depoimento",
-      "title": "Depoimento final de Dalila Monte",
+      "title": "Depoimento final da cantora",
       "body": "Eu saí do camarim às 23h20, porque o Gaspar estava vivo e disse que eu podia pensar até o dia seguinte. Não voltei ao camarim depois."
+    },
+    {
+      "id": "d15",
+      "type": "foto",
+      "title": "Piano do camarim",
+      "body": "Piano com a tampa aberta e uma partitura de canção sem título, com uma nota escrita à mão no canto.",
+      "caption": "Camarim, 0h05.",
+      "photo": {
+        "focus": "i7"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "O camarim às 23h50",
+      "when": "Sábado, 23h50",
+      "text": "Às 23h50, a produção encontrou o produtor caído perto da poltrona do camarim principal, com o pedestal de bronze do cenário ao lado. O contrato estava sobre a mesa, sem assinatura.",
+      "timeline": [
+        {
+          "at": "2026-03-14T22:50",
+          "when": "Sábado, 22h50",
+          "what": "O pedestal de bronze é usado no fim do show."
+        },
+        {
+          "at": "2026-03-14T23:50",
+          "when": "Sábado, 23h50",
+          "what": "A produção encontra o produtor caído."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Traumatismo com pedestal de bronze",
-          "Choque elétrico do microfone",
-          "Asfixia"
-        ],
-        "answer": "Traumatismo com pedestal de bronze"
-      },
-      "reveal": "O golpe foi dado de frente, por alguém que estava diante do produtor e conseguiu se aproximar sem resistência dele."
+      "debate": [
+        "Por que o contrato estava sobre a mesa sem assinatura?",
+        "Quem sabia do encontro no camarim?"
+      ],
+      "reveal": "O laudo aponta traumatismo na têmpora com pedestal de bronze, e morte entre 23h30 e 0h15."
     },
     {
       "number": 2,
-      "clues": [],
-      "question": {
-        "text": "Qual objeto foi usado?",
-        "options": [
-          "Pedestal de bronze",
-          "Microfone de haste",
-          "Cabo de guitarra"
-        ],
-        "answer": "Pedestal de bronze"
-      },
-      "reveal": "O pedestal era do cenário do show e estava no camarim por motivo que ainda não está claro para a equipe."
+      "phase": "cena",
+      "title": "O pedestal e o piano",
+      "when": "Sábado, 0h10",
+      "text": "A perícia encontrou o pedestal de bronze caído, com a placa de metal rachada e um rastro de sangue até a porta. Ao lado, o piano do camarim estava com a tampa aberta.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído ao lado da poltrona, de frente para a porta do camarim."
+        },
+        {
+          "label": "Objetos",
+          "text": "Pedestal de bronze com placa rachada, piano com a tampa aberta e uma partitura sobre o banco."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Camarim com velas apagadas, sofá, bancada de maquiagem, porta da sala fechada por dentro."
+        }
+      ],
+      "timeline": [],
+      "clues": [
+        "d3",
+        "d15"
+      ],
+      "debate": [
+        "Quem sabia que o pedestal estava no camarim?",
+        "A partitura tinha algo escrito de propósito?"
+      ],
+      "reveal": "A nota escrita à mão na partitura era a letra da canção, com a data do dia do festival."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "A saída às 23h20",
+      "when": "Domingo, 9h00",
+      "text": "Uma cantora disse que subiu ao camarim às 23h10, para o encontro com o produtor, e saiu às 23h20, quando ele ainda estava vivo e sentado na poltrona.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:10",
+          "when": "Sábado, 23h10",
+          "what": "Encontro da cantora com o produtor no camarim."
+        },
+        {
+          "at": "2026-03-14T23:20",
+          "when": "Sábado, 23h20",
+          "what": "A cantora sai do camarim com o produtor ainda vivo."
+        }
+      ],
       "clues": [
         "d2"
       ],
-      "question": {
-        "text": "Até que horas a cantora esteve no camarim?",
-        "options": [
-          "23h20",
-          "23h",
-          "0h30"
-        ],
-        "answer": "23h20"
-      },
-      "reveal": "Dalila diz ter saído com o produtor vivo. A versão dela depende de alguém que confirme o horário em que ele ainda estava de pé."
+      "debate": [
+        "Quem confirma a saída às 23h20?",
+        "O produtor estava sozinho depois?"
+      ],
+      "reveal": "Só a cantora confirma a saída, e ninguém viu o produtor depois disso."
     },
     {
       "number": 4,
-      "clues": [
-        "d7"
+      "phase": "testemunhas",
+      "title": "O bar de frente",
+      "when": "Domingo, 11h00",
+      "text": "A empresária da cantora disse que estava no bar de frente até as 23h45, e que viu a cantora voltar ao palco de cabelo solto, como quem tinha saído às pressas.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:40",
+          "when": "Sábado, 23h40",
+          "what": "A cantora volta ao palco de cabelo solto."
+        }
       ],
-      "question": {
-        "text": "Quando o pedestal voltou ao depósito?",
-        "options": [
-          "23h05",
-          "22h50",
-          "0h10"
-        ],
-        "answer": "23h05"
-      },
-      "reveal": "O pedestal voltou ao depósito antes do crime. Depois, foi achado de novo no camarim, o que indica uma segunda ida até lá."
-    },
-    {
-      "number": 5,
-      "clues": [
-        "d3"
-      ],
-      "question": {
-        "text": "Qual era o estado da placa do pedestal?",
-        "options": [
-          "Rachada",
-          "Intacta",
-          "Dourada"
-        ],
-        "answer": "Rachada"
-      },
-      "reveal": "A placa rachada e o rastro de sangue mostram que o golpe foi dado com o objeto em movimento, e não apoiado no chão."
-    },
-    {
-      "number": 6,
-      "clues": [
-        "d4"
-      ],
-      "question": {
-        "text": "O que a cláusula transferia?",
-        "options": [
-          "Direitos das músicas da cantora",
-          "Lucro do festival",
-          "Aluguel do palco"
-        ],
-        "answer": "Direitos das músicas da cantora"
-      },
-      "reveal": "A gravadora ficaria com o catálogo inteiro, e a cantora perderia a autoria das canções que compôs sozinha."
-    },
-    {
-      "number": 7,
-      "clues": [
-        "d5"
-      ],
-      "question": {
-        "text": "Quem ouviu a discussão sobre a cláusula?",
-        "options": [
-          "Ênio Brito",
-          "Tatiane Romero",
-          "Ricardo Malta"
-        ],
-        "answer": "Ênio Brito"
-      },
-      "reveal": "Ênio ouviu a ameaça de rasgar o contrato, e o tom da discussão era de quem não ia recuar de nenhum dos lados."
-    },
-    {
-      "number": 8,
       "clues": [
         "d6"
       ],
-      "question": {
-        "text": "Quando Dalila voltou ao palco, segundo Tatiane?",
-        "options": [
-          "Depois do show",
-          "Antes do show",
-          "Durante o intervalo"
-        ],
-        "answer": "Depois do show"
-      },
-      "reveal": "Tatiane viu a cantora de cabelo solto, como quem tinha saído às pressas do camarim, antes de a equipe começar a guardar o palco."
-    },
-    {
-      "number": 9,
-      "clues": [
-        "d8"
+      "debate": [
+        "Por que o cabelo estava solto?",
+        "A pressa tinha qual motivo?"
       ],
-      "question": {
-        "text": "O que Vicente encontrou às 23h30?",
-        "options": [
-          "O pedestal de volta no camarim",
-          "Um microfone quebrado",
-          "Um bilhete"
-        ],
-        "answer": "O pedestal de volta no camarim"
-      },
-      "reveal": "Alguém levou o pedestal de volta depois de devolvido ao depósito. Isso indica uma segunda visita ao camarim, depois da saída de Dalila."
+      "reveal": "A cantora voltou ao palco pelo mesmo caminho da saída, sem explicar o cabelo."
     },
     {
-      "number": 10,
+      "number": 5,
+      "phase": "interrogatorio",
+      "title": "A discussão sobre a cláusula",
+      "when": "Domingo, 14h00",
+      "text": "O guitarrista disse que ouviu a cantora e o produtor discutindo sobre a cláusula, e que ela disse que ia rasgar o contrato se ele não recuasse.",
+      "timeline": [],
       "clues": [
-        "d9"
+        "d5"
       ],
-      "question": {
-        "text": "O que a cantora pediu à figurinista?",
-        "options": [
-          "Uma tesoura",
-          "Um microfone",
-          "A chave do camarim"
-        ],
-        "answer": "Uma tesoura"
-      },
-      "reveal": "A tesoura saiu com a cantora, que disse que precisava cortar uma costura. A tesoura não voltou ao kit de costura da equipe."
+      "debate": [
+        "Quem mais ouviu a discussão?",
+        "Rasgar o contrato era uma ameaça de verdade?"
+      ],
+      "reveal": "A discussão era sobre a transferência dos direitos das músicas, e não tinha volta."
     },
     {
-      "number": 11,
-      "clues": [
-        "d10"
+      "number": 6,
+      "phase": "rastreamento",
+      "title": "A porta lateral",
+      "when": "Segunda, 9h00",
+      "text": "O registro da porta lateral mostra a cantora saindo às 23h20 e voltando ao palco às 23h40 pelo mesmo caminho, que dá direto para o corredor dos camarins.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:20",
+          "when": "Sábado, 23h20",
+          "what": "Saída pela porta lateral."
+        },
+        {
+          "at": "2026-03-14T23:40",
+          "when": "Sábado, 23h40",
+          "what": "Retorno ao palco pela porta lateral."
+        }
       ],
-      "question": {
-        "text": "Qual era o prazo da gravadora?",
-        "options": [
-          "Meia-noite",
-          "Dez da manhã",
-          "Dia seguinte"
-        ],
-        "answer": "Meia-noite"
-      },
-      "reveal": "O prazo era a meia-noite, e Dalila tinha pouco tempo para decidir. O produtor estava disposto a fechar o contrato sem ela, se fosse preciso."
-    },
-    {
-      "number": 12,
-      "clues": [
-        "d11"
-      ],
-      "question": {
-        "text": "Onde Gaspar disse que chamaria Dalila?",
-        "options": [
-          "Camarim, depois do show",
-          "Hotel",
-          "Escritório da gravadora"
-        ],
-        "answer": "Camarim, depois do show"
-      },
-      "reveal": "O advogado sabia que a conversa seria no camarim e que Gaspar estaria sozinho, sem testemunhas, depois do último show."
-    },
-    {
-      "number": 13,
-      "clues": [
-        "d12"
-      ],
-      "question": {
-        "text": "Que cor era a capa vista no corredor?",
-        "options": [
-          "Azul",
-          "Preta",
-          "Vermelha"
-        ],
-        "answer": "Azul"
-      },
-      "reveal": "A capa azul era do figurino de inverno do festival, e foi usada por quem atravessou o corredor do camarim naquela noite."
-    },
-    {
-      "number": 14,
       "clues": [
         "d13"
       ],
-      "question": {
-        "text": "Por onde Dalila voltou ao palco?",
-        "options": [
-          "Porta lateral",
-          "Camarim",
-          "Corredor principal"
-        ],
-        "answer": "Porta lateral"
-      },
-      "reveal": "A porta lateral dá acesso direto ao corredor dos camarins, e a passagem por ela foi registrada pela portaria do palco."
+      "debate": [
+        "Quem usava a porta lateral?",
+        "Por que a cantora voltou pelo corredor?"
+      ],
+      "reveal": "A porta lateral tinha uma chave que só a equipe de palco e a cantora tinham."
     },
     {
-      "number": 15,
+      "number": 7,
+      "phase": "interrogatorio",
+      "title": "Pensar até o dia seguinte",
+      "when": "Segunda, 11h00",
+      "text": "A cantora disse que saiu do camarim às 23h20, porque o produtor estava vivo e disse que ela podia pensar até o dia seguinte, e que não voltou ao camarim depois.",
+      "timeline": [],
       "clues": [
         "d14"
       ],
-      "question": {
-        "text": "Que horas Dalila disse ter saído do camarim?",
-        "options": [
-          "23h20",
-          "23h50",
-          "0h05"
-        ],
-        "answer": "23h20"
-      },
-      "reveal": "Dalila diz que o produtor estava vivo. A portaria, porém, registra que ela passou pela porta lateral duas vezes, com um intervalo que a versão dela não explica."
+      "debate": [
+        "O produtor realmente aceitou esperar?",
+        "Quem sabia que o prazo seria o dia seguinte?"
+      ],
+      "reveal": "A versão da cantora deixa de fora o tempo entre 23h20 e 23h40."
+    },
+    {
+      "number": 8,
+      "phase": "laboratorio",
+      "title": "A cláusula da gravadora",
+      "when": "Segunda, 14h00",
+      "text": "A cláusula de contrato transfere os direitos das músicas para a gravadora, com exigência de assinatura até a meia-noite do dia do festival.",
+      "timeline": [],
+      "clues": [
+        "d4"
+      ],
+      "debate": [
+        "Quem se beneficiava da cláusula?",
+        "Uma assinatura pela metade valia?"
+      ],
+      "reveal": "A cláusula era um ultimato, e não permitia prorrogação."
+    },
+    {
+      "number": 9,
+      "phase": "interrogatorio",
+      "title": "A última chance",
+      "when": "Terça, 9h00",
+      "text": "A mensagem do produtor à gravadora, enviada às 21h, diz que daria à cantora a última chance, e que a gravadora ficaria com as músicas com ou sem ela.",
+      "timeline": [
+        {
+          "at": "2026-03-14T21:00",
+          "when": "Sábado, 21h00",
+          "what": "Mensagem do produtor à gravadora."
+        }
+      ],
+      "clues": [
+        "d10"
+      ],
+      "debate": [
+        "Quem sabia que ficaria com as músicas?",
+        "Com ou sem ela, o que mudava?"
+      ],
+      "reveal": "A gravadora ficaria com as músicas sem a assinatura, o que tornava a conversa decisiva."
+    },
+    {
+      "number": 10,
+      "phase": "interrogatorio",
+      "title": "Sem mais ninguém",
+      "when": "Terça, 11h00",
+      "text": "O advogado da gravadora disse que o produtor ia chamar a cantora ao camarim para uma última conversa, sem a presença de mais ninguém.",
+      "timeline": [],
+      "clues": [
+        "d11"
+      ],
+      "debate": [
+        "Por que sem mais ninguém?",
+        "Quem mais podia estar no camarim?"
+      ],
+      "reveal": "O produtor queria a conversa sozinho, e o advogado não estava lá."
+    },
+    {
+      "number": 11,
+      "phase": "rastreamento",
+      "title": "O registro do pedestal",
+      "when": "Terça, 14h00",
+      "text": "O registro do palco mostra que o pedestal de bronze foi usado no fim do show, às 22h50, e voltou ao depósito às 23h05, sem registro de retorno ao camarim.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:05",
+          "when": "Sábado, 23h05",
+          "what": "O pedestal volta ao depósito."
+        }
+      ],
+      "clues": [
+        "d7"
+      ],
+      "debate": [
+        "Quem levou o pedestal de volta ao camarim?",
+        "O registro é completo?"
+      ],
+      "reveal": "O pedestal não tem registro de retorno ao camarim, e o registro do depósito está incompleto."
+    },
+    {
+      "number": 12,
+      "phase": "testemunhas",
+      "title": "Ele estava no camarim de novo",
+      "when": "Quarta, 9h00",
+      "text": "O técnico de palco disse que levou o pedestal ao depósito às 23h05, mas que às 23h30 ele estava no camarim de novo, e que alguém o levou de volta depois dele.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:30",
+          "when": "Sábado, 23h30",
+          "what": "O pedestal aparece no camarim."
+        }
+      ],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Quem levou o pedestal de volta?",
+        "Quem tinha acesso ao depósito?"
+      ],
+      "reveal": "O pedestal voltou ao camarim depois que o técnico saiu do depósito."
+    },
+    {
+      "number": 13,
+      "phase": "interrogatorio",
+      "title": "A tesoura e o casaco",
+      "when": "Quarta, 11h00",
+      "text": "A figurinista disse que ajudou a cantora a trocar o figurino às 22h30, e que ela pediu uma tesoura para cortar uma costura e saiu com o casaco de lã por cima.",
+      "timeline": [
+        {
+          "at": "2026-03-14T22:30",
+          "when": "Sábado, 22h30",
+          "what": "Troca de figurino e pedido de tesoura."
+        }
+      ],
+      "clues": [
+        "d9"
+      ],
+      "debate": [
+        "Por que a cantora saiu com casaco?",
+        "A tesoura foi devolvida?"
+      ],
+      "reveal": "A tesoura não foi devolvida, e o casaco cobria o figurino de palco."
+    },
+    {
+      "number": 14,
+      "phase": "testemunhas",
+      "title": "A sombra no corredor",
+      "when": "Quarta, 14h00",
+      "text": "A vocalista de apoio disse que viu uma sombra no corredor dos camarins, perto das 23h30, usando uma capa de chuva azul, sem conseguir ver quem era.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:30",
+          "when": "Sábado, 23h30",
+          "what": "Sombra de capa azul no corredor dos camarins."
+        }
+      ],
+      "clues": [
+        "d12"
+      ],
+      "debate": [
+        "Quem usava capa azul naquela noite?",
+        "A sombra entrou ou saiu do camarim?"
+      ],
+      "reveal": "A capa azul era de chuva, e a noite estava seca."
+    },
+    {
+      "number": 15,
+      "phase": "reviravolta",
+      "title": "O camarim às 23h30",
+      "when": "Quinta, 9h00",
+      "text": "A equipe reúne o que cada pessoa viu entre 23h20 e 23h40, e o que a porta lateral e o depósito registraram.",
+      "timeline": [],
+      "clues": [],
+      "debate": [
+        "Quem estava no corredor nesse intervalo?",
+        "Os registros batem?"
+      ],
+      "reveal": "Os registros do depósito e da porta lateral não batem com o horário do pedestal."
     },
     {
       "number": 16,
+      "phase": "reviravolta",
+      "title": "A chave da porta lateral",
+      "when": "Quinta, 11h00",
+      "text": "A chave da porta lateral é conferida, e a equipe descobre quem tinha cópia dela naquela noite.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem sabia onde o pedestal era guardado?",
-        "options": [
-          "Vicente Sarmento",
-          "Ricardo Malta",
-          "Joana Lessa"
-        ],
-        "answer": "Vicente Sarmento"
-      },
-      "reveal": "O técnico sabia onde o pedestal ficava, mas não tinha ordem para levá-lo ao camarim, e isso ele deixou claro à produção."
+      "debate": [
+        "Quem tinha cópia da chave?",
+        "A chave foi usada por quem?"
+      ],
+      "reveal": "A chave tinha cópia com a equipe de palco e com a cantora."
     },
     {
       "number": 17,
+      "phase": "reviravolta",
+      "title": "O contrato sem assinatura",
+      "when": "Quinta, 14h00",
+      "text": "O contrato sem assinatura é examinado pelo advogado, com as cláusulas e a data de vencimento.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem estava com a chave do camarim principal?",
-        "options": [
-          "Dalila Monte",
-          "Madalena Pires",
-          "Gaspar Lemos"
-        ],
-        "answer": "Dalila Monte"
-      },
-      "reveal": "Dalila pegou a chave com a figurinista na troca de roupa e não a devolveu. Foi com essa chave que ela voltou depois."
+      "debate": [
+        "O contrato podia ser assinado depois?",
+        "A cláusula protegia quem?"
+      ],
+      "reveal": "A cláusula protegia a gravadora e não tinha prazo de graça."
     },
     {
       "number": 18,
+      "phase": "reconstituicao",
+      "title": "A poltrona e o pedestal",
+      "when": "Sexta, 9h00",
+      "text": "A reconstituição mostra a poltrona, o pedestal e o ponto do golpe, com a posição de quem estava de frente para o produtor.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha a cópia do contrato com a cláusula?",
-        "options": [
-          "Ricardo Malta",
-          "Tatiane Romero",
-          "Ênio Brito"
-        ],
-        "answer": "Ricardo Malta"
-      },
-      "reveal": "O advogado tinha a cópia e sabia que Dalila pretendia recusar a assinatura. Ele não estava no camarim naquela noite."
+      "debate": [
+        "Quem estava de frente para o produtor?",
+        "O golpe foi dado por alguém de pé?"
+      ],
+      "reveal": "O golpe foi dado de frente, por alguém que estava de pé diante da poltrona."
     },
     {
       "number": 19,
+      "phase": "reconstituicao",
+      "title": "A porta lateral às 23h20",
+      "when": "Sexta, 11h00",
+      "text": "A reconstituição refaz a saída pela porta lateral às 23h20, e o caminho até o corredor dos camarins.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem foi a testemunha mais próxima da discussão no palco?",
-        "options": [
-          "Ênio Brito",
-          "Joana Lessa",
-          "Madalena Pires"
-        ],
-        "answer": "Ênio Brito"
-      },
-      "reveal": "Ênio confirma que a cantora saiu do camarim decidida a não assinar, mas não sabe o que aconteceu depois que ela desceu."
+      "debate": [
+        "Quanto tempo leva do camarim ao corredor?",
+        "Quem podia ver a porta?"
+      ],
+      "reveal": "O caminho leva dois minutos, e a porta lateral fica fora da vista do bar de frente."
     },
     {
       "number": 20,
+      "phase": "reconstituicao",
+      "title": "O depósito e o pedestal",
+      "when": "Sexta, 14h00",
+      "text": "A reconstituição refaz o caminho do pedestal do palco ao depósito e de volta ao camarim, com os horários de cada etapa.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem voltou ao camarim depois da saída registrada na portaria?",
-        "options": [
-          "Dalila Monte",
-          "Tatiane Romero",
-          "Joana Lessa"
-        ],
-        "answer": "Dalila Monte"
-      },
-      "reveal": "Depois da saída registrada às 23h20, a cantora voltou ao camarim pela porta lateral, e o pedestal foi encontrado ali pelo técnico."
+      "debate": [
+        "Quem levou o pedestal de volta?",
+        "O depósito fica a quanto tempo?"
+      ],
+      "reveal": "O pedestal foi levado de volta ao camarim em menos de vinte minutos, por quem tinha acesso ao depósito."
     },
     {
       "number": 21,
+      "phase": "reconstituicao",
+      "title": "A noite do festival",
+      "when": "Sábado, 9h00",
+      "text": "A reconstituição mostra a noite do festival, do último show à porta do camarim, com cada pessoa e cada horário.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantas músicas da cantora estavam no contrato?",
-        "options": [
-          "Doze",
-          "Três",
-          "Vinte"
-        ],
-        "answer": "Doze"
-      },
-      "reveal": "Doze músicas do repertório, incluindo a que fez sucesso no ano anterior, estavam no contrato."
+      "debate": [
+        "Quem estava no palco ao fim do show?",
+        "Quem saiu antes do produtor ser encontrado?"
+      ],
+      "reveal": "Quem saiu antes da hora foi quem tinha pressa para voltar ao camarim."
     },
     {
       "number": 22,
+      "phase": "reconstituicao",
+      "title": "A partitura",
+      "when": "Sábado, 11h00",
+      "text": "A reconstituição refaz a partitura no piano e a nota escrita à mão no canto, com a data do festival.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Cláusula de contrato",
-          "Briga de palco",
-          "Dívida de hotel"
-        ],
-        "answer": "Cláusula de contrato"
-      },
-      "reveal": "Dalila não ia perder a autoria das próprias canções. Quando Gaspar recusou retirar a cláusula, ela o atacou com o pedestal de bronze."
+      "debate": [
+        "Quem escreveu a nota?",
+        "A nota diz algo sobre a noite?"
+      ],
+      "reveal": "A nota na partitura era a data do festival, escrita pela mesma mão que assinava as músicas."
+    },
+    {
+      "number": 23,
+      "phase": "reconstituicao",
+      "title": "O camarim fechado",
+      "when": "Domingo, 9h00",
+      "text": "A reconstituição fecha o camarim, com o pedestal, a poltrona, o contrato e a porta lateral em um único quadro.",
+      "timeline": [],
+      "clues": [],
+      "debate": [
+        "Qual é a sequência entre 23h10 e 23h40?",
+        "Quem tinha as três chaves?"
+      ],
+      "reveal": "O caso se fecha no camarim principal, no pedestal de bronze e na porta lateral."
     }
   ],
   "options": {
@@ -574,29 +721,36 @@
     "weapons": [
       "Pedestal de bronze",
       "Microfone de haste",
-      "Cabo de guitarra"
+      "Cabo de guitarra",
+      "Vara de luz"
     ],
     "locations": [
       "Camarim principal",
       "Palco principal",
-      "Bar de frente"
+      "Bar de frente",
+      "Corredor dos camarins"
     ]
   },
   "killer": {
-    "deathText": "Você deixou o camarim com a chave no bolso e voltou sem avisar ninguém. O palco ainda estava escuro, e o som do público foi a última coisa que ouviu."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você voltou ao camarim pela porta lateral. O piano estava aberto, e a partitura ainda tinha a nota escrita à mão."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Cláusula de contrato",
     "weapon": "Pedestal de bronze",
     "location": "Camarim principal",
-    "explanation": "Gaspar queria a assinatura de Dalila até a meia-noite, sob pena de perder a autoria das músicas. Ela saiu do camarim às 23h20 e voltou pela porta lateral com a chave que pegou na troca de figurino. Gaspar recusou a cláusula, e Dalila o atingiu com o pedestal de bronze antes de devolver a chave e fingir que a conversa tinha terminado."
+    "explanation": "O produtor queria a assinatura da cantora até a meia-noite, sob pena de perder a autoria das músicas. Ela saiu do camarim às 23h20 e voltou pela porta lateral com a chave que pegou na troca de figurino. Ele recusou a cláusula, e ela o atingiu com o pedestal de bronze antes de devolver a chave e fingir que a conversa tinha terminado."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha cópia da chave da porta lateral?",
+      "Quem levou o pedestal de volta ao camarim?"
+    ],
+    "recap": [
+      "O pedestal de bronze foi usado no show e voltou ao depósito às 23h05.",
+      "A porta lateral deu acesso ao corredor dos camarins entre 23h20 e 23h40.",
+      "Uma mensagem às 21h dizia que a gravadora ficaria com as músicas.",
+      "O contrato estava sobre a mesa, sem assinatura."
+    ]
   }
 }

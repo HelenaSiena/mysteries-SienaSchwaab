@@ -1,9 +1,14 @@
 {
   "id": "heavy-hard-005",
-  "schema": 4,
+  "schema": 5,
   "level": "heavy-hard",
   "title": "Usina Vale Azul",
-  "synopsis": "O engenheiro-chefe de uma usina hidrelétrica foi encontrado na sala de controle, durante uma manutenção de rotina. Um relatório ambiental havia sido refeito naquela semana.",
+  "synopsis": "O diretor da operação de uma usina foi encontrado na sala de controle, na madrugada em que iria comunicar um vazamento que alguém apagou do painel.",
+  "victim": {
+    "name": "Ernani Lacerda",
+    "age": 61,
+    "role": "Diretor de operação da Usina Vale Azul"
+  },
   "intro": {
     "text": "Ernani Lacerda tem 61 anos e dirige a operação da Usina Vale Azul há dezesseis anos. Formou-se em engenharia civil e passou a carreira entre barragens, turbinas e comportas, sempre cuidando para que as paradas de manutenção fossem registradas com rigor. Era respeitado pelos operadores, que diziam que ele podia ouvir uma máquina fora do ritmo antes de qualquer alarme soar.\n\nNo último mês, a usina passou por uma inspeção do órgão ambiental, após relatos de manchas oleosas no rio abaixo da barragem. A equipe de operação apresentou relatórios de manutenção das válvulas de pressão, e Ernani assinou o documento final. Dias depois, ele percebeu que alguns registros tinham sido refeitos com horários que não batiam com o painel de controle.\n\nNa madrugada de quinta-feira, durante a troca de uma válvula de pressão, a equipe de turno encontrou Ernani caído na sala de controle, com ferimentos na cabeça causados por um fragmento de metal da própria válvula. O painel de pressão mostrava um vazamento registrado e apagado. A polícia pediu os cadernos de turno e os registros do sistema, e a usina foi parada para perícia.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 5,
           "h": 2,
-          "label": "painel de controle"
+          "label": "painel de controle",
+          "id": "i0"
         },
         {
           "type": "tv",
@@ -27,7 +33,8 @@
           "y": 0.4,
           "w": 3,
           "h": 1.2,
-          "label": "tela do painel"
+          "label": "tela do painel",
+          "id": "i1"
         },
         {
           "type": "chair",
@@ -35,7 +42,8 @@
           "y": 3.2,
           "w": 1.2,
           "h": 1.2,
-          "label": "cadeira do operador"
+          "label": "cadeira do operador",
+          "id": "i2"
         },
         {
           "type": "spill",
@@ -44,7 +52,8 @@
           "w": 3,
           "h": 2,
           "label": "óleo no piso",
-          "color": "#3b3420"
+          "color": "#3b3420",
+          "id": "i3"
         },
         {
           "type": "marker",
@@ -52,7 +61,8 @@
           "y": 4.8,
           "w": 1,
           "h": 1,
-          "label": "válvula de pressão"
+          "label": "válvula de pressão",
+          "id": "i4"
         },
         {
           "type": "body",
@@ -60,7 +70,8 @@
           "y": 4.4,
           "w": 2.4,
           "h": 1.2,
-          "label": "engenheiro-chefe"
+          "label": "engenheiro-chefe",
+          "id": "i5"
         },
         {
           "type": "rack",
@@ -68,7 +79,8 @@
           "y": 0.5,
           "w": 3,
           "h": 1.4,
-          "label": "suporte de ferramentas com vaga vazia"
+          "label": "suporte de ferramentas com vaga vazia",
+          "id": "i6"
         },
         {
           "type": "key",
@@ -76,7 +88,8 @@
           "y": 6,
           "w": 0.6,
           "h": 0.6,
-          "label": "chave de comando"
+          "label": "chave de comando",
+          "id": "i7"
         },
         {
           "type": "lamp",
@@ -84,14 +97,16 @@
           "y": 6,
           "w": 1,
           "h": 1,
-          "label": "luz de emergência"
+          "label": "luz de emergência",
+          "id": "i8"
         },
         {
           "type": "door",
           "side": "right",
           "y": 4,
           "w": 1.6,
-          "label": "porta da sala"
+          "label": "porta da sala",
+          "id": "i9"
         }
       ]
     }
@@ -100,44 +115,65 @@
     {
       "id": "s1",
       "name": "Marta Oliveira",
+      "age": 39,
       "role": "Operadora de turno da sala de controle",
-      "alibi": "Diz que estava na sala de controle até as 23h e foi para o descanso dos operadores, no andar de baixo, até a troca de turno."
+      "bio": "Trabalha na sala de controle há nove anos e conhece cada alarme do painel.",
+      "alibi": "Diz que ficou na sala de controle até as 23h e depois desceu para o descanso dos operadores.",
+      "truth": "Registrava horários falsos de manutenção e apagava vazamentos com o próprio login. Voltou pelo cartão, discutiu com o diretor e o atingiu com um fragmento da válvula."
     },
     {
       "id": "s2",
       "name": "Eliseu Campos",
+      "age": 54,
       "role": "Diretor de operações",
-      "alibi": "Diz que estava na reunião com a agência reguladora, por videochamada, até as 23h30."
+      "bio": "Cuida das metas de produção e das relações com a agência reguladora.",
+      "alibi": "Diz que estava na reunião com a agência até as 22h e depois foi para casa.",
+      "truth": "Aprovou a versão refeita do relatório, pressionado pela agência, sem saber dos horários falsos."
     },
     {
       "id": "s3",
       "name": "Dora Vilela",
+      "age": 42,
       "role": "Técnica de segurança do trabalho",
-      "alibi": "Diz que estava no galpão das válvulas, conferindo o equipamento de troca, até as 22h30."
+      "bio": "Acompanha as paradas de manutenção e as medidas de segurança do turno.",
+      "alibi": "Diz que estava no galpão das válvulas até as 22h30, depois foi para a sede.",
+      "truth": "Viu o diretor discutindo com o diretor de operações sobre um relatório refeito sem a assinatura dele."
     },
     {
       "id": "s4",
       "name": "Pedro Lúcio",
+      "age": 28,
       "role": "Engenheiro júnior de manutenção",
-      "alibi": "Diz que trocou a válvula com a equipe e foi embora pela portaria às 22h45."
+      "bio": "Trocou a válvula de pressão com a equipe e segue as ordens da manutenção.",
+      "alibi": "Diz que trocou a válvula com a equipe e desceu antes do fim do turno.",
+      "truth": "O diretor pediu que ele descesse antes da hora, para conferir o painel sozinho."
     },
     {
       "id": "s5",
       "name": "Ruy Bahia",
+      "age": 46,
       "role": "Inspetor ambiental da usina",
-      "alibi": "Diz que estava no laboratório de amostras, na margem do rio, coletando água até meia-noite."
+      "bio": "Coleta amostras no rio e acompanha o órgão ambiental na inspeção da usina.",
+      "alibi": "Diz que estava coletando amostras no rio, abaixo da barragem, até as 23h30.",
+      "truth": "Viu o escoamento escuro saindo da barragem pela comporta de fundo, às 23h, e anotou o horário."
     },
     {
       "id": "s6",
       "name": "Lúcia Prates",
-      "role": "Esposa de Ernani e engenheira de qualidade",
-      "alibi": "Diz que estava em casa, na vila, e não sabia do vazamento até a manhã."
+      "age": 40,
+      "role": "Esposa do diretor e engenheira de qualidade",
+      "bio": "Trabalha na qualidade da usina e acompanha o marido nos assuntos de manutenção.",
+      "alibi": "Diz que estava em casa, na vila, desde as 21h.",
+      "truth": "O marido estava preocupado com o rio, e ela sabia que a operadora tinha pedido para registrar as válvulas em nome da equipe."
     },
     {
       "id": "s7",
       "name": "Ângelo Dutra",
+      "age": 50,
       "role": "Representante sindical dos operadores",
-      "alibi": "Diz que esteve no alojamento, com os colegas, até as 23h, e depois dormiu."
+      "bio": "Representa os operadores do turno da noite junto à direção da usina.",
+      "alibi": "Diz que estava na sede do sindicato, na cidade, até as 23h.",
+      "truth": "Os operadores estavam com medo de punição, e a operadora pediu que todos assinassem os relatórios refeitos."
     }
   ],
   "dossier": [
@@ -151,12 +187,12 @@
       "id": "d2",
       "type": "relatorio",
       "title": "Relatório de manutenção das válvulas",
-      "body": "Relatório final assinado por Ernani, com data de inspeção de três dias antes. Os horários de abertura das válvulas não conferem com o painel."
+      "body": "Relatório final assinado pelo diretor, com data de inspeção de três dias antes. Os horários de abertura das válvulas não conferem com o painel."
     },
     {
       "id": "d3",
       "type": "depoimento",
-      "title": "Depoimento de Marta Oliveira",
+      "title": "Depoimento da operadora de turno",
       "body": "Eu fiquei na sala de controle até as 23h. Depois desci para o descanso dos operadores. Não toquei no painel de pressão depois disso."
     },
     {
@@ -164,25 +200,28 @@
       "type": "foto",
       "title": "Sala de controle",
       "body": "Fragmento de válvula de pressão no chão, com cabo de comando solto e tela do painel mostrando um vazamento apagado.",
-      "caption": "Sala de controle, 0h40."
+      "caption": "Sala de controle, 0h40.",
+      "photo": {
+        "focus": "i4"
+      }
     },
     {
       "id": "d5",
       "type": "depoimento",
       "title": "Depoimento de Dora Vilela",
-      "body": "No galpão das válvulas, às 22h30, vi o Ernani discutindo com o Eliseu sobre um relatório que tinha sido refeito sem a sua assinatura."
+      "body": "No galpão das válvulas, às 22h30, vi o diretor discutindo com o diretor de operações sobre um relatório que tinha sido refeito sem a assinatura dele."
     },
     {
       "id": "d6",
       "type": "relatorio",
       "title": "Registro do painel de pressão",
-      "body": "Vazamento registrado às 23h10 e apagado às 23h22, com o login da operadora de turno, Marta Oliveira."
+      "body": "Vazamento registrado às 23h10 e apagado às 23h22, com o login da operadora de turno."
     },
     {
       "id": "d7",
       "type": "depoimento",
       "title": "Depoimento de Pedro Lúcio",
-      "body": "Eu troquei a válvula com a equipe, mas o Ernani pediu que eu descesse antes da hora. Ele disse que queria conferir o painel sozinho."
+      "body": "Eu troquei a válvula com a equipe, mas o diretor pediu que eu descesse antes da hora. Ele disse que queria conferir o painel sozinho."
     },
     {
       "id": "d8",
@@ -193,14 +232,14 @@
     {
       "id": "d9",
       "type": "documento",
-      "title": "Mensagem de Ernani ao órgão ambiental",
+      "title": "Mensagem do diretor ao órgão ambiental",
       "body": "Enviada às 19h: 'Os relatórios de válvula foram refeitos sem assinatura. Vou comunicar o vazamento antes da inspeção de segunda.'"
     },
     {
       "id": "d10",
       "type": "depoimento",
       "title": "Depoimento de Lúcia Prates",
-      "body": "O Ernani estava preocupado com o rio, e falou que a Marta tinha pedido para registrar as válvulas em nome da equipe, para proteger o turno."
+      "body": "O marido estava preocupado com o rio, e falou que a operadora tinha pedido para registrar as válvulas em nome da equipe, para proteger o turno."
     },
     {
       "id": "d11",
@@ -212,12 +251,12 @@
       "id": "d12",
       "type": "depoimento",
       "title": "Depoimento de Ângelo Dutra",
-      "body": "Os operadores estavam com medo de sofrer punição pelo vazamento. A Marta pediu que todos assinassem os relatórios refeitos, e a maioria assinou."
+      "body": "Os operadores estavam com medo de sofrer punição pelo vazamento. A operadora pediu que todos assinassem os relatórios refeitos, e a maioria assinou."
     },
     {
       "id": "d13",
       "type": "depoimento",
-      "title": "Depoimento de Eliseu Campos",
+      "title": "Depoimento do diretor de operações",
       "body": "A agência estava pressionando por um relatório limpo. Eu aprovei a versão refeita, mas não sabia que havia horários falsos nela."
     },
     {
@@ -225,357 +264,450 @@
       "type": "relatorio",
       "title": "Registro de acesso à sala de controle",
       "body": "Cartão da operadora de turno registrado na sala de controle às 23h05 e na saída às 23h25, com o intervalo de 20 minutos."
+    },
+    {
+      "id": "d15",
+      "type": "foto",
+      "title": "Chave de comando",
+      "body": "Chave de comando na mesa do painel, com marca de óleo e uma etiqueta de turno com a letra da operadora.",
+      "caption": "Painel, 1h.",
+      "photo": {
+        "focus": "i7"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "A sala de controle na madrugada",
+      "when": "Quinta, 0h30",
+      "text": "Na madrugada de quinta, a equipe de turno encontrou o diretor caído na sala de controle, com ferimentos na cabeça. O painel de pressão mostrava um vazamento registrado e apagado.",
+      "timeline": [
+        {
+          "at": "2026-03-19T23:10",
+          "when": "Quarta, 23h10",
+          "what": "Vazamento registrado no painel de pressão."
+        },
+        {
+          "at": "2026-03-19T23:22",
+          "when": "Quarta, 23h22",
+          "what": "Vazamento apagado com um login."
+        },
+        {
+          "at": "2026-03-20T00:30",
+          "when": "Quinta, 0h30",
+          "what": "A equipe encontra o diretor caído."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Traumatismo com fragmento de válvula",
-          "Choque elétrico",
-          "Intoxicação por óleo"
-        ],
-        "answer": "Traumatismo com fragmento de válvula"
-      },
-      "reveal": "O fragmento veio de uma válvula que estava sendo trocada, e o óleo nas mãos mostra que a vítima tentou segurá-la antes do impacto."
+      "debate": [
+        "Quem apagou o vazamento?",
+        "Quem estava na sala naquela madrugada?"
+      ],
+      "reveal": "O laudo aponta traumatismo com fragmento de válvula de pressão, e morte entre 23h30 e 0h30, com óleo nas mãos."
     },
     {
       "number": 2,
+      "phase": "cena",
+      "title": "O fragmento e o painel",
+      "when": "Quinta, 1h00",
+      "text": "A perícia encontrou um fragmento de válvula de pressão no chão, com cabo de comando solto e uma chave de comando sobre a mesa do painel. A tela mostrava o vazamento apagado.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído perto da cadeira do operador, com óleo nas mãos e a cabeça voltada para o painel."
+        },
+        {
+          "label": "Objetos",
+          "text": "Fragmento de válvula no chão, chave de comando sobre a mesa, cabo de comando solto."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Sala de controle com luz de emergência, óleo no piso, painel de controle com a tela do vazamento apagado."
+        }
+      ],
+      "timeline": [],
       "clues": [
         "d4",
-        "d3"
+        "d15"
       ],
-      "question": {
-        "text": "Qual objeto foi usado?",
-        "options": [
-          "Válvula de pressão",
-          "Chave de boca",
-          "Martelo de borracha"
-        ],
-        "answer": "Válvula de pressão"
-      },
-      "reveal": "O fragmento da válvula estava no chão, com o cabo de comando solto. A válvula foi usada como arma e deixada no local da troca."
+      "debate": [
+        "Por que o cabo de comando estava solto?",
+        "De quem era a chave de comando?"
+      ],
+      "reveal": "A chave de comando tinha a etiqueta de turno da operadora, e o cabo foi solto para parecer acidente."
     },
     {
       "number": 3,
-      "clues": [
-        "d2"
+      "phase": "testemunhas",
+      "title": "A discussão no galpão",
+      "when": "Quinta, 9h00",
+      "text": "A técnica de segurança disse que viu o diretor discutindo com o diretor de operações, às 22h30, sobre um relatório refeito sem a assinatura dele.",
+      "timeline": [
+        {
+          "at": "2026-03-19T22:30",
+          "when": "Quarta, 22h30",
+          "what": "Discussão no galpão das válvulas sobre o relatório refeito."
+        }
       ],
-      "question": {
-        "text": "O que estava errado no relatório de manutenção?",
-        "options": [
-          "Horários de abertura das válvulas",
-          "Nome do engenheiro",
-          "Data da assinatura"
-        ],
-        "answer": "Horários de abertura das válvulas"
-      },
-      "reveal": "Os horários não conferem com o painel. O relatório foi refeito para parecer que a manutenção foi feita sem vazamento."
-    },
-    {
-      "number": 4,
       "clues": [
         "d5"
       ],
-      "question": {
-        "text": "Sobre o que Ernani e Eliseu discutiam às 22h30?",
-        "options": [
-          "Relatório refeito sem assinatura",
-          "Salário dos operadores",
-          "Compra de válvulas"
-        ],
-        "answer": "Relatório refeito sem assinatura"
-      },
-      "reveal": "Ernani não tinha assinado a versão refeita. O diretor de operações tinha aprovado mesmo assim, por pressão da agência reguladora."
+      "debate": [
+        "Quem refez o relatório?",
+        "A assinatura estava onde?"
+      ],
+      "reveal": "O relatório tinha sido refeito sem a assinatura do diretor, que não tinha aprovado os horários."
     },
     {
-      "number": 5,
+      "number": 4,
+      "phase": "rastreamento",
+      "title": "O login no painel",
+      "when": "Quinta, 11h00",
+      "text": "O registro do painel de pressão mostra que o vazamento foi registrado às 23h10 e apagado às 23h22, com o login da operadora de turno.",
+      "timeline": [
+        {
+          "at": "2026-03-19T23:10",
+          "when": "Quarta, 23h10",
+          "what": "Vazamento registrado."
+        },
+        {
+          "at": "2026-03-19T23:22",
+          "when": "Quarta, 23h22",
+          "what": "Vazamento apagado com o login da operadora."
+        }
+      ],
       "clues": [
         "d6"
       ],
-      "question": {
-        "text": "Qual login apagou o vazamento do painel às 23h22?",
-        "options": [
-          "Marta Oliveira",
-          "Pedro Lúcio",
-          "Eliseu Campos"
-        ],
-        "answer": "Marta Oliveira"
-      },
-      "reveal": "O login é o da operadora de turno. O painel mostrava o vazamento registrado às 23h10, antes de a tela ser limpa pelo sistema."
+      "debate": [
+        "Quem tinha o login da operadora?",
+        "Por que apagar um vazamento?"
+      ],
+      "reveal": "O login da operadora foi usado para apagar o vazamento que o painel registrou."
+    },
+    {
+      "number": 5,
+      "phase": "interrogatorio",
+      "title": "Desci para o descanso",
+      "when": "Quinta, 14h00",
+      "text": "A operadora de turno disse que ficou na sala de controle até as 23h, depois desceu para o descanso dos operadores, e que não tocou no painel de pressão depois disso.",
+      "timeline": [],
+      "clues": [
+        "d3"
+      ],
+      "debate": [
+        "Quem confirma a descida ao descanso?",
+        "O painel estava sob o controle de quem?"
+      ],
+      "reveal": "Não há testemunha da descida ao descanso entre 23h e 23h30."
     },
     {
       "number": 6,
+      "phase": "testemunhas",
+      "title": "Descer antes da hora",
+      "when": "Sexta, 9h00",
+      "text": "O engenheiro júnior disse que trocou a válvula com a equipe, mas que o diretor pediu que ele descesse antes da hora para conferir o painel sozinho.",
+      "timeline": [],
       "clues": [
         "d7"
       ],
-      "question": {
-        "text": "Por que Pedro Lúcio foi mandado embora cedo?",
-        "options": [
-          "Para Ernani conferir o painel sozinho",
-          "Porque estava atrasado",
-          "Por ordem da agência"
-        ],
-        "answer": "Para Ernani conferir o painel sozinho"
-      },
-      "reveal": "Ernani queria ver o painel sem testemunhas, e isso significa que ele já suspeitava de quem tinha mexido nos registros."
+      "debate": [
+        "O que o diretor queria conferir?",
+        "Quem ficou na sala depois do engenheiro?"
+      ],
+      "reveal": "O diretor quis ficar sozinho no painel, e o engenheiro desceu antes do previsto."
     },
     {
       "number": 7,
+      "phase": "testemunhas",
+      "title": "A comporta de fundo",
+      "when": "Sexta, 11h00",
+      "text": "O inspetor ambiental disse que coletou amostras no rio às 23h e viu o escoamento escuro saindo da barragem pela comporta de fundo, e anotou o horário.",
+      "timeline": [
+        {
+          "at": "2026-03-19T23:00",
+          "when": "Quarta, 23h00",
+          "what": "Escoamento escuro sai pela comporta de fundo."
+        }
+      ],
       "clues": [
         "d8"
       ],
-      "question": {
-        "text": "Que horas Ruy viu o escoamento escuro na comporta?",
-        "options": [
-          "23h",
-          "22h",
-          "1h"
-        ],
-        "answer": "23h"
-      },
-      "reveal": "Ruy anotou o horário no caderno de campo. O escoamento saiu da barragem enquanto o painel mostrava o vazamento como resolvido."
+      "debate": [
+        "O escoamento era de quê?",
+        "Quem tinha acesso à comporta?"
+      ],
+      "reveal": "O escoamento era óleo da válvula, e saiu pela comporta sem o alarme do painel."
     },
     {
       "number": 8,
+      "phase": "rastreamento",
+      "title": "O aviso ao órgão ambiental",
+      "when": "Sexta, 14h00",
+      "text": "A mensagem do diretor ao órgão ambiental, enviada às 19h, diz que os relatórios de válvula foram refeitos sem assinatura e que ele comunicaria o vazamento antes da inspeção de segunda.",
+      "timeline": [
+        {
+          "at": "2026-03-19T19:00",
+          "when": "Quarta, 19h00",
+          "what": "Mensagem do diretor ao órgão ambiental."
+        }
+      ],
       "clues": [
         "d9"
       ],
-      "question": {
-        "text": "Para quem Ernani ia comunicar o vazamento?",
-        "options": [
-          "Órgão ambiental",
-          "Imprensa local",
-          "Sindicato dos operadores"
-        ],
-        "answer": "Órgão ambiental"
-      },
-      "reveal": "A mensagem foi enviada às 19h, e o órgão ambiental não tinha recebido nenhuma comunicação sobre a manutenção refeita."
+      "debate": [
+        "Quem sabia do aviso?",
+        "Por que comunicar antes da inspeção?"
+      ],
+      "reveal": "O aviso ao órgão ambiental era a razão da pressa para apagar o vazamento."
     },
     {
       "number": 9,
+      "phase": "interrogatorio",
+      "title": "Registrar em nome da equipe",
+      "when": "Sábado, 9h00",
+      "text": "A esposa do diretor disse que o marido estava preocupado com o rio, e que a operadora tinha pedido para registrar as válvulas em nome da equipe, para proteger o turno.",
+      "timeline": [],
       "clues": [
         "d10"
       ],
-      "question": {
-        "text": "Por que Marta pediu que as válvulas fossem registradas em nome da equipe?",
-        "options": [
-          "Para proteger o turno",
-          "Para cobrar mais horas",
-          "Para trocar de cargo"
-        ],
-        "answer": "Para proteger o turno"
-      },
-      "reveal": "Lúcia diz que a operadora alegava proteger os colegas. Na prática, ela transferia a responsabilidade pelos horários falsos para o turno inteiro."
+      "debate": [
+        "Quem pediu o registro em nome da equipe?",
+        "Proteger o turno de quê?"
+      ],
+      "reveal": "O pedido de registro em nome da equipe foi feito pela operadora de turno."
     },
     {
       "number": 10,
+      "phase": "laboratorio",
+      "title": "O relatório refeito",
+      "when": "Sábado, 11h00",
+      "text": "O relatório final das válvulas está assinado pelo diretor, com data de inspeção de três dias antes, e os horários de abertura não conferem com o painel.",
+      "timeline": [],
       "clues": [
-        "d11"
+        "d2"
       ],
-      "question": {
-        "text": "Quem assinou a anotação de troca de válvula às 22h50?",
-        "options": [
-          "Marta Oliveira",
-          "Ernani Lacerda",
-          "Dora Vilela"
-        ],
-        "answer": "Marta Oliveira"
-      },
-      "reveal": "A rasura no horário das 23h10 foi feita por cima da anotação original, com a mesma caneta do caderno de turno."
+      "debate": [
+        "Quem refez os horários?",
+        "A data da inspeção era verdadeira?"
+      ],
+      "reveal": "Os horários do relatório foram refeitos para parecer que a manutenção era anterior ao vazamento."
     },
     {
       "number": 11,
-      "clues": [
-        "d12"
+      "phase": "laboratorio",
+      "title": "Cadernos de turno",
+      "when": "Sábado, 14h00",
+      "text": "O caderno de turno da madrugada mostra a troca de válvula às 22h50, assinada pela operadora, com uma rasura no horário das 23h10.",
+      "timeline": [
+        {
+          "at": "2026-03-19T22:50",
+          "when": "Quarta, 22h50",
+          "what": "Troca de válvula anotada no caderno."
+        },
+        {
+          "at": "2026-03-19T23:10",
+          "when": "Quarta, 23h10",
+          "what": "Horário rasurado no caderno."
+        }
       ],
-      "question": {
-        "text": "O que Marta pediu aos operadores?",
-        "options": [
-          "Assinar os relatórios refeitos",
-          "Trocar de turno",
-          "Calar sobre o rio"
-        ],
-        "answer": "Assinar os relatórios refeitos"
-      },
-      "reveal": "A maioria dos operadores assinou por medo de punição. Ângelo diz que eles foram usados como escudo, sem saber o conteúdo exato."
+      "clues": [
+        "d11"
+      ],
+      "debate": [
+        "Quem rasurou o horário?",
+        "A rasura cobre um vazamento?"
+      ],
+      "reveal": "A rasura cobre o horário do vazamento registrado no painel."
     },
     {
       "number": 12,
-      "clues": [
-        "d13"
+      "phase": "rastreamento",
+      "title": "O cartão na sala de controle",
+      "when": "Domingo, 9h00",
+      "text": "O registro de acesso mostra o cartão da operadora de turno na sala de controle às 23h05 e na saída às 23h25, com um intervalo de vinte minutos.",
+      "timeline": [
+        {
+          "at": "2026-03-19T23:05",
+          "when": "Quarta, 23h05",
+          "what": "Cartão da operadora entra na sala de controle."
+        },
+        {
+          "at": "2026-03-19T23:25",
+          "when": "Quarta, 23h25",
+          "what": "Cartão da operadora sai da sala de controle."
+        }
       ],
-      "question": {
-        "text": "O que Eliseu aprovou sem ver os horários falsos?",
-        "options": [
-          "A versão refeita do relatório",
-          "A compra de válvulas",
-          "O plano de férias"
-        ],
-        "answer": "A versão refeita do relatório"
-      },
-      "reveal": "Eliseu diz que aprovou a versão refeita por pressão da agência, e não viu a diferença nos horários."
-    },
-    {
-      "number": 13,
       "clues": [
         "d14"
       ],
-      "question": {
-        "text": "Quanto tempo durou o intervalo do cartão de Marta na sala de controle?",
-        "options": [
-          "20 minutos",
-          "5 minutos",
-          "1 hora"
-        ],
-        "answer": "20 minutos"
-      },
-      "reveal": "Marta saiu da sala de controle às 23h25, e a porta de serviço da barragem fica a dois minutos de caminhada dali."
+      "debate": [
+        "O que aconteceu nos vinte minutos?",
+        "Quem mais tinha acesso à sala?"
+      ],
+      "reveal": "Nos vinte minutos, a sala de controle ficou com a operadora e o diretor, sem outra testemunha."
+    },
+    {
+      "number": 13,
+      "phase": "interrogatorio",
+      "title": "Assinar os relatórios refeitos",
+      "when": "Domingo, 11h00",
+      "text": "O representante sindical disse que os operadores estavam com medo de punição, e que a operadora pediu que todos assinassem os relatórios refeitos, e a maioria assinou.",
+      "timeline": [],
+      "clues": [
+        "d12"
+      ],
+      "debate": [
+        "Quem assinou sem ler?",
+        "Quem pressionou a assinatura?"
+      ],
+      "reveal": "A operadora pediu as assinaturas para proteger o turno, e os operadores assinaram por medo."
     },
     {
       "number": 14,
-      "clues": [],
-      "question": {
-        "text": "Quem sabia que a comporta de fundo estava aberta?",
-        "options": [
-          "Marta Oliveira",
-          "Lúcia Prates",
-          "Ângelo Dutra"
-        ],
-        "answer": "Marta Oliveira"
-      },
-      "reveal": "Só o operador de turno controlava a comporta pelo painel, e a abertura só aparecia no sistema se ela fosse confirmada na sala."
+      "phase": "interrogatorio",
+      "title": "A versão refeita",
+      "when": "Domingo, 14h00",
+      "text": "O diretor de operações disse que a agência pressionava por um relatório limpo, e que aprovou a versão refeita sem saber dos horários falsos.",
+      "timeline": [],
+      "clues": [
+        "d13"
+      ],
+      "debate": [
+        "Quem entregou a versão refeita?",
+        "A agência sabia dos horários?"
+      ],
+      "reveal": "A versão refeita chegou ao diretor de operações com os horários já ajustados."
     },
     {
       "number": 15,
+      "phase": "reviravolta",
+      "title": "O painel às 23h10",
+      "when": "Segunda, 9h00",
+      "text": "Os registros do painel, dos cadernos e do cartão são colocados lado a lado, do início do vazamento ao apagamento.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha acesso ao caderno de turno original?",
-        "options": [
-          "Marta Oliveira",
-          "Ruy Bahia",
-          "Pedro Lúcio"
-        ],
-        "answer": "Marta Oliveira"
-      },
-      "reveal": "Marta guardava o caderno original na sala de controle, e a versão que circulou na inspeção tinha a sua letra."
+      "debate": [
+        "O que os registros dizem juntos?",
+        "Quem tinha acesso a todos eles?"
+      ],
+      "reveal": "Quem tinha acesso a todos os registros era a equipe da sala de controle."
     },
     {
       "number": 16,
+      "phase": "reviravolta",
+      "title": "Os horários falsos",
+      "when": "Segunda, 11h00",
+      "text": "Os horários de manutenção do relatório são comparados com os registros do painel e do galpão.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem ouviu Ernani dizer que ia denunciar o vazamento?",
-        "options": [
-          "Lúcia Prates",
-          "Dora Vilela",
-          "Eliseu Campos"
-        ],
-        "answer": "Lúcia Prates"
-      },
-      "reveal": "Lúcia ouviu o marido falar ao telefone, de madrugada, sobre a denúncia ao órgão ambiental na segunda-feira."
+      "debate": [
+        "Quais horários batem?",
+        "Quem escreveu os horários falsos?"
+      ],
+      "reveal": "Os horários falsos foram escritos depois do vazamento, e não antes."
     },
     {
       "number": 17,
+      "phase": "reviravolta",
+      "title": "A chave de comando",
+      "when": "Segunda, 14h00",
+      "text": "A chave de comando é examinada, com a etiqueta de turno e as marcas de óleo na mesa do painel.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha motivo para evitar a inspeção de segunda?",
-        "options": [
-          "Marta Oliveira",
-          "Ruy Bahia",
-          "Pedro Lúcio"
-        ],
-        "answer": "Marta Oliveira"
-      },
-      "reveal": "Marta responderia por horários falsos e pelo login usado para apagar o vazamento. A inspeção a expunha diretamente."
+      "debate": [
+        "Quem usou a chave por último?",
+        "A etiqueta mostra quem?"
+      ],
+      "reveal": "A chave estava com a etiqueta de turno da operadora, usada por ela durante a madrugada."
     },
     {
       "number": 18,
+      "phase": "reconstituicao",
+      "title": "A troca da válvula",
+      "when": "Terça, 9h00",
+      "text": "A reconstituição mostra a troca da válvula de pressão, com a equipe, o engenheiro e o tempo de cada etapa.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem estava no alojamento com os colegas às 23h?",
-        "options": [
-          "Ângelo Dutra",
-          "Marta Oliveira",
-          "Eliseu Campos"
-        ],
-        "answer": "Ângelo Dutra"
-      },
-      "reveal": "Ângelo confirma que estava no alojamento, mas não sabe o que aconteceu na sala de controle depois que a porta foi fechada."
+      "debate": [
+        "Quanto tempo leva a troca?",
+        "Quem estava na sala durante a troca?"
+      ],
+      "reveal": "A troca levou vinte minutos, e o fragmento saiu da válvula no meio dela."
     },
     {
       "number": 19,
+      "phase": "reconstituicao",
+      "title": "O painel sozinho",
+      "when": "Terça, 11h00",
+      "text": "A reconstituição mostra o diretor sozinho no painel, depois que o engenheiro desceu, e o que ele conferia.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem sabia que a válvula estava sendo trocada naquela noite?",
-        "options": [
-          "Pedro Lúcio",
-          "Ruy Bahia",
-          "Lúcia Prates"
-        ],
-        "answer": "Pedro Lúcio"
-      },
-      "reveal": "Pedro foi o engenheiro da troca, e percebeu que a válvula estava solta antes de sair. Ele não viu quem ficou com Ernani."
+      "debate": [
+        "O que ele conferia?",
+        "Quem entrou depois?"
+      ],
+      "reveal": "O diretor conferia os horários do vazamento, e quem entrou depois sabia que ele estava lá."
     },
     {
       "number": 20,
+      "phase": "reconstituicao",
+      "title": "O cartão e o corredor",
+      "when": "Terça, 14h00",
+      "text": "A reconstituição refaz a entrada e a saída pelo cartão, com o caminho do descanso até a sala de controle.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem voltou à sala de controle depois da troca de turno?",
-        "options": [
-          "Marta Oliveira",
-          "Eliseu Campos",
-          "Dora Vilela"
-        ],
-        "answer": "Marta Oliveira"
-      },
-      "reveal": "Marta voltou à sala de controle às 0h10, pelo cartão, quando a equipe já estava no descanso. Foi quando encontrou Ernani."
+      "debate": [
+        "Quanto tempo leva do descanso à sala?",
+        "Quem tinha como voltar sem ser visto?"
+      ],
+      "reveal": "O caminho leva três minutos, e o corredor da sala de controle é pouco iluminado."
     },
     {
       "number": 21,
+      "phase": "reconstituicao",
+      "title": "A discussão final",
+      "when": "Quarta, 9h00",
+      "text": "A reconstituição mostra a discussão entre o diretor e quem entrou na sala, com o tom de voz e o que cada um sabia.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual era a pressão máxima da linha?",
-        "options": [
-          "Dez bar",
-          "Dois bar",
-          "Cem bar"
-        ],
-        "answer": "Dez bar"
-      },
-      "reveal": "A linha suportava dez bar, e o alarme só disparava acima disso."
+      "debate": [
+        "Sobre o que era a discussão?",
+        "Quem sabia o que estava em jogo?"
+      ],
+      "reveal": "A discussão era sobre o aviso ao órgão ambiental e os horários falsos."
     },
     {
       "number": 22,
+      "phase": "reconstituicao",
+      "title": "O fragmento no chão",
+      "when": "Quarta, 11h00",
+      "text": "A reconstituição mostra o fragmento de válvula no chão e o golpe dado no momento da discussão.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos operadores estavam no turno da noite?",
-        "options": [
-          "Quatro",
-          "Dois",
-          "Seis"
-        ],
-        "answer": "Quatro"
-      },
-      "reveal": "Quatro operadores revezavam os painéis, e dois deles ficavam na sala de controle."
+      "debate": [
+        "O golpe foi intencional?",
+        "Quem estava de frente para o diretor?"
+      ],
+      "reveal": "O golpe foi dado de frente, por quem estava de pé perto do painel."
     },
     {
       "number": 23,
+      "phase": "reconstituicao",
+      "title": "A usina parada",
+      "when": "Quarta, 14h00",
+      "text": "A reconstituição fecha o caso com a sala de controle, o painel, o cartão e o relatório refeito em um único quadro.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Vazamento encoberto",
-          "Briga salarial",
-          "Herança da usina"
-        ],
-        "answer": "Vazamento encoberto"
-      },
-      "reveal": "Marta encobria o vazamento com relatórios refeitos e horários falsos. Ernani ia denunciá-la ao órgão ambiental, e ela o atacou com um fragmento da válvula."
+      "debate": [
+        "Qual é a sequência da noite de quarta?",
+        "Quem tinha as três coisas juntas?"
+      ],
+      "reveal": "O caso se fecha na sala de controle, no login apagado e na chave de comando."
     }
   ],
   "options": {
@@ -588,29 +720,36 @@
     "weapons": [
       "Válvula de pressão",
       "Chave de boca",
-      "Martelo de borracha"
+      "Martelo de borracha",
+      "Chave de comando"
     ],
     "locations": [
       "Sala de controle",
       "Galpão das válvulas",
-      "Barragem"
+      "Barragem",
+      "Descanso dos operadores"
     ]
   },
   "killer": {
-    "deathText": "Você apagou o registro do painel com o seu login. A sala ficou escura, e o alarme de pressão começou a soar sem que ninguém respondesse."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você desceu à sala de controle no fim do turno. O painel mostrava um vazamento apagado, e o zumbido das turbinas enchia o silêncio."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Vazamento encoberto",
     "weapon": "Válvula de pressão",
     "location": "Sala de controle",
-    "explanation": "Marta registrava horários falsos de manutenção e apagava vazamentos com o próprio login. Ernani descobriu, decidiu denunciar ao órgão ambiental e pediu para conferir o painel sozinho. Marta voltou pelo cartão, discutiu com ele e o atingiu com um fragmento da válvula que estava sendo trocada."
+    "explanation": "Marta registrava horários falsos de manutenção e apagava vazamentos com o próprio login. O diretor descobriu, decidiu denunciar ao órgão ambiental e pediu para conferir o painel sozinho. Marta voltou pelo cartão, discutiu com ele e o atingiu com um fragmento da válvula que estava sendo trocada."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha o login da operadora de turno?",
+      "Quem esteve na sala entre 23h05 e 23h25?"
+    ],
+    "recap": [
+      "O vazamento foi registrado às 23h10 e apagado às 23h22.",
+      "O caderno de turno tem uma rasura no horário das 23h10.",
+      "O cartão da operadora entrou na sala de controle às 23h05 e saiu às 23h25.",
+      "A mensagem ao órgão ambiental dizia que o vazamento seria comunicado na segunda."
+    ]
   }
 }

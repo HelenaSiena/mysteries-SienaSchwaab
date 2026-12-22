@@ -311,21 +311,27 @@
       "title": "Festival de Inverno",
       "file": "heavy-hard-004.json",
       "level": "heavy-hard",
-      "rounds": 22
+      "rounds": 23,
+      "schema": 5,
+      "synopsis": "O produtor de uma gravadora foi encontrado ferido no camarim do festival, no fim da noite em que pressionava uma cantora a assinar um contrato."
     },
     {
       "id": "heavy-hard-005",
       "title": "Usina Vale Azul",
       "file": "heavy-hard-005.json",
       "level": "heavy-hard",
-      "rounds": 23
+      "rounds": 23,
+      "schema": 5,
+      "synopsis": "O diretor da operação de uma usina foi encontrado na sala de controle, na madrugada em que iria comunicar um vazamento que alguém apagou do painel."
     },
     {
       "id": "heavy-hard-006",
       "title": "Fazenda Três Pinheiros",
       "file": "heavy-hard-006.json",
       "level": "heavy-hard",
-      "rounds": 23
+      "rounds": 23,
+      "schema": 5,
+      "synopsis": "O dono de uma fazenda com mata nativa foi encontrado morto no curral, na madrugada em que caminhões de madeira passaram pela reserva que ele queria preservar."
     },
     {
       "id": "heavy-hard-007",
