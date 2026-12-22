@@ -338,28 +338,36 @@
       "title": "Caixa de Música",
       "file": "heavy-hard-007.json",
       "level": "heavy-hard",
-      "rounds": 24
+      "rounds": 24,
+      "schema": 5,
+      "synopsis": "A restauradora de instrumentos antigos foi encontrada morta na oficina, na véspera do leilão de uma caixa de música cujo catálogo circulava em segredo."
     },
     {
       "id": "heavy-hard-008",
       "title": "Universidade Fênix",
       "file": "heavy-hard-008.json",
       "level": "heavy-hard",
-      "rounds": 24
+      "rounds": 24,
+      "schema": 5,
+      "synopsis": "O reitor de uma universidade foi encontrado caído no palco do auditório, depois do anúncio de um artigo que seria questionado pelo comitê científico."
     },
     {
       "id": "heavy-hard-009",
       "title": "Cruzeiro do Atlântico",
       "file": "heavy-hard-009.json",
       "level": "heavy-hard",
-      "rounds": 25
+      "rounds": 25,
+      "schema": 5,
+      "synopsis": "O dono da companhia de um navio de cruzeiro foi encontrado morto no deck de popa, na madrugada em que ameaçava denunciar uma fraude no seguro da embarcação."
     },
     {
       "id": "heavy-hard-010",
       "title": "Escola de Dança Aurora",
       "file": "heavy-hard-010.json",
       "level": "heavy-hard",
-      "rounds": 25
+      "rounds": 25,
+      "schema": 5,
+      "synopsis": "A diretora de uma escola de dança foi encontrada caída no estúdio, na noite em que faria o anúncio de uma bolsa internacional e revisaria a planilha de notas."
     }
   ]
 }

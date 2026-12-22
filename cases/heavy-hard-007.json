@@ -1,9 +1,14 @@
 {
   "id": "heavy-hard-007",
-  "schema": 4,
+  "schema": 5,
   "level": "heavy-hard",
   "title": "Caixa de Música",
-  "synopsis": "A restauradora mais respeitada da cidade foi encontrada na oficina, junto de uma caixa de música do século XIX que seria leiloada na semana seguinte.",
+  "synopsis": "A restauradora de instrumentos antigos foi encontrada morta na oficina, na véspera do leilão de uma caixa de música cujo catálogo circulava em segredo.",
+  "victim": {
+    "name": "Esmeralda Quintas",
+    "age": 62,
+    "role": "Restauradora de instrumentos antigos"
+  },
   "intro": {
     "text": "Esmeralda Quintas tem 62 anos e restaura instrumentos antigos há mais de trinta anos. Sua oficina ocupa o térreo de um prédio antigo, com bancadas de madeira, gavetas de desenhos técnicos e um cheiro constante de óleo de relógio. Ela é conhecida por recusar encomendas que não pode fazer com as próprias mãos e por tratar os aprendizes com rigor.\n\nNa semana passada, a casa de leilões Brandt anunciou que o lote 14 seria uma caixa de música francesa de 1890, com mecanismo original quase intacto. Esmeralda era a única pessoa autorizada a mexer no lote antes do leilão. Colecionadores de três estados demonstraram interesse, e o catálogo circulou em segredo por alguns dias.\n\nNa noite de sexta-feira, a faxineira encontrou a restauradora caída entre a bancada e a porta dos fundos. Ao lado dela, a caixa estava aberta, com a mola principal arrancada e um fio de aço enrolado em volta do pescoço. As câmeras do corredor registraram duas pessoas subindo a escada de serviço depois das dez da noite.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 5.2,
           "w": 1.2,
           "h": 2.4,
-          "label": "escada de serviço"
+          "label": "escada de serviço",
+          "id": "i0"
         },
         {
           "type": "shelf",
@@ -27,7 +33,8 @@
           "y": 4,
           "w": 1.6,
           "h": 3.6,
-          "label": "gavetas de desenhos técnicos"
+          "label": "gavetas de desenhos técnicos",
+          "id": "i1"
         },
         {
           "type": "table",
@@ -35,7 +42,8 @@
           "y": 2,
           "w": 4,
           "h": 2,
-          "label": "bancada principal"
+          "label": "bancada principal",
+          "id": "i2"
         },
         {
           "type": "rug",
@@ -43,7 +51,8 @@
           "y": 1.8,
           "w": 5,
           "h": 2.4,
-          "label": "pano verde"
+          "label": "pano verde",
+          "id": "i3"
         },
         {
           "type": "box",
@@ -51,7 +60,8 @@
           "y": 2.4,
           "w": 1.8,
           "h": 1.2,
-          "label": "caixa de música aberta"
+          "label": "caixa de música aberta",
+          "id": "i4"
         },
         {
           "type": "marker",
@@ -59,7 +69,8 @@
           "y": 2.4,
           "w": 1,
           "h": 1,
-          "label": "mola de aço"
+          "label": "mola de aço",
+          "id": "i5"
         },
         {
           "type": "body",
@@ -67,7 +78,8 @@
           "y": 5.3,
           "w": 2.4,
           "h": 1.2,
-          "label": "restauradora"
+          "label": "restauradora",
+          "id": "i6"
         },
         {
           "type": "key",
@@ -75,7 +87,8 @@
           "y": 6,
           "w": 0.6,
           "h": 0.6,
-          "label": "chave da porta dos fundos"
+          "label": "chave da porta dos fundos",
+          "id": "i7"
         },
         {
           "type": "clock",
@@ -83,14 +96,16 @@
           "y": 0.3,
           "w": 1,
           "h": 1,
-          "label": "relógio de bancada"
+          "label": "relógio de bancada",
+          "id": "i8"
         },
         {
           "type": "door",
           "side": "left",
           "y": 6,
           "w": 1.4,
-          "label": "porta dos fundos"
+          "label": "porta dos fundos",
+          "id": "i9"
         }
       ]
     }
@@ -99,44 +114,65 @@
     {
       "id": "s1",
       "name": "Benjamin Fontes",
+      "age": 44,
       "role": "Ex-aprendiz de Esmeralda, hoje antiquário independente",
-      "alibi": "Diz que saiu da oficina às 20h30, devolveu as chaves e passou a noite em casa, com a família."
+      "bio": "Trabalhou na oficina por cinco anos antes de abrir a própria loja de antiguidades.",
+      "alibi": "Diz que saiu da oficina às 20h30, depois de devolver as chaves, e passou a noite em casa.",
+      "truth": "Entrou na oficina pela escada de serviço com a chave antiga e o crachá de visitante que nunca foi recolhido. Copiava os desenhos do lote para um colecionador de Curitiba. Esmeralda o flagrou, houve discussão, e ele a estrangulou com o fio da mola de aço."
     },
     {
       "id": "s2",
       "name": "Helga Ramos",
+      "age": 33,
       "role": "Assistente atual da oficina",
-      "alibi": "Diz que saiu às 20h, depois de fechar as gavetas de ferramentas, e foi direto para o ponto de ônibus."
+      "bio": "Trabalha com Esmeralda há três anos e cuida da limpeza e da organização das bancadas.",
+      "alibi": "Diz que saiu da oficina às 20h e foi embora de bicicleta.",
+      "truth": "Saiu às 20h, e a mola principal estava fraca. Esmeralda ia trocá-la por uma mola de aço guardada numa gaveta da bancada."
     },
     {
       "id": "s3",
       "name": "Otávio Prado",
+      "age": 57,
       "role": "Diretor da casa de leilões Brandt",
-      "alibi": "Diz que jantou num restaurante da cidade até as 23h e não saiu do centro."
+      "bio": "Organiza o catálogo da casa e negocia os lotes com os colecionadores.",
+      "alibi": "Diz que estava no escritório da Brandt, na cidade, até as 22h.",
+      "truth": "Pediu a Esmeralda que retirasse o lote do leilão, porque a família do antigo dono queria vender em outro lugar. Ela recusou."
     },
     {
       "id": "s4",
       "name": "Lia Sampaio",
+      "age": 49,
       "role": "Colecionadora de caixas de música",
-      "alibi": "Diz que estava no hotel, e que viu Franco passar pela calçada perto das 22h."
+      "bio": "Coleciona caixas de música há vinte anos e frequenta os leilões de três estados.",
+      "alibi": "Diz que estava no hotel, em outra cidade, desde as 19h.",
+      "truth": "Viu um homem saindo pela porta da frente, às 22h, com um cachorro. Não sabia quem era."
     },
     {
       "id": "s5",
       "name": "Franco Queiroz",
+      "age": 67,
       "role": "Relojoeiro vizinho do prédio",
-      "alibi": "Diz que passeava com o cachorro na rua até as 22h15 e depois voltou para o apartamento."
+      "bio": "Tem uma loja no mesmo prédio e costuma passear com o cachorro à noite.",
+      "alibi": "Diz que saiu para passear com o cachorro às 22h e voltou para casa às 23h.",
+      "truth": "Saiu pela porta da frente às 22h com o cachorro, apressado, sem ver ninguém."
     },
     {
       "id": "s6",
       "name": "Marisa Tei",
+      "age": 45,
       "role": "Faxineira do prédio",
-      "alibi": "Diz que chegou às 7h de sábado para limpar e encontrou a porta encostada."
+      "bio": "Limpa o prédio há doze anos e encontrou a restauradora caída.",
+      "alibi": "Diz que chegou ao prédio às 22h30 para limpar os corredores, e encontrou a restauradora caída.",
+      "truth": "Notou que a gaveta dos desenhos técnicos estava aberta, com um papel fora do lugar."
     },
     {
       "id": "s7",
       "name": "Eduardo Lemos",
+      "age": 52,
       "role": "Perito avaliador contratado pela Brandt",
-      "alibi": "Diz que trabalhou no catálogo em casa, com o computador ligado a noite inteira."
+      "bio": "Avalia peças para a casa de leilões e conhece o mecanismo de caixas antigas.",
+      "alibi": "Diz que estava na casa de leilões, avaliando outro lote, até as 20h.",
+      "truth": "Avaliou o lote 14 por fotos da casa, sem tocar nele."
     }
   ],
   "dossier": [
@@ -151,7 +187,10 @@
       "type": "foto",
       "title": "Bancada principal",
       "body": "Caixa de música aberta sobre o pano verde, com a mola principal retirada e deixada de lado. Um estojo de ferramentas aberto ao lado.",
-      "caption": "Oficina, 6h30."
+      "caption": "Bancada, 22h50.",
+      "photo": {
+        "focus": "i4"
+      }
     },
     {
       "id": "d3",
@@ -162,7 +201,7 @@
     {
       "id": "d4",
       "type": "depoimento",
-      "title": "Depoimento de Benjamin Fontes",
+      "title": "Depoimento do ex-aprendiz",
       "body": "Saí às 20h30, depois de devolver as chaves para a Esmeralda. Passei a noite em casa. Não subi aquela escada há anos."
     },
     {
@@ -181,20 +220,23 @@
       "id": "d7",
       "type": "depoimento",
       "title": "Depoimento de Lia Sampaio",
-      "body": "Vi o Franco saindo pela porta da frente, às 22h, com o cachorro. Ele parecia apressado e não olhou para mim."
+      "body": "Vi o relojoeiro saindo pela porta da frente, às 22h, com o cachorro. Ele parecia apressado e não olhou para mim."
     },
     {
       "id": "d8",
       "type": "foto",
       "title": "Escada de serviço",
       "body": "Duas figuras subindo a escada: uma com casaco longo e cabelo preso, outra com uma pasta de couro debaixo do braço.",
-      "caption": "Escada de serviço, 21h50."
+      "caption": "Escada, 21h35.",
+      "photo": {
+        "focus": "i0"
+      }
     },
     {
       "id": "d9",
       "type": "documento",
       "title": "Mensagens recuperadas",
-      "body": "Mensagem do celular de Benjamin: Mando as fotos do lote 14 amanhã. Quem paga é o colecionador de Curitiba, ele aceita o preço da fita."
+      "body": "Mensagem do celular do ex-aprendiz: Mando as fotos do lote 14 amanhã. Quem paga é o colecionador de Curitiba, ele aceita o preço da fita."
     },
     {
       "id": "d10",
@@ -211,14 +253,14 @@
     {
       "id": "d12",
       "type": "depoimento",
-      "title": "Depoimento de Benjamin sobre o lote",
+      "title": "Depoimento do ex-aprendiz sobre o lote",
       "body": "Eu nunca mexi no lote 14. Só fiquei sabendo que existia pelo catálogo, que a Helga me mostrou no café."
     },
     {
       "id": "d13",
       "type": "relatorio",
       "title": "Registro de ligações",
-      "body": "Chamada do celular de Benjamin às 22h10, para um número de Curitiba, com duração de nove minutos."
+      "body": "Chamada do celular do ex-aprendiz às 22h10, para um número de Curitiba, com duração de nove minutos."
     },
     {
       "id": "d14",
@@ -230,368 +272,434 @@
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "A caixa aberta",
+      "when": "Sexta, 22h30",
+      "text": "Na noite de sexta, a faxineira encontrou a restauradora caída entre a bancada e a porta dos fundos. A caixa de música estava aberta ao lado, com a mola principal arrancada.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:40",
+          "when": "Sexta, 21h40",
+          "what": "Um visitante é registrado na portaria."
+        },
+        {
+          "at": "2026-03-13T22:30",
+          "when": "Sexta, 22h30",
+          "what": "A faxineira encontra a restauradora caída."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Estrangulamento com fio metálico",
-          "Queda da escada",
-          "Envenenamento"
-        ],
-        "answer": "Estrangulamento com fio metálico"
-      },
-      "reveal": "As marcas no pescoço são finas e profundas, e não há sinais de luta. Quem fez isso chegou por trás e puxou com força, com as duas mãos, num único movimento."
+      "debate": [
+        "Por que a caixa estava aberta?",
+        "Quem tinha acesso à oficina naquela noite?"
+      ],
+      "reveal": "O laudo aponta marcas de fio de aço no pescoço, e morte entre 21h e 22h30."
     },
     {
       "number": 2,
+      "phase": "cena",
+      "title": "A mola e o fio",
+      "when": "Sexta, 23h00",
+      "text": "A perícia encontrou a caixa de música aberta sobre o pano verde, com a mola principal retirada e deixada de lado. Um estojo de ferramentas estava aberto ao lado.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caída entre a bancada e a porta dos fundos, com as mãos perto do pescoço."
+        },
+        {
+          "label": "Objetos",
+          "text": "Caixa de música aberta, mola principal deixada de lado, estojo de ferramentas aberto."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Oficina com bancadas de madeira, gavetas de desenhos técnicos, relógio de bancada parado, porta dos fundos fechada por dentro."
+        }
+      ],
+      "timeline": [],
       "clues": [
         "d2"
       ],
-      "question": {
-        "text": "O que estava sendo restaurado sobre a bancada?",
-        "options": [
-          "Caixa de música",
-          "Relógio de pêndulo",
-          "Violino"
-        ],
-        "answer": "Caixa de música"
-      },
-      "reveal": "A caixa estava aberta, com a mola principal retirada e deixada de lado. Quem a retirou sabia exatamente o que estava fazendo com o mecanismo."
+      "debate": [
+        "Por que a mola foi retirada?",
+        "Quem sabia que a mola estava fraca?"
+      ],
+      "reveal": "A mola retirada era a principal do lote, e a caixa tinha sido aberta por quem sabia mexer no mecanismo."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "O crachá sem nome",
+      "when": "Sábado, 9h00",
+      "text": "A portaria registrou um visitante com crachá número sete às 21h40, sem nome preenchido. O crachá era antigo, mas ainda estava ativo no sistema do prédio.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:40",
+          "when": "Sexta, 21h40",
+          "what": "Visitante com crachá sete registrado na portaria."
+        }
+      ],
       "clues": [
         "d3"
       ],
-      "question": {
-        "text": "A que horas o crachá número 7 entrou no prédio?",
-        "options": [
-          "21h40",
-          "19h",
-          "23h30"
-        ],
-        "answer": "21h40"
-      },
-      "reveal": "O crachá era de um visitante antigo, que ainda não tinha sido recolhido. Ninguém registrou o nome da pessoa que o usou naquela noite."
+      "debate": [
+        "Quem tinha o crachá antigo?",
+        "Por que o crachá ainda estava ativo?"
+      ],
+      "reveal": "O crachá tinha sido de um visitante que deixou a oficina havia anos."
     },
     {
       "number": 4,
-      "clues": [
-        "d4"
+      "phase": "testemunhas",
+      "title": "Saí às vinte",
+      "when": "Sábado, 11h00",
+      "text": "A assistente disse que saiu da oficina às 20h e que a restauradora estava trabalhando no mecanismo, esperando uma visita para tratar do leilão.",
+      "timeline": [
+        {
+          "at": "2026-03-13T20:00",
+          "when": "Sexta, 20h00",
+          "what": "A assistente sai da oficina."
+        }
       ],
-      "question": {
-        "text": "A que horas Benjamin disse ter saído da oficina?",
-        "options": [
-          "20h30",
-          "21h40",
-          "23h"
-        ],
-        "answer": "20h30"
-      },
-      "reveal": "Benjamin afirma ter saído às 20h30, mas o crachá antigo indicava uma entrada posterior, às 21h40, e a versão dele não explica o horário."
-    },
-    {
-      "number": 5,
       "clues": [
         "d5"
       ],
-      "question": {
-        "text": "A que horas Helga disse ter saído?",
-        "options": [
-          "20h",
-          "21h30",
-          "23h"
-        ],
-        "answer": "20h"
-      },
-      "reveal": "Helga saiu às 20h, e a Esmeralda continuou trabalhando no mecanismo. Ela já esperava uma visita para tratar do leilão naquela noite."
+      "debate": [
+        "Que visita era essa?",
+        "A restauradora disse o nome do visitante?"
+      ],
+      "reveal": "A restauradora não disse quem era a visita, e a assistente nunca perguntou."
+    },
+    {
+      "number": 5,
+      "phase": "interrogatorio",
+      "title": "Devolver as chaves",
+      "when": "Sábado, 14h00",
+      "text": "O ex-aprendiz disse que saiu às 20h30, depois de devolver as chaves para a restauradora, e que passou a noite em casa, sem subir aquela escada há anos.",
+      "timeline": [
+        {
+          "at": "2026-03-13T20:30",
+          "when": "Sexta, 20h30",
+          "what": "Devolução das chaves à restauradora."
+        }
+      ],
+      "clues": [
+        "d4"
+      ],
+      "debate": [
+        "Quem confirma a noite em casa?",
+        "A escada de serviço era usada por quem?"
+      ],
+      "reveal": "A devolução das chaves não foi registrada, e ninguém confirma a noite em casa."
     },
     {
       "number": 6,
-      "clues": [
-        "d6"
+      "phase": "testemunhas",
+      "title": "O relojoeiro na porta",
+      "when": "Sábado, 14h00",
+      "text": "A colecionadora disse que viu um homem saindo pela porta da frente às 22h, com um cachorro, apressado, sem olhar para ela.",
+      "timeline": [
+        {
+          "at": "2026-03-13T22:00",
+          "when": "Sexta, 22h00",
+          "what": "Um homem sai pela porta da frente com um cachorro."
+        }
       ],
-      "question": {
-        "text": "Qual era o lote 14 do leilão?",
-        "options": [
-          "Caixa de música de 1890",
-          "Piano de cauda",
-          "Relógio de pêndulo"
-        ],
-        "answer": "Caixa de música de 1890"
-      },
-      "reveal": "O lote tinha lance de partida de R$ 40 mil, e as fotos não podiam circular antes do leilão. Alguém que tirou fotos antes disso quebrou uma regra clara."
-    },
-    {
-      "number": 7,
       "clues": [
         "d7"
       ],
-      "question": {
-        "text": "Quem Lia viu saindo pela porta da frente às 22h?",
-        "options": [
-          "Franco Queiroz",
-          "Benjamin Fontes",
-          "Marisa Tei"
-        ],
-        "answer": "Franco Queiroz"
-      },
-      "reveal": "Franco estava na rua com o cachorro, como disse. A pressa dele não tem relação com a oficina, mas a porta da frente não era a única saída do prédio."
+      "debate": [
+        "Quem usava cachorro no prédio?",
+        "A pressa tinha motivo?"
+      ],
+      "reveal": "O homem era o relojoeiro do prédio, que passeava com o cachorro à noite."
     },
     {
-      "number": 8,
+      "number": 7,
+      "phase": "rastreamento",
+      "title": "A escada de serviço",
+      "when": "Domingo, 9h00",
+      "text": "A foto da escada de serviço mostra duas figuras subindo às 21h35: uma com casaco longo e cabelo preso, outra com uma pasta de couro debaixo do braço.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:35",
+          "when": "Sexta, 21h35",
+          "what": "Duas figuras sobem a escada de serviço."
+        }
+      ],
       "clues": [
         "d8"
       ],
-      "question": {
-        "text": "Quantas pessoas aparecem na escada de serviço às 21h50?",
-        "options": [
-          "Uma",
-          "Duas",
-          "Nenhuma"
-        ],
-        "answer": "Duas"
-      },
-      "reveal": "Duas figuras subiam a escada de serviço. Uma delas carregava uma pasta de couro, o que não condiz com quem só ia devolver as chaves."
+      "debate": [
+        "Quem usava casaco longo?",
+        "A pasta tinha o quê?"
+      ],
+      "reveal": "A pasta de couro era a usada para guardar os desenhos técnicos da oficina."
+    },
+    {
+      "number": 8,
+      "phase": "laboratorio",
+      "title": "O catálogo da casa",
+      "when": "Domingo, 11h00",
+      "text": "O catálogo da casa de leilões registra o lote 14, com a caixa de música francesa e as fotos proibidas de circular antes da data do leilão.",
+      "timeline": [],
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "Quem tinha acesso às fotos do lote?",
+        "Quem poderia circular com elas?"
+      ],
+      "reveal": "As fotos do lote eram confidenciais, e circularam por fora do catálogo."
     },
     {
       "number": 9,
-      "clues": [
-        "d9"
-      ],
-      "question": {
-        "text": "Para quem Benjamin enviou as fotos do lote 14?",
-        "options": [
-          "Um colecionador rival de Curitiba",
-          "Otávio Prado",
-          "Lia Sampaio"
-        ],
-        "answer": "Um colecionador rival de Curitiba"
-      },
-      "reveal": "A mensagem mostra que as fotos do lote saíram da oficina antes do leilão. Quem as enviou tinha um comprador já combinado."
-    },
-    {
-      "number": 10,
+      "phase": "interrogatorio",
+      "title": "A visita do leilão",
+      "when": "Domingo, 14h00",
+      "text": "O diretor da casa de leilões disse que pediu à restauradora que retirasse o lote, porque a família do antigo dono queria vender em outro lugar, e que ela recusou.",
+      "timeline": [],
       "clues": [
         "d10"
       ],
-      "question": {
-        "text": "O que Otávio pediu a Esmeralda na semana anterior?",
-        "options": [
-          "Que retirasse o lote do leilão",
-          "Que aceitasse um lance",
-          "Que devolvesse o dinheiro"
-        ],
-        "answer": "Que retirasse o lote do leilão"
-      },
-      "reveal": "Otávio queria o lote fora do leilão, o que dava a ele um motivo para pressionar a restauradora. Mas a recusa dela não explica, sozinha, como o fio foi usado."
+      "debate": [
+        "Quem sabia da família do antigo dono?",
+        "Retirar o lote favorecia quem?"
+      ],
+      "reveal": "A família queria vender o lote por fora, e a casa de leilões perderia a comissão."
     },
     {
-      "number": 11,
+      "number": 10,
+      "phase": "interrogatorio",
+      "title": "Desenhos fora do lugar",
+      "when": "Segunda, 9h00",
+      "text": "A faxineira disse que, ao chegar, a gaveta dos desenhos técnicos estava aberta, com um papel fora do lugar, e que a restauradora não deixava nada assim.",
+      "timeline": [],
       "clues": [
         "d11"
       ],
-      "question": {
-        "text": "O que estava fora do lugar na oficina quando Marisa chegou?",
-        "options": [
-          "Uma gaveta de desenhos técnicos",
-          "Uma caixa de ferramentas",
-          "Um vaso de flores"
-        ],
-        "answer": "Uma gaveta de desenhos técnicos"
-      },
-      "reveal": "A gaveta dos desenhos técnicos estava aberta, com um papel fora do lugar. Quem procurava os desenhos do mecanismo sabia onde ficavam guardados."
+      "debate": [
+        "Que papel estava fora do lugar?",
+        "Quem tinha a chave da gaveta?"
+      ],
+      "reveal": "O papel fora do lugar era o desenho do mecanismo do lote 14."
+    },
+    {
+      "number": 11,
+      "phase": "rastreamento",
+      "title": "As mensagens recuperadas",
+      "when": "Segunda, 11h00",
+      "text": "As mensagens recuperadas do celular do ex-aprendiz falam das fotos do lote 14 e de um colecionador de Curitiba que aceitava o preço.",
+      "timeline": [],
+      "clues": [
+        "d9"
+      ],
+      "debate": [
+        "Quem é o colecionador de Curitiba?",
+        "O preço da fita era o quê?"
+      ],
+      "reveal": "A conversa mostra que as fotos do lote seriam vendidas antes do leilão."
     },
     {
       "number": 12,
-      "clues": [
-        "d12"
+      "phase": "rastreamento",
+      "title": "A chamada para Curitiba",
+      "when": "Segunda, 14h00",
+      "text": "O registro de ligações mostra uma chamada do celular do ex-aprendiz às 22h10, para um número de Curitiba, com nove minutos de duração.",
+      "timeline": [
+        {
+          "at": "2026-03-13T22:10",
+          "when": "Sexta, 22h10",
+          "what": "Chamada de nove minutos para Curitiba."
+        }
       ],
-      "question": {
-        "text": "O que Benjamin disse sobre o lote 14?",
-        "options": [
-          "Que nunca mexeu nele",
-          "Que o restaurou sozinho",
-          "Que o vendeu"
-        ],
-        "answer": "Que nunca mexeu nele"
-      },
-      "reveal": "Benjamin diz que só soube do lote pelo catálogo. Essa afirmação é difícil de sustentar, porque as fotos que ele enviou tinham o lote em close."
-    },
-    {
-      "number": 13,
       "clues": [
         "d13"
       ],
-      "question": {
-        "text": "Para onde ligou o celular de Benjamin às 22h10?",
-        "options": [
-          "Curitiba",
-          "Casa da família",
-          "Sala do leilão"
-        ],
-        "answer": "Curitiba"
-      },
-      "reveal": "A ligação durou nove minutos e foi para o mesmo número de Curitiba que aparece nas mensagens. Benjamin estava em contato direto com o comprador naquela noite."
+      "debate": [
+        "Quem atendeu em Curitiba?",
+        "O que foi combinado em nove minutos?"
+      ],
+      "reveal": "A chamada foi feita quando a oficina já estava com a restauradora caída."
+    },
+    {
+      "number": 13,
+      "phase": "interrogatorio",
+      "title": "Nunca mexi no lote",
+      "when": "Terça, 9h00",
+      "text": "O ex-aprendiz disse que nunca mexeu no lote 14 e que só ficou sabendo dele pelo catálogo, que a assistente lhe mostrou no café.",
+      "timeline": [],
+      "clues": [
+        "d12"
+      ],
+      "debate": [
+        "Quem mostrou o catálogo?",
+        "Como ele soube do lote tão cedo?"
+      ],
+      "reveal": "O catálogo circulou na oficina antes da data prevista, e a assistente o mostrou no café."
     },
     {
       "number": 14,
+      "phase": "interrogatorio",
+      "title": "A mola de aço",
+      "when": "Terça, 11h00",
+      "text": "A assistente disse que a mola principal estava fraca quando saiu, e que a restauradora ia trocá-la por uma mola de aço guardada numa gaveta da bancada.",
+      "timeline": [],
       "clues": [
         "d14"
       ],
-      "question": {
-        "text": "O que Esmeralda ia trocar no mecanismo?",
-        "options": [
-          "A mola de aço",
-          "O cilindro de cobre",
-          "A tampa de madeira"
-        ],
-        "answer": "A mola de aço"
-      },
-      "reveal": "A mola de aço estava guardada numa gaveta da bancada. Quem conhecia a oficina sabia onde encontrá-la, e o fio usado no ataque veio dessa mesma peça."
+      "debate": [
+        "A mola de aço ainda estava na gaveta?",
+        "Quem sabia onde ela estava?"
+      ],
+      "reveal": "A mola de aço não estava na gaveta, e o fio usado no crime era do mesmo tipo."
     },
     {
       "number": 15,
+      "phase": "reviravolta",
+      "title": "O lote e a visita",
+      "when": "Terça, 14h00",
+      "text": "A casa de leilões confirma a visita marcada para aquela noite, e a lista de quem sabia do lote 14 antes da data.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha a chave da oficina?",
-        "options": [
-          "Esmeralda, Helga e Benjamin",
-          "Só Esmeralda",
-          "Otávio Prado"
-        ],
-        "answer": "Esmeralda, Helga e Benjamin"
-      },
-      "reveal": "Três pessoas tinham cópia da chave da oficina. Benjamin ainda guardava a sua, do tempo de aprendiz, e devolveu só a do porteiro."
+      "debate": [
+        "Quem sabia do lote antes do leilão?",
+        "A visita era de quem?"
+      ],
+      "reveal": "Poucas pessoas sabiam do lote antes da data, e a visita não estava na agenda da casa."
     },
     {
       "number": 16,
+      "phase": "reviravolta",
+      "title": "O crachá ativo",
+      "when": "Quarta, 9h00",
+      "text": "O sistema do prédio é checado para saber por que um crachá antigo ainda estava ativo, e quem tinha acesso a ele.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o lance mais alto recebido pelo lote 14?",
-        "options": [
-          "R$ 180 mil",
-          "R$ 40 mil",
-          "R$ 9 mil"
-        ],
-        "answer": "R$ 180 mil"
-      },
-      "reveal": "O lance mais alto veio de um colecionador anônimo, e a diferença entre o preço de partida e o lance mostra quanto valia a informação antecipada."
+      "debate": [
+        "Quem tinha o crachá antigo?",
+        "Quem deixou o crachá ativo?"
+      ],
+      "reveal": "O crachá antigo tinha sido de quem trabalhou na oficina, e nunca foi recolhido."
     },
     {
       "number": 17,
+      "phase": "reviravolta",
+      "title": "A chave antiga",
+      "when": "Quarta, 11h00",
+      "text": "A chave antiga da porta da escada de serviço é conferida com o registro de chaves do prédio.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem já tinha trabalhado com Esmeralda antes?",
-        "options": [
-          "Benjamin Fontes",
-          "Lia Sampaio",
-          "Eduardo Lemos"
-        ],
-        "answer": "Benjamin Fontes"
-      },
-      "reveal": "Benjamin foi aprendiz da restauradora por cinco anos e conhecia cada gaveta da oficina, inclusive a que guardava a mola de aço."
+      "debate": [
+        "Quem ainda tinha a chave antiga?",
+        "A chave abria a porta dos fundos?"
+      ],
+      "reveal": "A chave antiga abria a porta dos fundos, e não tinha sido devolvida pelo ex-aprendiz."
     },
     {
       "number": 18,
+      "phase": "reconstituicao",
+      "title": "A escada às 21h35",
+      "when": "Quarta, 14h00",
+      "text": "A reconstituição sobe a escada de serviço com a chave antiga e o crachá, e mede o tempo de cada etapa.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem copiou o desenho técnico do mecanismo antes do leilão?",
-        "options": [
-          "Benjamin Fontes",
-          "Franco Queiroz",
-          "Marisa Tei"
-        ],
-        "answer": "Benjamin Fontes"
-      },
-      "reveal": "Os desenhos técnicos estavam na gaveta aberta, e a cópia encontrada no celular de Benjamin tinha as mesmas medidas da caixa."
+      "debate": [
+        "Quanto tempo leva a subida?",
+        "Quem sabia do caminho?"
+      ],
+      "reveal": "O caminho leva quatro minutos, e a porta dos fundos fica fora da vista da portaria."
     },
     {
       "number": 19,
+      "phase": "reconstituicao",
+      "title": "A bancada com a caixa",
+      "when": "Quinta, 9h00",
+      "text": "A reconstituição refaz a bancada, com a caixa de música aberta e a mola retirada, no horário provável do crime.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem ganharia com a retirada do lote do leilão?",
-        "options": [
-          "Otávio Prado",
-          "Lia Sampaio",
-          "Helga Ramos"
-        ],
-        "answer": "Otávio Prado"
-      },
-      "reveal": "Otávio tinha interesse em tirar o lote do leilão, mas ele já estava no centro da cidade e não tinha como chegar à oficina depois das dez."
+      "debate": [
+        "Quem sabia abrir a caixa?",
+        "O fio era de onde?"
+      ],
+      "reveal": "A caixa só foi aberta por quem sabia do mecanismo, e o fio era de uma gaveta da bancada."
     },
     {
       "number": 20,
+      "phase": "reconstituicao",
+      "title": "A gaveta dos desenhos",
+      "when": "Quinta, 11h00",
+      "text": "A reconstituição mostra a gaveta dos desenhos técnicos, o papel fora do lugar e quem mexeu nela.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha uma mola de aço reserva em casa?",
-        "options": [
-          "Benjamin Fontes",
-          "Helga Ramos",
-          "Eduardo Lemos"
-        ],
-        "answer": "Benjamin Fontes"
-      },
-      "reveal": "Benjamin guardava uma mola de aço reserva em casa, herdada de Esmeralda. Ela foi usada para tentar reproduzir o mecanismo do lote."
+      "debate": [
+        "Quem procurava o desenho?",
+        "O desenho era do lote?"
+      ],
+      "reveal": "O desenho do lote 14 foi copiado por quem tinha acesso à gaveta."
     },
     {
       "number": 21,
+      "phase": "reconstituicao",
+      "title": "O cachorro e a rua",
+      "when": "Quinta, 14h00",
+      "text": "A reconstituição refaz a saída pela porta da frente às 22h, com o cachorro e o caminho até a rua.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos anos tinha a caixa de música?",
-        "options": [
-          "Cento e trinta anos",
-          "Cinquenta anos",
-          "Duzentos anos"
-        ],
-        "answer": "Cento e trinta anos"
-      },
-      "reveal": "A caixa tinha mais de cento e trinta anos, e a pintura original estava intacta."
+      "debate": [
+        "Quem saiu pela porta da frente?",
+        "Quem voltou pela escada?"
+      ],
+      "reveal": "Quem saiu pela porta da frente às 22h não era quem subiu a escada."
     },
     {
       "number": 22,
+      "phase": "reconstituicao",
+      "title": "A ligação às 22h10",
+      "when": "Sexta, 9h00",
+      "text": "A reconstituição mostra a chamada de nove minutos às 22h10, do alto da escada de serviço.",
+      "timeline": [
+        {
+          "at": "2026-03-13T22:10",
+          "when": "Sexta, 22h10",
+          "what": "Chamada feita da escada de serviço."
+        }
+      ],
       "clues": [],
-      "question": {
-        "text": "Quantas gavetas tinha a bancada principal?",
-        "options": [
-          "Doze",
-          "Quatro",
-          "Vinte"
-        ],
-        "answer": "Doze"
-      },
-      "reveal": "As doze gavetas guardavam desenhos, peças e ferramentas."
+      "debate": [
+        "De onde a chamada foi feita?",
+        "Quem estava na escada às 22h10?"
+      ],
+      "reveal": "A chamada foi feita de dentro da oficina, no mesmo horário do golpe."
     },
     {
       "number": 23,
+      "phase": "reconstituicao",
+      "title": "O fio de aço",
+      "when": "Sexta, 11h00",
+      "text": "A reconstituição mostra o fio de aço da mola, as marcas no pescoço e o ângulo do golpe.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos prospectos do lote circularam?",
-        "options": [
-          "Dois",
-          "Cinco",
-          "Nenhum"
-        ],
-        "answer": "Dois"
-      },
-      "reveal": "Dois prospectos circularam, um oficial e outro com fotos internas."
+      "debate": [
+        "O fio veio da mola?",
+        "De quem era a mão que segurou o fio?"
+      ],
+      "reveal": "O fio era da mola de aço, e as marcas indicam que foi usado por trás."
     },
     {
       "number": 24,
+      "phase": "reconstituicao",
+      "title": "A oficina fechada",
+      "when": "Sexta, 14h00",
+      "text": "A reconstituição fecha o caso com a oficina, a escada, a chave antiga, o crachá e a chamada para Curitiba em um único quadro.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Espionagem de leilão",
-          "Dívida de aluguel",
-          "Ciúme pessoal",
-          "Herança disputada"
-        ],
-        "answer": "Espionagem de leilão"
-      },
-      "reveal": "Benjamin entrou na oficina pela escada de serviço, com a chave antiga e uma pasta de desenhos. Esmeralda percebeu que ele copiava o lote para um comprador de Curitiba. Ao confrontá-lo, ele a estrangulou com o fio da mola de aço e levou as fotos."
+      "debate": [
+        "Qual é a sequência da noite?",
+        "Quem tinha as cinco coisas juntas?"
+      ],
+      "reveal": "O caso se fecha na oficina, na chave antiga e no fio da mola de aço."
     }
   ],
   "options": {
@@ -604,23 +712,18 @@
     "weapons": [
       "Mola de aço",
       "Chave de relojoeiro",
-      "Pinça de latão"
+      "Pinça de latão",
+      "Fio de aço"
     ],
     "locations": [
       "Oficina de restauro",
       "Sala do leilão",
-      "Depósito do prédio"
+      "Depósito do prédio",
+      "Escada de serviço"
     ]
   },
   "killer": {
-    "deathText": "Você entrou pela escada de serviço com a chave antiga. A caixa de música tocou uma única nota quando você encostou na bancada."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você subiu a escada de serviço com a chave antiga na mão. A oficina estava escura, e a caixa de música aberta ainda tocava uma nota baixa."
   },
   "solution": {
     "culprit": "s1",
@@ -628,5 +731,17 @@
     "weapon": "Mola de aço",
     "location": "Oficina de restauro",
     "explanation": "Benjamin Fontes entrou na oficina pela escada de serviço com sua chave antiga, às 21h40, usando o crachá de visitante que nunca foi recolhido. Ele copiava os desenhos do lote 14 para um colecionador de Curitiba. Esmeralda o flagrou, houve discussão, e ele a estrangulou com o fio da mola de aço que ela tinha separado para a troca. Depois, pegou as fotos e a cópia dos desenhos e saiu sem ser visto."
+  },
+  "closing": {
+    "debate": [
+      "Quem ainda tinha a chave antiga da escada de serviço?",
+      "Quem sabia do lote 14 antes da data do leilão?"
+    ],
+    "recap": [
+      "Um crachá de visitante antigo foi registrado às 21h40, sem nome.",
+      "Uma ligação de nove minutos para Curitiba foi feita às 22h10.",
+      "As fotos do lote 14 não podiam circular antes do leilão.",
+      "Duas figuras subiram a escada de serviço às 21h35."
+    ]
   }
 }

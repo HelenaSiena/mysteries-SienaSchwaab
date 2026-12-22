@@ -1,9 +1,14 @@
 {
   "id": "heavy-hard-009",
-  "schema": 4,
+  "schema": 5,
   "level": "heavy-hard",
   "title": "Cruzeiro do Atlântico",
-  "synopsis": "No meio de uma travessia com tempestade, o dono da companhia marítima foi encontrado morto no deck de popa, a dois dias do porto.",
+  "synopsis": "O dono da companhia de um navio de cruzeiro foi encontrado morto no deck de popa, na madrugada em que ameaçava denunciar uma fraude no seguro da embarcação.",
+  "victim": {
+    "name": "Rolando Fialho",
+    "age": 66,
+    "role": "Dono da companhia que opera o navio Atlântico Sul"
+  },
   "intro": {
     "text": "Rolando Fialho tem 66 anos e é dono da companhia que opera o navio de cruzeiro Atlântico Sul. Ele herdou a empresa do pai, expandiu as rotas para o Nordeste e fez fama por ser exigente com manutenção e segurança. Nos últimos anos, tornou-se também um dos principais nomes do setor de turismo marítimo, presença constante em feiras e entrevistas.\n\nA viagem desta semana levava quatrocentos passageiros de Salvador para Santos, com paradas programadas e uma previsão de tempo instável. Durante a madrugada, o navio enfrentou ondas altas e teve que mudar de rota, o que gerou mensagens tensas entre a ponte de comando e a sede da companhia em São Paulo.\n\nNa manhã seguinte, a tripulação encontrou Rolando caído no deck de popa, junto ao guincho de amarração. Havia um cabo de amarração enrolado no equipamento, sangue no parapeito e uma garrafa de uísque vazia. Em uma das mãos, ele ainda segurava um papel dobrado, que a médica de bordo tentou não amassar.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 3.2,
           "w": 2.4,
           "h": 1.4,
-          "label": "sangue no parapeito"
+          "label": "sangue no parapeito",
+          "id": "i0"
         },
         {
           "type": "body",
@@ -27,7 +33,8 @@
           "y": 2.8,
           "w": 2.4,
           "h": 1.2,
-          "label": "armador"
+          "label": "armador",
+          "id": "i1"
         },
         {
           "type": "box",
@@ -35,7 +42,8 @@
           "y": 0.3,
           "w": 2.2,
           "h": 1.6,
-          "label": "guincho de amarração"
+          "label": "guincho de amarração",
+          "id": "i2"
         },
         {
           "type": "marker",
@@ -43,7 +51,8 @@
           "y": 2.4,
           "w": 1,
           "h": 1,
-          "label": "cabo de amarração"
+          "label": "cabo de amarração",
+          "id": "i3"
         },
         {
           "type": "bottle",
@@ -51,7 +60,8 @@
           "y": 0.6,
           "w": 0.6,
           "h": 1.2,
-          "label": "garrafa de uísque"
+          "label": "garrafa de uísque",
+          "id": "i4"
         },
         {
           "type": "chair",
@@ -59,7 +69,8 @@
           "y": 3.5,
           "w": 1,
           "h": 1,
-          "label": "cadeira de convés"
+          "label": "cadeira de convés",
+          "id": "i5"
         },
         {
           "type": "footprints",
@@ -73,7 +84,8 @@
               3.6
             ]
           ],
-          "label": "pegadas"
+          "label": "pegadas",
+          "id": "i6"
         },
         {
           "type": "lamp",
@@ -81,14 +93,16 @@
           "y": 0.3,
           "w": 1,
           "h": 1,
-          "label": "luz de popa"
+          "label": "luz de popa",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "left",
           "y": 3,
           "w": 1.4,
-          "label": "porta da cabine do comandante"
+          "label": "porta da cabine do comandante",
+          "id": "i8"
         }
       ]
     }
@@ -97,44 +111,65 @@
     {
       "id": "s1",
       "name": "Comandante Flávio Ortiz",
+      "age": 55,
       "role": "Comandante do navio",
-      "alibi": "Diz que esteve na ponte até as 2h, cuidando da rota, e depois foi dormir na cabine de comando."
+      "bio": "Comanda o navio há oito anos e assinou a apólice de seguro como representante de bordo.",
+      "alibi": "Diz que esteve na ponte até as 2h, cuidando da rota por causa da tempestade, e depois foi dormir.",
+      "truth": "Planejava afundar o navio para receber a apólice de R$ 90 milhões e desviou R$ 2,3 milhões para uma consultoria ligada a ele. Na madrugada, discutiu com o armador no deck de popa e o atingiu com o cabo de amarração."
     },
     {
       "id": "s2",
       "name": "Doutora Bernadete Luz",
+      "age": 47,
       "role": "Médica de bordo",
-      "alibi": "Diz que dormiu na enfermaria, que fica no mesmo convés, e só foi chamada às 6h."
+      "bio": "Atende os passageiros e a tripulação durante toda a viagem.",
+      "alibi": "Diz que estava no consultório de bordo, atendendo um passageiro, até as 3h.",
+      "truth": "Foi chamada às 6h e viu o corpo frio. Reparou na marca de cabo na mão e no papel de seguro dobrado."
     },
     {
       "id": "s3",
       "name": "Pedro Holanda",
+      "age": 39,
       "role": "Imediato do navio",
-      "alibi": "Diz que fez o turno da madrugada na ponte, com o comandante, até a troca de rota."
+      "bio": "Cuida da escala de turno e do diário de bordo com o comandante.",
+      "alibi": "Diz que estava no turno da ponte até as 0h, depois foi para a cabine.",
+      "truth": "O comandante pediu que ele registrasse a tempestade como mais forte do que foi. Ele disse que não ia mentir no diário."
     },
     {
       "id": "s4",
       "name": "Sueli Cardoso",
+      "age": 43,
       "role": "Camareira-chefe",
-      "alibi": "Diz que estava nos corredores de serviço até meia-noite e depois foi para o alojamento."
+      "bio": "Cuida das cabines e dos corredores de passageiros durante a viagem.",
+      "alibi": "Diz que estava na lavanderia do navio até as 23h30.",
+      "truth": "Ouviu o armador dizer, na sexta, que ia ver os papéis do seguro com o comandante na ponte e que ia denunciar em Santos."
     },
     {
       "id": "s5",
       "name": "Leopoldo Ventura",
+      "age": 51,
       "role": "Chef do restaurante",
-      "alibi": "Diz que levou uma garrafa de vinho ao deck às 23h e voltou direto para a cozinha."
+      "bio": "Cozinha para os passageiros e leva o vinho para o deck de popa à noite.",
+      "alibi": "Diz que levou o vinho para o deck às 23h e voltou para a cozinha.",
+      "truth": "Viu o armador conversando com alguém perto do guincho, às 23h, mas não viu quem era."
     },
     {
       "id": "s6",
       "name": "Miriam Quaresma",
+      "age": 58,
       "role": "Passageira, viúva de um sócio da companhia",
-      "alibi": "Diz que estava na sua cabine, dormindo, e não ouviu nada durante a tempestade."
+      "bio": "Viaja com o grupo de cruzeiro e conhece bem a história da companhia.",
+      "alibi": "Diz que estava na cabine, dormindo, desde as 22h.",
+      "truth": "Ouviu um barulho de correia e ferro na popa, por volta de meia-noite e meia, e achou que fosse vento."
     },
     {
       "id": "s7",
       "name": "Artur Feitosa",
+      "age": 46,
       "role": "Engenheiro chefe de máquinas",
-      "alibi": "Diz que passou a noite na casa de máquinas, controlando as bombas de porão."
+      "bio": "Cuida dos motores e do painel do casco, com acesso ao alarme de infiltração.",
+      "alibi": "Diz que estava na casa de máquinas, verificando os motores, até as 2h.",
+      "truth": "O comandante mandou desligar o alarme do casco durante a viagem, dizendo que era falso alarme. O painel mostrava infiltração."
     }
   ],
   "dossier": [
@@ -149,7 +184,10 @@
       "type": "foto",
       "title": "Deck de popa",
       "body": "Cabo de amarração enrolado no guincho, manchas de sangue no parapeito e uma garrafa de uísque vazia.",
-      "caption": "Deck de popa, 6h."
+      "caption": "Deck de popa, 6h.",
+      "photo": {
+        "focus": "i3"
+      }
     },
     {
       "id": "d3",
@@ -173,7 +211,7 @@
       "id": "d6",
       "type": "relatorio",
       "title": "Apólice de seguro",
-      "body": "Cobertura de R$ 90 milhões em caso de naufrágio, renovada em setembro, assinada por Rolando e pelo comandante como representante de bordo."
+      "body": "Cobertura de R$ 90 milhões em caso de naufrágio, renovada em setembro, assinada pelo armador e pelo comandante como representante de bordo."
     },
     {
       "id": "d7",
@@ -222,387 +260,452 @@
       "type": "depoimento",
       "title": "Depoimento de Bernadete sobre o corpo",
       "body": "Havia uma marca de cabo na mão direita de Rolando, e ele segurava um papel de seguro dobrado, com o nome do comandante no alto."
+    },
+    {
+      "id": "d15",
+      "type": "foto",
+      "title": "Garrafa no parapeito",
+      "body": "Garrafa de uísque vazia encostada no parapeito, com a rolha ainda no gargalo.",
+      "caption": "Parapeito, 6h10.",
+      "photo": {
+        "focus": "i4"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "O deck de popa",
+      "when": "Sábado, 6h00",
+      "text": "Na manhã seguinte à tempestade, a tripulação encontrou o armador caído no deck de popa, junto ao guincho de amarração, com sangue no parapeito. Em uma das mãos, ele segurava um papel dobrado.",
+      "timeline": [
+        {
+          "at": "2026-03-14T00:45",
+          "when": "Sábado, 0h45",
+          "what": "Mudança manual de rumo registrada na ponte."
+        },
+        {
+          "at": "2026-03-14T06:00",
+          "when": "Sábado, 6h00",
+          "what": "A tripulação encontra o armador caído."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Traumatismo por cabo de amarração",
-          "Queda do convés",
-          "Afogamento"
-        ],
-        "answer": "Traumatismo por cabo de amarração"
-      },
-      "reveal": "A pancada atingiu a nuca, e as marcas combinam com a cabeça de ferro de um cabo de amarração. Não há sinais de luta, o que sugere que ele estava de costas."
+      "debate": [
+        "Por que o papel estava na mão do armador?",
+        "Quem estava no deck de popa de madrugada?"
+      ],
+      "reveal": "O laudo aponta traumatismo na nuca, compatível com cabo de amarração, e morte entre 1h e 2h30."
     },
     {
       "number": 2,
-      "clues": [
-        "d2"
+      "phase": "cena",
+      "title": "O cabo e a garrafa",
+      "when": "Sábado, 7h00",
+      "text": "A perícia encontrou o cabo de amarração enrolado no guincho, manchas de sangue no parapeito e uma garrafa de uísque vazia, com a rolha ainda no gargalo.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de frente para o guincho, com uma das mãos fechada sobre um papel de seguro."
+        },
+        {
+          "label": "Objetos",
+          "text": "Cabo de amarração no guincho, garrafa de uísque vazia no parapeito, manchas de sangue."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Deck de popa molhado, luz de popa acesa, cadeira de convés virada, porta da cabine do comandante fechada."
+        }
       ],
-      "question": {
-        "text": "O que estava no parapeito do deck?",
-        "options": [
-          "Manchas de sangue",
-          "Uma corda de salvamento",
-          "Um recibo de seguro"
-        ],
-        "answer": "Manchas de sangue"
-      },
-      "reveal": "As manchas no parapeito mostram que a vítima foi empurrada contra a amurada depois do golpe. A garrafa de uísque ao lado mostra que havia mais de uma pessoa no deck."
+      "timeline": [],
+      "clues": [
+        "d2",
+        "d15"
+      ],
+      "debate": [
+        "Quem bebia uísque no deck?",
+        "A garrafa foi deixada de propósito?"
+      ],
+      "reveal": "A garrafa tinha a rolha no gargalo, e as manchas de sangue estavam perto dela."
     },
     {
       "number": 3,
+      "phase": "rastreamento",
+      "title": "O rumo mudado à meia-noite",
+      "when": "Sábado, 9h00",
+      "text": "O diário de bordo registra uma mudança manual de rumo, às 0h45, por ordem do comandante, sem aviso ao imediato no turno.",
+      "timeline": [
+        {
+          "at": "2026-03-14T00:45",
+          "when": "Sábado, 0h45",
+          "what": "Mudança manual de rumo por ordem do comandante."
+        }
+      ],
       "clues": [
         "d3"
       ],
-      "question": {
-        "text": "A que horas foi registrada a mudança manual de rumo?",
-        "options": [
-          "0h45",
-          "6h",
-          "3h10"
-        ],
-        "answer": "0h45"
-      },
-      "reveal": "A mudança de rumo foi dada por ordem do comandante, sem aviso ao imediato. Quem deu a ordem tinha acesso total à ponte naquela madrugada."
+      "debate": [
+        "Por que mudar o rumo sem aviso?",
+        "Quem estava no turno?"
+      ],
+      "reveal": "A mudança de rumo não teve aviso ao imediato, e foi ordenada pelo comandante."
     },
     {
       "number": 4,
+      "phase": "interrogatorio",
+      "title": "Não desci ao deck",
+      "when": "Sábado, 11h00",
+      "text": "O comandante disse que esteve na ponte até as 2h, cuidando da rota por causa da tempestade, e que depois foi dormir, cansado, sem descer ao deck.",
+      "timeline": [],
       "clues": [
         "d4"
       ],
-      "question": {
-        "text": "Até que horas o comandante disse ter ficado na ponte?",
-        "options": [
-          "2h",
-          "0h",
-          "6h"
-        ],
-        "answer": "2h"
-      },
-      "reveal": "O comandante diz que saiu da ponte às 2h. Mas a mudança de rumo do diário já tinha sido feita à meia-noite e quarenta e cinco."
+      "debate": [
+        "Quem confirma a noite do comandante?",
+        "A ponte tinha registro de quem esteve lá?"
+      ],
+      "reveal": "Não há registro de quem estava na ponte depois das 2h."
     },
     {
       "number": 5,
+      "phase": "testemunhas",
+      "title": "O golpe por trás",
+      "when": "Sábado, 14h00",
+      "text": "A médica de bordo disse que foi chamada às 6h e que o corpo estava frio, e que a pancada parecia ter sido dada por alguém atrás dele, na nuca.",
+      "timeline": [
+        {
+          "at": "2026-03-14T06:00",
+          "when": "Sábado, 6h00",
+          "what": "A médica é chamada ao deck."
+        }
+      ],
       "clues": [
         "d5"
       ],
-      "question": {
-        "text": "Por onde o golpe foi dado?",
-        "options": [
-          "Pela nuca",
-          "Pela frente",
-          "Pelo peito"
-        ],
-        "answer": "Pela nuca"
-      },
-      "reveal": "O golpe foi dado por trás. A médica diz que a pessoa estava atrás da vítima, o que descarta uma queda acidental no convés."
+      "debate": [
+        "Quem estava atrás do armador?",
+        "O golpe foi dado de frente ou por trás?"
+      ],
+      "reveal": "O golpe por trás indica que o agressor foi recebido com confiança pelo armador."
     },
     {
       "number": 6,
-      "clues": [
-        "d6"
+      "phase": "testemunhas",
+      "title": "O vinho e a conversa",
+      "when": "Sábado, 16h00",
+      "text": "O chef disse que levou o vinho para o deck às 23h e que o armador conversava com alguém perto do guincho, sem que ele visse quem era.",
+      "timeline": [
+        {
+          "at": "2026-03-13T23:00",
+          "when": "Sexta, 23h00",
+          "what": "O armador conversa com alguém perto do guincho."
+        }
       ],
-      "question": {
-        "text": "Quanto valia a cobertura de naufrágio do navio?",
-        "options": [
-          "R$ 90 milhões",
-          "R$ 9 milhões",
-          "R$ 900 mil"
-        ],
-        "answer": "R$ 90 milhões"
-      },
-      "reveal": "A apólice foi renovada em setembro e tinha o comandante como representante de bordo. Ele tinha interesse direto no valor da cobertura."
-    },
-    {
-      "number": 7,
-      "clues": [
-        "d7"
-      ],
-      "question": {
-        "text": "O que o comandante pediu ao imediato?",
-        "options": [
-          "Registrar a tempestade como mais forte",
-          "Trocar o diário de bordo",
-          "Esconder a carga"
-        ],
-        "answer": "Registrar a tempestade como mais forte"
-      },
-      "reveal": "Pedro se recusou a mentir no diário. Um registro de tempestade maior justificaria um naufrágio, e isso é exatamente o que a apólice cobre."
-    },
-    {
-      "number": 8,
-      "clues": [
-        "d8"
-      ],
-      "question": {
-        "text": "Onde Rolando disse que conversaria com o comandante?",
-        "options": [
-          "Na ponte",
-          "No restaurante",
-          "Na cabine da popa"
-        ],
-        "answer": "Na ponte"
-      },
-      "reveal": "Rolando disse que iria ver os papéis do seguro com o comandante na ponte. A conversa, porém, não aconteceu lá, e sim no deck."
-    },
-    {
-      "number": 9,
-      "clues": [
-        "d9"
-      ],
-      "question": {
-        "text": "Em qual porto Rolando disse que denunciaria a fraude?",
-        "options": [
-          "Santos",
-          "Vitória",
-          "Rio Grande"
-        ],
-        "answer": "Santos"
-      },
-      "reveal": "A mensagem de rádio foi enviada às onze da noite. Rolando já tinha decidido denunciar a fraude antes de chegar ao destino."
-    },
-    {
-      "number": 10,
       "clues": [
         "d10"
       ],
-      "question": {
-        "text": "Que horas Leopoldo levou vinho ao deck?",
-        "options": [
-          "23h",
-          "1h",
-          "20h"
-        ],
-        "answer": "23h"
-      },
-      "reveal": "Leopoldo viu Rolando conversando com alguém perto do guincho, mas não viu quem era. A pessoa estava de costas para a porta do deck."
+      "debate": [
+        "Quem estava conversando com o armador?",
+        "A conversa era sobre o quê?"
+      ],
+      "reveal": "A conversa era sobre o seguro, e o armador saiu do deck depois da conversa."
+    },
+    {
+      "number": 7,
+      "phase": "laboratorio",
+      "title": "A apólice de R$ 90 milhões",
+      "when": "Domingo, 9h00",
+      "text": "A apólice de seguro cobre R$ 90 milhões em caso de naufrágio, renovada em setembro, com assinatura do armador e do comandante como representante de bordo.",
+      "timeline": [],
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "Quem ganharia com o naufrágio?",
+        "Por que o comandante assinou como representante?"
+      ],
+      "reveal": "A apólice pagaria R$ 90 milhões se o navio afundasse, e o comandante tinha assinatura como representante."
+    },
+    {
+      "number": 8,
+      "phase": "interrogatorio",
+      "title": "Ver os papéis na ponte",
+      "when": "Domingo, 11h00",
+      "text": "A camareira-chefe disse que ouviu o armador dizer, na sexta, que ia ver os papéis do seguro com o comandante na ponte e que ia denunciar tudo em Santos.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "O que havia nos papéis?",
+        "Quem ouviu a conversa?"
+      ],
+      "reveal": "O armador ia denunciar a fraude do seguro, e a camareira ouviu a conversa."
+    },
+    {
+      "number": 9,
+      "phase": "rastreamento",
+      "title": "A mensagem de rádio",
+      "when": "Domingo, 14h00",
+      "text": "A mensagem de rádio da companhia, enviada às 23h, diz que o armador não aceitava a fraude do seguro e que ia denunciar em Santos.",
+      "timeline": [
+        {
+          "at": "2026-03-13T23:00",
+          "when": "Sexta, 23h00",
+          "what": "Mensagem de rádio do armador sobre a fraude."
+        }
+      ],
+      "clues": [
+        "d9"
+      ],
+      "debate": [
+        "Quem recebeu a mensagem?",
+        "A fraude era de quem?"
+      ],
+      "reveal": "A mensagem foi lida pela ponte, e a fraude envolvia quem controlava o navio."
+    },
+    {
+      "number": 10,
+      "phase": "interrogatorio",
+      "title": "O registro de tempestade",
+      "when": "Segunda, 9h00",
+      "text": "O imediato disse que o comandante pediu que ele registrasse a tempestade como mais forte do que foi, e que ele disse que não ia mentir no diário de bordo.",
+      "timeline": [],
+      "clues": [
+        "d7"
+      ],
+      "debate": [
+        "Por que exagerar a tempestade?",
+        "O exagero servia para quê?"
+      ],
+      "reveal": "Exagerar a tempestade justificava a mudança de rumo e os danos ao casco."
     },
     {
       "number": 11,
+      "phase": "testemunhas",
+      "title": "Barulho de correia",
+      "when": "Segunda, 11h00",
+      "text": "A passageira disse que ouviu um barulho de correia e ferro na popa, por volta de meia-noite e meia, e achou que fosse o vento batendo nas amarras.",
+      "timeline": [
+        {
+          "at": "2026-03-14T00:30",
+          "when": "Sábado, 0h30",
+          "what": "Barulho de correia e ferro na popa."
+        }
+      ],
       "clues": [
         "d11"
       ],
-      "question": {
-        "text": "Que barulho Miriam ouviu na popa?",
-        "options": [
-          "De correia e ferro",
-          "De vidro quebrando",
-          "De música alta"
-        ],
-        "answer": "De correia e ferro"
-      },
-      "reveal": "O barulho de correia e ferro veio do guincho de amarração, por volta de meia-noite e meia, enquanto o vento ainda estava forte."
+      "debate": [
+        "O barulho foi do guincho?",
+        "Quem estava no guincho?"
+      ],
+      "reveal": "O barulho era do guincho sendo usado com o cabo de amarração."
     },
     {
       "number": 12,
+      "phase": "interrogatorio",
+      "title": "O alarme do casco",
+      "when": "Segunda, 14h00",
+      "text": "O engenheiro de máquinas disse que o comandante mandou desligar o alarme do casco durante a viagem, dizendo que era falso alarme, mas o painel mostrava infiltração.",
+      "timeline": [],
       "clues": [
         "d12"
       ],
-      "question": {
-        "text": "O que o comandante mandou fazer com o alarme do casco?",
-        "options": [
-          "Desligar",
-          "Trocar a bateria",
-          "Testar"
-        ],
-        "answer": "Desligar"
-      },
-      "reveal": "O painel mostrava infiltração, e o alarme foi desligado por ordem do comandante. Quem desligou o alarme não quis que a água fosse notada."
+      "debate": [
+        "O alarme era falso?",
+        "Por que desligá-lo?"
+      ],
+      "reveal": "O painel mostrava infiltração real, e o alarme foi desligado a mando do comandante."
     },
     {
       "number": 13,
+      "phase": "laboratorio",
+      "title": "A consultoria ligada ao comandante",
+      "when": "Terça, 9h00",
+      "text": "O registro de transferências mostra R$ 2,3 milhões saindo da conta da companhia para uma consultoria ligada ao comandante, duas semanas antes da viagem.",
+      "timeline": [],
       "clues": [
         "d13"
       ],
-      "question": {
-        "text": "Para que tipo de empresa foi feita a transferência de R$ 2,3 milhões?",
-        "options": [
-          "Consultoria ligada ao comandante",
-          "Estaleiro",
-          "Seguradora"
-        ],
-        "answer": "Consultoria ligada ao comandante"
-      },
-      "reveal": "A transferência saiu da conta da companhia para uma empresa ligada ao comandante, duas semanas antes da viagem. O dinheiro era a parte visível de uma fraude maior."
+      "debate": [
+        "Quem assinou a transferência?",
+        "A consultoria era de quem?"
+      ],
+      "reveal": "A consultoria era de um parente do comandante, e o dinheiro saiu antes da viagem."
     },
     {
       "number": 14,
+      "phase": "interrogatorio",
+      "title": "A marca na mão",
+      "when": "Terça, 11h00",
+      "text": "A médica de bordo disse que havia uma marca de cabo na mão direita do armador, e que ele segurava um papel de seguro dobrado com o nome do comandante no alto.",
+      "timeline": [],
       "clues": [
         "d14"
       ],
-      "question": {
-        "text": "O que Rolando segurava na mão?",
-        "options": [
-          "Um papel de seguro dobrado",
-          "Uma chave de cabine",
-          "Um copo de vinho"
-        ],
-        "answer": "Um papel de seguro dobrado"
-      },
-      "reveal": "Rolando segurava um papel do seguro com o nome do comandante no alto. A marca de cabo na mão mostra que ele lutou para se soltar antes de cair."
+      "debate": [
+        "O nome no papel era de quem?",
+        "A marca de cabo veio do guincho?"
+      ],
+      "reveal": "O papel tinha o nome do comandante, e a marca de cabo era do guincho do deck."
     },
     {
       "number": 15,
+      "phase": "reviravolta",
+      "title": "O navio e a apólice",
+      "when": "Terça, 14h00",
+      "text": "A companhia reúne a apólice, a viagem e as transferências, para mostrar o que o naufrágio renderia.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha a chave do guincho do deck?",
-        "options": [
-          "Comandante Flávio Ortiz",
-          "Leopoldo Ventura",
-          "Sueli Cardoso"
-        ],
-        "answer": "Comandante Flávio Ortiz"
-      },
-      "reveal": "A chave do guincho ficava com a ponte de comando. Só o comandante e o imediato podiam liberá-la, e a ordem ficava registrada no diário."
+      "debate": [
+        "Quanto o naufrágio renderia?",
+        "Quem tinha esse benefício?"
+      ],
+      "reveal": "O naufrágio renderia R$ 90 milhões, e o comandante tinha o controle da viagem."
     },
     {
       "number": 16,
+      "phase": "reviravolta",
+      "title": "A ponte sem aviso",
+      "when": "Quarta, 9h00",
+      "text": "Os registros da ponte mostram quem deu as ordens de rumo naquela madrugada, e quem foi avisado.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Em que mês o seguro foi renovado?",
-        "options": [
-          "Setembro",
-          "Janeiro",
-          "Junho"
-        ],
-        "answer": "Setembro"
-      },
-      "reveal": "A renovação foi feita em setembro, pouco antes de o painel do casco começar a mostrar infiltração. As datas combinam com a estratégia da fraude."
+      "debate": [
+        "Quem deu a ordem de rumo?",
+        "Quem foi avisado?"
+      ],
+      "reveal": "A ordem foi dada pelo comandante, sem aviso ao imediato."
     },
     {
       "number": 17,
+      "phase": "reviravolta",
+      "title": "Os papéis do seguro",
+      "when": "Quarta, 11h00",
+      "text": "Os papéis do seguro encontrados na mão do armador são comparados com a apólice e as assinaturas.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem assinou a apólice como representante de bordo?",
-        "options": [
-          "Comandante Flávio Ortiz",
-          "Pedro Holanda",
-          "Artur Feitosa"
-        ],
-        "answer": "Comandante Flávio Ortiz"
-      },
-      "reveal": "O comandante assinou como representante de bordo, o que lhe dava acesso às informações técnicas do navio e às decisões sobre rota e manutenção."
+      "debate": [
+        "O papel era uma cópia?",
+        "A assinatura é do comandante?"
+      ],
+      "reveal": "O papel era uma cópia da apólice, com a assinatura de representante de bordo."
     },
     {
       "number": 18,
+      "phase": "reconstituicao",
+      "title": "A ponte às 0h45",
+      "when": "Quarta, 14h00",
+      "text": "A reconstituição refaz a mudança de rumo às 0h45, com a ponte, o imediato e o comandante.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem viu o painel do casco sem registro no diário?",
-        "options": [
-          "Artur Feitosa",
-          "Pedro Holanda",
-          "Sueli Cardoso"
-        ],
-        "answer": "Artur Feitosa"
-      },
-      "reveal": "Artur foi o único que viu o painel com a infiltração, e ele foi orientado a desligar o alarme sem anotar nada no diário."
+      "debate": [
+        "Quem estava na ponte?",
+        "O imediato sabia da mudança?"
+      ],
+      "reveal": "O imediato não sabia da mudança, e o comandante estava sozinho na ponte."
     },
     {
       "number": 19,
+      "phase": "reconstituicao",
+      "title": "O caminho até o deck de popa",
+      "when": "Quinta, 9h00",
+      "text": "A reconstituição refaz o caminho da ponte até o deck de popa, com o tempo de cada trecho.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem perderia o emprego se a fraude fosse revelada?",
-        "options": [
-          "Comandante Flávio Ortiz",
-          "Doutora Bernadete Luz",
-          "Miriam Quaresma"
-        ],
-        "answer": "Comandante Flávio Ortiz"
-      },
-      "reveal": "A revelação da fraude derrubaria o comandante, que tinha a carreira e a reputação ligadas ao navio. Rolando ameaçava levar a denúncia a Santos."
+      "debate": [
+        "Quanto tempo leva da ponte ao deck?",
+        "Quem tinha como descer sem ser visto?"
+      ],
+      "reveal": "O caminho leva oito minutos, e a escada de serviço fica fora da vista da tripulação."
     },
     {
       "number": 20,
+      "phase": "reconstituicao",
+      "title": "O guincho e o cabo",
+      "when": "Quinta, 11h00",
+      "text": "A reconstituição mostra o guincho, o cabo de amarração e a força necessária para o golpe.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Onde estava a garrafa de uísque na manhã seguinte?",
-        "options": [
-          "No deck de popa",
-          "Na cabine do comandante",
-          "Na cozinha"
-        ],
-        "answer": "No deck de popa"
-      },
-      "reveal": "A garrafa foi encontrada no deck, ao lado do guincho. Ela foi deixada ali por quem esteve com Rolando durante a conversa da noite."
+      "debate": [
+        "Quem usou o guincho?",
+        "O cabo foi solto de quem?"
+      ],
+      "reveal": "O cabo foi solto do guincho pelo mesmo homem que o usou no golpe."
     },
     {
       "number": 21,
+      "phase": "reconstituicao",
+      "title": "O alarme do casco",
+      "when": "Quinta, 14h00",
+      "text": "A reconstituição mostra o painel do casco e o alarme desligado, com o registro de infiltração.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos passageiros estavam a bordo?",
-        "options": [
-          "Quatrocentos",
-          "Duzentos",
-          "Oitocentos"
-        ],
-        "answer": "Quatrocentos"
-      },
-      "reveal": "Quatrocentos passageiros dividiam o navio com a tripulação."
+      "debate": [
+        "Quem desligou o alarme?",
+        "A infiltração era real?"
+      ],
+      "reveal": "O alarme foi desligado pelo comandante, e a infiltração era real."
     },
     {
       "number": 22,
+      "phase": "reconstituicao",
+      "title": "A garrafa no parapeito",
+      "when": "Sexta, 9h00",
+      "text": "A reconstituição mostra a garrafa de uísque no parapeito e a rolha no gargalo, no momento do golpe.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "A que horas a tempestade atingiu o navio?",
-        "options": [
-          "Meia-noite",
-          "Duas da manhã",
-          "Seis da manhã"
-        ],
-        "answer": "Meia-noite"
-      },
-      "reveal": "A onda mais alta veio à meia-noite, e a ordem de mudança de rota foi dada logo depois."
+      "debate": [
+        "Quem deixou a garrafa?",
+        "A garrafa era do armador?"
+      ],
+      "reveal": "A garrafa foi deixada pelo agressor, para parecer um acidente de bebida."
     },
     {
       "number": 23,
+      "phase": "reconstituicao",
+      "title": "A marca na mão",
+      "when": "Sexta, 11h00",
+      "text": "A reconstituição mostra a marca de cabo na mão do armador e o papel de seguro que ele segurava.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual era a velocidade do navio na madrugada?",
-        "options": [
-          "Dez nós",
-          "Vinte nós",
-          "Cinco nós"
-        ],
-        "answer": "Dez nós"
-      },
-      "reveal": "Com ondas altas, o navio reduziu a velocidade para dez nós."
+      "debate": [
+        "O papel foi entregue a ele?",
+        "Quem tinha o papel?"
+      ],
+      "reveal": "O papel foi entregue ao armador pelo comandante, na ponte."
     },
     {
       "number": 24,
+      "phase": "reconstituicao",
+      "title": "O diário de bordo",
+      "when": "Sexta, 14h00",
+      "text": "A reconstituição confronta o diário de bordo com as ordens da ponte e as mensagens de rádio.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "De qual porto o cruzeiro partiu?",
-        "options": [
-          "Salvador",
-          "Recife",
-          "Vitória"
-        ],
-        "answer": "Salvador"
-      },
-      "reveal": "O cruzeiro partiu de Salvador com destino a Santos."
+      "debate": [
+        "O diário mostra a verdade?",
+        "Quem escreveu a versão de tempestade?"
+      ],
+      "reveal": "O diário foi escrito para mostrar uma tempestade maior, e as ordens da ponte contam outra história."
     },
     {
       "number": 25,
+      "phase": "reconstituicao",
+      "title": "O navio em Santos",
+      "when": "Sábado, 9h00",
+      "text": "A reconstituição fecha o caso com o deck de popa, a ponte, o seguro e a consultoria em um único quadro.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Seguro de navio",
-          "Dívida de jogo",
-          "Vingança de ex-funcionário",
-          "Contrabando de carga"
-        ],
-        "answer": "Seguro de navio"
-      },
-      "reveal": "O comandante planejava afundar o navio para receber a cobertura de R$ 90 milhões. Rolando descobriu a fraude e ia denunciá-la em Santos. Ele foi atingido na nuca com o cabo de amarração do guincho."
+      "debate": [
+        "Qual é a sequência da madrugada?",
+        "Quem tinha as quatro coisas juntas?"
+      ],
+      "reveal": "O caso se fecha no deck de popa, no cabo de amarração e na apólice de seguro."
     }
   ],
   "options": {
@@ -615,29 +718,36 @@
     "weapons": [
       "Cabo de amarração",
       "Lanterna de bordo",
-      "Garrafa de uísque"
+      "Garrafa de uísque",
+      "Cabo de reboque"
     ],
     "locations": [
       "Deck de popa",
       "Ponte de comando",
-      "Cabine do comandante"
+      "Cabine do comandante",
+      "Casa de máquinas"
     ]
   },
   "killer": {
-    "deathText": "Você subiu ao deck de popa na madrugada. O vento era tão forte que ninguém ouviu o cabo batendo no guincho."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você subiu ao deck de popa depois da meia-noite. O mar estava calmo, e o guincho rangia com o vento."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Seguro de navio",
     "weapon": "Cabo de amarração",
     "location": "Deck de popa",
-    "explanation": "O comandante Flávio Ortiz planejava afundar o navio para receber a apólice de R$ 90 milhões, e desviou R$ 2,3 milhões para uma consultoria ligada a ele. Rolando descobriu a fraude e ia denunciá-la em Santos. Na madrugada, o comandante encontrou o armador no deck de popa, discutiu e o atingiu na nuca com o cabo de amarração do guincho. Depois, deixou a garrafa e saiu, desligando o alarme do casco."
+    "explanation": "O comandante Flávio Ortiz planejava afundar o navio para receber a apólice de R$ 90 milhões, e desviou R$ 2,3 milhões para uma consultoria ligada a ele. O armador descobriu a fraude e ia denunciá-la em Santos. Na madrugada, o comandante encontrou o armador no deck de popa, discutiu e o atingiu na nuca com o cabo de amarração do guincho. Depois, deixou a garrafa e saiu, desligando o alarme do casco."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha a ordem de mudança de rumo?",
+      "Quem desligou o alarme do casco?"
+    ],
+    "recap": [
+      "Uma mudança manual de rumo foi registrada às 0h45, sem aviso ao imediato.",
+      "Uma transferência de R$ 2,3 milhões foi feita duas semanas antes da viagem.",
+      "A apólice de seguro pagaria R$ 90 milhões em caso de naufrágio.",
+      "Uma mensagem de rádio às 23h dizia que a fraude seria denunciada em Santos."
+    ]
   }
 }
