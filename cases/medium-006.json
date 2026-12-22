@@ -1,9 +1,14 @@
 {
   "id": "medium-006",
-  "schema": 4,
+  "schema": 5,
   "level": "medium",
   "title": "Marina do Cais",
   "synopsis": "O dono da marina foi encontrado no convés de um barco de manutenção, na noite em que uma carga de peças importadas deveria sair do porto.",
+  "victim": {
+    "name": "Hélcio Brum",
+    "age": 59,
+    "role": "Dono da Marina do Cais"
+  },
   "intro": {
     "text": "Hélcio Brum administra a Marina do Cais há dezessete anos, com cem vagas para barcos de pesca e lazer. Antes disso, trabalhou como mecânico de motores de popa e ficou conhecido por consertar qualquer embarcação com as próprias mãos. Os pescadores diziam que ele era honesto com preço e rígido com a manutenção, e que nunca deixava um barco sair do cais com um motor duvidoso.\n\nNa quinta-feira, a marina recebeu uma encomenda de peças de motor importadas, marcada para sair do depósito na mesma noite. Às 22h30, o pescador Quinzinho viu uma pessoa de colete amarelo subindo a rampa do barco de manutenção, e às 23h30 o mecânico Tiago encontrou Hélcio caído no convés do Estrela-do-Sul, com a cabeça ferida.\n\nA marina tem duas sócias. A parte comercial, os contratos e os pagamentos passam pela administração, e a contadora Miriam tinha o hábito de deixar o colete amarelo do depósito pendurado na porta do escritório. A polícia lacrou o depósito e pediu os registros de retirada das últimas semanas.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 2.5,
           "h": 2,
-          "label": "caixas de peças importadas"
+          "label": "caixas de peças importadas",
+          "id": "i0"
         },
         {
           "type": "bag",
@@ -27,7 +33,8 @@
           "y": 4,
           "w": 1.5,
           "h": 1.2,
-          "label": "sacos de corda"
+          "label": "sacos de corda",
+          "id": "i1"
         },
         {
           "type": "spill",
@@ -36,7 +43,8 @@
           "w": 2.5,
           "h": 1,
           "label": "marca de graxa",
-          "color": "#2d3b2e"
+          "color": "#2d3b2e",
+          "id": "i2"
         },
         {
           "type": "marker",
@@ -44,7 +52,8 @@
           "y": 2,
           "w": 1,
           "h": 1,
-          "label": "âncora de bolso"
+          "label": "âncora de bolso",
+          "id": "i3"
         },
         {
           "type": "footprints",
@@ -62,7 +71,8 @@
               2.8
             ]
           ],
-          "label": "pegadas molhadas"
+          "label": "pegadas molhadas",
+          "id": "i4"
         },
         {
           "type": "body",
@@ -70,7 +80,8 @@
           "y": 1.6,
           "w": 2.4,
           "h": 1.2,
-          "label": "dono da marina"
+          "label": "dono da marina",
+          "id": "i5"
         },
         {
           "type": "key",
@@ -78,7 +89,8 @@
           "y": 4,
           "w": 0.6,
           "h": 0.6,
-          "label": "chave do barco"
+          "label": "chave do barco",
+          "id": "i6"
         },
         {
           "type": "lamp",
@@ -86,14 +98,16 @@
           "y": 0.5,
           "w": 1,
           "h": 1,
-          "label": "luz de popa"
+          "label": "luz de popa",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "right",
           "y": 3,
           "w": 1.4,
-          "label": "portaló de embarque"
+          "label": "portaló de embarque",
+          "id": "i8"
         }
       ]
     }
@@ -102,32 +116,47 @@
     {
       "id": "s1",
       "name": "Patrícia Nóbrega",
+      "age": 49,
       "role": "Sócia e administradora comercial",
-      "alibi": "Diz que saiu da marina às 21h30 e foi para casa de carro."
+      "bio": "Negocia as peças e controla o depósito da marina.",
+      "alibi": "Diz que saiu da marina às 21h30 e foi para casa de carro.",
+      "truth": "Montou o contrabando das peças com a empresa da família e usou a senha do depósito para retirar a carga. Hélcio ia denunciar tudo na segunda. Ela o atingiu com a âncora de bolso no convés."
     },
     {
       "id": "s2",
       "name": "Tiago Lessa",
+      "age": 35,
       "role": "Mecânico da marina",
-      "alibi": "Diz que consertou o motor do Estrela-do-Sul até as 21h e foi embora."
+      "bio": "Cuida dos motores e dos barcos de manutenção.",
+      "alibi": "Diz que consertou o motor do Estrela-do-Sul até as 21h e foi embora.",
+      "truth": "Consertou o motor do Estrela-do-Sul até as 21h. Sabia da encomenda, mas não da fraude."
     },
     {
       "id": "s3",
       "name": "Miriam Costa",
+      "age": 46,
       "role": "Contadora",
-      "alibi": "Diz que estava no escritório até as 22h, fechando as notas do mês."
+      "bio": "Fecha as notas da marina e guarda os documentos da empresa.",
+      "alibi": "Diz que estava no escritório até as 22h, fechando as notas do mês.",
+      "truth": "Sabia que Hélcio queria denunciar o esquema, mas não estava envolvida na retirada da carga."
     },
     {
       "id": "s4",
       "name": "Quinzinho Ramos",
+      "age": 58,
       "role": "Pescador de ponto fixo",
-      "alibi": "Diz que estava no bar da marina até meia-noite."
+      "bio": "Usa uma vaga da marina há vinte anos e frequenta o bar.",
+      "alibi": "Diz que estava no bar da marina até meia-noite.",
+      "truth": "Viu uma pessoa de colete amarelo andando no cais, sem saber quem era."
     },
     {
       "id": "s5",
       "name": "Eduardo Vaz",
+      "age": 41,
       "role": "Comprador de peças",
-      "alibi": "Diz que estava em outra cidade, retirando um carregamento."
+      "bio": "Compra peças da marina há seis meses para revender.",
+      "alibi": "Diz que estava em outra cidade, retirando um carregamento.",
+      "truth": "Comprou peças da marina por meses. Não viu Hélcio negociando sem a sócia por perto."
     }
   ],
   "dossier": [
@@ -154,7 +183,10 @@
       "type": "foto",
       "title": "Convés do Estrela-do-Sul",
       "body": "Âncora de bolso caída perto da amurada, com resto de corda cortada e marca de mão no cabo.",
-      "caption": "Convés, 7h."
+      "caption": "Convés do Estrela-do-Sul, 23h.",
+      "photo": {
+        "focus": "i3"
+      }
     },
     {
       "id": "d5",
@@ -184,221 +216,266 @@
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d4"
+      "phase": "descoberta",
+      "title": "O barco de manutenção",
+      "when": "Quinta, 23h30",
+      "text": "Na noite da carga, o vigia do cais encontrou Hélcio caído no convés de um barco de manutenção. A carga de peças importadas deveria sair do depósito na mesma noite.",
+      "timeline": [
+        {
+          "at": "2026-03-12T21:30",
+          "when": "Quinta, 21h30",
+          "what": "Tiago termina o conserto do motor."
+        },
+        {
+          "at": "2026-03-12T23:30",
+          "when": "Quinta, 23h30",
+          "what": "O vigia encontra Hélcio no barco de manutenção."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado no crime?",
-        "options": [
-          "Âncora de bolso",
-          "Gancho de amarração",
-          "Chave de catraca"
-        ],
-        "answer": "Âncora de bolso"
-      },
-      "reveal": "A corda da âncora foi cortada na ponta, e a marca de mão no cabo mostra que a âncora foi levantada e não caiu sozinha."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Por que alguém estaria no barco de manutenção tão tarde?",
+        "Uma carga de peças pode valer a pena para quem?"
+      ],
+      "reveal": "O laudo aponta golpe na nuca com objeto metálico pesado, e morte entre 22h e 23h30."
     },
     {
       "number": 2,
-      "clues": [
-        "d2"
+      "phase": "cena",
+      "title": "A âncora no convés",
+      "when": "Quinta, 23h50",
+      "text": "A perícia encontrou uma âncora de bolso caída perto da amurada, com resto de corda cortada e marca de mão no cabo. O convés estava molhado, com pegadas que iam até o cais.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de costas, perto da amurada, com a cabeça voltada para o cais."
+        },
+        {
+          "label": "Objetos",
+          "text": "Âncora de bolso perto da amurada, com resto de corda cortada."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Convés molhado, pegadas até o cais, luz de popa acesa."
+        }
       ],
-      "question": {
-        "text": "Qual negócio Hélcio estava liberando naquela noite?",
-        "options": [
-          "Encomenda de peças importadas",
-          "Venda do barco",
-          "Contrato de aluguel"
-        ],
-        "answer": "Encomenda de peças importadas"
-      },
-      "reveal": "Tiago viu a encomenda chegar, mas não sabia quem a recebia. Ele estava no barco ao lado e não viu a carga sair."
+      "timeline": [],
+      "clues": [
+        "d4"
+      ],
+      "debate": [
+        "Quem usa uma âncora de bolso num barco de manutenção?",
+        "A marca de mão no cabo diz quem segurou a corda?"
+      ],
+      "reveal": "A corda foi cortada com faca, e a marca de mão no cabo parece de alguém que estava de luva."
     },
     {
       "number": 3,
+      "phase": "interrogatorio",
+      "title": "A encomenda do dia",
+      "when": "Sexta, 9h00",
+      "text": "Tiago, o mecânico, disse que terminou o motor do Estrela-do-Sul às 21h e que Hélcio mencionou uma encomenda de peças importadas para liberar no porto.",
+      "timeline": [],
       "clues": [
-        "d3"
+        "d2"
       ],
-      "question": {
-        "text": "Em nome de qual empresa as peças estavam registradas?",
-        "options": [
-          "Nóbrega & Brum",
-          "Marina do Cais",
-          "Vaz Importados"
-        ],
-        "answer": "Nóbrega & Brum"
-      },
-      "reveal": "A empresa tem o nome das duas sócias. A assinatura da parte comercial é de quem administra os pagamentos."
+      "debate": [
+        "Quem sabia da encomenda naquela noite?",
+        "Uma encomenda urgente pode ser uma pressa de quem?"
+      ],
+      "reveal": "A encomenda estava registrada como sucata, e não como peça de motor."
     },
     {
       "number": 4,
+      "phase": "laboratorio",
+      "title": "A lista de peças",
+      "when": "Sexta, 11h00",
+      "text": "A lista de peças mostra que as peças importadas estavam em nome da empresa Nóbrega & Brum, com valor declarado de R$ 310 mil.",
+      "timeline": [],
       "clues": [
-        "d5"
+        "d3"
       ],
-      "question": {
-        "text": "Quem usava o colete amarelo do depósito naquela noite?",
-        "options": [
-          "Miriam Costa",
-          "Tiago Lessa",
-          "Patrícia Nóbrega"
-        ],
-        "answer": "Patrícia Nóbrega"
-      },
-      "reveal": "Miriam também tinha um colete igual, mas estava no escritório. O colete do depósito tinha sumido do gancho às 21h, e a sócia sabia onde ele ficava."
+      "debate": [
+        "Quem tinha o nome da empresa nos papéis?",
+        "Peça registrada como sucata pode ser um disfarce?"
+      ],
+      "reveal": "A empresa Nóbrega & Brum tem como sócia a administradora da marina."
     },
     {
       "number": 5,
-      "clues": [
-        "d6"
+      "phase": "testemunhas",
+      "title": "O colete amarelo",
+      "when": "Sexta, 14h00",
+      "text": "Quinzinho, o pescador, viu uma pessoa de colete amarelo andando no cais por volta das 22h30, com uma sacola de ferramenta.",
+      "timeline": [
+        {
+          "at": "2026-03-12T22:30",
+          "when": "Quinta, 22h30",
+          "what": "Uma pessoa de colete amarelo anda no cais com uma sacola de ferramenta."
+        }
       ],
-      "question": {
-        "text": "O que Hélcio pretendia fazer na segunda-feira?",
-        "options": [
-          "Denunciar o esquema à receita",
-          "Vender a marina",
-          "Pedir demissão"
-        ],
-        "answer": "Denunciar o esquema à receita"
-      },
-      "reveal": "Hélcio guardava os documentos no escritório dele. A denúncia dependia de uma assinatura que só ele podia dar, e a sócia sabia disso."
+      "clues": [
+        "d5"
+      ],
+      "debate": [
+        "Quem usava colete amarelo no depósito?",
+        "Uma sacola de ferramenta pode levar qualquer coisa?"
+      ],
+      "reveal": "O colete amarelo é do uniforme de carga da marina."
     },
     {
       "number": 6,
+      "phase": "testemunhas",
+      "title": "O plano de denúncia",
+      "when": "Sexta, 16h00",
+      "text": "Miriam, a contadora, contou que Hélcio queria denunciar o esquema à receita na segunda, e que tinha guardado os documentos no escritório.",
+      "timeline": [],
       "clues": [
-        "d7"
+        "d6"
       ],
-      "question": {
-        "text": "Quem negociava as peças em nome da marina?",
-        "options": [
-          "Patrícia Nóbrega",
-          "Hélcio Brum",
-          "Tiago Lessa"
-        ],
-        "answer": "Patrícia Nóbrega"
-      },
-      "reveal": "Eduardo comprava sem nunca falar com Hélcio. A parte comercial e os pagamentos passavam pela sócia administradora."
+      "debate": [
+        "Quem perderia com a denúncia?",
+        "Documentos guardados num escritório são de quem?"
+      ],
+      "reveal": "A denúncia dependia da assinatura de Hélcio, que estava com os papéis."
     },
     {
       "number": 7,
+      "phase": "interrogatorio",
+      "title": "As peças e a sócia",
+      "when": "Sábado, 10h00",
+      "text": "Eduardo, o comprador, disse que comprou peças da marina por seis meses e nunca viu Hélcio negociando sem a sócia por perto.",
+      "timeline": [],
       "clues": [
-        "d8"
+        "d7"
       ],
-      "question": {
-        "text": "Quem retirou a sacola do depósito às 22h20?",
-        "options": [
-          "Patrícia Nóbrega",
-          "Miriam Costa",
-          "Quinzinho Ramos"
-        ],
-        "answer": "Patrícia Nóbrega"
-      },
-      "reveal": "A retirada usou a senha da sócia, e a sacola voltou para o barco de manutenção. Quem estava no cais era a dona da senha, e não quem vestia o colete."
+      "debate": [
+        "Quem negociava as peças em nome da marina?",
+        "Quem fazia a ponte entre a marina e os compradores?"
+      ],
+      "reveal": "Eduardo recebia as notas sempre assinadas pela administração comercial."
     },
     {
       "number": 8,
-      "clues": [],
-      "question": {
-        "text": "Em que cais estava o barco de manutenção?",
-        "options": [
-          "Cais 3",
-          "Cais 1",
-          "Cais 7"
-        ],
-        "answer": "Cais 3"
-      },
-      "reveal": "O barco ficava no cais 3, o mais afastado do escritório."
+      "phase": "rastreamento",
+      "title": "A senha do depósito",
+      "when": "Sábado, 14h00",
+      "text": "O registro do depósito mostra que uma sacola com peças importadas foi retirada às 22h20, com a senha da sócia administradora.",
+      "timeline": [
+        {
+          "at": "2026-03-12T22:20",
+          "when": "Quinta, 22h20",
+          "what": "Uma sacola com peças importadas é retirada do depósito."
+        }
+      ],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Quem tinha a senha do depósito?",
+        "A senha prova quem estava com a sacola?"
+      ],
+      "reveal": "A sacola foi levada para o barco de manutenção, onde Hélcio foi encontrado."
     },
     {
       "number": 9,
+      "phase": "reviravolta",
+      "title": "O documento no escritório",
+      "when": "Domingo, 9h00",
+      "text": "Os documentos da denúncia estavam guardados no escritório de Hélcio, mas a gaveta foi encontrada aberta na manhã seguinte.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantas caixas de peças foram liberadas?",
-        "options": [
-          "Doze",
-          "Três",
-          "Trinta"
-        ],
-        "answer": "Doze"
-      },
-      "reveal": "As doze caixas foram registradas como peças de reposição."
+      "debate": [
+        "Quem sabia onde estavam os papéis?",
+        "Uma gaveta aberta pode ser um recado?"
+      ],
+      "reveal": "Faltavam duas folhas dos documentos da denúncia."
     },
     {
       "number": 10,
+      "phase": "reviravolta",
+      "title": "O álibi da noite",
+      "when": "Domingo, 15h00",
+      "text": "Os álibis de quinta à noite são checados um a um, com horários de saída, carros e pessoas que confirmam o trajeto.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha a senha do depósito?",
-        "options": [
-          "Patrícia Nóbrega",
-          "Hélcio",
-          "Porteiro do cais"
-        ],
-        "answer": "Patrícia Nóbrega"
-      },
-      "reveal": "A senha ficava com a gerência, e a gerência era dela."
+      "debate": [
+        "Quem mentiu sobre o horário de saída?",
+        "Um carro no estacionamento prova quem esteve no cais?"
+      ],
+      "reveal": "Um dos álibis depende de uma pessoa que só confirma o horário de saída."
     },
     {
       "number": 11,
+      "phase": "reconstituicao",
+      "title": "A noite refeita",
+      "when": "Segunda, 9h00",
+      "text": "A polícia refez a noite: a saída do depósito, a sacola, o caminho até o barco e a volta ao cais.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Que documento faltava no embarque?",
-        "options": [
-          "Declaração de importação",
-          "Seguro do barco",
-          "Licença de pesca"
-        ],
-        "answer": "Declaração de importação"
-      },
-      "reveal": "Sem a declaração, a carga não podia sair pelo porto."
+      "debate": [
+        "Quanto tempo leva ir do depósito ao barco?",
+        "Quem tinha como voltar sem ser visto?"
+      ],
+      "reveal": "A sacola saiu pelo depósito e chegou ao barco em dez minutos."
     },
     {
       "number": 12,
+      "phase": "reconstituicao",
+      "title": "O cais ao amanhecer",
+      "when": "Segunda, 11h00",
+      "text": "A perícia confirma as pegadas, a corda cortada e o colete amarelo deixado no barco de manutenção.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Contrabando de peças",
-          "Briga de sócios",
-          "Dívida de marina"
-        ],
-        "answer": "Contrabando de peças"
-      },
-      "reveal": "Hélcio tinha descoberto que as peças eram contrabandeadas e ia denunciar. A sócia o confrontou no barco antes da denúncia."
+      "debate": [
+        "O que um colete amarelo esquecido diz?",
+        "Quem tinha acesso ao barco de manutenção?"
+      ],
+      "reveal": "O caso se fecha no depósito, na sacola e na âncora do convés."
     }
   ],
   "options": {
     "motives": [
       "Contrabando de peças",
+      "Dívida de jogo",
       "Briga de sócios",
-      "Dívida de marina",
-      "Seguro de embarcação"
+      "Furto de barcos"
     ],
     "weapons": [
       "Âncora de bolso",
       "Gancho de amarração",
-      "Chave de catraca"
+      "Remo de madeira",
+      "Chave de motor"
     ],
     "locations": [
       "Convés do barco",
+      "Depósito da marina",
       "Escritório da marina",
-      "Depósito de peças"
+      "Cais de embarque"
     ]
   },
   "killer": {
-    "deathText": "Você subiu no barco de manutenção com a sacola na mão. A amarra estalou, e o cais ficou escuro atrás de você."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você desceu ao convés depois da última luz do cais. A água batia no casco e abafava tudo."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Contrabando de peças",
     "weapon": "Âncora de bolso",
     "location": "Convés do barco",
-    "explanation": "Patrícia montou o contrabando das peças com a empresa da família e usou a senha do depósito para retirar a carga. Hélcio ia denunciar tudo na segunda. Ela o encontrou no convés do barco de manutenção e o atingiu com a âncora de bolso, depois voltou ao cais de colete amarelo."
+    "explanation": "Patrícia montou o contrabando das peças com a empresa da família, em nome de Nóbrega & Brum. Usou a senha do depósito para retirar a sacola às 22h20 e levou a carga ao barco de manutenção. Hélcio ia denunciar o esquema na segunda. Ela o encontrou no convés e o atingiu com a âncora de bolso."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha a senha do depósito naquela noite?",
+      "Quem sabia que a denúncia dependia da assinatura de Hélcio?"
+    ],
+    "recap": [
+      "A sacola de peças saiu do depósito às 22h20, com uma senha.",
+      "As peças estavam registradas como sucata, em nome da empresa Nóbrega & Brum.",
+      "Hélcio queria denunciar o esquema na segunda.",
+      "Uma pessoa de colete amarelo andou pelo cais às 22h30."
+    ]
   }
 }

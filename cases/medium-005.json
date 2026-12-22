@@ -1,9 +1,14 @@
 {
   "id": "medium-005",
-  "schema": 4,
+  "schema": 5,
   "level": "medium",
   "title": "Relojoaria Marconi",
   "synopsis": "O relojoeiro mais antigo do bairro foi encontrado na oficina, cercado de relógios parados, numa noite em que o alarme da loja foi desarmado.",
+  "victim": {
+    "name": "Waldemar Marconi",
+    "age": 78,
+    "role": "Relojoeiro, dono da Relojoaria Marconi"
+  },
   "intro": {
     "text": "Waldemar Marconi tem 78 anos e trabalha como relojoeiro havia cinquenta anos na mesma loja, na Rua do Relógio. Aprendeu o ofício com o pai, e a loja guarda relógios de bolso e de parede que atravessaram três gerações do bairro. Waldemar gostava de contar a história de cada peça e recusava consertos que, segundo ele, não valiam a pena.\n\nNa quinta-feira, às 19h50, o neto Silas entrou na loja pela porta dos fundos com a sacola de ferramentas do avô, como fazia desde menino. Às 20h, a vizinha Teresa Lúcia viu a luz da oficina acesa e ouviu vozes baixas. Na manhã seguinte, a filha Vilma chegou para abrir a loja e encontrou o pai caído ao lado da bancada, com um martelo de relojoeiro no chão.\n\nA loja estava com o alarme desarmado, e o seguro sobre o acervo tinha sido atualizado na semana anterior. A polícia começou pela família, mas o corretor do seguro também pediu para ser ouvido.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 6,
           "h": 1.4,
-          "label": "bancada de relojoeiro"
+          "label": "bancada de relojoeiro",
+          "id": "i0"
         },
         {
           "type": "clock",
@@ -27,7 +33,8 @@
           "y": 0.3,
           "w": 1.2,
           "h": 1.2,
-          "label": "relógio de pêndulo"
+          "label": "relógio de pêndulo",
+          "id": "i1"
         },
         {
           "type": "spill",
@@ -36,7 +43,8 @@
           "w": 2,
           "h": 1,
           "label": "óleo de relógio",
-          "color": "#b8a46a"
+          "color": "#b8a46a",
+          "id": "i2"
         },
         {
           "type": "blood",
@@ -44,7 +52,8 @@
           "y": 3.2,
           "w": 1.8,
           "h": 1.6,
-          "label": "sangue no chão"
+          "label": "sangue no chão",
+          "id": "i3"
         },
         {
           "type": "body",
@@ -53,7 +62,8 @@
           "w": 1.2,
           "h": 2.4,
           "label": "relojoeiro",
-          "rot": 90
+          "rot": 90,
+          "id": "i4"
         },
         {
           "type": "marker",
@@ -61,7 +71,8 @@
           "y": 1.6,
           "w": 1,
           "h": 1,
-          "label": "martelo de relojoeiro"
+          "label": "martelo de relojoeiro",
+          "id": "i5"
         },
         {
           "type": "key",
@@ -69,7 +80,8 @@
           "y": 4.6,
           "w": 0.6,
           "h": 0.6,
-          "label": "chave do alarme"
+          "label": "chave do alarme",
+          "id": "i6"
         },
         {
           "type": "safe",
@@ -77,14 +89,16 @@
           "y": 4.5,
           "w": 2,
           "h": 1.6,
-          "label": "cofre"
+          "label": "cofre",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "bottom",
           "x": 8,
           "w": 1.2,
-          "label": "porta da loja"
+          "label": "porta da loja",
+          "id": "i8"
         }
       ]
     }
@@ -93,32 +107,47 @@
     {
       "id": "s1",
       "name": "Silas Prado",
+      "age": 26,
       "role": "Neto e aprendiz",
-      "alibi": "Diz que entrou na loja às 19h50 para pegar as ferramentas e saiu logo em seguida."
+      "bio": "Trabalha na loja desde os dezessete anos e conhece cada gaveta.",
+      "alibi": "Diz que entrou na loja às 19h50 para pegar as ferramentas e saiu logo em seguida.",
+      "truth": "Devia dinheiro a um credor e alterou a apólice para ser o único beneficiário. Usou o cartão emprestado para desarmar o alarme e, quando Waldemar percebeu a alteração, o atingiu com o martelo de relojoeiro."
     },
     {
       "id": "s2",
       "name": "Vilma Marconi",
+      "age": 52,
       "role": "Filha, beneficiária da apólice",
-      "alibi": "Diz que estava em casa com a família e só soube da morte pela manhã."
+      "bio": "Cuida da casa da família e não trabalha na loja.",
+      "alibi": "Diz que estava em casa com a família e só soube da morte pela manhã.",
+      "truth": "Era a beneficiária da apólice, mas nunca quis o seguro. Estava em casa com a família."
     },
     {
       "id": "s3",
       "name": "Dário Gomes",
+      "age": 61,
       "role": "Relojoeiro rival, cliente antigo",
-      "alibi": "Diz que passou pela rua às 20h, viu a luz acesa e foi para casa."
+      "bio": "Tem uma loja na rua de cima e visita Waldemar para trocar peças.",
+      "alibi": "Diz que passou pela rua às 20h, viu a luz acesa e foi para casa.",
+      "truth": "Passou às 20h e viu a sombra de um homem alto na loja. Não voltou."
     },
     {
       "id": "s4",
       "name": "Nilson Freire",
+      "age": 44,
       "role": "Corretor de seguros",
-      "alibi": "Diz que estava no escritório até as 21h, revisando a apólice da loja."
+      "bio": "Cuidou da papelada da apólice da loja nos últimos meses.",
+      "alibi": "Diz que estava no escritório até as 21h, revisando a apólice da loja.",
+      "truth": "Recebeu o cartão de Silas emprestado para tratar da apólice, e não devolveu o cartão a tempo. Estava no escritório até as 21h."
     },
     {
       "id": "s5",
       "name": "Teresa Lúcia",
+      "age": 70,
       "role": "Vizinha",
-      "alibi": "Diz que estava na varanda até as 21h e não saiu de casa."
+      "bio": "Mora em frente à loja há quarenta anos.",
+      "alibi": "Diz que estava na varanda até as 21h e não saiu de casa.",
+      "truth": "Viu Silas entrar pela porta dos fundos às 19h50. Estava na varanda até as 21h."
     }
   ],
   "dossier": [
@@ -151,13 +180,16 @@
       "type": "foto",
       "title": "Oficina",
       "body": "Martelo de relojoeiro sobre a bancada, com cabo de madeira e uma pequena peça de relógio presa no bico.",
-      "caption": "Oficina, 7h da manhã."
+      "caption": "Oficina, 21h30.",
+      "photo": {
+        "focus": "i5"
+      }
     },
     {
       "id": "d6",
       "type": "depoimento",
       "title": "Depoimento de Dário Gomes",
-      "body": "Passei às 20h e vi a luz da loja acesa. Dava para ver a sombra de um homem alto, mais alto que o Waldemar. Não consegui ver quem era."
+      "body": "Passei às 20h e vi a luz da loja acesa. Dava para ver a sombra de um homem alto, mais alto que o Waldemar."
     },
     {
       "id": "d7",
@@ -175,207 +207,258 @@
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d5"
+      "phase": "descoberta",
+      "title": "A luz acesa na oficina",
+      "when": "Quinta, 21h30",
+      "text": "Uma vizinha viu a luz da oficina acesa até tarde. Quando a polícia chegou, Waldemar estava caído na bancada, cercado de relógios parados, com um relógio de bolso partido no chão.",
+      "timeline": [
+        {
+          "at": "2026-03-12T19:50",
+          "when": "Quinta, 19h50",
+          "what": "A porta dos fundos é aberta."
+        },
+        {
+          "at": "2026-03-12T21:30",
+          "when": "Quinta, 21h30",
+          "what": "A polícia encontra Waldemar na oficina."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado no crime?",
-        "options": [
-          "Martelo de relojoeiro",
-          "Pinça de aço",
-          "Lupa de ourives"
-        ],
-        "answer": "Martelo de relojoeiro"
-      },
-      "reveal": "A peça presa no bico do martelo é de um relógio que não estava na oficina. Quem trouxe o martelo para a bancada tinha a ferramenta do avô por perto."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Por que tantos relógios estavam parados?",
+        "Quem tinha como entrar sem arrombar?"
+      ],
+      "reveal": "O laudo aponta golpe na têmpora com objeto de cabo curto, e morte entre 20h e 21h."
     },
     {
       "number": 2,
-      "clues": [
-        "d2"
+      "phase": "cena",
+      "title": "O martelo e a bancada",
+      "when": "Quinta, 22h00",
+      "text": "A perícia encontrou um martelo de relojoeiro sobre a bancada, com uma pequena peça de relógio presa no bico. Não havia sinal de arrombamento na porta da loja.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de costas, perto da bancada, com um braço sobre a mesa."
+        },
+        {
+          "label": "Objetos",
+          "text": "Martelo de relojoeiro com peça de relógio presa no bico, relógio de bolso partido."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Oficina com relógios de parede parados, cofre fechado, porta dos fundos sem sinal de força."
+        }
       ],
-      "question": {
-        "text": "Quem era a beneficiária do seguro?",
-        "options": [
-          "Vilma Marconi",
-          "Silas Prado",
-          "Nilson Freire"
-        ],
-        "answer": "Vilma Marconi"
-      },
-      "reveal": "A assinatura da mudança não é de Waldemar. O corretor diz que a letra é de quem costumava preencher os formulários da loja."
+      "timeline": [],
+      "clues": [
+        "d5"
+      ],
+      "debate": [
+        "Quem sabe usar um martelo de relojoeiro?",
+        "Um cofre fechado diz alguma coisa sobre quem entrou?"
+      ],
+      "reveal": "A porta dos fundos foi aberta com cartão, e não há marca de força no batente."
     },
     {
       "number": 3,
-      "clues": [
-        "d3"
-      ],
-      "question": {
-        "text": "Quem disse que nunca quis o seguro?",
-        "options": [
-          "Vilma Marconi",
-          "Silas Prado",
-          "Dário Gomes"
-        ],
-        "answer": "Vilma Marconi"
-      },
-      "reveal": "Vilma não queria o dinheiro. O pai tinha deixado claro que a loja deveria ficar com o neto, e a família sabia disso."
-    },
-    {
-      "number": 4,
+      "phase": "testemunhas",
+      "title": "A porta dos fundos",
+      "when": "Sexta, 9h00",
+      "text": "Teresa, a vizinha, viu alguém entrar pela porta dos fundos da loja às 19h50, com uma sacola de ferramentas. Ela reconheceu a sacola do avô.",
+      "timeline": [],
       "clues": [
         "d4"
       ],
-      "question": {
-        "text": "Quem entrou pela porta dos fundos às 19h50?",
-        "options": [
-          "Silas Prado",
-          "Dário Gomes",
-          "Teresa Lúcia"
-        ],
-        "answer": "Silas Prado"
-      },
-      "reveal": "Silas entrou com a sacola de ferramentas do avô, mas não saiu pela mesma porta. Ele disse que pegou as ferramentas e foi embora."
+      "debate": [
+        "Quem costumava levar a sacola de ferramentas do avô?",
+        "Reconhecer uma sacola é reconhecer uma pessoa?"
+      ],
+      "reveal": "A sacola era da família, e o avô a usava todos os dias."
+    },
+    {
+      "number": 4,
+      "phase": "laboratorio",
+      "title": "A apólice alterada",
+      "when": "Sexta, 11h00",
+      "text": "A apólice da loja foi alterada na semana anterior. A nova beneficiária seria a filha, mas o documento tem letra que o corretor atribui a um dos funcionários.",
+      "timeline": [],
+      "clues": [
+        "d2"
+      ],
+      "debate": [
+        "Quem ganhava com a apólice?",
+        "Uma letra pode ser de outra pessoa?"
+      ],
+      "reveal": "A apólice cobria o acervo da loja, de R$ 800 mil."
     },
     {
       "number": 5,
+      "phase": "interrogatorio",
+      "title": "Não quis o seguro",
+      "when": "Sexta, 14h00",
+      "text": "Vilma disse que era a beneficiária da apólice, mas que nunca quis o seguro. Ela afirma que aceitou a situação porque o pai queria que a loja ficasse com o neto.",
+      "timeline": [],
       "clues": [
-        "d6"
+        "d3"
       ],
-      "question": {
-        "text": "Quem era mais alto que Waldemar na loja?",
-        "options": [
-          "Silas Prado",
-          "Vilma Marconi",
-          "Teresa Lúcia"
-        ],
-        "answer": "Silas Prado"
-      },
-      "reveal": "A sombra vista por Dário mostra um homem alto, e Waldemar era baixo. Quem entrou na loja naquela noite era mais alto que a vítima."
+      "debate": [
+        "O que a filha ganha ou perde com o seguro?",
+        "Um pedido do pai pode virar uma decisão de quem fica com o dinheiro?"
+      ],
+      "reveal": "Vilma não tinha conhecimento da alteração do endosso."
     },
     {
       "number": 6,
-      "clues": [
-        "d7"
+      "phase": "testemunhas",
+      "title": "A sombra na loja",
+      "when": "Sexta, 16h00",
+      "text": "Dário, o relojoeiro rival, viu a luz da loja acesa às 20h e a sombra de um homem alto. Ele não conseguiu ver quem era.",
+      "timeline": [
+        {
+          "at": "2026-03-12T20:00",
+          "when": "Quinta, 20h00",
+          "what": "Dário vê a sombra de um homem alto na oficina."
+        }
       ],
-      "question": {
-        "text": "Qual cartão desarmou o alarme?",
-        "options": [
-          "Cartão de funcionário de Silas",
-          "Cartão da filha",
-          "Chave mestra"
-        ],
-        "answer": "Cartão de funcionário de Silas"
-      },
-      "reveal": "O cartão era de Silas, mas ele afirma que tinha emprestado. A pessoa que o recebeu ainda não foi ouvida com atenção pela polícia."
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "Quem é mais alto que Waldemar na loja?",
+        "Uma sombra pode levar a qualquer conclusão?"
+      ],
+      "reveal": "A sombra era mais alta que Waldemar, mas não tinha como ser identificada."
     },
     {
       "number": 7,
-      "clues": [
-        "d8"
+      "phase": "rastreamento",
+      "title": "O cartão do alarme",
+      "when": "Sexta, 18h00",
+      "text": "O registro do alarme mostra que a porta dos fundos foi desarmada às 19h55 com um cartão de funcionário.",
+      "timeline": [
+        {
+          "at": "2026-03-12T19:55",
+          "when": "Quinta, 19h55",
+          "what": "O alarme da porta dos fundos é desarmado com um cartão de funcionário."
+        }
       ],
-      "question": {
-        "text": "Para quem Silas disse que emprestou o cartão?",
-        "options": [
-          "Nilson Freire",
-          "Vilma Marconi",
-          "Dário Gomes"
-        ],
-        "answer": "Nilson Freire"
-      },
-      "reveal": "Nilson nega qualquer contato com o cartão. Mas ele estava com a papelada da apólice e tinha acesso ao escritório naquela semana."
+      "clues": [
+        "d7"
+      ],
+      "debate": [
+        "Quem tinha acesso ao cartão?",
+        "Um cartão emprestado ainda conta como acesso?"
+      ],
+      "reveal": "O cartão era de Silas Prado, e o registro foi feito com ele."
     },
     {
       "number": 8,
-      "clues": [],
-      "question": {
-        "text": "Qual era o valor da apólice?",
-        "options": [
-          "R$ 300 mil",
-          "R$ 30 mil",
-          "R$ 3 milhões"
-        ],
-        "answer": "R$ 300 mil"
-      },
-      "reveal": "A apólice cobria a loja e a vida do dono, com Vilma como beneficiária até a alteração."
+      "phase": "interrogatorio",
+      "title": "O cartão emprestado",
+      "when": "Sábado, 9h00",
+      "text": "Silas disse que emprestou o cartão na semana passada ao corretor de seguros, que cuidava da papelada da apólice. Diz que o corretor devia ter devolvido.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Quem sabia onde o cartão estava?",
+        "Um empréstimo pode esconder uma visita?"
+      ],
+      "reveal": "O corretor afirma que devolveu o cartão, mas não tem como provar."
     },
     {
       "number": 9,
+      "phase": "reviravolta",
+      "title": "O corretor e a apólice",
+      "when": "Sábado, 14h00",
+      "text": "O corretor confirma que tratava da apólice, mas diz que estava no escritório até as 21h, revisando os papéis.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "A que horas o alarme foi desarmado?",
-        "options": [
-          "19h30",
-          "22h",
-          "20h45"
-        ],
-        "answer": "19h30"
-      },
-      "reveal": "O desarme aconteceu pouco antes da entrada registrada pela porta dos fundos."
+      "debate": [
+        "Quem se beneficiaria da revisão da apólice?",
+        "Quem tinha acesso ao escritório?"
+      ],
+      "reveal": "O escritório do corretor fica a dez minutos da loja de carro."
     },
     {
       "number": 10,
+      "phase": "reconstituicao",
+      "title": "A noite refeita",
+      "when": "Domingo, 9h00",
+      "text": "A polícia refez o trajeto da noite: a porta dos fundos, a oficina, o caminho de volta e o tempo de cada pessoa na rua.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantas pessoas estavam na loja às 19h?",
-        "options": [
-          "Duas",
-          "Uma",
-          "Nenhuma"
-        ],
-        "answer": "Duas"
-      },
-      "reveal": "Waldemar e uma funcionária estavam na loja até o fim do expediente."
+      "debate": [
+        "Quanto tempo leva ir da loja ao escritório?",
+        "Quem tinha a sacola de ferramentas?"
+      ],
+      "reveal": "O trajeto mostra que a loja só podia ser acessada pela porta dos fundos naquela noite."
     },
     {
       "number": 11,
+      "phase": "reconstituicao",
+      "title": "O relógio parado",
+      "when": "Domingo, 11h00",
+      "text": "A perícia confirma que o relógio de bolso partido parou às 20h40, segundo a marca de queda na peça.",
+      "timeline": [
+        {
+          "at": "2026-03-12T20:40",
+          "when": "Quinta, 20h40",
+          "what": "Um relógio de bolso parou com a queda."
+        }
+      ],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Seguro fraudado",
-          "Briga de família",
-          "Dívida de loja"
-        ],
-        "answer": "Seguro fraudado"
-      },
-      "reveal": "Silas tinha dívidas com um credor e precisava do dinheiro do seguro. A apólice foi alterada para deixá-lo como único beneficiário após a morte do avô."
+      "debate": [
+        "O horário do relógio confirma alguma coisa?",
+        "Quem estava na loja às 20h40?"
+      ],
+      "reveal": "O caso se fecha na porta dos fundos, no cartão emprestado e no martelo da bancada."
     }
   ],
   "options": {
     "motives": [
       "Seguro fraudado",
+      "Dívida de jogo",
       "Briga de família",
-      "Dívida de loja",
-      "Herança da relojoaria"
+      "Roubo de relógios"
     ],
     "weapons": [
       "Martelo de relojoeiro",
-      "Pinça de aço",
-      "Lupa de ourives"
+      "Chave de relógio",
+      "Pinça de latão",
+      "Bastão de vidro"
     ],
     "locations": [
       "Oficina de relojoaria",
       "Escritório do corretor",
-      "Porta dos fundos"
+      "Porta dos fundos",
+      "Rua da loja"
     ]
   },
   "killer": {
-    "deathText": "Você desarmou o alarme com um cartão que não era seu. A oficina ficou silenciosa, e nenhum relógio voltou a bater."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você entrou pela porta dos fundos com o cartão. A oficina estava silenciosa, cercada de relógios que não marcavam mais a hora."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Seguro fraudado",
     "weapon": "Martelo de relojoeiro",
     "location": "Oficina de relojoaria",
-    "explanation": "Silas devia dinheiro a um credor e alterou a apólice para ser o único beneficiário. Pegou o cartão emprestado do próprio nome, para parecer que não tinha entrado, e voltou à oficina. Waldemar percebeu a alteração e Silas o atingiu com o martelo de relojoeiro."
+    "explanation": "Silas devia dinheiro a um credor e alterou a apólice para ser o único beneficiário. Usou o cartão emprestado para entrar pela porta dos fundos às 19h55, sem que ninguém notasse. Waldemar percebeu a alteração e Silas o atingiu com o martelo de relojoeiro. O cartão emprestado ao corretor servia para parecer que Silas não tinha entrado."
+  },
+  "closing": {
+    "debate": [
+      "Quem se beneficiaria da apólice se Waldemar morresse?",
+      "Um cartão emprestado muda quem entrou na loja?"
+    ],
+    "recap": [
+      "A porta dos fundos foi desarmada às 19h55 com um cartão de funcionário.",
+      "A apólice foi alterada na semana anterior.",
+      "O martelo estava sobre a bancada, com uma peça de relógio presa no bico.",
+      "Teresa viu alguém entrar pela porta dos fundos com uma sacola de ferramentas."
+    ]
   }
 }

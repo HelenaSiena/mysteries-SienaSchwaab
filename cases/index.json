@@ -107,35 +107,45 @@
       "title": "Cabine Nº 3",
       "file": "medium-002.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 8,
+      "schema": 5,
+      "synopsis": "O projecionista foi encontrado morto na cabine do festival, depois da última sessão. A lata do filme raro tinha sumido do cofre."
     },
     {
       "id": "medium-003",
       "title": "Vinhedo Santa Rosa",
       "file": "medium-003.json",
       "level": "medium",
-      "rounds": 9
+      "rounds": 9,
+      "schema": 5,
+      "synopsis": "O dono do vinhedo foi encontrado dentro de uma cuba de fermentação, na adega, no fim da safra. O rótulo novo já estava impresso."
     },
     {
       "id": "medium-004",
       "title": "Instituto Verde Vivo",
       "file": "medium-004.json",
       "level": "medium",
-      "rounds": 10
+      "rounds": 10,
+      "schema": 5,
+      "synopsis": "O diretor de uma ONG ambiental foi encontrado no viveiro de mudas, no fim da tarde. A doação de uma fundação tinha sumido da conta."
     },
     {
       "id": "medium-005",
       "title": "Relojoaria Marconi",
       "file": "medium-005.json",
       "level": "medium",
-      "rounds": 11
+      "rounds": 11,
+      "schema": 5,
+      "synopsis": "O relojoeiro mais antigo do bairro foi encontrado na oficina, cercado de relógios parados, numa noite em que o alarme da loja foi desarmado."
     },
     {
       "id": "medium-006",
       "title": "Marina do Cais",
       "file": "medium-006.json",
       "level": "medium",
-      "rounds": 12
+      "rounds": 12,
+      "schema": 5,
+      "synopsis": "O dono da marina foi encontrado no convés de um barco de manutenção, na noite em que uma carga de peças importadas deveria sair do porto."
     },
     {
       "id": "medium-007",

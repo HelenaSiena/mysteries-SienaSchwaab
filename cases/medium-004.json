@@ -1,9 +1,14 @@
 {
   "id": "medium-004",
-  "schema": 4,
+  "schema": 5,
   "level": "medium",
   "title": "Instituto Verde Vivo",
   "synopsis": "O diretor de uma ONG ambiental foi encontrado no viveiro de mudas, no fim da tarde. A doação de uma fundação tinha sumido da conta.",
+  "victim": {
+    "name": "Breno Carvalho",
+    "age": 55,
+    "role": "Diretor do Instituto Verde Vivo"
+  },
   "intro": {
     "text": "Breno Carvalho dirige o Instituto Verde Vivo há nove anos. O instituto reflorestou quarenta hectares de mata nativa e mantém um viveiro com mais de cem espécies. Breno era conhecido por dar palestras em escolas e por defender o trabalho dos voluntários, que chegavam cedo e saíam tarde. Tinha fama de ser sovina com as contas, mas de nunca deixar uma muda morrer por falta de cuidado.\n\nNa sexta-feira, uma fundação estrangeira depositou R$ 220 mil para o projeto do viveiro novo. Às 15h12, a transferência foi autorizada com a senha do tesoureiro, mas Breno disse, ao saber da notícia, que nunca tinha pedido nada. Ao fim da tarde, a equipe da cozinha encontrou o diretor caído entre as mudas, com um machado de poda ao lado.\n\nA polícia começou o trabalho pelo viveiro. A vice-diretora estava no instituto até o fim da tarde, mas disse que foi para casa cedo. Os voluntários estavam preocupados com o futuro do projeto e a direção pediu que ninguém comentasse o caso.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 2,
           "h": 2,
-          "label": "mudas em vasos"
+          "label": "mudas em vasos",
+          "id": "i0"
         },
         {
           "type": "plant",
@@ -27,7 +33,8 @@
           "y": 0.5,
           "w": 2,
           "h": 2,
-          "label": "mudas em bandejas"
+          "label": "mudas em bandejas",
+          "id": "i1"
         },
         {
           "type": "rack",
@@ -35,7 +42,8 @@
           "y": 1,
           "w": 3,
           "h": 1.4,
-          "label": "suporte de ferramentas com vaga vazia"
+          "label": "suporte de ferramentas com vaga vazia",
+          "id": "i2"
         },
         {
           "type": "spill",
@@ -44,7 +52,8 @@
           "w": 2,
           "h": 1.5,
           "label": "água do regador",
-          "color": "#8fb5d6"
+          "color": "#8fb5d6",
+          "id": "i3"
         },
         {
           "type": "box",
@@ -52,7 +61,8 @@
           "y": 4.5,
           "w": 2,
           "h": 1.5,
-          "label": "caixote de mudas"
+          "label": "caixote de mudas",
+          "id": "i4"
         },
         {
           "type": "marker",
@@ -60,7 +70,8 @@
           "y": 4.9,
           "w": 1,
           "h": 1,
-          "label": "machado de poda"
+          "label": "machado de poda",
+          "id": "i5"
         },
         {
           "type": "body",
@@ -68,7 +79,8 @@
           "y": 4.5,
           "w": 2.4,
           "h": 1.2,
-          "label": "diretor"
+          "label": "diretor",
+          "id": "i6"
         },
         {
           "type": "tree",
@@ -76,14 +88,16 @@
           "y": 0.4,
           "w": 1.8,
           "h": 1.8,
-          "label": "árvore"
+          "label": "árvore",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "right",
           "y": 2,
           "w": 1.6,
-          "label": "portão do viveiro"
+          "label": "portão do viveiro",
+          "id": "i8"
         }
       ]
     }
@@ -92,32 +106,47 @@
     {
       "id": "s1",
       "name": "Janaína Ribeiro",
+      "age": 44,
       "role": "Vice-diretora",
-      "alibi": "Diz que saiu do instituto às 16h30, depois de uma reunião com a fundação, e foi para casa."
+      "bio": "Cuida da captação de recursos e das relações com fundações.",
+      "alibi": "Diz que saiu do instituto às 16h30, depois de uma reunião com a fundação, e foi para casa.",
+      "truth": "Pediu a Breno que autorizasse a transferência e desviou parte da doação para uma empresa em seu nome. Quando ele cancelou a verba, ela o atingiu com o machado de poda no viveiro."
     },
     {
       "id": "s2",
       "name": "Tadeu Seixas",
+      "age": 39,
       "role": "Tesoureiro",
-      "alibi": "Diz que digitou a autorização a pedido de Breno, às 15h10, e saiu para o almoço."
+      "bio": "Cuida das contas e das senhas do sistema financeiro.",
+      "alibi": "Diz que digitou a autorização a pedido de Breno, às 15h10, e saiu para o almoço.",
+      "truth": "Digitou a autorização a pedido de Breno, com a própria senha. Não sabia para onde o dinheiro iria."
     },
     {
       "id": "s3",
       "name": "Lívia Campos",
+      "age": 27,
       "role": "Voluntária do viveiro",
-      "alibi": "Diz que estava regando as mudas até as 17h, no fundo do viveiro."
+      "bio": "Cuida das mudas há três anos e chega cedo aos sábados.",
+      "alibi": "Diz que estava regando as mudas até as 17h, no fundo do viveiro.",
+      "truth": "Regava as mudas no fundo do viveiro. Viu Janaína saindo com um saco de mudas grande."
     },
     {
       "id": "s4",
       "name": "Dona Otília",
+      "age": 63,
       "role": "Cozinheira do instituto",
-      "alibi": "Diz que estava preparando o lanche dos voluntários até as 17h."
+      "bio": "Prepara o lanche dos voluntários há quinze anos.",
+      "alibi": "Diz que estava preparando o lanche dos voluntários até as 17h.",
+      "truth": "Ouviu Breno dizer a Janaína que não assinaria mais com a fundação. Ela ficou muito brava."
     },
     {
       "id": "s5",
       "name": "Renan Mota",
+      "age": 31,
       "role": "Fotógrafo do projeto",
-      "alibi": "Diz que tirou fotos no viveiro às 15h e foi embora antes das 16h."
+      "bio": "Documenta o trabalho de plantio para os relatórios da fundação.",
+      "alibi": "Diz que tirou fotos no viveiro às 15h e foi embora antes das 16h.",
+      "truth": "Viu Breno no viveiro com um homem de boné, que parecia vender mudas. Foi embora antes das 16h."
     }
   ],
   "dossier": [
@@ -150,7 +179,10 @@
       "type": "foto",
       "title": "Viveiro de mudas",
       "body": "Machado de poda apoiado no caixote, com a lâmina limpa.",
-      "caption": "Viveiro, 17h45."
+      "caption": "Viveiro de mudas, 18h.",
+      "photo": {
+        "focus": "i5"
+      }
     },
     {
       "id": "d6",
@@ -174,187 +206,226 @@
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d5"
+      "phase": "descoberta",
+      "title": "O viveiro no fim da tarde",
+      "when": "Sexta, 17h30",
+      "text": "No fim da tarde, a equipe do viveiro encontrou Breno caído entre os caixotes de mudas. A fundação tinha depositado R$ 220 mil para o projeto, e a verba sumiu da conta horas depois.",
+      "timeline": [
+        {
+          "at": "2026-03-13T15:12",
+          "when": "Sexta, 15h12",
+          "what": "A autorização de transferência é feita com a senha do tesoureiro."
+        },
+        {
+          "at": "2026-03-13T17:30",
+          "when": "Sexta, 17h30",
+          "what": "Breno é encontrado no viveiro."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado no crime?",
-        "options": [
-          "Machado de poda",
-          "Enxada",
-          "Pá de jardim"
-        ],
-        "answer": "Machado de poda"
-      },
-      "reveal": "A lâmina foi limpa com álcool, mas a junta do cabo ainda guarda resíduo. Quem limpou o machado teve pouco tempo."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Quem sabia da doação antes da sexta?",
+        "Uma verba pode mudar a vida de quem trabalha no instituto?"
+      ],
+      "reveal": "O laudo aponta cortes profundos no ombro e na nuca, com lâmina larga, e morte entre 16h e 17h30."
     },
     {
       "number": 2,
-      "clues": [
-        "d2"
+      "phase": "cena",
+      "title": "O machado e o caixote",
+      "when": "Sexta, 18h00",
+      "text": "A perícia encontrou um machado de poda apoiado no caixote, com a lâmina limpa. O viveiro tinha mudas espalhadas e a torneira do regador aberta.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de lado, entre os caixotes de mudas."
+        },
+        {
+          "label": "Objetos",
+          "text": "Machado de poda apoiado no caixote, com a lâmina limpa."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Mudas espalhadas, regador com água escorrendo, portão do viveiro aberto."
+        }
       ],
-      "question": {
-        "text": "Quanto dinheiro saiu da conta do instituto?",
-        "options": [
-          "R$ 220 mil",
-          "R$ 22 mil",
-          "R$ 2,2 mil"
-        ],
-        "answer": "R$ 220 mil"
-      },
-      "reveal": "A transferência foi autorizada com a senha do tesoureiro, num horário em que a vice-diretora ainda estava no instituto."
+      "timeline": [],
+      "clues": [
+        "d5"
+      ],
+      "debate": [
+        "Por que a lâmina estava limpa?",
+        "Quem circulava pelo viveiro naquela hora?"
+      ],
+      "reveal": "A lâmina foi limpa com água do regador, e a marca do cabo ficou no caixote."
     },
     {
       "number": 3,
+      "phase": "laboratorio",
+      "title": "A autorização digital",
+      "when": "Sábado, 9h00",
+      "text": "A planilha mostra que a doação saiu da conta às 15h12, com a senha do tesoureiro. A autorização foi digitada com as credenciais do sistema, sem assinatura física.",
+      "timeline": [],
       "clues": [
-        "d3"
+        "d2"
       ],
-      "question": {
-        "text": "Quem pediu a transferência?",
-        "options": [
-          "Breno Carvalho",
-          "Tadeu Seixas",
-          "Janaína Ribeiro"
-        ],
-        "answer": "Breno Carvalho"
-      },
-      "reveal": "Breno negava ter pedido, e a autorização só existe no sistema com a senha do tesoureiro. Quem sabia essa senha além dele?"
+      "debate": [
+        "Quem tinha a senha do tesoureiro?",
+        "Uma autorização sem assinatura pode ser contestada?"
+      ],
+      "reveal": "A senha do tesoureiro estava no computador da administração, acessível a outros funcionários."
     },
     {
       "number": 4,
+      "phase": "interrogatorio",
+      "title": "O pedido do diretor",
+      "when": "Sábado, 11h00",
+      "text": "Tadeu disse que digitou a autorização a pedido de Breno, e que o diretor afirmou que a verba era para o viveiro novo.",
+      "timeline": [],
       "clues": [
-        "d4"
+        "d3"
       ],
-      "question": {
-        "text": "Quem saiu do viveiro carregando um saco de mudas?",
-        "options": [
-          "Janaína Ribeiro",
-          "Tadeu Seixas",
-          "Lívia Campos"
-        ],
-        "answer": "Janaína Ribeiro"
-      },
-      "reveal": "O saco de mudas era do viveiro novo, e não de uma muda comum. Quem o carregava não era voluntária."
+      "debate": [
+        "Quem pediu a transferência de fato?",
+        "Um pedido verbal pode ser provado?"
+      ],
+      "reveal": "Breno tinha dito a Tadeu que assinaria depois, mas nunca assinou."
     },
     {
       "number": 5,
+      "phase": "testemunhas",
+      "title": "O homem de boné",
+      "when": "Sábado, 14h00",
+      "text": "Renan, o fotógrafo, viu Breno no viveiro às 15h com um homem de boné, que parecia vender mudas. Ele não reconheceu o homem.",
+      "timeline": [
+        {
+          "at": "2026-03-13T15:00",
+          "when": "Sexta, 15h00",
+          "what": "Renan fotografa Breno com um homem de boné."
+        }
+      ],
       "clues": [
         "d7"
       ],
-      "question": {
-        "text": "Quem estava com Breno no viveiro antes das 16h?",
-        "options": [
-          "Um homem de boné",
-          "Janaína Ribeiro",
-          "Lívia Campos"
-        ],
-        "answer": "Um homem de boné"
-      },
-      "reveal": "O homem de boné era o fornecedor de mudas. Ele saiu às 15h30 e não voltou a falar com Breno, então não ajuda a esclarecer o horário da morte."
+      "debate": [
+        "Quem vende mudas de boné no viveiro?",
+        "Uma visita sem nome muda o horário de quem estava lá?"
+      ],
+      "reveal": "O homem de boné não foi identificado, e não aparece em nenhum registro do instituto."
     },
     {
       "number": 6,
-      "clues": [
-        "d6"
+      "phase": "testemunhas",
+      "title": "O saco de mudas",
+      "when": "Sábado, 15h30",
+      "text": "Lívia, a voluntária, regava as mudas no fundo do viveiro e viu uma mulher saindo com um saco de mudas grande, por volta das 16h30.",
+      "timeline": [
+        {
+          "at": "2026-03-13T16:30",
+          "when": "Sexta, 16h30",
+          "what": "Lívia vê uma mulher saindo do viveiro com um saco de mudas."
+        }
       ],
-      "question": {
-        "text": "Por onde a vice-diretora saiu do instituto?",
-        "options": [
-          "Portão do estacionamento",
-          "Recepção",
-          "Portão da trilha"
-        ],
-        "answer": "Portão do estacionamento"
-      },
-      "reveal": "Quem sai pela garagem não passa pela recepção, então ninguém confirma a hora exata de saída dela. Mas a câmera registrou a saída às 16h45."
+      "clues": [
+        "d4"
+      ],
+      "debate": [
+        "Um saco de mudas pode esconder outra coisa?",
+        "Quem costuma sair pelo estacionamento?"
+      ],
+      "reveal": "Lívia não viu o rosto da mulher, mas lembra do casaco claro."
     },
     {
       "number": 7,
-      "clues": [
-        "d8"
+      "phase": "rastreamento",
+      "title": "O portão do estacionamento",
+      "when": "Sábado, 17h00",
+      "text": "A câmera da portaria mostra a chegada e a saída de uma das vice-diretoras, sem passar pela recepção.",
+      "timeline": [
+        {
+          "at": "2026-03-13T16:45",
+          "when": "Sexta, 16h45",
+          "what": "Uma vice-diretora sai pelo portão do estacionamento."
+        }
       ],
-      "question": {
-        "text": "Quem perderia o cargo com a saída da fundação?",
-        "options": [
-          "Janaína Ribeiro",
-          "Tadeu Seixas",
-          "Lívia Campos"
-        ],
-        "answer": "Janaína Ribeiro"
-      },
-      "reveal": "A diretoria ia substituir a vice na sexta, e a verba seria controlada pela fundação, e não por ela. Dona Otília ouviu a discussão."
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "Por que sair sem passar pela recepção?",
+        "Quem tinha motivo para evitar a recepção?"
+      ],
+      "reveal": "A saída pelo estacionamento não é a rota habitual de ninguém da equipe."
     },
     {
       "number": 8,
-      "clues": [],
-      "question": {
-        "text": "Em que conta o dinheiro foi depositado?",
-        "options": [
-          "Empresa em nome de Janaína",
-          "Conta de Breno",
-          "Fundação parceira"
-        ],
-        "answer": "Empresa em nome de Janaína"
-      },
-      "reveal": "A empresa tinha sido aberta meses antes, e o nome dela aparecia no contrato social."
+      "phase": "interrogatorio",
+      "title": "A discussão com a cozinheira",
+      "when": "Domingo, 10h00",
+      "text": "Dona Otília contou que ouviu Breno dizer que não assinaria mais com a fundação, e que a verba ficaria com a equipe.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Quem perderia com a decisão de Breno?",
+        "Uma discussão no corredor pode ser uma ameaça?"
+      ],
+      "reveal": "Breno decidiu cancelar a verba na sexta à tarde, e a decisão ainda não tinha sido comunicada à equipe."
     },
     {
       "number": 9,
+      "phase": "reviravolta",
+      "title": "O cancelamento",
+      "when": "Domingo, 15h00",
+      "text": "A diretoria confirma que Breno ia cancelar a verba na segunda, em reunião com o conselho.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quando a verba seria cancelada?",
-        "options": [
-          "Na segunda-feira",
-          "No fim do mês",
-          "Naquela tarde"
-        ],
-        "answer": "Na segunda-feira"
-      },
-      "reveal": "Breno tinha marcado a decisão para a segunda, em reunião com o conselho."
+      "debate": [
+        "Quem sabia do cancelamento antes da reunião?",
+        "O que a equipe ganharia com o cancelamento?"
+      ],
+      "reveal": "O conselho receberia a decisão já na segunda-feira."
     },
     {
       "number": 10,
+      "phase": "reconstituicao",
+      "title": "A tarde refeita",
+      "when": "Segunda, 9h00",
+      "text": "A polícia refez a tarde no viveiro: a autorização, a saída pelo estacionamento e o encontro perto dos caixotes.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Desvio de doações",
-          "Briga por cargo",
-          "Dívida pessoal"
-        ],
-        "answer": "Desvio de doações"
-      },
-      "reveal": "A conta da fundação tinha movimento anterior de Janaína, e uma parte do dinheiro seguia para uma empresa de viveiros em nome dela."
+      "debate": [
+        "Quem tinha como ter visto Breno por último?",
+        "Que álibi pode esconder uma visita?"
+      ],
+      "reveal": "O caso se fecha na autorização digital, na saída pelo estacionamento e no caixote do machado."
     }
   ],
   "options": {
     "motives": [
       "Desvio de doações",
-      "Briga por cargo",
+      "Briga de equipe",
       "Dívida pessoal",
-      "Vingança de equipe"
+      "Vingança de voluntário"
     ],
     "weapons": [
       "Machado de poda",
-      "Enxada",
-      "Pá de jardim"
+      "Regador de metal",
+      "Pá de jardim",
+      "Tesoura de poda"
     ],
     "locations": [
       "Viveiro de mudas",
-      "Estacionamento do instituto",
+      "Sala da diretoria",
+      "Estacionamento",
       "Recepção"
     ]
   },
   "killer": {
-    "deathText": "Você foi até o viveiro para uma conversa final. A última muda que você regou ainda estava molhada quando a luz apagou."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você entrou no viveiro depois do expediente. O cheiro de terra molhada cobriu o som dos seus passos."
   },
   "solution": {
     "culprit": "s1",
@@ -362,5 +433,17 @@
     "weapon": "Machado de poda",
     "location": "Viveiro de mudas",
     "explanation": "Janaína pediu que Breno autorizasse a transferência e a usou para desviar parte da doação para uma empresa em seu nome. Quando Breno decidiu cancelar a verba, ela o encontrou no viveiro e o atingiu com o machado de poda. Saiu pelo estacionamento para não passar pela recepção."
+  },
+  "closing": {
+    "debate": [
+      "Quem sabia da transferência com a senha do tesoureiro?",
+      "A saída pelo estacionamento muda quem estava no viveiro?"
+    ],
+    "recap": [
+      "A doação de R$ 220 mil saiu da conta às 15h12.",
+      "A autorização foi digitada com a senha do tesoureiro.",
+      "Breno ia cancelar a verba na segunda.",
+      "Uma mulher saiu do viveiro com um saco de mudas às 16h30."
+    ]
   }
 }
