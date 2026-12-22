@@ -78,7 +78,43 @@
   "d4": "a94d15af9a"
  },
  "hard-007": {
-  "cena": "7786b4b47a"
+  "cena": "7786b4b47a",
+  "d13": "d7ff171504",
+  "d4": "e19b8e779a"
+ },
+ "hard-008": {
+  "cena": "532c6d384b",
+  "d13": "42a71a4501",
+  "d4": "c2dae631f6"
+ },
+ "hard-009": {
+  "cena": "5b6b806f54",
+  "d13": "947a145c78",
+  "d4": "ad066bbe73"
+ },
+ "hard-010": {
+  "cena": "f1c4faabf5",
+  "d13": "e48d3a5faa",
+  "d4": "9127bfa064"
+ },
+ "heavy-hard-001": {
+  "cena": "11eada660e",
+  "d14": "0dde836e16",
+  "d4": "609d53bcd6"
+ },
+ "heavy-hard-002": {
+  "cena": "1801eb9457",
+  "d15": "80fd52f1e0",
+  "d4": "3373046a76"
+ },
+ "heavy-hard-003": {
+  "cena": "7591b2907d",
+  "d14": "4abed16de8",
+  "d4": "0f2233a5fb"
+ },
+ "heavy-hard-004": {
+  "cena": "78ff34b33c",
+  "d3": "75ba0b9866"
  },
  "medium-001": {
   "cena": "d075d66bfd",
