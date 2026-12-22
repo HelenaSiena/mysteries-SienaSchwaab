@@ -1,9 +1,14 @@
 {
   "id": "hard-010",
-  "schema": 4,
+  "schema": 5,
   "level": "hard",
   "title": "A Redação",
-  "synopsis": "A editora-chefe de um jornal do interior foi encontrada na sala de impressão, horas antes de publicar uma reportagem sobre contratos da prefeitura.",
+  "synopsis": "A editora-chefe de um jornal de serra foi encontrada na sala de impressão, na noite em que publicaria uma reportagem sobre contratos de limpeza urbana.",
+  "victim": {
+    "name": "Ludmila Carvalho",
+    "age": 54,
+    "role": "Editora-chefe do Jornal da Serra"
+  },
   "intro": {
     "text": "Ludmila Carvalho é editora-chefe do Jornal da Serra desde 2011. Começou como revisora num jornal de bairro, passou a repórter de polícia e depois a editora, sempre com a fama de ser teimosa com os fatos e rigorosa com as fontes. Dizia à equipe que um jornal sobrevive aos anunciantes, mas não aos leitores que descobrem uma mentira publicada.\n\nNo mês passado, a repórter investigativa Rosa Machado trouxe a Ludmila documentos sobre contratos de limpeza urbana firmados pela prefeitura, com notas de pagamento para uma empresa de fachada. A reportagem atingia um vereador da região e também a direção do próprio jornal, que dependia de anúncios da prefeitura. Ludmila passou semanas conferindo os nomes e as datas antes de decidir publicar.\n\nNa noite de sexta, a redação fechou a edição de sábado por volta das 22h. Às 23h, a fotógrafa Duda encontrou Ludmila caída na sala de impressão, com a cabeça ferida. Uma chapa de chumbo estava ao lado da prensa, e as notas de pagamento tinham desaparecido da pasta de apuração.",
     "scene": {
@@ -20,7 +25,8 @@
           "w": 2.5,
           "h": 1.6,
           "label": "tinta fresca",
-          "color": "#2a2a2a"
+          "color": "#2a2a2a",
+          "id": "i0"
         },
         {
           "type": "counter",
@@ -28,7 +34,8 @@
           "y": 0.5,
           "w": 3,
           "h": 2,
-          "label": "prensa de impressão"
+          "label": "prensa de impressão",
+          "id": "i1"
         },
         {
           "type": "marker",
@@ -36,7 +43,8 @@
           "y": 1.2,
           "w": 1,
           "h": 1,
-          "label": "chapa de chumbo"
+          "label": "chapa de chumbo",
+          "id": "i2"
         },
         {
           "type": "body",
@@ -44,7 +52,8 @@
           "y": 4.4,
           "w": 2.4,
           "h": 1.2,
-          "label": "editora-chefe"
+          "label": "editora-chefe",
+          "id": "i3"
         },
         {
           "type": "box",
@@ -52,7 +61,8 @@
           "y": 4.5,
           "w": 2,
           "h": 2,
-          "label": "pilhas de jornal"
+          "label": "pilhas de jornal",
+          "id": "i4"
         },
         {
           "type": "paper",
@@ -60,7 +70,8 @@
           "y": 1,
           "w": 1.5,
           "h": 1.4,
-          "label": "reportagem impressa"
+          "label": "reportagem impressa",
+          "id": "i5"
         },
         {
           "type": "lamp",
@@ -68,7 +79,8 @@
           "y": 4.5,
           "w": 1,
           "h": 1,
-          "label": "luz do corredor"
+          "label": "luz do corredor",
+          "id": "i6"
         },
         {
           "type": "clock",
@@ -76,14 +88,16 @@
           "y": 0.2,
           "w": 1,
           "h": 1,
-          "label": "relógio da redação"
+          "label": "relógio da redação",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "bottom",
           "x": 2,
           "w": 1.4,
-          "label": "porta de serviço"
+          "label": "porta de serviço",
+          "id": "i8"
         }
       ]
     }
@@ -92,38 +106,56 @@
     {
       "id": "s1",
       "name": "Renê Calazans",
+      "age": 48,
       "role": "Diretor de redação",
-      "alibi": "Diz que saiu da redação às 21h, depois do fechamento, e foi para casa."
+      "bio": "Comanda a redação há sete anos e aprova as notas e os pagamentos do jornal.",
+      "alibi": "Diz que saiu da redação às 21h, depois do fechamento, e foi para casa.",
+      "truth": "Aprovava as notas da empresa de fachada e recebia parte do dinheiro. Trocou o fechamento para ficar sozinho com a impressão e atingiu a editora com a chapa de chumbo."
     },
     {
       "id": "s2",
       "name": "Rosa Machado",
+      "age": 36,
       "role": "Repórter investigativa",
-      "alibi": "Diz que estava no arquivo, em casa, pesquisando outras fontes até as 22h."
+      "bio": "Apurou os contratos de limpeza urbana e levou as provas à editora.",
+      "alibi": "Diz que estava no próprio carro, do lado de fora do jornal, até as 22h30.",
+      "truth": "Mostrou os contratos à editora, que ia publicar pela manhã. Estava fora do jornal até as 22h30."
     },
     {
       "id": "s3",
       "name": "Nelson Ibiapina",
+      "age": 66,
       "role": "Dono do jornal",
-      "alibi": "Diz que jantou com o prefeito no centro e voltou para casa às 23h30."
+      "bio": "Controla o jornal há trinta anos e depende dos anúncios da prefeitura.",
+      "alibi": "Diz que estava em casa, em reunião com o contador, até as 22h.",
+      "truth": "Pediu à editora que não publicasse a matéria, porque o jornal perderia anúncios da prefeitura. Estava em casa."
     },
     {
       "id": "s4",
       "name": "Duda Florenço",
+      "age": 33,
       "role": "Fotógrafa da redação",
-      "alibi": "Diz que foi embora às 21h, depois de entregar as fotos do fechamento."
+      "bio": "Fotografa os eventos da cidade e cuida do arquivo de fotos da prefeitura.",
+      "alibi": "Diz que foi embora às 21h, depois de entregar as fotos do dia.",
+      "truth": "Viu o diretor saindo da sala de impressão com um envelope pardo, antes do fechamento."
     },
     {
       "id": "s5",
       "name": "Samuel Teodoro",
+      "age": 42,
       "role": "Contador do jornal",
-      "alibi": "Diz que estava no escritório de contabilidade, do outro lado da rua, até as 22h."
+      "bio": "Cuida das contas, dos pagamentos e das transferências do jornal.",
+      "alibi": "Diz que estava no escritório de contas até as 21h30.",
+      "truth": "Viu transferências saindo da conta do jornal para a empresa de fachada, com valores iguais às notas aprovadas."
     },
     {
       "id": "s6",
       "name": "Lázaro Pimentel",
+      "age": 58,
       "role": "Revisor",
-      "alibi": "Diz que revisou a matéria da editora às 21h30 e foi embora quando o diretor pediu."
+      "bio": "Revisa as matérias da redação há vinte anos e cuida do fechamento da edição.",
+      "alibi": "Diz que revisou a matéria da editora até as 21h30, e depois saiu.",
+      "truth": "Revisou a matéria da editora e saiu quando o diretor pediu. A matéria ficou na mesa da redação."
     }
   ],
   "dossier": [
@@ -150,7 +182,10 @@
       "type": "foto",
       "title": "Sala de impressão",
       "body": "Chapa de chumbo caída perto da prensa, com tinta fresca e marcas de luva de borracha.",
-      "caption": "Impressão, 23h05."
+      "caption": "Sala de impressão, 23h10.",
+      "photo": {
+        "focus": "i2"
+      }
     },
     {
       "id": "d5",
@@ -162,13 +197,13 @@
       "id": "d6",
       "type": "depoimento",
       "title": "Depoimento de Duda Florenço",
-      "body": "Eu fui embora às 21h. Antes de sair, vi o Renê saindo da sala de impressão com um envelope pardo, em horário anterior ao fechamento."
+      "body": "Eu fui embora às 21h. Antes de sair, vi o diretor de redação saindo da sala de impressão com um envelope pardo, em horário anterior ao fechamento."
     },
     {
       "id": "d7",
       "type": "relatorio",
       "title": "Escala de fechamento",
-      "body": "Renê trocou o fechamento da edição com o revisor às 21h. O revisor ficou na redação só até as 21h30 e a sala de impressão ficou com o diretor."
+      "body": "O diretor de redação trocou o fechamento da edição com o revisor às 21h. O revisor ficou na redação só até as 21h30 e a sala de impressão ficou com o diretor."
     },
     {
       "id": "d8",
@@ -185,7 +220,7 @@
     {
       "id": "d10",
       "type": "documento",
-      "title": "Mensagem de Ludmila ao diretor",
+      "title": "Mensagem da editora ao diretor",
       "body": "Enviada às 19h: 'Já tenho tudo. Amanhã cedo sai com ou sem você.'"
     },
     {
@@ -197,314 +232,373 @@
     {
       "id": "d12",
       "type": "depoimento",
-      "title": "Depoimento de Renê Calazans",
+      "title": "Depoimento do diretor de redação",
       "body": "Eu saí da redação às 21h, depois do fechamento. A Ludmila estava bem, falando ao telefone com alguém de fora."
+    },
+    {
+      "id": "d13",
+      "type": "foto",
+      "title": "Prensa de impressão",
+      "body": "Prensa manual com uma folha de rascunho presa na engrenagem e marcas de dedos na alavanca.",
+      "caption": "Prensa, 23h15.",
+      "photo": {
+        "focus": "i1"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "A sala de impressão",
+      "when": "Sexta, 23h00",
+      "text": "Às 23h, a fotógrafa encontrou a editora caída na sala de impressão, com a cabeça ferida. O fechamento da edição de sábado tinha sido feito às 22h.",
+      "timeline": [
+        {
+          "at": "2026-03-13T19:00",
+          "when": "Sexta, 19h00",
+          "what": "A editora envia mensagem ao diretor."
+        },
+        {
+          "at": "2026-03-13T22:00",
+          "when": "Sexta, 22h00",
+          "what": "O fechamento da edição é concluído."
+        },
+        {
+          "at": "2026-03-13T23:00",
+          "when": "Sexta, 23h00",
+          "what": "A fotógrafa encontra a editora caída."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Golpe com objeto de chumbo",
-          "Envenenamento",
-          "Choque na prensa"
-        ],
-        "answer": "Golpe com objeto de chumbo"
-      },
-      "reveal": "O golpe foi dado pela parte de trás da cabeça, quando a vítima se abaixava para verificar a prensa. Ela confiava em quem estava ali."
+      "debate": [
+        "Por que a editora estava na sala de impressão?",
+        "Quem sabia que a edição sairia cedo?"
+      ],
+      "reveal": "O laudo aponta golpe na nuca com chumbo pesado, e morte entre 22h e 23h."
     },
     {
       "number": 2,
-      "clues": [
-        "d4"
+      "phase": "cena",
+      "title": "A chapa de chumbo",
+      "when": "Sexta, 23h30",
+      "text": "A perícia encontrou uma chapa de chumbo caída perto da prensa, com tinta fresca e marcas de luva de borracha. Sobre a prensa, uma folha de rascunho presa na engrenagem.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caída ao lado da prensa, com um braço sobre a mesa de impressão."
+        },
+        {
+          "label": "Objetos",
+          "text": "Chapa de chumbo com tinta fresca, folha de rascunho presa na prensa."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Sala de impressão com pilhas de jornal, luz do corredor acesa, porta de serviço encostada."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado?",
-        "options": [
-          "Chapa de chumbo",
-          "Prensa manual",
-          "Régua de aço"
-        ],
-        "answer": "Chapa de chumbo"
-      },
-      "reveal": "A chapa tinha tinta fresca e era usada diariamente na impressão. Quem a pegou sabia onde ela estava guardada."
+      "timeline": [],
+      "clues": [
+        "d4",
+        "d13"
+      ],
+      "debate": [
+        "Quem usava luvas de borracha na impressão?",
+        "A folha presa na prensa tinha o quê?"
+      ],
+      "reveal": "A folha era um rascunho de nota de pagamento, e as luvas eram as usadas pela manutenção da prensa."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "A editora e a matéria",
+      "when": "Sábado, 9h00",
+      "text": "A repórter disse que a editora mostrou os contratos de limpeza urbana, que davam pagamento a uma empresa de fachada, e que ia publicar de manhã, com ou sem a direção.",
+      "timeline": [],
       "clues": [
         "d2"
       ],
-      "question": {
-        "text": "Sobre o que era a matéria de Ludmila?",
-        "options": [
-          "Contratos de limpeza urbana",
-          "Campanha política",
-          "Obras da cidade"
-        ],
-        "answer": "Contratos de limpeza urbana"
-      },
-      "reveal": "A matéria trazia pagamentos a uma empresa de fachada e atingia um vereador da região, além de tocar nos interesses do próprio jornal."
+      "debate": [
+        "Quem sabia da publicação antes do fechamento?",
+        "A direção apoiava a matéria?"
+      ],
+      "reveal": "A editora não tinha apoio da direção e ia publicar mesmo assim."
     },
     {
       "number": 4,
-      "clues": [
-        "d3"
+      "phase": "testemunhas",
+      "title": "O envelope pardo",
+      "when": "Sábado, 11h00",
+      "text": "A fotógrafa disse que, antes das 21h, viu um dos diretores saindo da sala de impressão com um envelope pardo.",
+      "timeline": [
+        {
+          "at": "2026-03-13T20:45",
+          "when": "Sexta, 20h45",
+          "what": "Um diretor sai da sala de impressão com um envelope pardo."
+        }
       ],
-      "question": {
-        "text": "Quem aprovou as notas de pagamento?",
-        "options": [
-          "Renê Calazans",
-          "Nelson Ibiapina",
-          "Samuel Teodoro"
-        ],
-        "answer": "Renê Calazans"
-      },
-      "reveal": "A aprovação está assinada como testemunha da entrega, o que liga o diretor de redação ao esquema, e não só à redação."
-    },
-    {
-      "number": 5,
-      "clues": [
-        "d5"
-      ],
-      "question": {
-        "text": "Quem pediu que Ludmila não publicasse?",
-        "options": [
-          "Nelson Ibiapina",
-          "Rosa Machado",
-          "Duda Florenço"
-        ],
-        "answer": "Nelson Ibiapina"
-      },
-      "reveal": "Nelson temia perder anúncios da prefeitura, e a pressão dele era conhecida. Mas ele não estava na sala de impressão naquela hora."
-    },
-    {
-      "number": 6,
       "clues": [
         "d6"
       ],
-      "question": {
-        "text": "Quem saiu da sala de impressão com um envelope pardo?",
-        "options": [
-          "Renê Calazans",
-          "Lázaro Pimentel",
-          "Samuel Teodoro"
-        ],
-        "answer": "Renê Calazans"
-      },
-      "reveal": "Duda viu o envelope e o horário, que era anterior ao fechamento. Ela não disse nada na hora, porque achou que era rotina da direção."
-    },
-    {
-      "number": 7,
-      "clues": [
-        "d7"
+      "debate": [
+        "Quem estava na sala de impressão?",
+        "O que havia no envelope?"
       ],
-      "question": {
-        "text": "Quem trocou o fechamento da edição?",
-        "options": [
-          "Renê Calazans",
-          "Lázaro Pimentel",
-          "Nelson Ibiapina"
-        ],
-        "answer": "Renê Calazans"
-      },
-      "reveal": "A troca deixou o revisor na redação só até as 21h30, e o diretor ficou sozinho com a impressão depois disso."
+      "reveal": "O envelope era do mesmo tipo usado para as notas de pagamento."
     },
     {
-      "number": 8,
+      "number": 5,
+      "phase": "interrogatorio",
+      "title": "O pedido ao dono",
+      "when": "Sábado, 14h00",
+      "text": "O dono do jornal disse que pediu à editora que não publicasse a matéria, porque o jornal perderia anúncios da prefeitura.",
+      "timeline": [],
       "clues": [
-        "d8"
+        "d5"
       ],
-      "question": {
-        "text": "Até que horas Lázaro revisou a matéria?",
-        "options": [
-          "21h30",
-          "20h",
-          "23h"
-        ],
-        "answer": "21h30"
-      },
-      "reveal": "Lázaro saiu quando o diretor pediu, e a matéria ainda estava na mesa da redação, sem as notas de pagamento que deveriam acompanhá-la."
+      "debate": [
+        "Quem dependia dos anúncios?",
+        "Quem sabia do pedido?"
+      ],
+      "reveal": "A matéria atingia a prefeitura, e o jornal dependia dos anúncios dela."
     },
     {
-      "number": 9,
-      "clues": [
-        "d9"
-      ],
-      "question": {
-        "text": "Para onde foram as transferências do jornal?",
-        "options": [
-          "Empresa de fachada",
-          "Conta do vereador",
-          "Conta pessoal da fotógrafa"
-        ],
-        "answer": "Empresa de fachada"
-      },
-      "reveal": "Samuel viu que os valores batiam com as notas aprovadas pelo diretor, o que tornava o esquema impossível de negar."
-    },
-    {
-      "number": 10,
+      "number": 6,
+      "phase": "interrogatorio",
+      "title": "A mensagem das 19h",
+      "when": "Domingo, 9h00",
+      "text": "A mensagem da editora ao diretor, enviada às 19h, diz que ela já tinha tudo e que a matéria sairia de manhã, com ou sem ele.",
+      "timeline": [],
       "clues": [
         "d10"
       ],
-      "question": {
-        "text": "O que Ludmila disse ao diretor às 19h?",
-        "options": [
-          "Que sairia com ou sem ele",
-          "Que deixaria o jornal",
-          "Que aceitava a versão do dono"
-        ],
-        "answer": "Que sairia com ou sem ele"
-      },
-      "reveal": "A mensagem mostra que ela não tinha intenção de recuar, e o diretor a leu antes do fechamento da edição."
+      "debate": [
+        "Quem recebeu a mensagem?",
+        "O que ela muda para quem leu?"
+      ],
+      "reveal": "A mensagem deixava claro que a editora não cederia à pressão."
+    },
+    {
+      "number": 7,
+      "phase": "rastreamento",
+      "title": "O fechamento trocado",
+      "when": "Domingo, 11h00",
+      "text": "A escala de fechamento mostra que o diretor de redação trocou o fechamento com o revisor às 21h, e ficou com a sala de impressão.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:00",
+          "when": "Sexta, 21h00",
+          "what": "Troca de fechamento entre o diretor e o revisor."
+        }
+      ],
+      "clues": [
+        "d7"
+      ],
+      "debate": [
+        "Por que trocar o fechamento?",
+        "Quem ficou na sala de impressão?"
+      ],
+      "reveal": "O diretor ficou com a sala de impressão quando o revisor saiu, às 21h30."
+    },
+    {
+      "number": 8,
+      "phase": "interrogatorio",
+      "title": "A revisão da matéria",
+      "when": "Domingo, 14h00",
+      "text": "O revisor disse que revisou a matéria da editora até as 21h30, e que o diretor pediu que ele saísse. A matéria ficou na mesa da redação.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Por que o diretor pediu que o revisor saísse?",
+        "A matéria estava completa?"
+      ],
+      "reveal": "A matéria estava na mesa da redação, sem o anexo de notas de pagamento."
+    },
+    {
+      "number": 9,
+      "phase": "laboratorio",
+      "title": "As notas de pagamento",
+      "when": "Segunda, 9h00",
+      "text": "As três notas de pagamento a uma empresa de fachada foram aprovadas pelo diretor de redação, que assinou como testemunha da entrega.",
+      "timeline": [],
+      "clues": [
+        "d3"
+      ],
+      "debate": [
+        "Quem recebia as notas?",
+        "Quem assinou como testemunha?"
+      ],
+      "reveal": "A assinatura de testemunha era do diretor, em todas as notas."
+    },
+    {
+      "number": 10,
+      "phase": "laboratorio",
+      "title": "As transferências",
+      "when": "Segunda, 11h00",
+      "text": "O contador disse que as transferências da conta do jornal para a empresa de fachada batiam com as notas aprovadas pelo diretor.",
+      "timeline": [],
+      "clues": [
+        "d9"
+      ],
+      "debate": [
+        "Quem autorizava as transferências?",
+        "Os valores batiam com quê?"
+      ],
+      "reveal": "As transferências batiam com as notas aprovadas pelo diretor, e não havia outra autorização."
     },
     {
       "number": 11,
+      "phase": "rastreamento",
+      "title": "A pasta de fotos",
+      "when": "Segunda, 14h00",
+      "text": "O registro de acesso mostra a pasta de fotos da prefeitura aberta às 20h com a senha da fotógrafa, a partir do computador da redação.",
+      "timeline": [
+        {
+          "at": "2026-03-13T20:00",
+          "when": "Sexta, 20h00",
+          "what": "Pasta de fotos da prefeitura acessada com a senha da fotógrafa."
+        }
+      ],
       "clues": [
         "d11"
       ],
-      "question": {
-        "text": "Qual pasta de fotos foi acessada às 20h?",
-        "options": [
-          "Fotos da prefeitura",
-          "Fotos do jornal",
-          "Fotos de eventos"
-        ],
-        "answer": "Fotos da prefeitura"
-      },
-      "reveal": "O acesso usou a senha da fotógrafa, a partir do computador da redação. Duda estava no bar com a equipe naquela noite."
+      "debate": [
+        "Quem usou a senha da fotógrafa?",
+        "Quem tinha acesso ao computador da redação?"
+      ],
+      "reveal": "A senha da fotógrafa foi usada a partir do computador da redação, às 20h."
     },
     {
       "number": 12,
+      "phase": "interrogatorio",
+      "title": "A saída da redação",
+      "when": "Terça, 9h00",
+      "text": "O diretor de redação disse que saiu às 21h, depois do fechamento, e que a editora estava bem, falando ao telefone com alguém de fora.",
+      "timeline": [],
       "clues": [
         "d12"
       ],
-      "question": {
-        "text": "Até que horas Renê disse ter estado na redação?",
-        "options": [
-          "21h",
-          "22h30",
-          "20h"
-        ],
-        "answer": "21h"
-      },
-      "reveal": "Renê diz que saiu depois do fechamento, mas o registro de trocas aponta para depois das 22h, com a sala de impressão ainda aberta."
+      "debate": [
+        "Quem a editora ligava naquela hora?",
+        "Quem confirma a saída às 21h?"
+      ],
+      "reveal": "A ligação da editora não foi identificada, e a saída do diretor não tem testemunha."
     },
     {
       "number": 13,
+      "phase": "reviravolta",
+      "title": "A empresa de fachada",
+      "when": "Terça, 11h00",
+      "text": "A polícia encontra o registro da empresa de fachada e confirma que ela não tinha funcionários ligados à limpeza urbana.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha a chave da sala de impressão naquela noite?",
-        "options": [
-          "Renê Calazans",
-          "Duda Florenço",
-          "Samuel Teodoro"
-        ],
-        "answer": "Renê Calazans"
-      },
-      "reveal": "A chave ficava com o diretor, que a usava no fechamento, e a sala só abria por ele quando a prensa estava em uso."
+      "debate": [
+        "Quem registrou a empresa?",
+        "Quem recebia o dinheiro?"
+      ],
+      "reveal": "A empresa tinha como sócio alguém ligado à direção do jornal."
     },
     {
       "number": 14,
+      "phase": "reviravolta",
+      "title": "O vereador",
+      "when": "Terça, 14h00",
+      "text": "O vereador citado na reportagem nega qualquer ligação com a empresa, e diz que não recebeu a matéria antes da publicação.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha lido a versão final da matéria?",
-        "options": [
-          "Renê Calazans",
-          "Lázaro Pimentel",
-          "Duda Florenço"
-        ],
-        "answer": "Renê Calazans"
-      },
-      "reveal": "Ele era o único que tinha lido a versão final depois da revisão, e sabia exatamente o que seria publicado de manhã."
+      "debate": [
+        "Quem sabia da matéria?",
+        "O vereador tinha algo a perder?"
+      ],
+      "reveal": "O vereador não tinha como saber da matéria antes da editora, mas a direção sabia."
     },
     {
       "number": 15,
+      "phase": "reviravolta",
+      "title": "A redação às 21h",
+      "when": "Quarta, 9h00",
+      "text": "A redação lista quem estava nos corredores e nas salas depois das 21h, com os horários de cada um.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha ligação com a empresa de fachada?",
-        "options": [
-          "Renê Calazans",
-          "Nelson Ibiapina",
-          "Samuel Teodoro"
-        ],
-        "answer": "Renê Calazans"
-      },
-      "reveal": "A empresa foi aberta com o endereço de um imóvel ligado ao diretor, algo que ninguém da redação sabia até aquela noite."
+      "debate": [
+        "Quem estava no corredor às 21h30?",
+        "Quem podia entrar na sala sem ser visto?"
+      ],
+      "reveal": "A sala de impressão ficou com o diretor depois das 21h30, e a porta de serviço dá direto para o corredor."
     },
     {
       "number": 16,
+      "phase": "reconstituicao",
+      "title": "A sala de impressão",
+      "when": "Quarta, 11h00",
+      "text": "A polícia refez a sala de impressão às 22h, com a prensa, a chapa e o tempo de cada pessoa na área.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantas páginas tinha a reportagem?",
-        "options": [
-          "Seis",
-          "Duas",
-          "Doze"
-        ],
-        "answer": "Seis"
-      },
-      "reveal": "A reportagem tinha seis páginas e um quadro com as transferências."
+      "debate": [
+        "Quanto tempo leva do corredor à sala?",
+        "Quem tinha como sair pela porta de serviço?"
+      ],
+      "reveal": "O trajeto leva dois minutos, e a porta de serviço fica fora da vista da redação."
     },
     {
       "number": 17,
+      "phase": "reconstituicao",
+      "title": "O elevador de serviço",
+      "when": "Quarta, 14h00",
+      "text": "A reconstituição mostra o elevador de serviço, usado para levar as chapas à prensa, e o horário em que ele foi chamado.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Em que turno a impressão era feita?",
-        "options": [
-          "Noturno",
-          "Matutino",
-          "Vespertino"
-        ],
-        "answer": "Noturno"
-      },
-      "reveal": "A impressão era feita na madrugada, depois que a última edição era fechada."
+      "debate": [
+        "Quem chamou o elevador?",
+        "Quantas vezes ele subiu naquela noite?"
+      ],
+      "reveal": "O elevador foi chamado duas vezes entre 21h e 22h, por quem tinha acesso à sala."
     },
     {
       "number": 18,
+      "phase": "reconstituicao",
+      "title": "A pasta de apuração",
+      "when": "Quinta, 9h00",
+      "text": "A reconstituição mostra a pasta de apuração, de onde sumiram as notas de pagamento, e o momento em que ela foi aberta.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Que cor de tinta estava na chapa?",
-        "options": [
-          "Preta",
-          "Azul",
-          "Vermelha"
-        ],
-        "answer": "Preta"
-      },
-      "reveal": "A tinta preta do fechamento estava fresca na chapa de chumbo."
+      "debate": [
+        "Quem sabia onde estava a pasta?",
+        "As notas saíram antes ou depois do golpe?"
+      ],
+      "reveal": "As notas saíram da pasta antes do golpe, e foram levadas por quem tinha acesso à sala."
     },
     {
       "number": 19,
+      "phase": "reconstituicao",
+      "title": "A matéria impressa",
+      "when": "Quinta, 11h00",
+      "text": "A reconstituição mostra a matéria impressa, com as notas de pagamento faltando, e a edição de sábado sem o anexo.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos exemplares seriam impressos?",
-        "options": [
-          "Cinco mil",
-          "Mil",
-          "Vinte mil"
-        ],
-        "answer": "Cinco mil"
-      },
-      "reveal": "A tiragem seria de cinco mil exemplares, distribuídos antes do meio-dia."
+      "debate": [
+        "Quem decidiu tirar o anexo?",
+        "O que a edição publicada diria?"
+      ],
+      "reveal": "A edição saiu sem o anexo, e a matéria foi publicada sem as notas de pagamento."
     },
     {
       "number": 20,
+      "phase": "reconstituicao",
+      "title": "A luz do corredor",
+      "when": "Quinta, 14h00",
+      "text": "A reconstituição fecha a noite de sexta, com a luz do corredor, a sala de impressão e as três pessoas que estavam perto dela.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Notícia sobre corrupção",
-          "Briga de redação",
-          "Dívida do jornal"
-        ],
-        "answer": "Notícia sobre corrupção"
-      },
-      "reveal": "Renê recebia parte do esquema e não podia deixar a matéria sair. Ludmila ia publicar pela manhã, e ele a matou antes do fechamento final."
+      "debate": [
+        "Quem estava perto da sala às 22h30?",
+        "Qual é a sequência da noite?"
+      ],
+      "reveal": "O caso se fecha na sala de impressão, na chapa de chumbo e na pasta de apuração."
     }
   ],
   "options": {
@@ -517,29 +611,36 @@
     "weapons": [
       "Chapa de chumbo",
       "Prensa manual",
-      "Régua de aço"
+      "Régua de aço",
+      "Tinteiro de metal"
     ],
     "locations": [
       "Sala de impressão",
       "Redação",
-      "Arquivo de fotos"
+      "Arquivo de fotos",
+      "Porta de serviço"
     ]
   },
   "killer": {
-    "deathText": "Você ficou na sala de impressão depois de todos. A prensa parou com um estalo, e a tinta secou sobre a última página."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você desceu para a sala de impressão com a edição na mão. A prensa estava quente, e o cheiro de tinta fresca tomava conta do lugar."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Notícia sobre corrupção",
     "weapon": "Chapa de chumbo",
     "location": "Sala de impressão",
-    "explanation": "Renê aprovava as notas da empresa de fachada e recebia parte do dinheiro. Ludmila tinha as provas e ia publicar pela manhã. Renê trocou o fechamento para ficar sozinho com a impressão, esperou a editora na sala e a atingiu com a chapa de chumbo. Levou as notas de pagamento da pasta de apuração."
+    "explanation": "Renê aprovava as notas da empresa de fachada e recebia parte do dinheiro. A editora tinha as provas e ia publicar pela manhã. Renê trocou o fechamento para ficar sozinho com a impressão, esperou a editora na sala e a atingiu com a chapa de chumbo. Levou as notas de pagamento da pasta de apuração."
+  },
+  "closing": {
+    "debate": [
+      "Quem aprovava as notas de pagamento?",
+      "Quem ficou com a sala de impressão depois das 21h?"
+    ],
+    "recap": [
+      "A editora mandou mensagem às 19h dizendo que publicaria de manhã.",
+      "O fechamento foi trocado às 21h, e a sala de impressão ficou com um diretor.",
+      "As notas de pagamento foram aprovadas e assinadas como testemunha.",
+      "A pasta de apuração perdeu as notas antes da publicação."
+    ]
   }
 }

@@ -1,11 +1,16 @@
 {
   "id": "hard-008",
-  "schema": 4,
+  "schema": 5,
   "level": "hard",
   "title": "Barracão da Estrela Azul",
-  "synopsis": "O compositor do samba-enredo foi encontrado no barracão da escola, dias antes do desfile. A letra que ele cantava já não era a mesma no ensaio.",
+  "synopsis": "O compositor do samba-enredo foi encontrado caído no barracão, na noite em que descobriu que a letra dele tinha sido registrada por outra pessoa.",
+  "victim": {
+    "name": "Thiago Barreto",
+    "age": 51,
+    "role": "Compositor do samba-enredo"
+  },
   "intro": {
-    "text": "Thiago Barreto compõe sambas-enredo há vinte anos e já venceu três desfiles com a Estrela Azul. Começou como ritmista, aprendeu a escrever letras ouvindo os mestres da ala de compositores e era respeitado pela forma como sabia contar a história de cada tema. Tinha fama de ser cuidadoso com as palavras e de nunca aceitar que uma letra fosse trocada sem consulta.\n\nNo início do ano, a escola escolheu como tema a história de um bairro antigo da cidade. A carnavalesca Walkíria Serpa assumiu a direção artística e, em janeiro, registrou na secretaria da escola uma letra como sendo de sua autoria. Thiago só soube da mudança quando foi convidado a ensaiar a versão nova, com trechos que não reconhecia como seus.\n\nNa noite de quinta, o barracão de fantasias estava fechado para a montagem da ala de abertura. Às 21h, o zelador viu a luz acesa e encontrou Thiago caído perto do carrinho de ferragens, com a cabeça ferida. Uma barra de andaime estava encostada ao carrinho, e a letra original do samba tinha desaparecido das pastas da escola.",
+    "text": "Thiago Barreto compõe sambas-enredo há vinte anos e já venceu três desfiles com a Estrela Azul. Começou como ritmista, aprendeu a escrever letras ouvindo os mestres da ala de compositores e era respeitado pela forma como sabia contar a história de cada tema. Tinha fama de ser cuidadoso com as palavras e de nunca aceitar que uma letra fosse trocada sem consulta.\n\nNo início do ano, a escola escolheu como tema a história de um bairro antigo da cidade. A carnavalesca responsável pela direção artística assumiu o comando e, em janeiro, registrou na secretaria da escola uma letra como sendo de sua autoria. Thiago só soube da mudança quando foi convidado a ensaiar a versão nova, com trechos que não reconhecia como seus.\n\nNa noite de quinta, o barracão de fantasias estava fechado para a montagem da ala de abertura. Às 21h, o zelador viu a luz acesa e encontrou Thiago caído perto do carrinho de ferragens, com a cabeça ferida. Uma barra de andaime estava encostada ao carrinho, e a letra original do samba tinha desaparecido das pastas da escola.",
     "scene": {
       "w": 12,
       "h": 8,
@@ -19,7 +24,8 @@
           "y": 5,
           "w": 2,
           "h": 2,
-          "label": "caixas de purpurina"
+          "label": "caixas de purpurina",
+          "id": "i0"
         },
         {
           "type": "rack",
@@ -27,7 +33,8 @@
           "y": 0.5,
           "w": 3,
           "h": 1.4,
-          "label": "carrinho de ferragens com vaga vazia"
+          "label": "carrinho de ferragens com vaga vazia",
+          "id": "i1"
         },
         {
           "type": "table",
@@ -35,7 +42,8 @@
           "y": 1,
           "w": 3,
           "h": 2,
-          "label": "mesa de costura"
+          "label": "mesa de costura",
+          "id": "i2"
         },
         {
           "type": "spill",
@@ -44,7 +52,8 @@
           "w": 2.5,
           "h": 1.6,
           "label": "tinta fresca",
-          "color": "#2aa3c4"
+          "color": "#2aa3c4",
+          "id": "i3"
         },
         {
           "type": "marker",
@@ -52,7 +61,8 @@
           "y": 4.8,
           "w": 1,
           "h": 1,
-          "label": "barra de andaime"
+          "label": "barra de andaime",
+          "id": "i4"
         },
         {
           "type": "body",
@@ -60,7 +70,8 @@
           "y": 3.5,
           "w": 2.4,
           "h": 1.2,
-          "label": "compositor"
+          "label": "compositor",
+          "id": "i5"
         },
         {
           "type": "bag",
@@ -68,7 +79,8 @@
           "y": 0.5,
           "w": 1.6,
           "h": 1.2,
-          "label": "fantasias"
+          "label": "fantasias",
+          "id": "i6"
         },
         {
           "type": "shelf",
@@ -76,14 +88,16 @@
           "y": 3,
           "w": 1,
           "h": 4,
-          "label": "arara de fantasias"
+          "label": "arara de fantasias",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "bottom",
           "x": 8,
           "w": 1.4,
-          "label": "porta do barracão"
+          "label": "porta do barracão",
+          "id": "i8"
         }
       ]
     }
@@ -92,38 +106,56 @@
     {
       "id": "s1",
       "name": "Walkíria Serpa",
+      "age": 43,
       "role": "Carnavalesca responsável pela direção artística",
-      "alibi": "Diz que saiu do barracão às 20h30 e foi para o hotel, onde ficou em reunião com o patrocinador."
+      "bio": "Assina os projetos das alas e dirige o barracão há seis anos.",
+      "alibi": "Diz que saiu do barracão às 20h30, depois de conferir os figurinos, e foi para casa de carro.",
+      "truth": "Vendeu o nome da ala de abertura e registrou o samba como sendo seu. Voltou ao barracão com a chave, encontrou Thiago perto do carrinho e o atingiu com a barra de andaime."
     },
     {
       "id": "s2",
       "name": "Nando Freitas",
+      "age": 38,
       "role": "Presidente da escola",
-      "alibi": "Diz que estava na sede da escola, na quadra, até as 22h."
+      "bio": "Administra a escola e negocia os contratos de patrocínio.",
+      "alibi": "Diz que estava na sede da escola, fechando as contas do mês, até as 22h.",
+      "truth": "Devia dinheiro ao barracão e ficou irritado com o compositor. Estava na sede, fechando as contas."
     },
     {
       "id": "s3",
       "name": "Lourival Pinto",
+      "age": 60,
       "role": "Mestre-sala da escola",
-      "alibi": "Diz que passou pelo barracão às 21h15 para pegar a fantasia e foi embora."
+      "bio": "Ensaia a ala de passistas e passa no barracão para pegar a fantasia antes dos ensaios.",
+      "alibi": "Diz que passou pelo barracão às 21h15 para pegar a fantasia e foi embora em seguida.",
+      "truth": "Viu um vulto de roupa clara saindo pela porta da frente às 21h15, sem reconhecer a pessoa."
     },
     {
       "id": "s4",
       "name": "Dona Dedé",
+      "age": 67,
       "role": "Costureira da escola",
-      "alibi": "Diz que costurou as fantasias da ala até as 20h30 e saiu com a equipe."
+      "bio": "Costura as fantasias das alas há trinta anos e fica no barracão até tarde.",
+      "alibi": "Diz que estava na sala de costura até as 20h30 e depois foi para casa.",
+      "truth": "Viu a carnavalesca discutindo com o compositor às 21h, sobre uma letra que ela não queria cantar."
     },
     {
       "id": "s5",
       "name": "Gabriel Alves",
+      "age": 31,
       "role": "Intérprete do samba-enredo",
-      "alibi": "Diz que ficou no ensaio da quadra até as 22h, cantando a letra nova."
+      "bio": "Canta o samba-enredo nos ensaios e na avenida.",
+      "alibi": "Diz que estava no ensaio da quadra até as 22h, cantando a versão nova.",
+      "truth": "Cantou a letra do compositor no ensaio, mas recebeu a ordem de trocar a letra por outra versão."
     },
     {
       "id": "s6",
       "name": "Sérgio Brazil",
+      "age": 49,
       "role": "Patrocinador da ala de abertura",
-      "alibi": "Diz que estava num jantar no centro, com a família, das 20h às 23h."
+      "bio": "Paga pelo nome da ala de abertura e acompanha os ensaios de perto.",
+      "alibi": "Diz que estava num jantar com clientes, num restaurante do centro, até as 23h.",
+      "truth": "Pagou pelo nome da ala e não sabia que o samba era de outro autor. Quis devolver o pagamento."
     }
   ],
   "dossier": [
@@ -137,7 +169,7 @@
       "id": "d2",
       "type": "depoimento",
       "title": "Depoimento de Dona Dedé",
-      "body": "Vi a Walkíria no barracão às 21h, discutindo com o Thiago sobre uma letra que ela não queria cantar. Ela estava com o rosto vermelho."
+      "body": "Vi a carnavalesca no barracão às 21h, discutindo com o Thiago sobre uma letra que ela não queria cantar. Ela estava com o rosto vermelho."
     },
     {
       "id": "d3",
@@ -150,13 +182,16 @@
       "type": "foto",
       "title": "Barracão de fantasias",
       "body": "Barra de andaime encostada no carrinho de ferragens, com fita azul e manchas de tinta fresca.",
-      "caption": "Barracão, 22h15."
+      "caption": "Barracão, 21h30.",
+      "photo": {
+        "focus": "i4"
+      }
     },
     {
       "id": "d5",
       "type": "depoimento",
       "title": "Depoimento de Gabriel Alves",
-      "body": "Eu cantei a letra do Thiago no ensaio, mas a Walkíria mandou trocar. Ela disse que o samba era de outro autor, e que eu não devia discutir."
+      "body": "Eu cantei a letra do Thiago no ensaio, mas a carnavalesca mandou trocar. Ela disse que o samba era de outro autor, e que eu não devia discutir."
     },
     {
       "id": "d6",
@@ -186,7 +221,7 @@
       "id": "d10",
       "type": "depoimento",
       "title": "Depoimento de Sérgio Brazil",
-      "body": "A Walkíria me vendeu o nome da ala por dinheiro. Eu não sabia que o samba era de outra pessoa, e quando soube quis devolver o pagamento."
+      "body": "A carnavalesca me vendeu o nome da ala por dinheiro. Eu não sabia que o samba era de outra pessoa, e quando soube quis devolver o pagamento."
     },
     {
       "id": "d11",
@@ -199,298 +234,347 @@
       "type": "relatorio",
       "title": "Registro de presença do barracão",
       "body": "Crachá de Thiago registrado na entrada do barracão às 21h, embora ele não tenha aparecido no ensaio da quadra."
+    },
+    {
+      "id": "d13",
+      "type": "foto",
+      "title": "Carrinho de ferragens",
+      "body": "Carrinho de ferragens com uma vaga vazia na prateleira de cima e marcas de dedo na borda.",
+      "caption": "Barracão, 21h40.",
+      "photo": {
+        "focus": "i1"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "O barracão às 21h",
+      "when": "Quinta, 21h00",
+      "text": "O zelador viu a luz acesa no barracão de fantasias e encontrou o compositor caído perto do carrinho de ferragens, com a cabeça ferida. A letra original do samba tinha desaparecido das pastas da escola.",
+      "timeline": [
+        {
+          "at": "2026-03-12T21:00",
+          "when": "Quinta, 21h00",
+          "what": "O zelador vê a luz acesa e encontra o compositor caído."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Golpe com barra de metal",
-          "Asfixia",
-          "Queda do palco"
-        ],
-        "answer": "Golpe com barra de metal"
-      },
-      "reveal": "A barra foi usada de cima para baixo. Thiago estava de pé e não esperava o ataque, o que indica alguém que ele conhecia."
+      "debate": [
+        "Por que a luz estava acesa?",
+        "Quem sabia que o compositor estaria no barracão?"
+      ],
+      "reveal": "O laudo aponta golpe na têmpora com barra de andaime, e morte entre 21h e 22h, com a vítima de pé quando foi atingida."
     },
     {
       "number": 2,
-      "clues": [
-        "d4"
+      "phase": "cena",
+      "title": "A barra encostada",
+      "when": "Quinta, 22h00",
+      "text": "A perícia encontrou uma barra de andaime encostada no carrinho de ferragens, com manchas de tinta fresca. No carrinho, uma vaga vazia na prateleira de cima.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de lado, perto do carrinho, com a cabeça voltada para a porta."
+        },
+        {
+          "label": "Objetos",
+          "text": "Barra de andaime encostada no carrinho, vaga vazia na prateleira."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Barracão com araras de fantasias, mesa de costura com linha no chão, caixas de purpurina, porta da frente encostada."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado?",
-        "options": [
-          "Barra de andaime",
-          "Cabide de aço",
-          "Vara de bandeira"
-        ],
-        "answer": "Barra de andaime"
-      },
-      "reveal": "A barra estava encostada no carrinho com tinta fresca. Alguém a pegou e a devolveu, pensando que ninguém notaria a mudança."
+      "timeline": [],
+      "clues": [
+        "d4",
+        "d13"
+      ],
+      "debate": [
+        "Quem deixou a barra encostada?",
+        "Que peça faltava no carrinho?"
+      ],
+      "reveal": "A vaga vazia na prateleira era de uma barra igual à encontrada, e a tinta era recente."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "A discussão das nove",
+      "when": "Sexta, 9h00",
+      "text": "A costureira disse que viu a carnavalesca no barracão às 21h, discutindo com o compositor sobre uma letra que ela não queria cantar.",
+      "timeline": [
+        {
+          "at": "2026-03-12T21:00",
+          "when": "Quinta, 21h00",
+          "what": "Discussão no barracão sobre a letra do samba."
+        }
+      ],
       "clues": [
         "d2"
       ],
-      "question": {
-        "text": "Com quem a carnavalesca discutia às 21h?",
-        "options": [
-          "Thiago Barreto",
-          "Nando Freitas",
-          "Gabriel Alves"
-        ],
-        "answer": "Thiago Barreto"
-      },
-      "reveal": "A discussão era sobre a letra do samba, que a carnavalesca queria trocar. Dona Dedé ouviu parte da conversa e não sabe o resto."
+      "debate": [
+        "Sobre qual letra foi a discussão?",
+        "Quem mais estava no barracão?"
+      ],
+      "reveal": "A discussão era sobre a troca da letra por uma versão que o compositor não reconhecia."
     },
     {
       "number": 4,
-      "clues": [
-        "d3"
+      "phase": "testemunhas",
+      "title": "O vulto de roupa clara",
+      "when": "Sexta, 11h00",
+      "text": "O mestre-sala disse que, às 21h15, viu um vulto de roupa clara saindo pela porta da frente do barracão, mas não reconheceu a pessoa.",
+      "timeline": [
+        {
+          "at": "2026-03-12T21:15",
+          "when": "Quinta, 21h15",
+          "what": "Um vulto de roupa clara sai pela porta da frente."
+        }
       ],
-      "question": {
-        "text": "O que foi vendido sem consulta ao compositor?",
-        "options": [
-          "Nome da ala de abertura",
-          "Fantasias",
-          "Carros alegóricos"
-        ],
-        "answer": "Nome da ala de abertura"
-      },
-      "reveal": "O patrocinador pagou pelo nome da ala, e o contrato foi assinado sem aviso ao autor do samba. A venda não era permitida pelo regulamento."
-    },
-    {
-      "number": 5,
-      "clues": [
-        "d5"
-      ],
-      "question": {
-        "text": "O que a carnavalesca mandou fazer com a letra de Thiago?",
-        "options": [
-          "Trocar a letra",
-          "Guardar o samba",
-          "Entregar ao patrocinador"
-        ],
-        "answer": "Trocar a letra"
-      },
-      "reveal": "Gabriel obedeceu e cantou a versão nova. Ele não sabia de quem era a autoria verdadeira, mas desconfiava."
-    },
-    {
-      "number": 6,
-      "clues": [
-        "d6"
-      ],
-      "question": {
-        "text": "Quem devia dinheiro ao barracão?",
-        "options": [
-          "Nando Freitas",
-          "Lourival Pinto",
-          "Gabriel Alves"
-        ],
-        "answer": "Nando Freitas"
-      },
-      "reveal": "Nando tinha uma dívida pendente, e Thiago pediu o pagamento antes de sexta. Ele não tinha como pagar, mas não foi ao barracão."
-    },
-    {
-      "number": 7,
-      "clues": [
-        "d7"
-      ],
-      "question": {
-        "text": "De quem era a autoria da letra original?",
-        "options": [
-          "Thiago Barreto",
-          "Walkíria Serpa",
-          "Gabriel Alves"
-        ],
-        "answer": "Thiago Barreto"
-      },
-      "reveal": "A letra original tinha a data de quatro meses antes e a anotação de autoria do compositor, com carimbo da escola. Ela foi retirada das pastas depois."
-    },
-    {
-      "number": 8,
       "clues": [
         "d8"
       ],
-      "question": {
-        "text": "Quem saiu do barracão com roupa clara às 21h15?",
-        "options": [
-          "Uma pessoa de roupa clara",
-          "Walkíria Serpa",
-          "Nando Freitas"
-        ],
-        "answer": "Uma pessoa de roupa clara"
-      },
-      "reveal": "Lourival viu o vulto, mas não sabe quem era. A roupa clara pode ser de qualquer um dos envolvidos, e o vulto saiu pela frente."
-    },
-    {
-      "number": 9,
-      "clues": [
-        "d9"
+      "debate": [
+        "Quem usava roupa clara naquela noite?",
+        "Um vulto basta para saber quem era?"
       ],
-      "question": {
-        "text": "Quando a letra foi registrada como da carnavalesca?",
-        "options": [
-          "No mês passado",
-          "Na semana da morte",
-          "No ano passado"
-        ],
-        "answer": "No mês passado"
-      },
-      "reveal": "O registro foi feito a pedido dela, e a secretaria aceitou sem ouvir o compositor. Isso deixa a autoria em disputa."
+      "reveal": "O vulto saiu com pressa, e não voltou ao barracão."
     },
     {
-      "number": 10,
+      "number": 5,
+      "phase": "interrogatorio",
+      "title": "O ensaio com a letra trocada",
+      "when": "Sexta, 14h00",
+      "text": "O intérprete disse que cantou a letra do compositor no ensaio, mas que a carnavalesca mandou trocar e disse que o samba era de outro autor.",
+      "timeline": [],
+      "clues": [
+        "d5"
+      ],
+      "debate": [
+        "Quem decidiu trocar a letra?",
+        "O intérprete sabia de quem era o samba?"
+      ],
+      "reveal": "A carnavalesca disse que o samba era de outro autor, sem apresentar nenhum documento."
+    },
+    {
+      "number": 6,
+      "phase": "interrogatorio",
+      "title": "O patrocínio",
+      "when": "Sábado, 9h00",
+      "text": "O contrato de patrocínio mostra que R$ 200 mil foram pagos pelo nome da ala de abertura, com assinatura da carnavalesca e sem consulta ao compositor.",
+      "timeline": [],
+      "clues": [
+        "d3"
+      ],
+      "debate": [
+        "Quem assinou o contrato?",
+        "O compositor foi consultado?"
+      ],
+      "reveal": "O contrato foi assinado sem consulta, e o dinheiro era para a ala de abertura."
+    },
+    {
+      "number": 7,
+      "phase": "interrogatorio",
+      "title": "O patrocinador",
+      "when": "Sábado, 11h00",
+      "text": "O patrocinador disse que pagou pelo nome da ala e que não sabia que o samba era de outro autor, e que quis devolver o pagamento quando soube.",
+      "timeline": [],
       "clues": [
         "d10"
       ],
-      "question": {
-        "text": "Quem comprou o nome da ala?",
-        "options": [
-          "Sérgio Brazil",
-          "Nando Freitas",
-          "Gabriel Alves"
-        ],
-        "answer": "Sérgio Brazil"
-      },
-      "reveal": "O patrocinador não sabia da autoria. Quando soube, quis devolver o pagamento, e a notícia já corria pela quadra."
+      "debate": [
+        "Quem vendeu o nome da ala?",
+        "Por que o patrocinador quis devolver o pagamento?"
+      ],
+      "reveal": "O patrocinador foi enganado sobre a autoria, e tinha pressa em desfazer o negócio."
+    },
+    {
+      "number": 8,
+      "phase": "laboratorio",
+      "title": "A letra original",
+      "when": "Sábado, 14h00",
+      "text": "A letra original do samba-enredo foi encontrada com data de quatro meses antes e com anotação de autoria do compositor, com carimbo da escola.",
+      "timeline": [],
+      "clues": [
+        "d7"
+      ],
+      "debate": [
+        "Quem tinha a letra original?",
+        "O carimbo da escola diz o quê?"
+      ],
+      "reveal": "A letra original tinha carimbo da escola e data anterior à troca de autoria."
+    },
+    {
+      "number": 9,
+      "phase": "rastreamento",
+      "title": "O registro de autoria",
+      "when": "Domingo, 9h00",
+      "text": "O registro da secretaria mostra que a letra do compositor foi registrada como de autoria da carnavalesca, a pedido dela, no mês passado.",
+      "timeline": [],
+      "clues": [
+        "d9"
+      ],
+      "debate": [
+        "Quem fez o pedido de registro?",
+        "Um registro muda a autoria de fato?"
+      ],
+      "reveal": "O registro foi feito a pedido da carnavalesca, sem a assinatura do compositor."
+    },
+    {
+      "number": 10,
+      "phase": "interrogatorio",
+      "title": "A dívida do barracão",
+      "when": "Domingo, 11h00",
+      "text": "O presidente da escola disse que devia dinheiro ao barracão e que o compositor pediu que pagasse até sexta, o que ele não conseguiria fazer.",
+      "timeline": [],
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "Quanto era a dívida?",
+        "Quem mais sabia dela?"
+      ],
+      "reveal": "A dívida era do presidente, e o compositor já sabia dela."
     },
     {
       "number": 11,
+      "phase": "interrogatorio",
+      "title": "A ameaça à imprensa",
+      "when": "Domingo, 14h00",
+      "text": "O intérprete disse que o compositor ia contar à imprensa que o samba tinha sido vendido, porque achava que assim a escola teria de desfazer a troca.",
+      "timeline": [],
       "clues": [
         "d11"
       ],
-      "question": {
-        "text": "O que Thiago pretendia fazer?",
-        "options": [
-          "Contar à imprensa a venda do samba",
-          "Pedir aumento",
-          "Sair da escola"
-        ],
-        "answer": "Contar à imprensa a venda do samba"
-      },
-      "reveal": "Thiago ameaçou divulgar a história, e isso faria a escola desfazer a troca. A carnavalesca tinha motivo forte para impedi-lo."
+      "debate": [
+        "Quem ouviria essa ameaça?",
+        "Quem perderia com a revelação?"
+      ],
+      "reveal": "A revelação expunha a venda do samba, e a carnavalesca era quem mais tinha a perder."
     },
     {
       "number": 12,
+      "phase": "rastreamento",
+      "title": "O crachá do barracão",
+      "when": "Segunda, 9h00",
+      "text": "O registro de presença do barracão mostra o crachá do compositor na entrada às 21h, embora ele não tenha aparecido no ensaio da quadra.",
+      "timeline": [
+        {
+          "at": "2026-03-12T21:00",
+          "when": "Quinta, 21h00",
+          "what": "O crachá do compositor é registrado na entrada do barracão."
+        }
+      ],
       "clues": [
         "d12"
       ],
-      "question": {
-        "text": "Qual foi a última presença registrada de Thiago?",
-        "options": [
-          "21h no barracão",
-          "18h na quadra",
-          "19h no bar"
-        ],
-        "answer": "21h no barracão"
-      },
-      "reveal": "O crachá mostra que ele esteve no barracão na hora do crime, e não apareceu no ensaio da quadra depois disso."
+      "debate": [
+        "Por que ele foi ao barracão e não à quadra?",
+        "Quem tinha a chave do barracão?"
+      ],
+      "reveal": "A chave do barracão estava com a carnavalesca, que tinha ido embora às 20h30."
     },
     {
       "number": 13,
+      "phase": "reviravolta",
+      "title": "A ala de abertura",
+      "when": "Segunda, 11h00",
+      "text": "A escola confirma que a ala de abertura foi vendida com o nome do patrocinador, e que o samba da abertura seria o da versão trocada.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha uma cópia da chave do barracão?",
-        "options": [
-          "Walkíria Serpa",
-          "Gabriel Alves",
-          "Sérgio Brazil"
-        ],
-        "answer": "Walkíria Serpa"
-      },
-      "reveal": "Só a carnavalesca tinha cópia da chave do barracão, e ela foi a última a sair, segundo a ronda da portaria."
+      "debate": [
+        "Quem decidiu o nome da ala?",
+        "A troca da letra favorecia quem?"
+      ],
+      "reveal": "A troca da letra favorecia a venda da ala de abertura."
     },
     {
       "number": 14,
+      "phase": "reviravolta",
+      "title": "O nome na secretaria",
+      "when": "Segunda, 14h00",
+      "text": "A secretaria confirma que o registro de autoria foi feito por quem tinha acesso às pastas do samba, com um pedido por escrito.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem ficou no barracão depois das 21h?",
-        "options": [
-          "Walkíria Serpa",
-          "Dona Dedé",
-          "Lourival Pinto"
-        ],
-        "answer": "Walkíria Serpa"
-      },
-      "reveal": "Dona Dedé foi embora às 20h30, e Lourival saiu às 21h15. Só a carnavalesca ficou no barracão com a chave."
+      "debate": [
+        "Quem tinha acesso às pastas?",
+        "O pedido por escrito era de quem?"
+      ],
+      "reveal": "O pedido era da carnavalesca, e as pastas só eram abertas por ela e pela secretaria."
     },
     {
       "number": 15,
+      "phase": "reconstituicao",
+      "title": "A entrada pelo barracão",
+      "when": "Terça, 9h00",
+      "text": "A polícia refez a entrada pelo barracão, com o crachá do compositor e o tempo de cada pessoa na área de costura.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem supervisionava a montagem do carro da ala?",
-        "options": [
-          "Walkíria Serpa",
-          "Gabriel Alves",
-          "Sérgio Brazil"
-        ],
-        "answer": "Walkíria Serpa"
-      },
-      "reveal": "A barra de andaime era a mesma usada para montar o carro da ala de abertura, e a carnavalesca dirigia a montagem."
+      "debate": [
+        "Quanto tempo leva da costura ao carrinho?",
+        "Quem tinha como entrar sem ser visto?"
+      ],
+      "reveal": "O caminho leva três minutos, e a porta da frente fica fora da vista da costura."
     },
     {
       "number": 16,
+      "phase": "reconstituicao",
+      "title": "O carrinho às 21h",
+      "when": "Terça, 11h00",
+      "text": "A reconstituição mostra o carrinho de ferragens, a barra de andaime e a vaga vazia, com o compositor de pé.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos dias faltavam para o desfile?",
-        "options": [
-          "Cinco",
-          "Dois",
-          "Vinte"
-        ],
-        "answer": "Cinco"
-      },
-      "reveal": "O desfile estava a cinco dias, e o carro da ala precisava de ajustes finais."
+      "debate": [
+        "Quem pegou a barra?",
+        "O compositor estava de pé quando foi atingido?"
+      ],
+      "reveal": "A barra saiu do carrinho, e a vaga vazia era a dela."
     },
     {
       "number": 17,
+      "phase": "reconstituicao",
+      "title": "A letra desaparecida",
+      "when": "Terça, 14h00",
+      "text": "A reconstituição mostra as pastas da escola e o momento em que a letra original sumiu.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual era a cor principal da ala no ensaio?",
-        "options": [
-          "Azul",
-          "Verde",
-          "Branca"
-        ],
-        "answer": "Azul"
-      },
-      "reveal": "O tecido azul da fantasia estava guardado nas gavetas do barracão."
+      "debate": [
+        "Quem sabia onde estava a letra?",
+        "Quando a letra saiu das pastas?"
+      ],
+      "reveal": "A letra saiu das pastas antes do crime, com a chave da sala de arquivo."
     },
     {
       "number": 18,
+      "phase": "reconstituicao",
+      "title": "O ensaio cancelado",
+      "when": "Quarta, 9h00",
+      "text": "A escola cancela o ensaio da quadra e reúne as versões do samba para a comissão de julgamento.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantas cópias da letra existiam?",
-        "options": [
-          "Três",
-          "Uma",
-          "Sete"
-        ],
-        "answer": "Três"
-      },
-      "reveal": "Havia a versão original, a cópia do compositor e a versão registrada."
+      "debate": [
+        "Quem assinou o cancelamento?",
+        "Que versão o júri aceitaria?"
+      ],
+      "reveal": "A comissão aceitaria a versão registrada, se a autoria não fosse contestada."
     },
     {
       "number": 19,
+      "phase": "reconstituicao",
+      "title": "O barracão fechado",
+      "when": "Quarta, 11h00",
+      "text": "A reconstituição fecha o barracão e mostra a sequência da noite de quinta, da chegada do compositor à saída da carnavalesca.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Samba vendido",
-          "Briga de ala",
-          "Dívida de barracão"
-        ],
-        "answer": "Samba vendido"
-      },
-      "reveal": "A venda do samba rendia o patrocínio da ala, e Thiago ia contar a verdade. Walkíria o atacou com a barra quando ele tentou sair do barracão."
+      "debate": [
+        "Quem estava no barracão entre 21h e 21h40?",
+        "O que aconteceu antes da porta se fechar?"
+      ],
+      "reveal": "O caso se fecha no barracão, no carrinho de ferragens e no registro de autoria."
     }
   ],
   "options": {
@@ -503,23 +587,18 @@
     "weapons": [
       "Barra de andaime",
       "Carrinho de ferragens",
-      "Cabide de aço"
+      "Cabide de aço",
+      "Régua de metal"
     ],
     "locations": [
       "Barracão de fantasias",
       "Quadra da escola",
-      "Galpão de alegorias"
+      "Galpão de alegorias",
+      "Sala de costura"
     ]
   },
   "killer": {
-    "deathText": "Você apagou a luz do barracão para acabar com a discussão. O carrinho de ferragens rangeu, e a letra da ala ficou sem voz."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você entrou no barracão com a chave na mão. As fantasias penduradas nas araras pareciam observar cada passo seu."
   },
   "solution": {
     "culprit": "s1",
@@ -527,5 +606,17 @@
     "weapon": "Barra de andaime",
     "location": "Barracão de fantasias",
     "explanation": "Walkíria vendeu o nome da ala de abertura e registrou o samba de Thiago como sendo seu. Quando ele ameaçou contar à imprensa, ela voltou ao barracão com a chave, o encontrou perto do carrinho e o atingiu com a barra de andaime. Levou a letra original para que ninguém a encontrasse."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha a chave do barracão naquela noite?",
+      "Quem ganhava com a versão registrada?"
+    ],
+    "recap": [
+      "A letra do samba foi registrada como de autoria da carnavalesca, a pedido dela.",
+      "A ala de abertura foi paga por R$ 200 mil sem consulta ao compositor.",
+      "Um vulto de roupa clara saiu pela porta da frente às 21h15.",
+      "A letra original desapareceu das pastas da escola."
+    ]
   }
 }

@@ -255,21 +255,27 @@
       "title": "Barracão da Estrela Azul",
       "file": "hard-008.json",
       "level": "hard",
-      "rounds": 19
+      "rounds": 19,
+      "schema": 5,
+      "synopsis": "O compositor do samba-enredo foi encontrado caído no barracão, na noite em que descobriu que a letra dele tinha sido registrada por outra pessoa."
     },
     {
       "id": "hard-009",
       "title": "Expedição do Cânion",
       "file": "hard-009.json",
       "level": "hard",
-      "rounds": 20
+      "rounds": 20,
+      "schema": 5,
+      "synopsis": "O paleontólogo que coordenava a escavação do Cânion do Rio Seco foi encontrado morto na trilha do fóssil, com a caixa de transporte vazia no acampamento."
     },
     {
       "id": "hard-010",
       "title": "A Redação",
       "file": "hard-010.json",
       "level": "hard",
-      "rounds": 20
+      "rounds": 20,
+      "schema": 5,
+      "synopsis": "A editora-chefe de um jornal de serra foi encontrada na sala de impressão, na noite em que publicaria uma reportagem sobre contratos de limpeza urbana."
     },
     {
       "id": "heavy-hard-001",

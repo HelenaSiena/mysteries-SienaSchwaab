@@ -1,9 +1,14 @@
 {
   "id": "hard-009",
-  "schema": 4,
+  "schema": 5,
   "level": "hard",
   "title": "Expedição do Cânion",
-  "synopsis": "O paleontólogo responsável por uma expedição foi achado na trilha do cânion, junto à ferramenta de trabalho. O crânio que ele encontrou não estava no acampamento.",
+  "synopsis": "O paleontólogo que coordenava a escavação do Cânion do Rio Seco foi encontrado morto na trilha do fóssil, com a caixa de transporte vazia no acampamento.",
+  "victim": {
+    "name": "Anselmo Freire",
+    "age": 57,
+    "role": "Paleontólogo e coordenador da expedição"
+  },
   "intro": {
     "text": "Anselmo Freire é paleontólogo há trinta e dois anos e coordena escavações no Cânion do Rio Seco, numa região de rochas vermelhas onde já foram encontrados répteis de mais de cem milhões de anos. Começou como voluntário num museu do interior, estudou na capital e passou a liderar expedições com equipes pequenas e métodos rigorosos. Dizia aos alunos que um fóssil sem contexto é só uma pedra bonita, e que a pressa é a pior inimiga da escavação.\n\nNo início de março, a equipe encontrou na fenda norte do cânion um crânio de dinossauro quase completo, com dentes ainda presos à mandíbula. Anselmo registrou a descoberta no diário de campo e determinou que o acesso à fenda fosse restrito à equipe científica, até a retirada oficial do material. O patrocínio da expedição tinha exigido exclusividade sobre qualquer achado importante.\n\nNa quinta-feira, o guia Irineu voltou ao acampamento base com a notícia de que Anselmo não havia retornado da trilha do fóssil no horário combinado. A equipe foi procurar o paleontólogo e o encontrou caído entre as pedras, com uma picareta de geólogo ao lado. A caixa de transporte do crânio, que deveria estar no acampamento, estava vazia.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 2,
           "h": 2,
-          "label": "árvore"
+          "label": "árvore",
+          "id": "i0"
         },
         {
           "type": "tree",
@@ -27,7 +33,8 @@
           "y": 6,
           "w": 2,
           "h": 2,
-          "label": "árvore"
+          "label": "árvore",
+          "id": "i1"
         },
         {
           "type": "footprints",
@@ -45,7 +52,8 @@
               4.8
             ]
           ],
-          "label": "pegadas na trilha"
+          "label": "pegadas na trilha",
+          "id": "i2"
         },
         {
           "type": "bag",
@@ -53,7 +61,8 @@
           "y": 2.4,
           "w": 1.6,
           "h": 1.2,
-          "label": "mochila"
+          "label": "mochila",
+          "id": "i3"
         },
         {
           "type": "box",
@@ -61,7 +70,8 @@
           "y": 0.5,
           "w": 2,
           "h": 1.5,
-          "label": "caixa de amostras"
+          "label": "caixa de amostras",
+          "id": "i4"
         },
         {
           "type": "blood",
@@ -69,7 +79,8 @@
           "y": 4.4,
           "w": 2.6,
           "h": 2,
-          "label": "sangue na pedra"
+          "label": "sangue na pedra",
+          "id": "i5"
         },
         {
           "type": "marker",
@@ -77,7 +88,8 @@
           "y": 3.8,
           "w": 1,
           "h": 1,
-          "label": "picareta de geólogo"
+          "label": "picareta de geólogo",
+          "id": "i6"
         },
         {
           "type": "body",
@@ -86,7 +98,8 @@
           "w": 2.4,
           "h": 1.2,
           "label": "paleontólogo",
-          "rot": -20
+          "rot": -20,
+          "id": "i7"
         },
         {
           "type": "paper",
@@ -94,7 +107,8 @@
           "y": 2,
           "w": 1.4,
           "h": 1.2,
-          "label": "mapa da trilha"
+          "label": "mapa da trilha",
+          "id": "i8"
         },
         {
           "type": "box",
@@ -102,7 +116,8 @@
           "y": 0.5,
           "w": 2,
           "h": 1.4,
-          "label": "base vazia do fóssil"
+          "label": "base vazia do fóssil",
+          "id": "i9"
         }
       ]
     }
@@ -111,38 +126,56 @@
     {
       "id": "s1",
       "name": "Bruno Matias",
+      "age": 27,
       "role": "Assistente de campo",
-      "alibi": "Diz que saiu do acampamento às 16h para pegar água no riacho e voltou às 18h."
+      "bio": "Trabalha na expedição há dois anos e cuida das ferramentas e das caixas de amostra.",
+      "alibi": "Diz que saiu do acampamento às 16h para pegar água no riacho e voltou às 18h.",
+      "truth": "Mediu e removeu parte do crânio para vender a uma galeria de Paris, sem que o patrocinador soubesse. Anselmo o flagrou na trilha e chamou a base. Bruno o atingiu com a picareta da mochila."
     },
     {
       "id": "s2",
       "name": "Lorena Teixeira",
+      "age": 29,
       "role": "Doutoranda da equipe",
-      "alibi": "Diz que estava na barraca de catalogação, fotografando fragmentos, até as 19h."
+      "bio": "Trabalha na tese sobre a fenda norte e disputa a autoria do crânio.",
+      "alibi": "Diz que estava catalogando amostras no acampamento até o anoitecer.",
+      "truth": "Discutiu com o coordenador sobre a autoria, mas estava no acampamento catalogando amostras."
     },
     {
       "id": "s3",
       "name": "Joaquim Vidal",
+      "age": 63,
       "role": "Patrocinador da expedição",
-      "alibi": "Diz que estava no hotel da cidade, em videochamada com os acionistas, até as 20h."
+      "bio": "Financia as escavações do cânion e exige exclusividade sobre os achados.",
+      "alibi": "Diz que estava em videoconferência com a diretoria, em outra cidade, até as 18h.",
+      "truth": "Pagou a expedição com a condição de exclusividade sobre o fóssil principal. Não sabia da venda."
     },
     {
       "id": "s4",
       "name": "Irineu Costa",
+      "age": 46,
       "role": "Guia da expedição",
-      "alibi": "Diz que levou os cargueiros até o acampamento às 17h e depois desceu para buscar mantimentos."
+      "bio": "Conhece as trilhas do cânion há vinte anos e é quem leva a equipe ao acampamento.",
+      "alibi": "Diz que voltou ao acampamento base às 18h, depois de deixar o grupo na trilha.",
+      "truth": "Viu o assistente subindo a trilha do fóssil às 16h30, com a mochila de ferramentas."
     },
     {
       "id": "s5",
       "name": "Samira Haddad",
+      "age": 39,
       "role": "Geóloga da equipe",
-      "alibi": "Diz que estava no mapeamento das camadas, a leste, até as 18h30."
+      "bio": "Estuda as camadas da fenda e cataloga as fotos da escavação.",
+      "alibi": "Diz que estava no laboratório de campo, medindo as camadas, até as 19h.",
+      "truth": "Notou que o fóssil tinha sido removido em parte, com ferramenta fina, por alguém que não era paleontólogo."
     },
     {
       "id": "s6",
       "name": "Estevão Rocha",
+      "age": 35,
       "role": "Fotógrafo da expedição",
-      "alibi": "Diz que fotografou o pôr do sol na borda do cânion e voltou ao acampamento depois das 18h."
+      "bio": "Fotografa a escavação e registra cada etapa da remoção dos fósseis.",
+      "alibi": "Diz que fotografou o pôr do sol no mirante, longe da trilha.",
+      "truth": "Fotografou a fenda na terça e viu o assistente sozinho medindo o fóssil com fita métrica."
     }
   ],
   "dossier": [
@@ -155,21 +188,24 @@
     {
       "id": "d2",
       "type": "relatorio",
-      "title": "Diário de campo de Anselmo",
+      "title": "Diário de campo",
       "body": "Crânio de dinossauro encontrado na fenda norte, em doze de março. O fragmento deve ser retirado com cuidado. Não permitir acesso de terceiros à fenda."
     },
     {
       "id": "d3",
       "type": "depoimento",
       "title": "Depoimento de Irineu Costa",
-      "body": "Vi o Bruno subindo a trilha do fóssil às 16h30, carregando a mochila de ferramentas da expedição. Achei que ele ia medir as camadas."
+      "body": "Vi o assistente subindo a trilha do fóssil às 16h30, carregando a mochila de ferramentas da expedição. Achei que ele ia medir as camadas."
     },
     {
       "id": "d4",
       "type": "foto",
       "title": "Trilha do fóssil",
       "body": "Picareta de geólogo caída entre as pedras, com cabo de madeira e ponta lascada.",
-      "caption": "Trilha, 19h."
+      "caption": "Trilha, 19h.",
+      "photo": {
+        "focus": "i6"
+      }
     },
     {
       "id": "d5",
@@ -205,7 +241,7 @@
       "id": "d10",
       "type": "depoimento",
       "title": "Depoimento de Estevão Rocha",
-      "body": "Fotografei a fenda na terça. O Bruno estava lá sozinho, medindo o fóssil com fita métrica. Ele disse que era para o chefe."
+      "body": "Fotografei a fenda na terça. O assistente estava lá sozinho, medindo o fóssil com fita métrica. Ele disse que era para o chefe."
     },
     {
       "id": "d11",
@@ -216,314 +252,367 @@
     {
       "id": "d12",
       "type": "depoimento",
-      "title": "Depoimento de Bruno Matias",
+      "title": "Depoimento do assistente de campo",
       "body": "Saí do acampamento às 16h para pegar água no riacho e voltei às 18h. Não cheguei à trilha do fóssil, e não toquei em nada da fenda."
+    },
+    {
+      "id": "d13",
+      "type": "foto",
+      "title": "Caixa de amostras",
+      "body": "Caixa de transporte vazia no acampamento, com a etiqueta de exportação recém-escrita e a tampa ainda aberta.",
+      "caption": "Acampamento, 19h.",
+      "photo": {
+        "focus": "i4"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "O fóssil e o silêncio",
+      "when": "Quinta, 18h30",
+      "text": "A equipe foi procurar o coordenador da expedição, que não tinha voltado da trilha do fóssil no horário combinado. Ele foi encontrado caído entre as pedras, sem resposta.",
+      "timeline": [
+        {
+          "at": "2026-03-12T16:30",
+          "when": "Quinta, 16h30",
+          "what": "Um integrante da equipe sobe a trilha com a mochila de ferramentas."
+        },
+        {
+          "at": "2026-03-12T17:45",
+          "when": "Quinta, 17h45",
+          "what": "O coordenador chama a base pelo rádio."
+        },
+        {
+          "at": "2026-03-12T18:30",
+          "when": "Quinta, 18h30",
+          "what": "A equipe encontra o coordenador caído na trilha."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Golpe com ferramenta de ponta metálica",
-          "Queda de penhasco",
-          "Picada de animal"
-        ],
-        "answer": "Golpe com ferramenta de ponta metálica"
-      },
-      "reveal": "O golpe foi dado pela frente. A vítima estava agachada, examinando o fóssil, e não viu quem se aproximou."
+      "debate": [
+        "Por que o coordenador estava na trilha tão tarde?",
+        "Quem sabia que ele estaria lá?"
+      ],
+      "reveal": "O laudo aponta golpe na têmpora com ferramenta de ponta metálica, e morte entre 17h e 18h30."
     },
     {
       "number": 2,
+      "phase": "cena",
+      "title": "A picareta na trilha",
+      "when": "Quinta, 19h00",
+      "text": "A perícia encontrou uma picareta de geólogo caída entre as pedras, com cabo de madeira e ponta lascada. Pegadas marcavam a trilha até a fenda.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído entre as pedras, no fundo da trilha, com a mão perto de uma rocha."
+        },
+        {
+          "label": "Objetos",
+          "text": "Picareta de geólogo com ponta lascada, pegadas na trilha."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Trilha de rocha vermelha, árvores à beira, mochila de ferramentas aberta a poucos metros."
+        }
+      ],
+      "timeline": [],
       "clues": [
         "d4"
       ],
-      "question": {
-        "text": "Qual objeto foi usado?",
-        "options": [
-          "Picareta de geólogo",
-          "Martelo de rocha",
-          "Corda de rapel"
-        ],
-        "answer": "Picareta de geólogo"
-      },
-      "reveal": "A picareta era da mochila de ferramentas da equipe, e foi deixada caída na trilha, e não levada de volta ao acampamento."
+      "debate": [
+        "De quem era a picareta?",
+        "As pegadas levam para onde?"
+      ],
+      "reveal": "A picareta tinha marca da mochila de ferramentas da expedição, e as pegadas levam à fenda."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "A mochila na subida",
+      "when": "Sexta, 9h00",
+      "text": "O guia disse que viu um integrante da equipe subindo a trilha do fóssil às 16h30, com a mochila de ferramentas, achando que ele iria medir as camadas.",
+      "timeline": [
+        {
+          "at": "2026-03-12T16:30",
+          "when": "Quinta, 16h30",
+          "what": "Integrante sobe a trilha com a mochila."
+        }
+      ],
       "clues": [
         "d3"
       ],
-      "question": {
-        "text": "Quem subiu a trilha do fóssil às 16h30?",
-        "options": [
-          "Bruno Matias",
-          "Lorena Teixeira",
-          "Samira Haddad"
-        ],
-        "answer": "Bruno Matias"
-      },
-      "reveal": "Irineu viu a mochila de ferramentas, que era do assistente. Ele não viu o rosto no início da subida, só a mochila e o boné."
+      "debate": [
+        "Quem usava a mochila de ferramentas?",
+        "Medir camadas precisava de quê?"
+      ],
+      "reveal": "O integrante que subiu levava a mochila de ferramentas da expedição."
     },
     {
       "number": 4,
-      "clues": [
-        "d2"
+      "phase": "rastreamento",
+      "title": "O chamado de rádio",
+      "when": "Sexta, 11h00",
+      "text": "O registro de rádio mostra um chamado do coordenador às 17h45, pedindo ajuda na trilha, que foi interrompido antes de completar a mensagem.",
+      "timeline": [
+        {
+          "at": "2026-03-12T17:45",
+          "when": "Quinta, 17h45",
+          "what": "Chamado de rádio interrompido."
+        }
       ],
-      "question": {
-        "text": "O que Anselmo proibiu no diário?",
-        "options": [
-          "Acesso de terceiros à fenda",
-          "Uso de helicóptero",
-          "Fotos noturnas"
-        ],
-        "answer": "Acesso de terceiros à fenda"
-      },
-      "reveal": "Anselmo queria que só a equipe científica tivesse acesso ao crânio, e isso valia para o assistente, que não era pesquisador."
-    },
-    {
-      "number": 5,
-      "clues": [
-        "d5"
-      ],
-      "question": {
-        "text": "Sobre o que Lorena discutiu com Anselmo?",
-        "options": [
-          "Autoria do crânio",
-          "Verba de campo",
-          "Escolha do acampamento"
-        ],
-        "answer": "Autoria do crânio"
-      },
-      "reveal": "Lorena queria o primeiro nome no artigo, e Anselmo a deixou em segundo. Ela tinha motivo para ressentimento, mas não estava na trilha naquele horário."
-    },
-    {
-      "number": 6,
-      "clues": [
-        "d6"
-      ],
-      "question": {
-        "text": "O que o patrocinador exigia do fóssil principal?",
-        "options": [
-          "Exclusividade",
-          "Venda imediata",
-          "Exposição pública"
-        ],
-        "answer": "Exclusividade"
-      },
-      "reveal": "Se houvesse venda ou saída do país, o patrocínio cairia. Joaquim tinha motivo para não deixar o crânio sair de suas mãos."
-    },
-    {
-      "number": 7,
-      "clues": [
-        "d7"
-      ],
-      "question": {
-        "text": "Para qual galeria a mensagem foi enviada?",
-        "options": [
-          "Galeria de Paris",
-          "Museu da capital",
-          "Leilão de Londres"
-        ],
-        "answer": "Galeria de Paris"
-      },
-      "reveal": "A mensagem pedia adiantamento e sigilo, e falava do crânio como se já estivesse com quem escreveu. O comprador estava disposto a pagar antes de receber."
-    },
-    {
-      "number": 8,
-      "clues": [
-        "d8"
-      ],
-      "question": {
-        "text": "O que Samira notou na fenda?",
-        "options": [
-          "Fóssil parcialmente removido",
-          "Pegadas novas",
-          "Marcas de carro"
-        ],
-        "answer": "Fóssil parcialmente removido"
-      },
-      "reveal": "A remoção foi feita com ferramenta fina. Quem fez isso não era paleontólogo treinado, e tinha pressa de tirar o crânio da rocha."
-    },
-    {
-      "number": 9,
-      "clues": [
-        "d9"
-      ],
-      "question": {
-        "text": "Quem preencheu a etiqueta de exportação?",
-        "options": [
-          "Bruno Matias",
-          "Anselmo Freire",
-          "Joaquim Vidal"
-        ],
-        "answer": "Bruno Matias"
-      },
-      "reveal": "A caixa de transporte estava vazia, e a etiqueta já trazia o destino da exportação. O assistente era o único que escrevia nas etiquetas da equipe."
-    },
-    {
-      "number": 10,
-      "clues": [
-        "d10"
-      ],
-      "question": {
-        "text": "O que Bruno fazia na fenda na terça?",
-        "options": [
-          "Medindo o fóssil com fita",
-          "Fotografando o cânion",
-          "Montando o acampamento"
-        ],
-        "answer": "Medindo o fóssil com fita"
-      },
-      "reveal": "Estevão viu Bruno sozinho, e Bruno disse que estava conferindo o local para o chefe. O chefe não tinha pedido isso."
-    },
-    {
-      "number": 11,
       "clues": [
         "d11"
       ],
-      "question": {
-        "text": "Que horário Anselmo chamou a base pelo rádio?",
-        "options": [
-          "17h45",
-          "16h",
-          "18h30"
-        ],
-        "answer": "17h45"
-      },
-      "reveal": "A transmissão foi interrompida antes do fim, e a base não recebeu o nome de quem estava com ele naquele momento."
+      "debate": [
+        "O que o coordenador ia dizer?",
+        "Quem estava perto do rádio?"
+      ],
+      "reveal": "O chamado foi interrompido depois que o coordenador viu alguém na trilha."
+    },
+    {
+      "number": 5,
+      "phase": "interrogatorio",
+      "title": "A autoria em disputa",
+      "when": "Sexta, 14h00",
+      "text": "A doutoranda disse que discutiu com o coordenador sobre a autoria do crânio, e que ele prometia o primeiro nome do artigo.",
+      "timeline": [],
+      "clues": [
+        "d5"
+      ],
+      "debate": [
+        "Quem ganhava com o nome no artigo?",
+        "A discussão terminou em quê?"
+      ],
+      "reveal": "A discussão terminou sem acordo, e a doutoranda ficou em segundo lugar na lista de autores."
+    },
+    {
+      "number": 6,
+      "phase": "interrogatorio",
+      "title": "Exclusividade e patrocínio",
+      "when": "Sábado, 9h00",
+      "text": "O patrocinador disse que pagou a expedição com exclusividade sobre o fóssil principal, e que venda ou saída do país cancelaria o patrocínio.",
+      "timeline": [],
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "Quem sabia da cláusula?",
+        "O patrocinador perderia com uma venda?"
+      ],
+      "reveal": "A cláusula de exclusividade fazia da venda um motivo de cancelamento do patrocínio."
+    },
+    {
+      "number": 7,
+      "phase": "laboratorio",
+      "title": "O diário de campo",
+      "when": "Sábado, 11h00",
+      "text": "O diário de campo do coordenador registra o crânio na fenda norte, com a ordem de não permitir acesso de terceiros à fenda.",
+      "timeline": [],
+      "clues": [
+        "d2"
+      ],
+      "debate": [
+        "Quem tinha acesso à fenda?",
+        "Quem desobedeceria à ordem?"
+      ],
+      "reveal": "A ordem valia para terceiros, e não para a equipe científica."
+    },
+    {
+      "number": 8,
+      "phase": "rastreamento",
+      "title": "A mensagem para Paris",
+      "when": "Sábado, 14h00",
+      "text": "Uma mensagem interceptada, enviada a uma galeria de Paris, diz que o crânio foi conseguido e que o dinheiro deveria ser adiantado.",
+      "timeline": [],
+      "clues": [
+        "d7"
+      ],
+      "debate": [
+        "Quem enviou a mensagem?",
+        "Quem estava de fora da equipe?"
+      ],
+      "reveal": "A mensagem falava de um crânio que ninguém da equipe sabia que tinha saído."
+    },
+    {
+      "number": 9,
+      "phase": "interrogatorio",
+      "title": "A fenda removida",
+      "when": "Domingo, 9h00",
+      "text": "A geóloga disse que notou o fóssil removido em parte, com ferramenta fina, por alguém que não era paleontólogo.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Quem usava ferramenta fina?",
+        "Quem não era paleontólogo na equipe?"
+      ],
+      "reveal": "A remoção foi feita com ferramenta de medição, e não de paleontologia."
+    },
+    {
+      "number": 10,
+      "phase": "laboratorio",
+      "title": "A caixa vazia",
+      "when": "Domingo, 11h00",
+      "text": "O inventário do acampamento mostra a caixa de transporte vazia, com a etiqueta de exportação já preenchida com a letra do assistente de campo.",
+      "timeline": [],
+      "clues": [
+        "d9",
+        "d13"
+      ],
+      "debate": [
+        "Quem preencheu a etiqueta?",
+        "A caixa estava pronta para sair de quando?"
+      ],
+      "reveal": "A etiqueta de exportação estava preenchida antes de o crânio ser retirado da fenda."
+    },
+    {
+      "number": 11,
+      "phase": "interrogatorio",
+      "title": "As fotos da fenda",
+      "when": "Domingo, 14h00",
+      "text": "O fotógrafo disse que fotografou a fenda na terça e viu o assistente sozinho, medindo o fóssil com fita métrica, que disse ser para o chefe.",
+      "timeline": [],
+      "clues": [
+        "d10"
+      ],
+      "debate": [
+        "Quem mandou medir o fóssil?",
+        "A medição tinha autorização?"
+      ],
+      "reveal": "A medição não tinha autorização do coordenador, e foi feita sem a equipe."
     },
     {
       "number": 12,
+      "phase": "interrogatorio",
+      "title": "Água no riacho",
+      "when": "Segunda, 9h00",
+      "text": "O assistente disse que saiu às 16h para pegar água no riacho e voltou às 18h, sem chegar à trilha do fóssil e sem tocar na fenda.",
+      "timeline": [],
       "clues": [
         "d12"
       ],
-      "question": {
-        "text": "Que horas Bruno disse ter voltado ao acampamento?",
-        "options": [
-          "18h",
-          "17h",
-          "19h"
-        ],
-        "answer": "18h"
-      },
-      "reveal": "A versão de Bruno diz que não chegou à trilha, mas o caminho do riacho passa pela borda da fenda, e ele saiu do acampamento antes de Irineu."
+      "debate": [
+        "Quem confirma o trajeto até o riacho?",
+        "Quanto tempo leva do acampamento ao riacho?"
+      ],
+      "reveal": "Não há testemunha do trajeto até o riacho entre 16h e 18h."
     },
     {
       "number": 13,
+      "phase": "reviravolta",
+      "title": "A galeria de Paris",
+      "when": "Segunda, 11h00",
+      "text": "A polícia identifica a galeria de Paris e confirma que recebeu mensagens sobre um crânio de dinossauro, com pedido de adiantamento.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem levou a caixa de transporte até o cânion?",
-        "options": [
-          "Bruno Matias",
-          "Irineu Costa",
-          "Estevão Rocha"
-        ],
-        "answer": "Bruno Matias"
-      },
-      "reveal": "A caixa era de responsabilidade do assistente, e ele foi o último a carregá-la até a fenda, no início da semana."
+      "debate": [
+        "Quem na equipe tinha contato com a galeria?",
+        "O adiantamento foi pago?"
+      ],
+      "reveal": "A galeria confirma que recebeu o adiantamento por uma conta fora da expedição."
     },
     {
       "number": 14,
+      "phase": "reviravolta",
+      "title": "O fóssil fora do país",
+      "when": "Segunda, 14h00",
+      "text": "A alfândega confirma que a caixa de exportação saiu do acampamento antes do fim da expedição, sem autorização da equipe.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem conhecia o caminho da fenda norte?",
-        "options": [
-          "Irineu Costa",
-          "Joaquim Vidal",
-          "Lorena Teixeira"
-        ],
-        "answer": "Irineu Costa"
-      },
-      "reveal": "Irineu era o guia da expedição e conhecia a trilha, mas não tinha ligação com o comprador nem com a galeria de Paris."
+      "debate": [
+        "Quem preencheu a documentação?",
+        "A caixa saiu com quem?"
+      ],
+      "reveal": "A documentação foi preenchida por quem tinha acesso às caixas de amostra."
     },
     {
       "number": 15,
+      "phase": "reconstituicao",
+      "title": "A trilha às 16h30",
+      "when": "Terça, 9h00",
+      "text": "A reconstituição sobe a trilha do fóssil às 16h30, com a mochila de ferramentas e o tempo de cada pessoa no acampamento.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha contato antigo com a galeria de Paris?",
-        "options": [
-          "Bruno Matias",
-          "Samira Haddad",
-          "Estevão Rocha"
-        ],
-        "answer": "Bruno Matias"
-      },
-      "reveal": "Bruno tinha contatos antigos com a galeria e já havia tentado vender outras peças menores, sem que a equipe soubesse."
+      "debate": [
+        "Quanto tempo leva a subida?",
+        "Quem estava no acampamento?"
+      ],
+      "reveal": "A subida leva vinte minutos, e a fenda fica fora da vista do acampamento."
     },
     {
       "number": 16,
+      "phase": "reconstituicao",
+      "title": "O riacho e a volta",
+      "when": "Terça, 11h00",
+      "text": "A reconstituição refaz o caminho até o riacho e a volta ao acampamento, com os horários de saída e chegada.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos dias durava a expedição?",
-        "options": [
-          "Doze",
-          "Três",
-          "Trinta"
-        ],
-        "answer": "Doze"
-      },
-      "reveal": "A equipe ficaria doze dias no cânion, com retorno previsto para o fim do mês."
+      "debate": [
+        "O riacho fica a quanto tempo?",
+        "Quem pode ter desviado do caminho?"
+      ],
+      "reveal": "O caminho até o riacho passa pela trilha do fóssil, a cinco minutos do acampamento."
     },
     {
       "number": 17,
+      "phase": "reconstituicao",
+      "title": "A fita métrica",
+      "when": "Terça, 14h00",
+      "text": "A reconstituição mostra a fita métrica e as marcas na fenda, com as medidas usadas na remoção.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantas pessoas estavam no acampamento naquela noite?",
-        "options": [
-          "Seis",
-          "Duas",
-          "Dez"
-        ],
-        "answer": "Seis"
-      },
-      "reveal": "Seis pessoas dormiam no acampamento, e duas estavam em trilhas diferentes."
+      "debate": [
+        "Quem usou a fita?",
+        "As medidas serviam para quê?"
+      ],
+      "reveal": "As medidas eram para remover o fragmento sem o registro da equipe."
     },
     {
       "number": 18,
+      "phase": "reconstituicao",
+      "title": "O rádio interrompido",
+      "when": "Quarta, 9h00",
+      "text": "A reconstituição mostra o rádio na trilha, o chamado às 17h45 e a interrupção da transmissão.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Que tipo de rocha tinha o fóssil?",
-        "options": [
-          "Arenito",
-          "Basalto",
-          "Calcário"
-        ],
-        "answer": "Arenito"
-      },
-      "reveal": "O arenito da fenda era macio, e por isso a remoção parecia fácil."
+      "debate": [
+        "Quem interrompeu a transmissão?",
+        "Quanto tempo faltava para a ajuda chegar?"
+      ],
+      "reveal": "A transmissão foi interrompida por quem estava na trilha, no momento do golpe."
     },
     {
       "number": 19,
+      "phase": "reconstituicao",
+      "title": "A base vazia",
+      "when": "Quarta, 11h00",
+      "text": "A reconstituição mostra a base sem o crânio, com as caixas e as etiquetas já preenchidas.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual era o alcance do rádio da base?",
-        "options": [
-          "Portátil de longo alcance",
-          "De bolso",
-          "De bordo"
-        ],
-        "answer": "Portátil de longo alcance"
-      },
-      "reveal": "O rádio portátil alcançava a base apenas da borda do cânion."
+      "debate": [
+        "Quem sabia onde estava o crânio?",
+        "Quem preencheu as etiquetas?"
+      ],
+      "reveal": "Quem preencheu as etiquetas sabia que o crânio sairia naquela noite."
     },
     {
       "number": 20,
+      "phase": "reconstituicao",
+      "title": "A exportação preenchida",
+      "when": "Quarta, 14h00",
+      "text": "A reconstituição fecha a expedição, com a trilha, o riacho, a base e a caixa de exportação em um único quadro.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Fóssil roubado",
-          "Briga de autoria",
-          "Dívida de expedição"
-        ],
-        "answer": "Fóssil roubado"
-      },
-      "reveal": "Bruno planejava roubar o crânio para vender ao comprador de Paris, e Anselmo o flagrou medindo a fenda antes da retirada oficial."
+      "debate": [
+        "Qual é a sequência da quinta à tarde?",
+        "Quem tinha as três coisas juntas?"
+      ],
+      "reveal": "O caso se fecha na trilha do fóssil, na caixa de exportação e na picareta da mochila."
     }
   ],
   "options": {
@@ -536,29 +625,36 @@
     "weapons": [
       "Picareta de geólogo",
       "Martelo de rocha",
-      "Corda de rapel"
+      "Corda de rapel",
+      "Fita métrica de aço"
     ],
     "locations": [
       "Trilha do fóssil",
       "Acampamento da base",
-      "Fenda do cânion"
+      "Fenda do cânion",
+      "Riacho da expedição"
     ]
   },
   "killer": {
-    "deathText": "Você desceu a trilha para pegar a caixa. O cascalho rolou sob seus pés, e o silêncio do cânion engoliu o último chamado."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você subiu a trilha do fóssil com a mochila nas costas. A fenda norte estava aberta, e o silêncio do cânion era total."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Fóssil roubado",
     "weapon": "Picareta de geólogo",
     "location": "Trilha do fóssil",
-    "explanation": "Bruno mediu e removeu parte do crânio para vender a uma galeria de Paris, sem que o patrocinador soubesse. Anselmo o flagrou na trilha e chamou a base. Bruno o atingiu com a picareta da mochila, deixou a ferramenta na trilha e voltou ao acampamento depois de dizer que estava buscando água."
+    "explanation": "Bruno mediu e removeu parte do crânio para vender a uma galeria de Paris, sem que o patrocinador soubesse. O coordenador o flagrou na trilha e chamou a base. Bruno o atingiu com a picareta da mochila, deixou a ferramenta na trilha e voltou ao acampamento depois de dizer que estava buscando água."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha a mochila de ferramentas naquela tarde?",
+      "Quem preencheu a etiqueta de exportação?"
+    ],
+    "recap": [
+      "O chamado de rádio do coordenador foi interrompido às 17h45.",
+      "A caixa de transporte do crânio estava vazia no acampamento.",
+      "Uma mensagem para uma galeria de Paris falava de um crânio que ninguém sabia que tinha saído.",
+      "A fita métrica foi usada para medir o fóssil sem autorização."
+    ]
   }
 }
