@@ -201,21 +201,27 @@
       "title": "Concurso de Confeitaria",
       "file": "hard-002.json",
       "level": "hard",
-      "rounds": 16
+      "rounds": 16,
+      "schema": 5,
+      "synopsis": "A jurada mais temida do Concurso Doce Serra foi encontrada morta na cozinha de provas, na véspera da final, com um caderno de receitas incompleto."
     },
     {
       "id": "hard-003",
       "title": "Estufa 4",
       "file": "hard-003.json",
       "level": "hard",
-      "rounds": 17
+      "rounds": 17,
+      "schema": 5,
+      "synopsis": "O líder de um programa de genética foi encontrado ferido na Estufa 4, na noite em que uma patente de milho resistente à seca seria registrada."
     },
     {
       "id": "hard-004",
       "title": "Hangar Dois",
       "file": "hard-004.json",
       "level": "hard",
-      "rounds": 17
+      "rounds": 17,
+      "schema": 5,
+      "synopsis": "O mecânico-chefe do turno da noite foi encontrado caído no Hangar 2, na véspera de uma auditoria que iria revelar peças de trem de pouso sem registro."
     },
     {
       "id": "hard-005",

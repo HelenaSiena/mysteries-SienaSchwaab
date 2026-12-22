@@ -1,11 +1,16 @@
 {
   "id": "hard-003",
-  "schema": 4,
+  "schema": 5,
   "level": "hard",
   "title": "Estufa 4",
-  "synopsis": "O geneticista do instituto foi encontrado na estufa de pesquisa, cercado de vasos com milho. Uma patente estava prestes a mudar de nome.",
+  "synopsis": "O líder de um programa de genética foi encontrado ferido na Estufa 4, na noite em que uma patente de milho resistente à seca seria registrada.",
+  "victim": {
+    "name": "Rubens Aguiar",
+    "age": 58,
+    "role": "Diretor do programa de genética vegetal"
+  },
   "intro": {
-    "text": "Rubens Aguiar tem 58 anos e dirige o programa de genética vegetal do Instituto Agrícola Campos Verdes há doze anos. Formou-se em uma universidade do sul, passou dois anos em pesquisa no exterior e voltou para a região com a missão de criar variedades de milho resistentes à seca. Era um cientista de poucas palavras, mas generoso com os alunos, e costumava dizer que pesquisa boa é aquela que sobrevive ao orgulho de quem a fez.\n\nNa primeira semana de março, o instituto recebeu um protocolo de patente para uma linhagem de milho resistente à seca, desenvolvida ao longo de dois anos pela equipe da estufa. O protocolo foi registrado em nome de Rubens, com coinventores da direção. A assistente de pesquisa Nádia Souza, que fez a maior parte dos cruzamentos, não aparecia na lista de autores.\n\nNa quinta-feira, às 20h30, o técnico de estufa Júnior Caldas encontrou Rubens caído na Estufa 4, com a cabeça ferida e uma pipeta de vidro quebrada ao lado. As amostras da linhagem em análise tinham sido retiradas do banco de sementes horas antes, e a polícia pediu que o instituto ficasse fechado até a manhã seguinte.",
+    "text": "Rubens Aguiar tem 58 anos e dirige o programa de genética vegetal do Instituto Agrícola Campos Verdes há doze anos. Formou-se em uma universidade do sul, passou dois anos em pesquisa no exterior e voltou para a região com a missão de criar variedades de milho resistentes à seca. Era um cientista de poucas palavras, mas generoso com os alunos, e costumava dizer que pesquisa boa é aquela que sobrevive ao orgulho de quem a fez.\n\nNa primeira semana de março, o instituto recebeu um protocolo de patente para uma linhagem de milho resistente à seca, desenvolvida ao longo de dois anos pela equipe da estufa. O protocolo foi registrado em nome de Rubens, com coinventores da direção. Uma assistente de pesquisa, que fez a maior parte dos cruzamentos, não aparecia na lista de autores.\n\nNa quinta-feira, às 20h30, o técnico de estufa Júnior Caldas encontrou Rubens caído na Estufa 4, com a cabeça ferida e uma pipeta de vidro quebrada ao lado. As amostras da linhagem em análise tinham sido retiradas do banco de sementes horas antes, e a polícia pediu que o instituto ficasse fechado até a manhã seguinte.",
     "scene": {
       "w": 12,
       "h": 8,
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 2,
           "h": 2,
-          "label": "milho em vasos"
+          "label": "milho em vasos",
+          "id": "i0"
         },
         {
           "type": "plant",
@@ -27,7 +33,8 @@
           "y": 0.5,
           "w": 2,
           "h": 2,
-          "label": "milho em vasos"
+          "label": "milho em vasos",
+          "id": "i1"
         },
         {
           "type": "plant",
@@ -35,7 +42,8 @@
           "y": 3.5,
           "w": 2,
           "h": 2,
-          "label": "milho em vasos"
+          "label": "milho em vasos",
+          "id": "i2"
         },
         {
           "type": "spill",
@@ -44,7 +52,8 @@
           "w": 2,
           "h": 1.4,
           "label": "tubos virados",
-          "color": "#7fa7c9"
+          "color": "#7fa7c9",
+          "id": "i3"
         },
         {
           "type": "box",
@@ -52,7 +61,8 @@
           "y": 4.5,
           "w": 2.5,
           "h": 1.6,
-          "label": "caixa de tubos"
+          "label": "caixa de tubos",
+          "id": "i4"
         },
         {
           "type": "body",
@@ -60,7 +70,8 @@
           "y": 5.3,
           "w": 2.4,
           "h": 1.2,
-          "label": "geneticista"
+          "label": "geneticista",
+          "id": "i5"
         },
         {
           "type": "glass",
@@ -68,7 +79,8 @@
           "y": 1.5,
           "w": 0.6,
           "h": 0.6,
-          "label": "fragmentos de vidro"
+          "label": "fragmentos de vidro",
+          "id": "i6"
         },
         {
           "type": "marker",
@@ -76,21 +88,24 @@
           "y": 5.6,
           "w": 1,
           "h": 1,
-          "label": "pipeta"
+          "label": "pipeta",
+          "id": "i7"
         },
         {
           "type": "window",
           "side": "top",
           "x": 9.5,
           "w": 1.6,
-          "label": "janela da estufa"
+          "label": "janela da estufa",
+          "id": "i8"
         },
         {
           "type": "door",
           "side": "right",
           "y": 3,
           "w": 1.4,
-          "label": "porta da estufa"
+          "label": "porta da estufa",
+          "id": "i9"
         }
       ]
     }
@@ -99,32 +114,47 @@
     {
       "id": "s1",
       "name": "Nádia Souza",
+      "age": 31,
       "role": "Assistente de pesquisa, três anos no programa",
-      "alibi": "Diz que saiu do laboratório às 19h e foi para casa, com o noivo."
+      "bio": "Fez a maior parte dos cruzamentos da linhagem, mas seu nome não aparece no protocolo.",
+      "alibi": "Diz que saiu do laboratório às 19h e foi para casa, com o noivo.",
+      "truth": "Tinha o caderno que provava sua autoria. Voltou ao laboratório com o crachá e a senha que conhecia e confrontou Rubens na Estufa 4. Ele se virou, ela pegou a pipeta e o atingiu."
     },
     {
       "id": "s2",
       "name": "Fernando Abreu",
+      "age": 49,
       "role": "Pesquisador sênior e coinventor",
-      "alibi": "Diz que estava na sala de reuniões revisando o relatório até as 21h."
+      "bio": "Assinou o protocolo como coinventor e avisou a direção sobre a patente.",
+      "alibi": "Diz que estava na sala de reuniões revisando o relatório até as 21h.",
+      "truth": "Avisou a diretora sobre o protocolo e sabia que a assistente tinha feito os cruzamentos. Estava na sala de reuniões."
     },
     {
       "id": "s3",
       "name": "Clarice Moura",
+      "age": 54,
       "role": "Diretora do instituto",
-      "alibi": "Diz que jantou com a equipe de financiamento e voltou para casa às 22h."
+      "bio": "Aprovou o protocolo e cuida das relações com o financiamento.",
+      "alibi": "Diz que jantou com a equipe de financiamento e voltou para casa às 22h.",
+      "truth": "Aprovou o protocolo sem discutir, e ouviu o pedido da assistente para entrar no protocolo, sem poder atendê-lo."
     },
     {
       "id": "s4",
       "name": "Júnior Caldas",
+      "age": 42,
       "role": "Técnico de estufa",
-      "alibi": "Diz que estava trocando os sensores da Estufa 2 até as 20h30."
+      "bio": "Cuida dos sensores e das estufas, e foi quem encontrou o corpo.",
+      "alibi": "Diz que estava trocando os sensores da Estufa 2 até as 20h30.",
+      "truth": "Viu uma moça de jaleco entrando na Estufa 4 às 20h, e só depois encontrou o diretor caído."
     },
     {
       "id": "s5",
       "name": "Tânia Brito",
+      "age": 36,
       "role": "Pesquisadora de solos",
-      "alibi": "Diz que estava no campo experimental, longe da sede, até o anoitecer."
+      "bio": "Trabalha no campo experimental e conhece a história da linhagem.",
+      "alibi": "Diz que estava no campo experimental, longe da sede, até o anoitecer.",
+      "truth": "Sabia que a linhagem tinha sido ideia da assistente no primeiro ano, e que ela fazia os cruzamentos sozinha."
     }
   ],
   "dossier": [
@@ -138,7 +168,7 @@
       "id": "d2",
       "type": "relatorio",
       "title": "Acesso ao banco de amostras",
-      "body": "Login de Nádia usado às 19h50 para retirar amostras da linhagem marcada como 'Patente em análise'."
+      "body": "Login da assistente usado às 19h50 para retirar amostras da linhagem marcada como 'Patente em análise'."
     },
     {
       "id": "d3",
@@ -163,307 +193,368 @@
       "type": "foto",
       "title": "Estufa 4",
       "body": "Caixa de tubos de amostra virada no chão, com fita azul e nome de linhagem riscado à mão.",
-      "caption": "Estufa 4, 22h."
+      "caption": "Estufa 4, 21h.",
+      "photo": {
+        "focus": "i4"
+      }
     },
     {
       "id": "d7",
       "type": "depoimento",
       "title": "Depoimento de Tânia Brito",
-      "body": "A linhagem de milho resistente à seca foi ideia da Nádia no primeiro ano. Ela fazia todos os cruzamentos sozinha, dia e noite."
+      "body": "A linhagem de milho resistente à seca foi ideia da assistente no primeiro ano. Ela fazia todos os cruzamentos sozinha, dia e noite."
     },
     {
       "id": "d8",
       "type": "relatorio",
-      "title": "Caderno de laboratório de Nádia",
+      "title": "Caderno de laboratório da assistente",
       "body": "Anotações de dois anos atrás com as mesmas sequências de cruzamento que foram registradas no protocolo como trabalho da equipe da direção."
     },
     {
       "id": "d9",
       "type": "depoimento",
       "title": "Depoimento de Clarice Moura",
-      "body": "Nádia me procurou no mês passado, pedindo que o nome dela estivesse no protocolo. Eu disse que não era possível, por questões de cargo."
+      "body": "A assistente me procurou no mês passado, pedindo que o nome dela estivesse no protocolo. Eu disse que não era possível, por questões de cargo."
     },
     {
       "id": "d10",
       "type": "documento",
       "title": "Email de Rubens Aguiar",
-      "body": "Enviado às 17h de quarta: 'Vou tirar a Nádia do protocolo amanhã. Ela só fez a parte braçal, e isso não vale autoria.'"
+      "body": "Enviado às 17h de quarta: 'Vou tirar a assistente do protocolo amanhã. Ela só fez a parte braçal, e isso não vale autoria.'"
     },
     {
       "id": "d11",
       "type": "depoimento",
-      "title": "Depoimento de Nádia Souza",
+      "title": "Depoimento da assistente",
       "body": "Saí do laboratório às 19h. Estive em casa com meu noivo. Não voltei à estufa depois disso."
     },
     {
       "id": "d12",
       "type": "relatorio",
       "title": "Registro do crachá",
-      "body": "Crachá de Nádia registrado na saída do prédio às 19h10 e na entrada da área de estufas às 19h55."
+      "body": "Crachá da assistente registrado na saída do prédio às 19h10 e na entrada da área de estufas às 19h55."
+    },
+    {
+      "id": "d13",
+      "type": "foto",
+      "title": "Pipeta quebrada",
+      "body": "Pipeta de vidro quebrada ao lado do corpo, com a ponta ainda úmida.",
+      "caption": "Estufa 4, 21h10.",
+      "photo": {
+        "focus": "i7"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "A Estufa 4 às 20h30",
+      "when": "Quinta, 20h30",
+      "text": "O técnico de estufa encontrou o diretor caído na Estufa 4, com a cabeça ferida. As amostras da linhagem em análise tinham sido retiradas do banco de sementes horas antes.",
+      "timeline": [
+        {
+          "at": "2026-03-12T19:50",
+          "when": "Quinta, 19h50",
+          "what": "Login de amostras usado para retirar a linhagem em análise."
+        },
+        {
+          "at": "2026-03-12T20:30",
+          "when": "Quinta, 20h30",
+          "what": "O técnico encontra o diretor caído na Estufa 4."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Golpe com pipeta de vidro",
-          "Envenenamento",
-          "Choque elétrico"
-        ],
-        "answer": "Golpe com pipeta de vidro"
-      },
-      "reveal": "O vidro se quebrou no golpe, e o corte na mão mostra que Rubens tentou se proteger. Ele viu a pessoa se aproximar."
+      "debate": [
+        "Quem tinha acesso ao banco de amostras?",
+        "Por que a linhagem foi retirada naquela noite?"
+      ],
+      "reveal": "O laudo aponta golpe na têmpora com vidro fino, e morte entre 20h e 21h30."
     },
     {
       "number": 2,
-      "clues": [],
-      "question": {
-        "text": "Qual objeto de laboratório foi usado?",
-        "options": [
-          "Pipeta de vidro",
-          "Pinça metálica",
-          "Tubo de ensaio"
-        ],
-        "answer": "Pipeta de vidro"
-      },
-      "reveal": "A pipeta era de uso comum na bancada da estufa, então quem atacou estava familiarizado com o local e com a rotina de trabalho."
-    },
-    {
-      "number": 3,
-      "clues": [
-        "d5"
+      "phase": "cena",
+      "title": "Os tubos no chão",
+      "when": "Quinta, 21h00",
+      "text": "A perícia encontrou uma caixa de tubos de amostra virada no chão, com fita azul e um nome de linhagem riscado à mão.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de costas entre as fileiras de milho em vasos, com a mão direita fechada sobre os vidros."
+        },
+        {
+          "label": "Objetos",
+          "text": "Caixa de tubos virada, pipeta quebrada perto do corpo."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Estufa com vasos de milho em fileira, janela da estufa fechada, porta da estufa encostada."
+        }
       ],
-      "question": {
-        "text": "Quem entrou na Estufa 4 às 20h?",
-        "options": [
-          "Uma moça de jaleco",
-          "Um técnico",
-          "Uma diretora"
-        ],
-        "answer": "Uma moça de jaleco"
-      },
-      "reveal": "Júnior viu a moça e o crachá, mas não o rosto. Ele lembra apenas do carrinho de tubos, que era empurrado com cuidado."
-    },
-    {
-      "number": 4,
-      "clues": [
-        "d2"
-      ],
-      "question": {
-        "text": "Quem retirou amostras da linhagem em análise às 19h50?",
-        "options": [
-          "Nádia Souza",
-          "Fernando Abreu",
-          "Tânia Brito"
-        ],
-        "answer": "Nádia Souza"
-      },
-      "reveal": "O login foi feito com a senha de Nádia, mas quem sabia essa senha além dela? O sistema do banco de sementes não tem outra forma de acesso."
-    },
-    {
-      "number": 5,
-      "clues": [
-        "d3"
-      ],
-      "question": {
-        "text": "Quem informou a diretora sobre o protocolo?",
-        "options": [
-          "Fernando Abreu",
-          "Júnior Caldas",
-          "Tânia Brito"
-        ],
-        "answer": "Fernando Abreu"
-      },
-      "reveal": "Fernando diz que a diretora aprovou o nome dele, e ele se colocou como o principal interessado na patente, sem ter feito os cruzamentos."
-    },
-    {
-      "number": 6,
-      "clues": [
-        "d4"
-      ],
-      "question": {
-        "text": "Em nome de quem estava o protocolo de patente?",
-        "options": [
-          "Rubens Aguiar",
-          "Nádia Souza",
-          "Tânia Brito"
-        ],
-        "answer": "Rubens Aguiar"
-      },
-      "reveal": "O nome da assistente não aparecia. Quem estava no protocolo tinha, no máximo, direito a um agradecimento nos agradecimentos finais."
-    },
-    {
-      "number": 7,
+      "timeline": [],
       "clues": [
         "d6"
       ],
-      "question": {
-        "text": "O que estava no chão da estufa?",
-        "options": [
-          "Caixa de tubos com linhagem riscada",
-          "Uma luva",
-          "Um relatório"
-        ],
-        "answer": "Caixa de tubos com linhagem riscada"
-      },
-      "reveal": "O nome da linhagem foi riscado à mão, e as amostras estavam fora da caixa, como se alguém quisesse levá-las rapidamente."
-    },
-    {
-      "number": 8,
-      "clues": [
-        "d7"
+      "debate": [
+        "Quem carregava caixas de tubos naquela noite?",
+        "Por que o nome da linhagem foi riscado?"
       ],
-      "question": {
-        "text": "Quem fazia os cruzamentos da linhagem sozinha?",
-        "options": [
-          "Nádia Souza",
-          "Fernando Abreu",
-          "Clarice Moura"
-        ],
-        "answer": "Nádia Souza"
-      },
-      "reveal": "A técnica diz que a parte prática era toda da assistente, dia e noite. O pesquisador sênior só aparecia para as reuniões de resultados."
+      "reveal": "O nome riscado é o da linhagem marcada como patente em análise."
     },
     {
-      "number": 9,
-      "clues": [
-        "d8"
+      "number": 3,
+      "phase": "testemunhas",
+      "title": "A moça do jaleco",
+      "when": "Sexta, 9h00",
+      "text": "O técnico disse que, às 20h, viu uma moça de jaleco com crachá da assistência entrando na Estufa 4, carregando uma caixa de tubos.",
+      "timeline": [
+        {
+          "at": "2026-03-12T20:00",
+          "when": "Quinta, 20h00",
+          "what": "Uma moça de jaleco entra na Estufa 4 com uma caixa de tubos."
+        }
       ],
-      "question": {
-        "text": "Quais anotações batem com o protocolo?",
-        "options": [
-          "Cruzamentos do caderno de Nádia",
-          "Relatório da direção",
-          "Lista de compras"
-        ],
-        "answer": "Cruzamentos do caderno de Nádia"
-      },
-      "reveal": "O caderno de dois anos atrás prova a autoria do trabalho de campo. Isso dá a Nádia um motivo forte, e a diretora sabia disso."
-    },
-    {
-      "number": 10,
       "clues": [
-        "d9"
+        "d5"
       ],
-      "question": {
-        "text": "O que Nádia pediu à diretora no mês passado?",
-        "options": [
-          "Ter o nome no protocolo",
-          "Uma viagem de estudos",
-          "Um aumento"
-        ],
-        "answer": "Ter o nome no protocolo"
-      },
-      "reveal": "A diretora recusou, e foi a última conversa séria entre as duas antes da morte de Rubens."
+      "debate": [
+        "Quem usava jaleco com crachá da assistência?",
+        "Um jaleco basta para saber quem era?"
+      ],
+      "reveal": "O crachá da assistência era de quem trabalhava no programa de milho."
     },
     {
-      "number": 11,
+      "number": 4,
+      "phase": "rastreamento",
+      "title": "O login de amostras",
+      "when": "Sexta, 11h00",
+      "text": "O registro do banco de amostras mostra que o login da assistente foi usado às 19h50 para retirar a linhagem marcada como patente em análise.",
+      "timeline": [
+        {
+          "at": "2026-03-12T19:50",
+          "when": "Quinta, 19h50",
+          "what": "Login da assistente retira a linhagem do banco."
+        }
+      ],
       "clues": [
-        "d10"
+        "d2"
       ],
-      "question": {
-        "text": "O que Rubens disse no email de quarta-feira?",
-        "options": [
-          "Que tiraria Nádia do protocolo",
-          "Que pediria demissão",
-          "Que aceitava a patente conjunta"
-        ],
-        "answer": "Que tiraria Nádia do protocolo"
-      },
-      "reveal": "O email chegou ao fim do dia de quarta, e a caixa de envio mostra que Nádia o abriu antes das 19h de quinta."
+      "debate": [
+        "Quem tinha a senha da assistente?",
+        "O login prova quem estava no banco?"
+      ],
+      "reveal": "A senha era conhecida pela assistente, e o login foi usado do laboratório."
     },
     {
-      "number": 12,
-      "clues": [
-        "d11"
+      "number": 5,
+      "phase": "rastreamento",
+      "title": "O crachá na área",
+      "when": "Sexta, 14h00",
+      "text": "O registro de crachás mostra uma saída do prédio às 19h10 e uma entrada na área de estufas às 19h55.",
+      "timeline": [
+        {
+          "at": "2026-03-12T19:10",
+          "when": "Quinta, 19h10",
+          "what": "Crachá registrado na saída do prédio."
+        },
+        {
+          "at": "2026-03-12T19:55",
+          "when": "Quinta, 19h55",
+          "what": "Crachá registrado na entrada da área de estufas."
+        }
       ],
-      "question": {
-        "text": "Onde Nádia disse estar às 20h?",
-        "options": [
-          "Em casa com o noivo",
-          "Na biblioteca",
-          "No estacionamento"
-        ],
-        "answer": "Em casa com o noivo"
-      },
-      "reveal": "Nádia diz que saiu às 19h. Mas a versão dela depende de quem pode confirmar que ela ficou em casa, e o noivo só chegou às 21h."
-    },
-    {
-      "number": 13,
       "clues": [
         "d12"
       ],
-      "question": {
-        "text": "Quando o crachá de Nádia entrou na área das estufas?",
-        "options": [
-          "19h55",
-          "19h10",
-          "21h30"
-        ],
-        "answer": "19h55"
-      },
-      "reveal": "O crachá mostra que ela voltou ao prédio das estufas depois de dizer que saiu, e bem antes da hora em que Rubens foi encontrado."
+      "debate": [
+        "Quem saiu e voltou naquele intervalo?",
+        "O crachá mostra quem estava no crachá?"
+      ],
+      "reveal": "O crachá registrado é o da assistente, e ela voltou à área de estufas em menos de uma hora."
+    },
+    {
+      "number": 6,
+      "phase": "interrogatorio",
+      "title": "Quem assina o protocolo",
+      "when": "Sexta, 16h00",
+      "text": "O protocolo foi registrado em nome do diretor, com coinventores da direção. O pesquisador sênior disse que avisou a diretora e que ela aprovou sem discutir.",
+      "timeline": [],
+      "clues": [
+        "d3",
+        "d4"
+      ],
+      "debate": [
+        "Por que a assistente não aparece no protocolo?",
+        "Quem aprovou a lista de autores?"
+      ],
+      "reveal": "A lista de autores foi aprovada pela direção sem a assistente."
+    },
+    {
+      "number": 7,
+      "phase": "interrogatorio",
+      "title": "O aviso da direção",
+      "when": "Sábado, 9h00",
+      "text": "A diretora disse que a assistente a procurou no mês passado, pedindo que o nome dela estivesse no protocolo, e que ela recusou por questões de cargo.",
+      "timeline": [],
+      "clues": [
+        "d9"
+      ],
+      "debate": [
+        "Por que a diretora recusou o pedido?",
+        "Quem mais sabia do pedido?"
+      ],
+      "reveal": "A diretora recusou o pedido da assistente e não avisou o diretor."
+    },
+    {
+      "number": 8,
+      "phase": "interrogatorio",
+      "title": "O email de quarta",
+      "when": "Sábado, 11h00",
+      "text": "Um email do diretor, enviado na quarta às 17h, dizia que a assistente sairia do protocolo no dia seguinte, porque só fez a parte braçal.",
+      "timeline": [],
+      "clues": [
+        "d10"
+      ],
+      "debate": [
+        "Quem leu esse email?",
+        "O que o email muda para quem fazia os cruzamentos?"
+      ],
+      "reveal": "O email dizia que o trabalho dos cruzamentos não valia autoria."
+    },
+    {
+      "number": 9,
+      "phase": "laboratorio",
+      "title": "O caderno de laboratório",
+      "when": "Sábado, 14h00",
+      "text": "O caderno de laboratório da assistente tem anotações de dois anos atrás com as mesmas sequências de cruzamento registradas no protocolo.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "De quem é o trabalho que está no protocolo?",
+        "Um caderno de anos atrás prova autoria?"
+      ],
+      "reveal": "As sequências no caderno são as mesmas do protocolo, datadas de antes da equipe da direção entrar no projeto."
+    },
+    {
+      "number": 10,
+      "phase": "interrogatorio",
+      "title": "A parte braçal",
+      "when": "Domingo, 9h00",
+      "text": "A pesquisadora de solos disse que a linhagem foi ideia da assistente no primeiro ano, e que ela fazia os cruzamentos sozinha, dia e noite.",
+      "timeline": [],
+      "clues": [
+        "d7"
+      ],
+      "debate": [
+        "Quem mais sabia dos cruzamentos?",
+        "Quem fazia o trabalho quando a direção não estava lá?"
+      ],
+      "reveal": "A assistente fazia os cruzamentos sozinha, sem registro de nenhum outro pesquisador."
+    },
+    {
+      "number": 11,
+      "phase": "laboratorio",
+      "title": "A pipeta",
+      "when": "Domingo, 11h00",
+      "text": "A perícia comparou a pipeta de vidro com as pipetas do laboratório, e a ponta quebrada aparece no mesmo lote do estoque da estufa.",
+      "timeline": [],
+      "clues": [],
+      "debate": [
+        "De onde veio a pipeta?",
+        "A ponta úmida diz quando ela foi usada?"
+      ],
+      "reveal": "A pipeta era do estoque da estufa, e estava com a ponta molhada."
+    },
+    {
+      "number": 12,
+      "phase": "interrogatorio",
+      "title": "A noite de quinta",
+      "when": "Domingo, 14h00",
+      "text": "A assistente disse que saiu do laboratório às 19h, foi para casa com o noivo e não voltou à estufa depois disso.",
+      "timeline": [],
+      "clues": [
+        "d11",
+        "d13"
+      ],
+      "debate": [
+        "Quem confirma o paradeiro dela?",
+        "A pipeta ficou perto do corpo por acaso?"
+      ],
+      "reveal": "O crachá mostra uma entrada na área de estufas depois das 19h, que a versão não explica."
+    },
+    {
+      "number": 13,
+      "phase": "reviravolta",
+      "title": "O estágio e a autoria",
+      "when": "Segunda, 9h00",
+      "text": "A direção confirma que a assistente trabalhou dois anos no programa e tinha acesso ao banco de amostras, com a senha que usava desde o primeiro ano.",
+      "timeline": [],
+      "clues": [],
+      "debate": [
+        "Quem tinha acesso à senha?",
+        "Quem poderia retirar amostras sem ser notado?"
+      ],
+      "reveal": "A senha estava com a assistente desde o primeiro ano, e ela ainda não tinha sido desativada."
     },
     {
       "number": 14,
+      "phase": "reviravolta",
+      "title": "A lista de autores",
+      "when": "Segunda, 11h00",
+      "text": "A comissão de patentes compara a lista de autores com os registros de trabalho da estufa e encontra lacunas.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual era a linhagem em disputa?",
-        "options": [
-          "Milho resistente à seca",
-          "Soja transgênica",
-          "Feijão de sombra"
-        ],
-        "answer": "Milho resistente à seca"
-      },
-      "reveal": "A linhagem era a base de dois anos de trabalho, e seria registrada como produto da direção, sem o nome de quem a criou."
+      "debate": [
+        "Quem registrou o trabalho da estufa?",
+        "Uma lista de autores pode esconder quem trabalhou?"
+      ],
+      "reveal": "Os registros de trabalho da estufa mostram a assistente como a principal executora."
     },
     {
       "number": 15,
+      "phase": "reconstituicao",
+      "title": "O caminho da estufa",
+      "when": "Segunda, 14h00",
+      "text": "A polícia refez o caminho do laboratório até a Estufa 4, com o crachá e o tempo de cada pessoa na área.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha a chave da Estufa 4 naquela noite?",
-        "options": [
-          "Júnior Caldas",
-          "Clarice Moura",
-          "Fernando Abreu"
-        ],
-        "answer": "Júnior Caldas"
-      },
-      "reveal": "Júnior emprestou a chave ao laboratório na sexta anterior, e ela foi devolvida com o cartão da assistente, que estava na mesma pilha de chaves."
+      "debate": [
+        "Quanto tempo leva do laboratório à estufa?",
+        "Quem conhecia o atalho pela área de estufas?"
+      ],
+      "reveal": "O trajeto leva quatro minutos, e o atalho passa pela porta da estufa."
     },
     {
       "number": 16,
+      "phase": "reconstituicao",
+      "title": "As 19h55",
+      "when": "Terça, 9h00",
+      "text": "A reconstituição mostra a entrada na área de estufas às 19h55 e o encontro na Estufa 4, entre 20h e 21h30.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantas linhagens estavam em teste no laboratório?",
-        "options": [
-          "Duas",
-          "Cinco",
-          "Uma"
-        ],
-        "answer": "Duas"
-      },
-      "reveal": "Além do milho, outra linhagem estava em teste, mas só o milho tinha protocolo de patente."
+      "debate": [
+        "O que aconteceu entre 19h55 e 20h30?",
+        "Quem estava na estufa naquela hora?"
+      ],
+      "reveal": "A assistente estava na área de estufas no horário do golpe."
     },
     {
       "number": 17,
+      "phase": "reconstituicao",
+      "title": "A caixa de tubos",
+      "when": "Terça, 11h00",
+      "text": "A reconstituição mostra a caixa de tubos carregada pela estufa até a porta, e a queda no momento da fuga.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Patente roubada",
-          "Briga por promoção",
-          "Dívida de bolsa"
-        ],
-        "answer": "Patente roubada"
-      },
-      "reveal": "Nádia ia perder a autoria de dois anos de trabalho. Rubens tentou tirá-la do protocolo, e ela o atacou na estufa com a pipeta."
+      "debate": [
+        "Por que a caixa caiu?",
+        "O que a caixa levava de fato?"
+      ],
+      "reveal": "O caso se fecha na estufa, na caixa de tubos e na pipeta quebrada."
     }
   ],
   "options": {
@@ -476,23 +567,18 @@
     "weapons": [
       "Pipeta de vidro",
       "Pinça metálica",
-      "Tubo de ensaio"
+      "Tubo de ensaio",
+      "Tubo de vidro"
     ],
     "locations": [
       "Estufa 4",
       "Laboratório de amostras",
-      "Sala da direção"
+      "Sala da direção",
+      "Corredor das estufas"
     ]
   },
   "killer": {
-    "deathText": "Você voltou à estufa com a caixa de tubos. A luz de crescimento foi desligada, e o milho ficou em silêncio à sua volta."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você entrou na Estufa 4 e viu as fileiras de milho ainda úmidas. Havia um cheiro de terra e vidro quebrado no ar."
   },
   "solution": {
     "culprit": "s1",
@@ -500,5 +586,17 @@
     "weapon": "Pipeta de vidro",
     "location": "Estufa 4",
     "explanation": "Nádia fez os cruzamentos e tinha o caderno que provava a autoria. Quando soube que seria tirada do protocolo, voltou ao laboratório com o crachá e a senha que conhecia, e confrontou Rubens na Estufa 4. Ele se virou, ela pegou a pipeta e o atingiu. Depois saiu com a caixa de tubos, que deixou cair ao fugir."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha a senha do banco de amostras?",
+      "Quem entrou na área de estufas depois das 19h?"
+    ],
+    "recap": [
+      "O login do banco de amostras foi usado às 19h50 para retirar a linhagem.",
+      "O crachá registrou saída às 19h10 e entrada às 19h55 na área de estufas.",
+      "Um email de quarta dizia que a autoria seria retirada no dia seguinte.",
+      "O caderno de laboratório tinha as mesmas sequências do protocolo."
+    ]
   }
 }
