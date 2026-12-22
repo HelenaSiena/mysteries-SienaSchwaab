@@ -20,6 +20,12 @@ function checkV5(c, problems) {
   if (c.rounds[0].phase !== 'descoberta') problems.push('a etapa 1 precisa ser descoberta');
   if (!c.rounds.slice(0, 2).some((r) => r.phase === 'cena' || r.report?.length >= 3)) problems.push('falta a perícia da cena (report) na etapa 1 ou 2');
   c.suspects.forEach((s) => { ['name', 'role', 'bio', 'alibi', 'truth'].forEach((k) => { if (!s[k]) problems.push(`suspeito ${s.id}: falta ${k}`); }); });
+  if (c.closing) {
+    ['debate', 'recap'].forEach((k) => {
+      const list = c.closing[k];
+      if (list && !(Array.isArray(list) && list.length && list.every((x) => typeof x === 'string'))) problems.push(`closing.${k} precisa ser uma lista de textos`);
+    });
+  }
   const used = new Set(c.rounds.flatMap((r) => r.clues || []));
   c.dossier.forEach((d) => {
     if (!used.has(d.id)) problems.push(`pista ${d.id} não aparece em nenhuma etapa`);
@@ -77,7 +83,7 @@ for (const entry of index.cases) {
   if (!c.options?.locations?.includes(s.location)) problems.push('local fora de options');
 
   if (problems.length) { failed++; console.log(`✗ ${entry.id}:\n  - ${problems.join('\n  - ')}`); }
-  else console.log(`✓ ${entry.id} (${c.level}, ${c.rounds.length} rodadas)`);
+  else console.log(`✓ ${entry.id} (${c.level}, ${c.rounds.length} etapas)`);
 }
 
 process.exit(failed ? 1 : 0);

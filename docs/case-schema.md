@@ -118,9 +118,14 @@ A etapa 1 é sempre `descoberta`. A `cena` vem na 1 ou na 2. Casos longos repete
 - `report` é opcional fora da fase `cena`.
 - `timeline`: só o que os investigadores **já sabem** naquela etapa. O app junta tudo e ordena por `at`. Mentira de suspeito entra como declaração ("Beto diz que entrou no cinema").
 - `options`: 4 itens em cada lista.
+- `closing` (opcional): usado no debate de 10 minutos antes da conclusão. `debate` traz 2 ou 3 perguntas abertas e `recap` traz de 3 a 6 fatos curtos já revelados, sem apontar o culpado. Sem ele, o app usa perguntas genéricas.
+
+```json
+"closing": { "debate": ["Qual álibi não se sustenta?"], "recap": ["A porta estava trancada por dentro."] }
+```
 
 ## Fotos (`scene` e `photo`)
-O app não usa mais o mapa. A ferramenta `tools/render-photos.py` lê `scene` e gera uma fotografia pericial em preto e branco para cada caso. **Você só descreve a cena; quem gera as fotos é a thread do app.**
+O app não usa mais o mapa. A ferramenta `tools/render-photos.py` lê `scene` e gera uma fotografia pericial para cada caso. **Você só descreve a cena; quem gera as fotos é a thread do app.**
 
 - A foto da introdução sai de `intro.scene`. Cada item com `label` ganha uma placa numerada na foto e uma linha na legenda.
 - Uma pista `foto` usa `photo.focus`, com o `id` de um item da cena principal (foto de perto), ou `photo.scene`, com uma cena própria (outro lugar), que pode vir junto com `focus`.
@@ -154,7 +159,7 @@ O app não usa mais o mapa. A ferramenta `tools/render-photos.py` lê `scene` e 
 - `body` com `chalk: true` desenha só o contorno de giz.
 - `footprints` usa `points`, a trilha das pegadas.
 
-Tipos disponíveis: `table`, `desk`, `chair`, `sofa`, `bed`, `shelf`, `rack` (suporte de ferramentas com uma vaga vazia), `rug`, `plant`, `tree`, `lamp`, `candle`, `body`, `blood`, `spill`, `knife`, `gun`, `glass`, `bottle`, `clock`, `safe`, `box`, `bag`, `paper`, `phone`, `key`, `stairs`, `bathtub`, `counter`, `stove`, `fridge`, `tv`, `piano`, `easel`, `canvas`, `car`, `marker` (cone amarelo de evidência), `door`, `window`, `footprints`.
+Tipos disponíveis: `table`, `desk`, `chair`, `sofa`, `bed`, `shelf`, `rack` (suporte de ferramentas com uma vaga vazia), `rug`, `plant`, `tree`, `lamp`, `candle`, `body`, `blood`, `spill`, `knife`, `gun`, `glass`, `bottle`, `clock`, `safe`, `box`, `bag`, `paper`, `phone`, `key`, `stairs`, `bathtub`, `counter`, `stove`, `fridge`, `tv`, `piano`, `easel`, `canvas`, `car`, `marker` (qualquer outro objeto: é desenhado pelo começo do rótulo, como martelo, chave de roda, cabo, corda, barra, machado, gancho, estátua, haltere, tubo, cone, tripé; sem desenho próprio, vira um saco de evidência), `door`, `window`, `footprints`.
 
 
 ## Entrada em `cases/index.json`

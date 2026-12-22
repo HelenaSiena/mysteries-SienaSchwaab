@@ -5,7 +5,9 @@
       "title": "O Ateliê Azul",
       "file": "caso-teste-001.json",
       "level": "easy",
-      "rounds": 3
+      "rounds": 5,
+      "schema": 5,
+      "synopsis": "Um restaurador morto no próprio ateliê, trancado por dentro, e uma tela azul que não deveria existir."
     },
     {
       "id": "easy-001",

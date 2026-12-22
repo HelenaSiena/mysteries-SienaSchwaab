@@ -1,109 +1,139 @@
 {
   "id": "caso-teste-001",
-  "schema": 4,
+  "schema": 5,
   "level": "easy",
   "title": "O Ateliê Azul",
-  "synopsis": "Um restaurador morto no próprio ateliê, um relógio parado e uma tela que não deveria estar ali.",
+  "synopsis": "Um restaurador morto no próprio ateliê, trancado por dentro, e uma tela azul que não deveria existir.",
   "intro": {
-    "text": "Otávio Matos tinha 58 anos e restaurava quadros havia mais de trinta. Começou como aprendiz de um velho mestre italiano no centro da cidade e, há doze anos, abriu o próprio ateliê no terceiro andar de um prédio antigo da Rua das Acácias. Era conhecido por ser meticuloso, desconfiado e incapaz de deixar um trabalho pela metade. Galerias e colecionadores confiavam nele para dizer se uma obra era verdadeira.\n\nHá oito anos dividia o ateliê com Lia Prado, que cuidava da parte comercial. Nos últimos meses, os dois andavam brigando: Otávio queria recusar encomendas de uma galeria nova, e Lia dizia que, sem elas, não pagariam o aluguel.\n\nNa terça-feira, Otávio avisou que ficaria até tarde para terminar um laudo urgente. Por volta das 22h50, o zelador do prédio, seu Ademir, estranhou a luz acesa e o silêncio. Bateu, ninguém respondeu. A porta estava trancada por dentro, com o ferrolho passado.\n\nQuando a porta foi arrombada, Otávio estava caído no chão da sala dos pigmentos, perto da estante. Havia pó azul espalhado pelo chão e um pote tombado. Sobre a mesa de restauração, uma tela azul, enrolada e sem assinatura, que ninguém se lembrava de ter visto ali antes. O relógio de parede tinha parado.\n\nNinguém ainda sabe se foi a queda ou a hora da morte que o parou. A janela da sala estava aberta, apesar da noite fria. O que Otávio tinha descoberto sobre aquela tela, e quem estava no ateliê naquela noite?",
+    "text": "Otávio Matos tinha 58 anos e restaurava quadros havia mais de trinta. Há doze anos, abriu o próprio ateliê no terceiro andar de um prédio antigo da Rua das Acácias. Era meticuloso, desconfiado e incapaz de deixar um trabalho pela metade. Galerias e colecionadores confiavam nele para dizer se uma obra era verdadeira.\n\nHá oito anos dividia o ateliê com Lia Prado, que cuidava da parte comercial. Nos últimos meses, os dois brigavam por causa de uma galeria nova: Otávio queria recusar as encomendas, e Lia dizia que, sem elas, não pagariam o aluguel.\n\nNa terça-feira, Otávio avisou que ficaria até tarde para terminar um laudo urgente. Não contou a ninguém qual era a obra. Às 23h00, o zelador do prédio, seu Ademir, estranhou a luz acesa e o silêncio. Bateu, e ninguém respondeu. A porta da frente estava trancada por dentro, com o ferrolho passado.\n\nSeu Ademir chamou a polícia. É aqui que o caso de vocês começa.",
     "scene": {
       "w": 12,
       "h": 8,
       "floor": "wood",
       "light": "night",
-      "walls": [
-        [
-          6,
-          0,
-          6,
-          3
-        ]
-      ],
+      "walls": [],
       "items": [
         {
+          "id": "mancha",
           "type": "spill",
-          "x": 1.8,
-          "y": 1.9,
-          "w": 3.8,
+          "x": 2.0,
+          "y": 2.2,
+          "w": 3.4,
           "h": 2.2,
-          "label": "pigmento azul derramado",
-          "color": "#2c5fb3"
+          "color": "#2c5fb3",
+          "label": "pigmento azul derramado"
         },
         {
-          "type": "easel",
-          "x": 8.5,
-          "y": 1,
-          "w": 2,
-          "h": 2.5,
-          "label": "cavalete"
-        },
-        {
-          "type": "canvas",
-          "x": 8.9,
-          "y": 1.4,
-          "w": 1.4,
-          "h": 1.8,
-          "label": "tela recém-pintada"
-        },
-        {
-          "type": "table",
-          "x": 6.5,
-          "y": 4.8,
-          "w": 3,
-          "h": 1.8,
-          "label": "mesa de trabalho"
-        },
-        {
+          "id": "corpo",
           "type": "body",
-          "x": 2.6,
-          "y": 2.4,
+          "x": 2.4,
+          "y": 2.0,
           "w": 1.3,
           "h": 2.6,
-          "label": "corpo da vítima",
           "rot": -25,
-          "color": "#5a4a3a"
+          "color": "#5a4a3a",
+          "label": "corpo da vítima"
         },
         {
-          "type": "clock",
-          "x": 10.6,
-          "y": 0.3,
+          "id": "estante",
+          "type": "shelf",
+          "x": 0.3,
+          "y": 0.2,
+          "w": 3.6,
+          "h": 0.7,
+          "label": "estante de pigmentos"
+        },
+        {
+          "id": "cavalete",
+          "type": "easel",
+          "x": 8.4,
+          "y": 0.8,
+          "w": 2,
+          "h": 2,
+          "label": "cavalete vazio"
+        },
+        {
+          "id": "mesa",
+          "type": "table",
+          "x": 7,
+          "y": 4.4,
+          "w": 3.2,
+          "h": 1.6
+        },
+        {
+          "id": "laudo",
+          "type": "paper",
+          "x": 7.5,
+          "y": 4.7,
           "w": 1,
           "h": 1,
+          "label": "laudo inacabado"
+        },
+        {
+          "id": "tacas",
+          "type": "glass",
+          "x": 9.2,
+          "y": 5.0,
+          "w": 0.6,
+          "h": 0.6,
+          "color": "#4d0f18",
+          "label": "taça de vinho"
+        },
+        {
+          "id": "cadeira",
+          "type": "chair",
+          "x": 8.2,
+          "y": 6.4,
+          "w": 0.9,
+          "h": 0.9,
+          "rot": 190
+        },
+        {
+          "id": "relogio",
+          "type": "clock",
+          "x": 5.2,
+          "y": 0.2,
+          "w": 0.8,
+          "h": 0.8,
           "label": "relógio parado às 22h40"
         },
         {
+          "id": "pegadas",
           "type": "footprints",
+          "color": "#1d3f78",
           "points": [
             [
               4.6,
-              4.1
+              4.4
             ],
             [
-              3.4,
-              5.6
+              5.0,
+              5.8
             ],
             [
-              1.6,
-              7.8
+              4.4,
+              7.4
             ]
           ],
-          "label": "pegadas de salto alto"
+          "label": "pegadas no pó azul"
         },
         {
+          "id": "porta",
           "type": "door",
           "side": "right",
-          "y": 5.2,
-          "w": 1.2,
-          "label": "porta trancada por dentro",
-          "locked": true
+          "y": 4.8,
+          "w": 1.4,
+          "locked": true,
+          "label": "porta trancada por dentro"
         },
         {
+          "id": "janela",
           "type": "window",
           "side": "top",
-          "x": 5.6,
-          "w": 2,
-          "label": "janela aberta",
-          "open": true
+          "x": 6.4,
+          "w": 1.8,
+          "open": true,
+          "label": "janela aberta"
         }
       ]
     }
@@ -112,287 +142,332 @@
     {
       "id": "s1",
       "name": "Lia Prado",
+      "age": 44,
       "role": "Sócia do ateliê",
-      "alibi": "Diz que saiu às 21h30 e pegou um táxi."
+      "bio": "Cuida das contas e dos clientes há oito anos. Foi ela quem trouxe a galeria nova.",
+      "alibi": "Diz que saiu às 21h30, pegou um táxi e não voltou.",
+      "truth": "Voltou às 22h05 para pedir desculpas a Otávio, viu pela fresta que ele tinha visita e foi embora. Mentiu sobre a hora por medo de virar suspeita."
     },
     {
       "id": "s2",
       "name": "Renan Duarte",
+      "age": 27,
       "role": "Ex-aprendiz",
-      "alibi": "Diz que foi embora às 21h."
+      "bio": "Trabalhou três anos com Otávio e foi dispensado há dois meses. Ainda tem uma dívida com ele.",
+      "alibi": "Diz que só passou em frente ao prédio, perto das 22h, a caminho do bar.",
+      "truth": "Queria pedir o emprego de volta e ficou na calçada sem coragem de subir. Esqueceu de contar que ainda tinha uma cópia da chave da frente."
     },
     {
       "id": "s3",
       "name": "Vera Salles",
+      "age": 51,
       "role": "Curadora da galeria",
-      "alibi": "Diz que nunca esteve no ateliê naquela noite."
+      "bio": "Dirige a galeria que mandava as encomendas novas. Elegante, pontual e muito influente.",
+      "alibi": "Diz que passou a noite em um jantar e nunca esteve no ateliê.",
+      "truth": "Vendia telas falsas pela galeria. Saiu do jantar às 21h50 para convencer Otávio a assinar o laudo. Ele se recusou, e ela o atingiu com o estilete de restauração."
     },
     {
       "id": "s4",
       "name": "Júlio Ramos",
+      "age": 63,
       "role": "Vizinho do andar de cima",
-      "alibi": "Diz que estava em casa, ouvindo música."
+      "bio": "Músico aposentado. Reclamava há anos do cheiro de solvente e do barulho do ateliê.",
+      "alibi": "Diz que estava em casa, ouvindo música.",
+      "truth": "Estava mesmo em casa. Ouviu a queda e não desceu, e se envergonha disso."
     }
   ],
   "dossier": [
     {
       "id": "d1",
-      "type": "documento",
-      "title": "Laudo preliminar",
-      "body": "Óbito estimado entre 21h10 e 23h. Ferimento único, de lâmina fina, na lateral do pescoço. O relógio de parede da sala estava parado às 22h40, mas o laudo não diz se ele parou com a queda."
+      "type": "depoimento",
+      "title": "Depoimento de seu Ademir, zelador",
+      "body": "Eu fecho a portaria às 23h e vi a luz do terceiro andar acesa. Bati três vezes. A porta da frente estava com o ferrolho passado por dentro, então chamei a polícia. Ninguém passou por mim depois das 22h, mas a escada de serviço eu não enxergo da portaria."
     },
     {
       "id": "d2",
-      "type": "depoimento",
-      "title": "Depoimento de Lia Prado",
-      "body": "Saí do ateliê às 21h30 e fui direto para o táxi. Otávio estava nervoso com uma tela que ele não tinha pintado. Não voltei."
+      "type": "foto",
+      "title": "O corpo de Otávio",
+      "body": "Otávio foi coberto depois da primeira análise. O pó azul está embaixo dele e também por cima da manga direita.",
+      "caption": "Sala dos pigmentos, 23h40.",
+      "photo": {
+        "focus": "corpo"
+      }
     },
     {
       "id": "d3",
       "type": "foto",
-      "title": "Sala dos pigmentos",
-      "body": "Pote de pigmento derrubado. Pegadas de salto alto no pó azul.",
-      "caption": "Mapa da cena, 23h05",
-      "scene": {
-        "w": 12,
-        "h": 8,
-        "floor": "wood",
-        "light": "night",
-        "items": [
-          {
-            "type": "shelf",
-            "x": 0.2,
-            "y": 0.25,
-            "w": 5,
-            "h": 0.8,
-            "label": "estante de pigmentos"
-          },
-          {
-            "type": "spill",
-            "x": 1.8,
-            "y": 1.9,
-            "w": 3.8,
-            "h": 2.2,
-            "color": "#2c5fb3",
-            "label": "pigmento azul derramado"
-          },
-          {
-            "type": "body",
-            "x": 2.6,
-            "y": 2.4,
-            "w": 1.3,
-            "h": 2.6,
-            "rot": -25,
-            "color": "#5a4a3a",
-            "label": "corpo de Otávio"
-          },
-          {
-            "type": "bottle",
-            "x": 5.2,
-            "y": 2.6,
-            "w": 0.6,
-            "h": 1,
-            "rot": 70,
-            "color": "#8c3b2b",
-            "label": "pote tombado"
-          },
-          {
-            "type": "chair",
-            "x": 5.2,
-            "y": 5.4,
-            "w": 0.9,
-            "h": 0.9,
-            "rot": 35
-          },
-          {
-            "type": "table",
-            "x": 6.6,
-            "y": 5.6,
-            "w": 3.2,
-            "h": 1.6,
-            "label": "mesa de restauração"
-          },
-          {
-            "type": "canvas",
-            "x": 7,
-            "y": 5.9,
-            "w": 2.2,
-            "h": 0.8,
-            "color": "#3f6fb5",
-            "label": "tela azul enrolada"
-          },
-          {
-            "type": "lamp",
-            "x": 9,
-            "y": 5.75,
-            "w": 0.6,
-            "h": 0.6
-          },
-          {
-            "type": "rack",
-            "x": 11,
-            "y": 0.6,
-            "w": 0.85,
-            "h": 3.2,
-            "label": "suporte de ferramentas: falta o estilete"
-          },
-          {
-            "type": "clock",
-            "x": 8.2,
-            "y": 0.15,
-            "w": 0.8,
-            "h": 0.8,
-            "label": "relógio parado às 22h40"
-          },
-          {
-            "type": "window",
-            "side": "top",
-            "x": 5.6,
-            "w": 2,
-            "open": true,
-            "label": "janela aberta"
-          },
-          {
-            "type": "door",
-            "side": "right",
-            "y": 5.2,
-            "w": 1.2,
-            "locked": true,
-            "label": "porta principal, com ferrolho por dentro"
-          },
-          {
-            "type": "door",
-            "side": "bottom",
-            "x": 1,
-            "w": 1.1,
-            "label": "porta da cozinha"
-          },
-          {
-            "type": "footprints",
-            "points": [
-              [
-                4.6,
-                4.1
-              ],
-              [
-                3.4,
-                5.6
-              ],
-              [
-                2.2,
-                6.8
-              ],
-              [
-                1.6,
-                7.8
-              ]
-            ],
-            "label": "pegadas de salto alto"
-          }
-        ]
+      "title": "Pegadas no pó azul",
+      "body": "Trilha de um sapato de sola estreita. As marcas vão do corpo para os fundos, onde fica a cozinha, e não para a porta da frente.",
+      "caption": "Piso da sala, 23h55.",
+      "photo": {
+        "focus": "pegadas"
       }
     },
     {
       "id": "d4",
-      "type": "depoimento",
-      "title": "Depoimento de Renan Duarte",
-      "body": "Vi uma mulher de casaco vermelho na calçada, perto das dez. Não vi o rosto. Eu já tinha ido embora, não é?"
+      "type": "relatorio",
+      "title": "Inventário da sala",
+      "body": "Do suporte de ferramentas falta um estilete de restauração. A espátula e a tesoura estão no lugar, limpas. A porta da cozinha dá para a escada de serviço e fecha sozinha ao ser puxada, sem chave."
     },
     {
       "id": "d5",
-      "type": "relatorio",
-      "title": "Registro da portaria",
-      "body": "Câmera do prédio: uma mulher sai às 22h55 com uma sacola de tecido, sem casaco. O vizinho Júlio Ramos declarou ter ouvido uma queda pesada perto das 22h40."
+      "type": "foto",
+      "title": "A taça sobre a mesa",
+      "body": "Uma única taça de vinho, sem digitais. Otávio não bebia, segundo a sócia. Na pia da cozinha havia outra, lavada e ainda molhada.",
+      "caption": "Mesa de trabalho, 0h10.",
+      "photo": {
+        "focus": "tacas"
+      }
     },
     {
       "id": "d6",
-      "type": "documento",
-      "title": "Inventário da sala",
-      "body": "Falta um estilete de restauração do suporte de ferramentas. A tela azul, encontrada enrolada no armário, é falsa, segundo o perito."
+      "type": "depoimento",
+      "title": "Depoimento de Lia Prado",
+      "body": "Saí às 21h30 e peguei um táxi. O Otávio estava nervoso com uma tela que a galeria mandou. Brigamos, sim, mas por dinheiro. Não voltei lá."
     },
     {
       "id": "d7",
       "type": "depoimento",
+      "title": "Depoimento de Renan Duarte",
+      "body": "Passei na calçada perto das dez. Vi a Lia entrando no prédio, e um pouco antes uma mulher de casaco vermelho. Dessa eu não vi o rosto. Eu não subi."
+    },
+    {
+      "id": "d8",
+      "type": "depoimento",
       "title": "Depoimento de Júlio Ramos",
-      "body": "Ouvi uma queda e, logo depois, o relógio da sala batendo. Não olhei o relógio. Achei que fosse o vento."
+      "body": "Ouvi vozes, duas, sem gritaria. Depois uma queda pesada, e o relógio deles parou de bater. Eu ouço aquele relógio toda noite. Olhei no meu: 22h40."
+    },
+    {
+      "id": "d9",
+      "type": "relatorio",
+      "title": "Laudo do legista",
+      "body": "Ferimento único na lateral do pescoço, feito por lâmina fina e curta. Não há marcas de defesa: a vítima estava perto de quem a atingiu e não esperava o golpe. Morte entre 22h15 e 23h."
+    },
+    {
+      "id": "d10",
+      "type": "foto",
+      "title": "O laudo inacabado",
+      "body": "Otávio escreveu à mão: “O azul usado nesta tela só passou a ser fabricado trinta anos depois da data declarada”. A folha termina no meio da frase seguinte.",
+      "caption": "Mesa de trabalho, 0h20.",
+      "photo": {
+        "focus": "laudo"
+      }
+    },
+    {
+      "id": "d11",
+      "type": "relatorio",
+      "title": "Corrida de táxi e câmera da esquina",
+      "body": "O táxi de Lia deixou a sócia em casa às 21h50, e outro a trouxe de volta às 22h05. A câmera da esquina mostra Lia indo embora a pé às 22h12. Às 22h55, outra mulher sai pela porta de serviço, sem casaco, com uma sacola de tecido."
+    },
+    {
+      "id": "d12",
+      "type": "documento",
+      "title": "Lista do jantar beneficente",
+      "body": "Vera Salles assinou a entrada às 20h15. O garçom da mesa 4 lembra que a cadeira dela ficou vazia desde antes da sobremesa, servida às 22h. O casaco vermelho dela não foi retirado na chapelaria no fim da noite."
     }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d2",
-        "d3"
+      "phase": "descoberta",
+      "title": "A luz acesa no terceiro andar",
+      "when": "Terça, 23h20",
+      "text": "A polícia arromba a porta da frente e encontra Otávio caído na sala dos pigmentos, ao lado da estante. O ferrolho estava passado por dentro. A janela está aberta, apesar da noite fria, mas são três andares até a calçada e não há marca no parapeito.\n\nO relógio de parede parou. Seu Ademir jura que ninguém passou pela portaria.",
+      "timeline": [
+        {
+          "at": "2026-03-10T21:00",
+          "when": "Terça, 21h00",
+          "what": "Otávio avisa que ficará até tarde para terminar um laudo urgente."
+        },
+        {
+          "at": "2026-03-10T23:00",
+          "when": "Terça, 23h00",
+          "what": "Seu Ademir bate à porta e ninguém responde."
+        },
+        {
+          "at": "2026-03-10T23:20",
+          "when": "Terça, 23h20",
+          "what": "A polícia arromba a porta e encontra o corpo."
+        }
       ],
-      "question": {
-        "text": "Quem mentiu sobre a própria movimentação naquela noite?",
-        "options": [
-          "Lia Prado",
-          "Renan Duarte",
-          "Vera Salles",
-          "Júlio Ramos"
-        ],
-        "answer": "Lia Prado"
-      },
-      "reveal": "O laudo fixa a hora da morte, e o registro da portaria mostra que alguém saiu do prédio bem depois do que a história contava. Lia não era a única com uma mentira na história."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Como alguém sai de uma sala trancada por dentro?",
+        "A janela aberta é uma rota de fuga ou uma distração?"
+      ],
+      "reveal": "A porta da frente não é a única saída. A cozinha do ateliê dá para a escada de serviço, que não é vista da portaria."
     },
     {
       "number": 2,
+      "phase": "cena",
+      "title": "O pó azul conta uma história",
+      "when": "Terça, 23h40",
+      "text": "A perícia isola a sala. O pigmento derramado guardou cada passo de quem esteve ali. Sobre a mesa, um laudo começado, uma taça e nenhuma digital.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "De costas, a cabeça voltada para a estante e as pernas na direção da mesa. O braço direito estava estendido, como se tentasse alcançar a prateleira."
+        },
+        {
+          "label": "Roupas",
+          "text": "Avental de trabalho sobre camisa clara, óculos de aumento ainda no bolso. Os sapatos estão limpos: ele não pisou no pó depois que o pote caiu."
+        },
+        {
+          "label": "Ferimento",
+          "text": "Um só, pequeno, na lateral do pescoço. Não há sinal de luta."
+        },
+        {
+          "label": "Objetos",
+          "text": "Pote de pigmento quebrado, relógio parado às 22h40, um laudo escrito à mão e uma taça de vinho cheia até a metade."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Ferrolho da frente passado, janela aberta, porta da cozinha apenas encostada pelo trinco."
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-03-10T22:40",
+          "when": "Terça, 22h40",
+          "what": "Hora marcada no relógio parado da parede."
+        }
+      ],
       "clues": [
+        "d2",
+        "d3",
         "d4",
         "d5"
       ],
-      "question": {
-        "text": "Qual é a hora mais provável da morte?",
-        "options": [
-          "21h10",
-          "22h40",
-          "23h05",
-          "22h55"
-        ],
-        "answer": "22h40"
-      },
-      "reveal": "O relógio parou com a queda, e o vizinho ouviu a batida antes de qualquer outro barulho. Quem saiu com a sacola não voltou para o ateliê."
+      "debate": [
+        "Quem Otávio receberia tão tarde, com vinho, se ele não bebia?",
+        "Por que alguém lavaria uma taça e deixaria a outra?",
+        "O que as pegadas dizem sobre quem conhecia a saída dos fundos?"
+      ],
+      "reveal": "Quem esteve ali foi recebido como visita, saiu pela cozinha e levou um estilete de restauração."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "O que o prédio ouviu",
+      "when": "Quarta, 9h00",
+      "text": "Na manhã seguinte, todos têm uma versão. Lia chora ao falar da briga. Renan escolhe as palavras. Júlio só fala depois que perguntam duas vezes.",
+      "timeline": [
+        {
+          "at": "2026-03-10T21:30",
+          "when": "Terça, 21h30",
+          "what": "Lia diz que saiu do ateliê e não voltou."
+        },
+        {
+          "at": "2026-03-10T21:58",
+          "when": "Terça, perto das 22h",
+          "what": "Renan vê uma mulher de casaco vermelho entrar no prédio e, logo depois, Lia."
+        },
+        {
+          "at": "2026-03-10T22:40",
+          "when": "Terça, 22h40",
+          "what": "Júlio ouve a queda, e o relógio para de bater."
+        }
+      ],
       "clues": [
         "d6",
-        "d7"
+        "d7",
+        "d8"
       ],
-      "question": {
-        "text": "Qual objeto saiu da cena e não foi encontrado?",
-        "options": [
-          "Estilete de restauração",
-          "Tela azul",
-          "Sacola de tecido"
-        ],
-        "answer": "Estilete de restauração"
-      },
-      "reveal": "O inventário mostra que o estilete sumiu, enquanto a tela azul é falsa. A sacola que saiu do prédio tinha o que estava faltando."
+      "debate": [
+        "Lia e Renan não podem estar dizendo a verdade ao mesmo tempo. Em quem vocês acreditam?",
+        "Por que Júlio demorou para contar que ouviu a queda?",
+        "Quem usaria um casaco vermelho para não ser esquecida?"
+      ],
+      "reveal": "O relógio parou com a queda: Otávio morreu às 22h40. E Lia, que disse não ter voltado, foi vista entrando no prédio."
+    },
+    {
+      "number": 4,
+      "phase": "laboratorio",
+      "title": "A tinta que não existia",
+      "when": "Quarta, 16h00",
+      "text": "O laudo do legista e o laudo que Otávio escrevia chegam juntos à mesa de vocês. Um explica como ele morreu. O outro talvez explique por quê.",
+      "timeline": [
+        {
+          "at": "2026-03-10T22:15",
+          "when": "Terça, 22h15 a 23h",
+          "what": "Intervalo da morte, segundo o legista."
+        }
+      ],
+      "clues": [
+        "d9",
+        "d10"
+      ],
+      "debate": [
+        "Quem perde mais se a tela for declarada falsa: Lia, que vendia o serviço, ou a galeria?",
+        "Sem marcas de defesa, quão perto estava essa pessoa?",
+        "Renan aprendeu a misturar pigmentos naquela sala. Isso importa?"
+      ],
+      "reveal": "A tela azul é falsa, e Otávio estava prestes a provar isso por escrito. O laudo destruiria quem a vendeu."
+    },
+    {
+      "number": 5,
+      "phase": "rastreamento",
+      "title": "Quem saiu pela porta de serviço",
+      "when": "Quinta, 10h00",
+      "text": "As câmeras da rua e a lista de um jantar beneficente fecham as últimas janelas de tempo. Dois álibis caem no mesmo dia, mas só um deles esconde um crime.",
+      "timeline": [
+        {
+          "at": "2026-03-10T20:15",
+          "when": "Terça, 20h15",
+          "what": "Vera assina a entrada do jantar beneficente."
+        },
+        {
+          "at": "2026-03-10T22:05",
+          "when": "Terça, 22h05",
+          "what": "Um táxi traz Lia de volta ao prédio."
+        },
+        {
+          "at": "2026-03-10T22:12",
+          "when": "Terça, 22h12",
+          "what": "Lia vai embora a pé."
+        },
+        {
+          "at": "2026-03-10T22:55",
+          "when": "Terça, 22h55",
+          "what": "Uma mulher sem casaco sai pela porta de serviço com uma sacola de tecido."
+        }
+      ],
+      "clues": [
+        "d11",
+        "d12"
+      ],
+      "debate": [
+        "Mentir sobre a hora faz de alguém culpado?",
+        "O que havia na sacola de tecido?",
+        "Por que sair sem o casaco em uma noite fria?"
+      ],
+      "reveal": "Lia já estava longe às 22h40. A mulher que saiu às 22h55 tinha deixado o casaco para trás ou o levava escondido na sacola."
     }
   ],
   "options": {
     "motives": [
-      "Encobrir a falsificação de uma tela",
-      "Dívida de jogo",
-      "Vingança por um romance",
-      "Herança disputada"
+      "Encobrir a venda de telas falsas",
+      "Dívida antiga com a vítima",
+      "Disputa pela sociedade do ateliê",
+      "Anos de briga entre vizinhos"
     ],
     "weapons": [
       "Estilete de restauração",
       "Espátula de metal",
-      "Tesoura de tecido"
+      "Tesoura de tecido",
+      "Caco do pote de pigmento"
     ],
     "locations": [
       "Sala dos pigmentos",
+      "Cozinha do ateliê",
       "Escada de serviço",
-      "Sala de exposição"
+      "Portaria do prédio"
     ]
   },
   "killer": {
-    "deathText": "Você viu a tela azul antes de todos. Quando percebeu, o ateliê já estava trancado."
+    "deathText": "Você leu o laudo antes de todos. Quando percebeu que não estava sozinho no ateliê, o ferrolho já tinha sido passado."
   },
   "scoring": {
     "round": 10,
@@ -403,9 +478,28 @@
   },
   "solution": {
     "culprit": "s3",
-    "motive": "Encobrir a falsificação de uma tela",
+    "motive": "Encobrir a venda de telas falsas",
     "weapon": "Estilete de restauração",
     "location": "Sala dos pigmentos",
-    "explanation": "Vera Salles vendia telas falsas pela galeria, e Otávio ia denunciá-la. Ela entrou pelo ateliê depois que Lia saiu, discutiu com Otávio na sala dos pigmentos e o atingiu com o estilete de restauração por volta das 22h40. Passou o ferrolho por dentro e saiu pela porta da cozinha do ateliê, levando o estilete na sacola de tecido. Lia mentiu sobre a hora por causa da briga com Otávio, não por causa do crime. A janela aberta era uma pista falsa."
+    "explanation": "Vera Salles vendia telas falsas pela galeria, e a tela azul era uma delas. Quando soube que Otávio escrevia o laudo, deixou o jantar beneficente antes da sobremesa e chegou ao prédio perto das 22h, de casaco vermelho, com uma garrafa de vinho.\n\nLia voltou às 22h05 para pedir desculpas, percebeu que o sócio tinha visita e foi embora às 22h12. Por isso mentiu: teve medo de virar suspeita.\n\nOtávio se recusou a mudar o laudo. Às 22h40, Vera pegou o estilete do suporte e o atingiu de perto, sem que ele esperasse. A queda derrubou o pote de pigmento e parou o relógio. Ela passou o ferrolho da porta da frente, abriu a janela para confundir, lavou a própria taça e saiu pela cozinha, deixando pegadas no pó azul. Às 22h55, a câmera a registrou sem o casaco, que estava manchado e ia dentro da sacola, junto com o estilete."
+  },
+  "victim": {
+    "name": "Otávio Matos",
+    "age": 58,
+    "role": "Restaurador de quadros e dono do ateliê"
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha motivo, conhecia a saída dos fundos e seria recebido com vinho?",
+      "Lia mentiu, Renan escondeu e Júlio se calou. Qual desses silêncios importa?",
+      "O que o laudo inacabado mudaria na vida de cada suspeito?"
+    ],
+    "recap": [
+      "Otávio morreu às 22h40, quando o relógio parou.",
+      "A porta da frente estava trancada por dentro, mas a da cozinha fecha sozinha.",
+      "Falta um estilete de restauração.",
+      "A tela azul enviada pela galeria é falsa.",
+      "Uma mulher saiu pela porta de serviço às 22h55."
+    ]
   }
 }
