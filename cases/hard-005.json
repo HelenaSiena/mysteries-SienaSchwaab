@@ -1,11 +1,16 @@
 {
   "id": "hard-005",
-  "schema": 4,
+  "schema": 5,
   "level": "hard",
   "title": "Leilão da Casa Ferraz",
-  "synopsis": "O antiquário mais respeitado da cidade foi encontrado na sala de leilões, ao pé da estátua que seria o destaque da noite.",
+  "synopsis": "Um antiquário que ia denunciar uma estátua falsa foi encontrado morto na sala de leilões, na noite da venda da peça.",
+  "victim": {
+    "name": "Heráclito Mendes",
+    "age": 74,
+    "role": "Antiquário e negociante de arte"
+  },
   "intro": {
-    "text": "Heráclito Mendes tem 74 anos e passou quase cinquenta negociando arte e antiguidades. Começou como ajudante de um antiquário no centro histórico e chegou a ter uma galeria própria, onde vendia peças de bronze, prata e porcelana do século XIX. Era conhecido por ser direto: dizia, em público, quando uma peça era falsa, e cobrava caro para autenticar o que realmente valia.\n\nNa semana do leilão da Casa Ferraz, o catálogo anunciou uma estátua de bronze atribuída ao escultor Eduardo Laurent, com estimativa de dois milhões. O certificado de autenticidade fora assinado pela perita Elaine Torres, dois anos antes, com base em fotos. Heráclito tinha dúvidas sobre a peça e fez uma ligação para a leiloeira Cristiane Brum, às 18h do dia do leilão, para avisá-la de que faria uma denúncia pública.\n\nÀs 23h, o garçom que servia a última rodada encontrou Heráclito caído na sala de leilões, ao pé da estátua. A base estava solta, e a peça havia sido recolocada na mesa de exposição. A polícia cancelou o leilão e pediu o caderno de chaves da casa.",
+    "text": "Heráclito Mendes tem 74 anos e passou quase cinquenta negociando arte e antiguidades. Começou como ajudante de um antiquário no centro histórico e chegou a ter uma galeria própria, onde vendia peças de bronze, prata e porcelana do século XIX. Era conhecido por ser direto: dizia, em público, quando uma peça era falsa, e cobrava caro para autenticar o que realmente valia.\n\nNa semana do leilão da Casa Ferraz, o catálogo anunciou uma estátua de bronze atribuída ao escultor Eduardo Laurent, com estimativa de dois milhões. O certificado de autenticidade fora assinado pela perita Elaine Torres, dois anos antes, com base em fotos. Heráclito tinha dúvidas sobre a peça e fez uma ligação para a leiloeira responsável, às 18h do dia do leilão, para avisá-la de que faria uma denúncia pública.\n\nÀs 23h, o garçom que servia a última rodada encontrou Heráclito caído na sala de leilões, ao pé da estátua. A base estava solta, e a peça havia sido recolocada na mesa de exposição. A polícia cancelou o leilão e pediu o caderno de chaves da casa.",
     "scene": {
       "w": 12,
       "h": 8,
@@ -19,7 +24,8 @@
           "y": 1,
           "w": 3,
           "h": 4,
-          "label": "mesa dos lances"
+          "label": "mesa dos lances",
+          "id": "i0"
         },
         {
           "type": "easel",
@@ -27,7 +33,8 @@
           "y": 1,
           "w": 2,
           "h": 2.4,
-          "label": "cavalete com quadro"
+          "label": "cavalete com quadro",
+          "id": "i1"
         },
         {
           "type": "blood",
@@ -35,7 +42,8 @@
           "y": 4.6,
           "w": 2.4,
           "h": 2,
-          "label": "sangue no tapete"
+          "label": "sangue no tapete",
+          "id": "i2"
         },
         {
           "type": "marker",
@@ -43,7 +51,8 @@
           "y": 4.2,
           "w": 1.6,
           "h": 1.8,
-          "label": "estátua de bronze"
+          "label": "estátua de bronze",
+          "id": "i3"
         },
         {
           "type": "body",
@@ -51,7 +60,8 @@
           "y": 3.5,
           "w": 2.4,
           "h": 1.2,
-          "label": "antiquário"
+          "label": "antiquário",
+          "id": "i4"
         },
         {
           "type": "lamp",
@@ -59,7 +69,8 @@
           "y": 0.5,
           "w": 1,
           "h": 1,
-          "label": "lustre"
+          "label": "lustre",
+          "id": "i5"
         },
         {
           "type": "candle",
@@ -67,7 +78,8 @@
           "y": 6,
           "w": 1,
           "h": 1,
-          "label": "vela"
+          "label": "vela",
+          "id": "i6"
         },
         {
           "type": "paper",
@@ -75,14 +87,16 @@
           "y": 5.5,
           "w": 1.4,
           "h": 1.2,
-          "label": "catálogo de lances"
+          "label": "catálogo de lances",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "left",
           "y": 5,
           "w": 1.4,
-          "label": "porta lateral"
+          "label": "porta lateral",
+          "id": "i8"
         }
       ]
     }
@@ -91,38 +105,56 @@
     {
       "id": "s1",
       "name": "Cristiane Brum",
+      "age": 46,
       "role": "Leiloeira responsável",
-      "alibi": "Diz que saiu às 21h para buscar o jantar dos convidados e voltou depois das 22h30."
+      "bio": "Conduz os leilões da casa há doze anos e assina os catálogos.",
+      "alibi": "Diz que estava na recepção da casa, conferindo as fichas dos lances, até as 21h, e depois na sala de bebidas.",
+      "truth": "Vendia a estátua falsa, com certificado pedido com urgência e catálogo sem ressalvas. Pegou a chave às 21h, esperou Heráclito na sala e o atingiu com a própria estátua."
     },
     {
       "id": "s2",
       "name": "Augusto Moraes",
+      "age": 58,
       "role": "Colecionador e cliente da casa",
-      "alibi": "Diz que ficou na galeria da entrada, conversando com convidados, até meia-noite."
+      "bio": "Compra peças da casa há vinte anos e tem um acervo de porcelana.",
+      "alibi": "Diz que estava no jantar da casa até as 22h30 e depois foi embora de táxi.",
+      "truth": "Disse a Heráclito, na semana anterior, que a peça parecia falsa. Foi embora de táxi depois do jantar."
     },
     {
       "id": "s3",
       "name": "Elaine Torres",
+      "age": 52,
       "role": "Perita que assinou o certificado",
-      "alibi": "Diz que jantou sozinha no hotel e não saiu da cidade."
+      "bio": "Avalia peças de bronze e prata para casas de leilão há quinze anos.",
+      "alibi": "Diz que estava em casa, revisando laudos, desde as 20h.",
+      "truth": "Avaliou a peça com base em fotos, sem examinar fisicamente, a pedido da leiloeira."
     },
     {
       "id": "s4",
       "name": "Mário Quirino",
+      "age": 63,
       "role": "Restaurador da casa",
-      "alibi": "Diz que estava no ateliê de restauração, nos fundos, consertando uma moldura."
+      "bio": "Restaura bronzes e pátinas da casa desde os anos noventa.",
+      "alibi": "Diz que estava na oficina de restauro até as 20h e foi para casa.",
+      "truth": "Percebeu que a pátina tinha sido aplicada por máquina e avisou a leiloeira, que lhe pediu silêncio."
     },
     {
       "id": "s5",
       "name": "Celeste Ferraz",
+      "age": 37,
       "role": "Herdeira da casa",
-      "alibi": "Diz que estava no andar de cima, com a família, até as 22h."
+      "bio": "Herdou a casa do pai e participa das decisões sobre os leilões.",
+      "alibi": "Diz que estava no jardim da casa até as 21h e depois no quarto.",
+      "truth": "O tio contou a ela, no fim da tarde, que denunciaria a estátua. Ela soube que ele avisou a leiloeira por telefone."
     },
     {
       "id": "s6",
       "name": "Lúcio Andrade",
+      "age": 41,
       "role": "Jornalista de arte",
-      "alibi": "Diz que estava na galeria da entrada, escrevendo sua matéria sobre o leilão."
+      "bio": "Escreve sobre fraudes em leilões e cobre a semana da casa Ferraz.",
+      "alibi": "Diz que estava no hotel escrevendo a matéria até meia-noite.",
+      "truth": "Tinha uma matéria pronta sobre fraudes em leilões e recebeu do antiquário o nome da leiloeira por telefone."
     }
   ],
   "dossier": [
@@ -136,13 +168,13 @@
       "id": "d2",
       "type": "documento",
       "title": "Certificado de autenticidade",
-      "body": "Certificado da peça O Caçador, atribuída a Eduardo Laurent, assinado por Elaine Torres, com data de dois anos atrás."
+      "body": "Certificado da peça O Caçador, atribuída a Eduardo Laurent, assinado pela perita, com data de dois anos atrás."
     },
     {
       "id": "d3",
       "type": "depoimento",
       "title": "Depoimento de Elaine Torres",
-      "body": "Avaliei a peça com base em fotos. Não examinei fisicamente. A Cristiane me pediu o certificado com urgência, na semana do leilão."
+      "body": "Avaliei a peça com base em fotos. Não examinei fisicamente. A leiloeira me pediu o certificado com urgência, na semana do leilão."
     },
     {
       "id": "d4",
@@ -155,7 +187,10 @@
       "type": "foto",
       "title": "Sala de leilões",
       "body": "Estátua de bronze caída no tapete, com a base solta e marcas de sangue na cabeça da figura.",
-      "caption": "Sala, 23h10."
+      "caption": "Sala de leilões, 23h10.",
+      "photo": {
+        "focus": "i3"
+      }
     },
     {
       "id": "d6",
@@ -167,7 +202,7 @@
       "id": "d7",
       "type": "depoimento",
       "title": "Depoimento de Mário Quirino",
-      "body": "Restaurei a base da estátua e percebi que a pátina tinha sido aplicada por máquina. Avisei a Cristiane, que me pediu silêncio."
+      "body": "Restaurei a base da estátua e percebi que a pátina tinha sido aplicada por máquina. Avisei a leiloeira, que me pediu silêncio."
     },
     {
       "id": "d8",
@@ -179,13 +214,13 @@
       "id": "d9",
       "type": "depoimento",
       "title": "Depoimento de Celeste Ferraz",
-      "body": "Meu tio ia dizer ao público, durante o leilão, que a estátua era falsa. Ele me contou isso no fim da tarde e avisou a Cristiane por telefone."
+      "body": "Meu tio ia dizer ao público, durante o leilão, que a estátua era falsa. Ele me contou isso no fim da tarde e avisou a leiloeira por telefone."
     },
     {
       "id": "d10",
       "type": "relatorio",
       "title": "Registro de chamadas",
-      "body": "Ligação do celular de Heráclito para o de Cristiane às 18h, com duração de quatorze minutos."
+      "body": "Ligação do celular de Heráclito para o da leiloeira às 18h, com duração de quatorze minutos."
     },
     {
       "id": "d11",
@@ -198,284 +233,338 @@
       "type": "relatorio",
       "title": "Caixa de chaves da casa",
       "body": "A chave da sala de leilões foi retirada às 21h pela leiloeira e devolvida às 23h30, sem assinatura no livro de controle."
+    },
+    {
+      "id": "d13",
+      "type": "foto",
+      "title": "Mesa dos lances",
+      "body": "Catálogo aberto na peça 14, com anotação a lápis na margem: 'ressalva'.",
+      "caption": "Mesa dos lances, 23h20.",
+      "photo": {
+        "focus": "i0"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "O caçador sem base",
+      "when": "Sexta, 23h00",
+      "text": "Às 23h, o garçom encontrou o antiquário caído na sala de leilões, ao pé da estátua de bronze. A base estava solta, e a peça tinha sido recolocada na mesa de exposição.",
+      "timeline": [
+        {
+          "at": "2026-03-13T18:00",
+          "when": "Sexta, 18h00",
+          "what": "Ligação do antiquário para a leiloeira, com duração de quatorze minutos."
+        },
+        {
+          "at": "2026-03-13T23:00",
+          "when": "Sexta, 23h00",
+          "what": "O garçom encontra o antiquário caído."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Traumatismo com objeto de bronze",
-          "Asfixia",
-          "Queda da escada"
-        ],
-        "answer": "Traumatismo com objeto de bronze"
-      },
-      "reveal": "O golpe veio de cima, enquanto a vítima estava de costas para a peça. Quem o atacou conseguiu pegar a estátua com as duas mãos."
+      "debate": [
+        "Por que a peça foi recolocada na mesa?",
+        "Quem tinha acesso à sala naquela noite?"
+      ],
+      "reveal": "O laudo aponta traumatismo craniano com objeto de bronze pesado, e morte entre 22h e 23h."
     },
     {
       "number": 2,
-      "clues": [],
-      "question": {
-        "text": "Qual objeto foi usado?",
-        "options": [
-          "Estátua de bronze",
-          "Bengala de madeira",
-          "Vaso de cristal"
-        ],
-        "answer": "Estátua de bronze"
-      },
-      "reveal": "A peça pesava o suficiente para derrubar um homem, e estava na mesa de exposição, ao alcance de quem conhecia a sala."
-    },
-    {
-      "number": 3,
+      "phase": "cena",
+      "title": "A base solta",
+      "when": "Sexta, 23h30",
+      "text": "A estátua de bronze estava caída no tapete, com a base solta e marcas de sangue na cabeça da figura. A mesa dos lances estava arrumada para o último lote.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de costas, ao pé da estátua, com um braço sobre o tapete."
+        },
+        {
+          "label": "Objetos",
+          "text": "Estátua de bronze com base solta, catálogo sobre a mesa dos lances."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Sala de leilões com lustre aceso, vela apagada, porta lateral trancada por dentro."
+        }
+      ],
+      "timeline": [],
       "clues": [
         "d5"
       ],
-      "question": {
-        "text": "Em que estado estava a base da estátua?",
-        "options": [
-          "Solta",
-          "Presa com parafusos",
-          "Quebrada no chão"
-        ],
-        "answer": "Solta"
-      },
-      "reveal": "A base solta, com sangue na figura, mostra que a peça foi usada como arma e recolocada na mesa por quem tinha pressa."
-    },
-    {
-      "number": 4,
-      "clues": [
-        "d2"
+      "debate": [
+        "Por que a base estava solta?",
+        "Quem arrumou a mesa depois do golpe?"
       ],
-      "question": {
-        "text": "Quem assinou o certificado de autenticidade?",
-        "options": [
-          "Elaine Torres",
-          "Mário Quirino",
-          "Augusto Moraes"
-        ],
-        "answer": "Elaine Torres"
-      },
-      "reveal": "A assinatura de Elaine é de uma avaliação feita só com fotos. Ela nunca viu a peça de perto, e isso fica registrado no certificado."
+      "reveal": "A base estava solta antes do golpe, e a estátua tinha sido recolocada na mesa."
     },
     {
-      "number": 5,
-      "clues": [
-        "d3"
+      "number": 3,
+      "phase": "testemunhas",
+      "title": "A chamada das seis",
+      "when": "Sábado, 9h00",
+      "text": "O registro de chamadas mostra uma ligação do antiquário para a leiloeira às 18h, com duração de quatorze minutos.",
+      "timeline": [
+        {
+          "at": "2026-03-13T18:00",
+          "when": "Sexta, 18h00",
+          "what": "Ligação de quatorze minutos entre o antiquário e a leiloeira."
+        }
       ],
-      "question": {
-        "text": "Quem pediu o certificado com urgência?",
-        "options": [
-          "Cristiane Brum",
-          "Heráclito Mendes",
-          "Celeste Ferraz"
-        ],
-        "answer": "Cristiane Brum"
-      },
-      "reveal": "O pedido de urgência chegou por escrito, da leiloeira, na semana do leilão. Ela sabia que o certificado precisava estar pronto."
-    },
-    {
-      "number": 6,
-      "clues": [
-        "d4"
-      ],
-      "question": {
-        "text": "Qual é a época real da liga da peça?",
-        "options": [
-          "Posterior ao século XX",
-          "Século XVIII",
-          "Século XIX"
-        ],
-        "answer": "Posterior ao século XX"
-      },
-      "reveal": "A liga é de produção recente, incompatível com a data do certificado. A peça é uma falsificação, e o catálogo a apresentava como autêntica."
-    },
-    {
-      "number": 7,
-      "clues": [
-        "d6"
-      ],
-      "question": {
-        "text": "Quem disse ao Heráclito que a peça parecia falsa?",
-        "options": [
-          "Augusto Moraes",
-          "Mário Quirino",
-          "Lúcio Andrade"
-        ],
-        "answer": "Augusto Moraes"
-      },
-      "reveal": "Augusto avisou o antiquário, que riu e disse que a leiloeira não sabia da fraude. Essa frase ficou registrada na galeria."
-    },
-    {
-      "number": 8,
-      "clues": [
-        "d7"
-      ],
-      "question": {
-        "text": "Quem percebeu a pátina aplicada por máquina?",
-        "options": [
-          "Mário Quirino",
-          "Elaine Torres",
-          "Celeste Ferraz"
-        ],
-        "answer": "Mário Quirino"
-      },
-      "reveal": "O restaurador avisou Cristiane, que pediu silêncio e manteve a peça no catálogo mesmo assim."
-    },
-    {
-      "number": 9,
-      "clues": [
-        "d8"
-      ],
-      "question": {
-        "text": "Qual número a peça tinha no catálogo?",
-        "options": [
-          "14",
-          "41",
-          "4"
-        ],
-        "answer": "14"
-      },
-      "reveal": "O catálogo, assinado pela leiloeira, anunciava a peça 14 como autêntica, com estimativa de dois milhões. A venda dependia dessa palavra."
-    },
-    {
-      "number": 10,
-      "clues": [
-        "d9"
-      ],
-      "question": {
-        "text": "O que Heráclito pretendia dizer no leilão?",
-        "options": [
-          "Que a estátua era falsa",
-          "Que o preço estava alto",
-          "Que o leilão seria adiado"
-        ],
-        "answer": "Que a estátua era falsa"
-      },
-      "reveal": "Heráclito avisou a leiloeira antes de falar com o público, e isso mudou a noite. Ela soube que a denúncia seria feita diante de todos."
-    },
-    {
-      "number": 11,
       "clues": [
         "d10"
       ],
-      "question": {
-        "text": "Quanto tempo durou a ligação das 18h?",
-        "options": [
-          "14 minutos",
-          "4 minutos",
-          "40 minutos"
-        ],
-        "answer": "14 minutos"
-      },
-      "reveal": "A conversa foi longa e definiu o que aconteceria na sala de leilões naquela noite. Não foi uma ligação de cortesia."
-    },
-    {
-      "number": 12,
-      "clues": [
-        "d11"
+      "debate": [
+        "O que foi dito nessa ligação?",
+        "Quatorze minutos é tempo de quê?"
       ],
-      "question": {
-        "text": "Quem deu a Lúcio o nome da leiloeira?",
-        "options": [
-          "Heráclito Mendes",
-          "Augusto Moraes",
-          "Mário Quirino"
-        ],
-        "answer": "Heráclito Mendes"
-      },
-      "reveal": "Heráclito passou o nome da leiloeira por telefone, e a matéria de Lúcio ainda não tinha sido publicada quando o corpo foi encontrado."
+      "reveal": "A ligação foi um aviso de denúncia pública sobre a peça."
     },
     {
-      "number": 13,
+      "number": 4,
+      "phase": "testemunhas",
+      "title": "O aviso da herdeira",
+      "when": "Sábado, 11h00",
+      "text": "A herdeira da casa disse que o tio contou, no fim da tarde, que denunciaria a estátua durante o leilão, e que avisou a leiloeira por telefone.",
+      "timeline": [],
+      "clues": [
+        "d9"
+      ],
+      "debate": [
+        "Quem sabia da denúncia antes do leilão?",
+        "Por que o tio avisou a leiloeira?"
+      ],
+      "reveal": "A leiloeira foi avisada da denúncia antes do início do leilão."
+    },
+    {
+      "number": 5,
+      "phase": "laboratorio",
+      "title": "A liga de bronze",
+      "when": "Sábado, 14h00",
+      "text": "A análise de metal mostra que a liga da estátua tem estanho de produção posterior ao século XX, incompatível com a data atribuída.",
+      "timeline": [],
+      "clues": [
+        "d4"
+      ],
+      "debate": [
+        "Quem sabia da liga?",
+        "Uma liga moderna pode ter sido ocultada?"
+      ],
+      "reveal": "A estátua não tinha a data que o catálogo informava."
+    },
+    {
+      "number": 6,
+      "phase": "laboratorio",
+      "title": "O certificado com urgência",
+      "when": "Domingo, 9h00",
+      "text": "O certificado de autenticidade da peça foi assinado há dois anos, e a data bate com um pedido feito às pressas na semana do leilão.",
+      "timeline": [],
+      "clues": [
+        "d2"
+      ],
+      "debate": [
+        "Quem pediu o certificado?",
+        "Um certificado antigo pode ser usado para uma peça nova?"
+      ],
+      "reveal": "O certificado foi emitido para outra peça e reaproveitado."
+    },
+    {
+      "number": 7,
+      "phase": "interrogatorio",
+      "title": "A perita e as fotos",
+      "when": "Domingo, 11h00",
+      "text": "A perita disse que avaliou a peça com base em fotos, sem examinar fisicamente, e que a leiloeira pediu o certificado com urgência.",
+      "timeline": [],
+      "clues": [
+        "d3"
+      ],
+      "debate": [
+        "Quem garantiu que as fotos eram da peça?",
+        "Urgência é motivo para pular a análise?"
+      ],
+      "reveal": "A perita assinou sem examinar a peça, a pedido da leiloeira."
+    },
+    {
+      "number": 8,
+      "phase": "interrogatorio",
+      "title": "A ressalva que ninguém leu",
+      "when": "Domingo, 14h00",
+      "text": "O catálogo do leilão foi publicado sem ressalvas, assinado pela leiloeira, com a peça 14 e a estimativa de dois milhões.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Quem decidia o que ia no catálogo?",
+        "A ausência de ressalvas diz o que?"
+      ],
+      "reveal": "O catálogo não trazia nenhuma ressalva sobre a autenticidade."
+    },
+    {
+      "number": 9,
+      "phase": "interrogatorio",
+      "title": "A discussão de sábado",
+      "when": "Segunda, 9h00",
+      "text": "O colecionador disse que avisou o antiquário, na semana anterior, que a peça parecia falsa, e que ele respondeu que a leiloeira não sabia de nada.",
+      "timeline": [],
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "O antiquário sabia mais do que dizia?",
+        "Quem mais ouviu essa conversa?"
+      ],
+      "reveal": "O antiquário tinha certeza de que a leiloeira sabia da fraude."
+    },
+    {
+      "number": 10,
+      "phase": "interrogatorio",
+      "title": "O pedido de silêncio",
+      "when": "Segunda, 11h00",
+      "text": "O restaurador disse que percebeu a pátina aplicada por máquina e avisou a leiloeira, que lhe pediu silêncio.",
+      "timeline": [],
+      "clues": [
+        "d7"
+      ],
+      "debate": [
+        "Quem pediu silêncio, e por quê?",
+        "Uma pátina de máquina é prova de quê?"
+      ],
+      "reveal": "A pátina de máquina foi percebida antes do leilão, e a leiloeira mandou calar."
+    },
+    {
+      "number": 11,
+      "phase": "rastreamento",
+      "title": "A chave da sala",
+      "when": "Segunda, 14h00",
+      "text": "A caixa de chaves da casa mostra que a chave da sala de leilões foi retirada às 21h e devolvida às 23h30, sem assinatura no livro.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:00",
+          "when": "Sexta, 21h00",
+          "what": "A chave da sala de leilões é retirada."
+        },
+        {
+          "at": "2026-03-13T23:30",
+          "when": "Sexta, 23h30",
+          "what": "A chave é devolvida, sem assinatura."
+        }
+      ],
       "clues": [
         "d12"
       ],
-      "question": {
-        "text": "Quem retirou a chave da sala de leilões às 21h?",
-        "options": [
-          "Cristiane Brum",
-          "Celeste Ferraz",
-          "Lúcio Andrade"
-        ],
-        "answer": "Cristiane Brum"
-      },
-      "reveal": "A chave voltou às 23h30 sem assinatura, depois que o corpo já tinha sido encontrado. Quem devolveu sabia que o livro seria conferido."
+      "debate": [
+        "Quem retirou a chave?",
+        "Por que a devolução foi tão tarde?"
+      ],
+      "reveal": "A chave foi retirada e devolvida pela mesma pessoa, sem assinatura."
+    },
+    {
+      "number": 12,
+      "phase": "reviravolta",
+      "title": "A matéria pronta",
+      "when": "Terça, 9h00",
+      "text": "O jornalista disse que tinha uma matéria pronta sobre fraudes em leilões, e que recebeu do antiquário o nome da leiloeira por telefone.",
+      "timeline": [],
+      "clues": [
+        "d11"
+      ],
+      "debate": [
+        "O que o jornalista ia publicar?",
+        "Quem ganharia com o silêncio?"
+      ],
+      "reveal": "A matéria não tinha sido publicada, e o nome da leiloeira estava na ligação."
+    },
+    {
+      "number": 13,
+      "phase": "rastreamento",
+      "title": "A foto da mesa",
+      "when": "Terça, 11h00",
+      "text": "A foto da mesa dos lances mostra o catálogo aberto na peça 14, com uma anotação a lápis na margem: 'ressalva'.",
+      "timeline": [],
+      "clues": [
+        "d13"
+      ],
+      "debate": [
+        "Quem escreveu a anotação?",
+        "A ressalva foi apagada?"
+      ],
+      "reveal": "A anotação foi escrita e depois apagada do catálogo."
     },
     {
       "number": 14,
+      "phase": "reviravolta",
+      "title": "A base restaurada",
+      "when": "Terça, 14h00",
+      "text": "A oficina de restauro confirma que a base da estátua estava solta havia semanas, e que o problema foi escondido com cera.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem estava na galeria da entrada naquela noite?",
-        "options": [
-          "Augusto Moraes",
-          "Elaine Torres",
-          "Mário Quirino"
-        ],
-        "answer": "Augusto Moraes"
-      },
-      "reveal": "Augusto ouviu uma discussão ao fundo, mas diz que não viu quem estava na sala de leilões, porque a porta estava fechada."
+      "debate": [
+        "Quem sabia da base solta?",
+        "A cera escondia o quê?"
+      ],
+      "reveal": "A base solta foi escondida antes do leilão, e a cera foi aplicada de propósito."
     },
     {
       "number": 15,
+      "phase": "reviravolta",
+      "title": "Quem sabia do leilão",
+      "when": "Quarta, 9h00",
+      "text": "A casa lista quem sabia da peça 14, da denúncia e da chave da sala, antes do início do leilão.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem sabia da fraude além da leiloeira?",
-        "options": [
-          "Mário Quirino",
-          "Celeste Ferraz",
-          "Lúcio Andrade"
-        ],
-        "answer": "Mário Quirino"
-      },
-      "reveal": "O restaurador sabia da pátina, mas não da origem da peça. Ele não tinha o certificado nem o contato com a casa de Eduardo Laurent."
+      "debate": [
+        "Quem tinha as três informações juntas?",
+        "A denúncia era conhecida por quantas pessoas?"
+      ],
+      "reveal": "Poucas pessoas sabiam da denúncia e da chave ao mesmo tempo."
     },
     {
       "number": 16,
+      "phase": "reconstituicao",
+      "title": "A sala às 21h",
+      "when": "Quarta, 11h00",
+      "text": "A polícia refez a noite na sala de leilões: a chave retirada às 21h, o jantar, o tempo de cada pessoa até a sala.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quanto valia a estátua no catálogo?",
-        "options": [
-          "R$ 800 mil",
-          "R$ 80 mil",
-          "R$ 8 milhões"
-        ],
-        "answer": "R$ 800 mil"
-      },
-      "reveal": "O valor de catálogo estava na capa, e o certificado era o que sustentava o preço."
+      "debate": [
+        "Quanto tempo leva do jantar à sala?",
+        "Quem tinha como estar na sala sem ser visto?"
+      ],
+      "reveal": "A sala fica a três minutos do salão de jantar, pela porta lateral."
     },
     {
       "number": 17,
+      "phase": "reconstituicao",
+      "title": "A chave devolvida às 23h30",
+      "when": "Quarta, 14h00",
+      "text": "A reconstituição mostra a chave devolvida às 23h30, depois do golpe, e o caminho de volta ao escritório da casa.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Em que andar ficava a galeria da entrada?",
-        "options": [
-          "Térreo",
-          "Segundo andar",
-          "Subsolo"
-        ],
-        "answer": "Térreo"
-      },
-      "reveal": "A galeria ficava no térreo, ao lado da recepção, com câmera apontada para a porta."
+      "debate": [
+        "Por que devolver a chave tão tarde?",
+        "Quem passou pelo escritório depois das 22h?"
+      ],
+      "reveal": "A devolução tardia serviu para encobrir o horário do golpe."
     },
     {
       "number": 18,
+      "phase": "reconstituicao",
+      "title": "A peça na mesa",
+      "when": "Quinta, 9h00",
+      "text": "A reconstituição mostra a estátua levantada da mesa e recolocada, com a base solta e o catálogo ao lado.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Falsa autenticidade",
-          "Dívida de galeria",
-          "Herança disputada"
-        ],
-        "answer": "Falsa autenticidade"
-      },
-      "reveal": "Cristiane vendia a estátua falsa como autêntica. Heráclito ia revelar a fraude diante de todos, e ela o atacou com a própria peça."
+      "debate": [
+        "Quem recolocou a peça na mesa?",
+        "O que a peça diz sobre quem a levou?"
+      ],
+      "reveal": "O caso se fecha na sala de leilões, na base solta e na chave devolvida tarde."
     }
   ],
   "options": {
@@ -488,23 +577,18 @@
     "weapons": [
       "Estátua de bronze",
       "Bengala de madeira",
-      "Vaso de cristal"
+      "Vaso de cristal",
+      "Lustre de cristal"
     ],
     "locations": [
       "Sala de leilões",
       "Galeria da entrada",
-      "Depósito de obras"
+      "Depósito de obras",
+      "Escritório da casa"
     ]
   },
   "killer": {
-    "deathText": "Você desceu à sala de leilões com o catálogo na mão. O bronze estava frio, e a luz do lustre se apagou antes do último lance."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você entrou na sala de leilões com a chave na mão. A estátua de bronze olhava para você do tapete, com a base solta."
   },
   "solution": {
     "culprit": "s1",
@@ -512,5 +596,17 @@
     "weapon": "Estátua de bronze",
     "location": "Sala de leilões",
     "explanation": "Cristiane vendia a estátua falsa, com certificado pedido com urgência e catálogo sem ressalvas. Heráclito avisou que faria a denúncia durante o leilão. Ela pegou a chave às 21h, esperou o antiquário na sala e o atingiu com a própria estátua. Devolveu a chave tarde, para encobrir o horário."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha as três informações juntas antes do leilão?",
+      "Quem retirou a chave da sala às 21h?"
+    ],
+    "recap": [
+      "Uma ligação de quatorze minutos avisou a leiloeira da denúncia.",
+      "O certificado da peça foi emitido há dois anos para outra data.",
+      "A chave da sala foi devolvida às 23h30, sem assinatura.",
+      "A anotação 'ressalva' foi apagada do catálogo."
+    ]
   }
 }

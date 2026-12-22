@@ -228,21 +228,27 @@
       "title": "Leilão da Casa Ferraz",
       "file": "hard-005.json",
       "level": "hard",
-      "rounds": 18
+      "rounds": 18,
+      "schema": 5,
+      "synopsis": "Um antiquário que ia denunciar uma estátua falsa foi encontrado morto na sala de leilões, na noite da venda da peça."
     },
     {
       "id": "hard-006",
       "title": "Consultório 3",
       "file": "hard-006.json",
       "level": "hard",
-      "rounds": 18
+      "rounds": 18,
+      "schema": 5,
+      "synopsis": "O psiquiatra da Rua Dona Eulália foi encontrado morto no consultório 3, na véspera de entregar uma denúncia sobre prontuários usados como chantagem."
     },
     {
       "id": "hard-007",
       "title": "Rádio Ponte Nova",
       "file": "hard-007.json",
       "level": "hard",
-      "rounds": 19
+      "rounds": 19,
+      "schema": 5,
+      "synopsis": "O apresentador do programa da manhã foi encontrado caído na cabine de transmissão, na véspera de levar ao ar gravações sobre a dívida da emissora."
     },
     {
       "id": "hard-008",
