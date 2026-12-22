@@ -284,21 +284,27 @@
       "title": "Sanatório Monte Alegre",
       "file": "heavy-hard-001.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 21,
+      "schema": 5,
+      "synopsis": "O diretor do sanatório foi encontrado no corredor da Ala 4, durante um apagão de nove minutos, na semana em que pediria a auditoria de mortes sob sedação."
     },
     {
       "id": "heavy-hard-002",
       "title": "Porto dos Contrabandistas",
       "file": "heavy-hard-002.json",
       "level": "heavy-hard",
-      "rounds": 21
+      "rounds": 21,
+      "schema": 5,
+      "synopsis": "Um despachante aduaneiro que queria deixar um esquema de liberação de cargas foi encontrado morto no armazém 9, ao lado de caixas de eletrônicos."
     },
     {
       "id": "heavy-hard-003",
       "title": "Herdeiros do Castelo",
       "file": "heavy-hard-003.json",
       "level": "heavy-hard",
-      "rounds": 22
+      "rounds": 22,
+      "schema": 5,
+      "synopsis": "O patriarca de uma família antiga foi encontrado morto na biblioteca do castelo, na véspera da festa em que desmascararia um título de nobreza."
     },
     {
       "id": "heavy-hard-004",
