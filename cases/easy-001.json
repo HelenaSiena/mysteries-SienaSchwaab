@@ -1,11 +1,16 @@
 {
   "id": "easy-001",
-  "schema": 4,
+  "schema": 5,
   "level": "easy",
   "title": "A Câmara Fria",
-  "synopsis": "Seu Hélio foi trancado na câmara fria do próprio mercado, e alguém ligou o frio no máximo. Quem tinha acesso ao painel?",
+  "synopsis": "O gerente de um mercado de bairro foi encontrado trancado na câmara fria, depois de uma noite em que o caixa da loja ficou mais leve.",
+  "victim": {
+    "name": "Ailton Moreira",
+    "age": 58,
+    "role": "Gerente do Mercado Nogueira"
+  },
   "intro": {
-    "text": "Hélio Nogueira tem 64 anos e administra o Mercado Nogueira há 31 anos, desde que assumiu o ponto que era do pai, na esquina da Rua Itapeva com a Avenida Central. Ele abre a loja às 6h, confere os estoques com caneta na mão e costuma ser o último a sair, sempre passando pela câmara fria antes de fechar as portas.\n\nNa quinta-feira, o mercado fechou às 19h, mas a luz dos fundos continuou acesa. Por volta das 21h, a vizinha Dona Zezé, que mora no sobrado em frente, estranhou o barulho do compressor e viu vapor saindo pela porta de serviço. Quando a polícia chegou, a porta da câmara fria estava travada por fora, e Seu Hélio estava lá dentro, sem vida.\n\nO sobrinho Beto cuida das contas da loja há três anos. A família ainda não sabe se o tio tinha algum inimigo, e a loja, que sustenta três famílias, agora depende de quem tiver a chave do cofre.",
+    "text": "Ailton Moreira é gerente do Mercado Nogueira há doze anos. Chega cedo, confere as caixas de hortifruti com caneta na mão e costuma ser o último a sair, sempre passando pela câmara fria antes de fechar as portas.\n\nNa quinta-feira, o mercado fechou às 19h, mas a luz dos fundos continuou acesa. Por volta das 21h, a vizinha Dona Zezé, que mora no sobrado em frente, estranhou o barulho do compressor e viu vapor saindo pela porta de serviço. Quando a polícia chegou, a porta da câmara fria estava travada por fora, e Ailton estava lá dentro, sem vida.\n\nNa manhã seguinte, o dono da loja percebeu que faltavam quatro mil reais do cofre da gerência. A família de Ailton diz que ele nunca deixava o cofre aberto.",
     "scene": {
       "w": 12,
       "h": 8,
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 3,
           "h": 1.2,
-          "label": "suporte de ferramentas com vaga vazia"
+          "label": "suporte de ferramentas com vaga vazia",
+          "id": "i0"
         },
         {
           "type": "box",
@@ -27,7 +33,8 @@
           "y": 5,
           "w": 2,
           "h": 1.5,
-          "label": "caixas de hortifruti"
+          "label": "caixas de hortifruti",
+          "id": "i1"
         },
         {
           "type": "box",
@@ -35,7 +42,8 @@
           "y": 5.5,
           "w": 1.5,
           "h": 1.5,
-          "label": "caixas vazias"
+          "label": "caixas vazias",
+          "id": "i2"
         },
         {
           "type": "spill",
@@ -44,7 +52,8 @@
           "w": 2,
           "h": 1.2,
           "label": "água do degelo",
-          "color": "#6b8fb0"
+          "color": "#6b8fb0",
+          "id": "i3"
         },
         {
           "type": "marker",
@@ -52,7 +61,8 @@
           "y": 3.2,
           "w": 1,
           "h": 1,
-          "label": "barra de ferro"
+          "label": "barra de ferro",
+          "id": "i4"
         },
         {
           "type": "counter",
@@ -60,7 +70,8 @@
           "y": 0.5,
           "w": 3,
           "h": 1,
-          "label": "painel da câmara fria"
+          "label": "painel da câmara fria",
+          "id": "i5"
         },
         {
           "type": "key",
@@ -68,7 +79,8 @@
           "y": 2.2,
           "w": 0.6,
           "h": 0.6,
-          "label": "chave do painel"
+          "label": "chave do painel",
+          "id": "i6"
         },
         {
           "type": "door",
@@ -76,7 +88,8 @@
           "y": 6,
           "w": 1.6,
           "label": "porta da câmara fria, trava por fora",
-          "locked": true
+          "locked": true,
+          "id": "i7"
         }
       ]
     }
@@ -85,176 +98,268 @@
     {
       "id": "s1",
       "name": "Marlene Lopes",
-      "role": "Caixa, 20 anos de casa",
-      "alibi": "Diz que fechou o caixa às 19h e foi para casa de ônibus."
+      "age": 44,
+      "role": "Caixa, vinte anos de casa",
+      "bio": "Trabalha no caixa desde a inauguração e conhece a rotina da loja.",
+      "alibi": "Diz que saiu às 19h30, depois de fechar o caixa, e foi direto para casa de ônibus.",
+      "truth": "Saiu às 19h30, como disse. Viu o entregador no corredor de trás às 20h, mas não sabia que ele voltaria."
     },
     {
       "id": "s2",
       "name": "Caio Freitas",
+      "age": 31,
       "role": "Entregador",
-      "alibi": "Diz que saiu às 19h30, depois de descarregar as caixas de refrigerante."
+      "bio": "Entrega mercadorias para o mercado há dois anos e tem as chaves do depósito.",
+      "alibi": "Diz que fez a última entrega às 18h e foi para casa, direto do ponto de ônibus.",
+      "truth": "Voltou pelo beco depois da última entrega, sabendo que o cofre da gerência ficava aberto na quinta. Bateu no gerente com a barra do carrinho e trancou a câmara fria."
     },
     {
       "id": "s3",
       "name": "Beto Nogueira",
+      "age": 36,
       "role": "Sobrinho e responsável pelas contas",
-      "alibi": "Diz que estava no cinema, na sessão das 19h50."
+      "bio": "Cuida das contas da loja há três anos e tem acesso à planilha de caixa.",
+      "alibi": "Diz que estava em casa, lendo os números da semana, até as 22h.",
+      "truth": "Estava em casa até as 22h. Não tinha como ter chegado ao mercado antes disso."
     },
     {
       "id": "s4",
       "name": "Dona Zezé",
+      "age": 67,
       "role": "Vizinha e cliente antiga",
-      "alibi": "Diz que estava em casa, vendo novela."
+      "bio": "Mora no sobrado em frente e compra no mercado todos os dias.",
+      "alibi": "Diz que estava na janela do sobrado e ouviu o compressor às 21h.",
+      "truth": "Ouviu o compressor às 21h e viu vapor pela porta de serviço. Não viu ninguém no beco."
     }
   ],
   "dossier": [
     {
       "id": "d1",
       "type": "documento",
-      "title": "Laudo preliminar",
-      "body": "Morte por hipotermia. Ferimento na nuca, anterior ao confinamento. A porta da câmara fria só trava pelo lado de fora."
+      "title": "Laudo da perícia",
+      "body": "Pancada na têmpora com objeto de metal. Morte entre 19h e 20h, por hipotermia após ser trancado na câmara. Marca de arrasto no piso."
     },
     {
       "id": "d2",
-      "type": "depoimento",
-      "title": "Depoimento de Marlene Lopes",
-      "body": "Fechei o caixa às 19h. Seu Hélio ficou conferindo a câmara, como sempre. O Caio saiu antes de mim."
+      "type": "relatorio",
+      "title": "Registro de entregas",
+      "body": "Última entrega do dia registrada às 18h. Nota de devolução de caixa com assinatura do entregador às 19h10, no ponto de carga."
     },
     {
       "id": "d3",
-      "type": "relatorio",
-      "title": "Painel do sistema de frio",
-      "body": "O termostato da câmara foi ligado no máximo às 20h14, pelo painel da sala de carga, com a senha do gerente."
+      "type": "depoimento",
+      "title": "Depoimento de Dona Zezé",
+      "body": "Às 20h ouvi a porta de carga bater duas vezes. Às 21h o compressor estava ligado no máximo e saía vapor pela porta de serviço."
     },
     {
       "id": "d4",
-      "type": "depoimento",
-      "title": "Depoimento de Caio Freitas",
-      "body": "Saí às 19h30. Passei pela sala de carga e vi o carro do Beto parado na rua de trás."
+      "type": "foto",
+      "title": "Corredor de trás",
+      "body": "Barra de ferro caída perto das caixas vazias, com resto de graxa de carrinho na ponta.",
+      "caption": "Corredor de trás, 21h30.",
+      "photo": {
+        "focus": "i4"
+      }
     },
     {
       "id": "d5",
-      "type": "foto",
-      "title": "Carrinho de carga",
-      "body": "Barra de ferro caída ao lado do carrinho, com sangue seco na ponta.",
-      "caption": "Depósito dos fundos, 21h10."
+      "type": "depoimento",
+      "title": "Depoimento de Marlene Lopes",
+      "body": "Saí às 19h30. Vi o entregador no corredor de trás às 20h, perto da porta de carga, com o carrinho na mão."
     },
     {
       "id": "d6",
-      "type": "depoimento",
-      "title": "Depoimento de Dona Zezé",
-      "body": "Ouvi um barulho de metal no beco por volta das 20h. Achei que fosse o caminhão de entrega."
+      "type": "foto",
+      "title": "Painel da câmara fria",
+      "body": "Chave do painel deixada na tomada, com o termostato marcado no máximo.",
+      "caption": "Painel, 22h.",
+      "photo": {
+        "focus": "i6"
+      }
     },
     {
       "id": "d7",
       "type": "relatorio",
-      "title": "Registro do cinema",
-      "body": "A namorada de Beto disse que ele saiu no intervalo. O ingresso foi validado às 19h50, mas a sala tem saída de emergência que dá no beco dos fundos do mercado."
+      "title": "Cofre da gerência",
+      "body": "Faltam R$ 4.000 do cofre. O código era conhecido pelo gerente e pela equipe de entrega, que recebia o caixa para depósito."
     }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d2"
+      "phase": "descoberta",
+      "title": "A porta travada",
+      "when": "Quinta, 21h00",
+      "text": "Quando a polícia chegou ao Mercado Nogueira, a porta da câmara fria estava travada por fora. Dentro, o gerente estava caído, sem vida, com vapor saindo pela porta de serviço.",
+      "timeline": [
+        {
+          "at": "2026-03-12T19:00",
+          "when": "Quinta, 19h00",
+          "what": "O mercado fecha as portas."
+        },
+        {
+          "at": "2026-03-12T21:00",
+          "when": "Quinta, 21h00",
+          "what": "A vizinha vê vapor saindo pela porta de serviço."
+        }
       ],
-      "question": {
-        "text": "Qual foi a causa principal da morte?",
-        "options": [
-          "Hipotermia",
-          "Afogamento",
-          "Envenenamento"
-        ],
-        "answer": "Hipotermia"
-      },
-      "reveal": "O laudo confirma que Seu Hélio morreu de frio, mas ele já tinha sido atingido na nuca antes de ser trancado. Quem o trancou não queria apenas que ele morresse de frio."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Por que a porta estava travada por fora?",
+        "Quem sabia que o gerente ficava até tarde?"
+      ],
+      "reveal": "O laudo aponta pancada na têmpora e morte por hipotermia, entre 19h e 20h."
     },
     {
       "number": 2,
-      "clues": [
-        "d3",
-        "d4"
+      "phase": "cena",
+      "title": "A barra no corredor",
+      "when": "Quinta, 22h00",
+      "text": "No corredor de trás, a perícia encontrou uma barra de ferro caída perto das caixas vazias. No painel da câmara fria, a chave estava na tomada, com o termostato no máximo.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído dentro da câmara, perto da porta, com um braço apoiado na caixa de hortifruti."
+        },
+        {
+          "label": "Objetos",
+          "text": "Barra de ferro do carrinho, chave do painel na tomada."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Corredor de trás com caixas vazias, porta de carga destrancada, água do degelo no piso."
+        }
       ],
-      "question": {
-        "text": "A que horas alguém ligou o frio no máximo da câmara?",
-        "options": [
-          "19h30",
-          "20h14",
-          "21h10"
-        ],
-        "answer": "20h14"
-      },
-      "reveal": "O painel exige a senha do gerente, e só três pessoas a conheciam. Caio passou pela sala de carga antes de sair e não parou lá."
+      "timeline": [],
+      "clues": [
+        "d4",
+        "d6"
+      ],
+      "debate": [
+        "Quem usava carrinhos no corredor de trás?",
+        "A chave na tomada foi deixada de propósito?"
+      ],
+      "reveal": "A barra tinha graxa de carrinho na ponta, e a chave do painel estava na tomada."
     },
     {
       "number": 3,
-      "clues": [
-        "d5",
-        "d6"
+      "phase": "testemunhas",
+      "title": "O compressor às nove",
+      "when": "Sexta, 9h00",
+      "text": "A vizinha disse que, às 20h, ouviu a porta de carga bater duas vezes. Às 21h, o compressor estava no máximo e saía vapor pela porta de serviço.",
+      "timeline": [
+        {
+          "at": "2026-03-12T20:00",
+          "when": "Quinta, 20h00",
+          "what": "A porta de carga bate duas vezes."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado para ferir Seu Hélio?",
-        "options": [
-          "Barra de ferro do carrinho",
-          "Faca de corte",
-          "Chave de roda"
-        ],
-        "answer": "Barra de ferro do carrinho"
-      },
-      "reveal": "A barra de ferro tem fita azul enrolada no cabo, a mesma fita usada para fechar as caixas que chegam à sala de carga."
+      "clues": [
+        "d3"
+      ],
+      "debate": [
+        "Quem usava a porta de carga naquela hora?",
+        "Ouvir a porta basta para saber quem entrou?"
+      ],
+      "reveal": "A porta de carga foi usada por alguém depois das 20h."
     },
     {
       "number": 4,
+      "phase": "laboratorio",
+      "title": "A nota de devolução",
+      "when": "Sexta, 11h00",
+      "text": "O registro de entregas mostra a última entrega às 18h e uma nota de devolução de caixa assinada às 19h10, no ponto de carga.",
+      "timeline": [
+        {
+          "at": "2026-03-12T19:10",
+          "when": "Quinta, 19h10",
+          "what": "Nota de devolução assinada no ponto de carga."
+        }
+      ],
+      "clues": [
+        "d2"
+      ],
+      "debate": [
+        "Quem assinou a nota depois da última entrega?",
+        "Uma devolução tardia tem algum motivo?"
+      ],
+      "reveal": "A nota foi assinada por alguém que ainda estava na loja depois da última entrega."
+    },
+    {
+      "number": 5,
+      "phase": "testemunhas",
+      "title": "O corredor de trás",
+      "when": "Sexta, 14h00",
+      "text": "A caixa disse que saiu às 19h30 e viu um homem com um carrinho no corredor de trás, perto da porta de carga, às 20h.",
+      "timeline": [],
+      "clues": [
+        "d5"
+      ],
+      "debate": [
+        "Quem tinha carrinho para empurrar naquela hora?",
+        "Quem estava no corredor às 20h?"
+      ],
+      "reveal": "O homem do carrinho era da equipe de entrega."
+    },
+    {
+      "number": 6,
+      "phase": "rastreamento",
+      "title": "O cofre da gerência",
+      "when": "Sábado, 9h00",
+      "text": "Na manhã seguinte, o dono da loja percebeu que faltavam quatro mil reais do cofre da gerência. O código era conhecido por poucas pessoas.",
+      "timeline": [],
       "clues": [
         "d7"
       ],
-      "question": {
-        "text": "Quem mentiu sobre onde estava naquela noite?",
-        "options": [
-          "Beto Nogueira",
-          "Caio Freitas",
-          "Marlene Lopes",
-          "Dona Zezé"
-        ],
-        "answer": "Beto Nogueira"
-      },
-      "reveal": "O cinema mostra que Beto saiu pela porta de emergência e voltou pelo beco, a tempo de ligar o frio. A loja passaria para ele se o tio morresse antes de mudar o testamento."
+      "debate": [
+        "Quem conhecia o código do cofre?",
+        "O dinheiro sumiu antes ou depois do gerente ser trancado?"
+      ],
+      "reveal": "O código era conhecido pelo gerente e pela equipe de entrega."
     }
   ],
   "options": {
     "motives": [
-      "Herança antecipada",
-      "Dívida com fornecedor",
       "Roubo do caixa",
+      "Dívida com fornecedor",
+      "Herança antecipada",
       "Briga antiga"
     ],
     "weapons": [
       "Barra de ferro do carrinho",
       "Faca de corte",
-      "Chave de roda"
+      "Chave de roda",
+      "Pá de gelo"
     ],
     "locations": [
       "Câmara fria",
       "Depósito dos fundos",
-      "Sala de carga"
+      "Sala de carga",
+      "Escritório"
     ]
   },
   "killer": {
-    "deathText": "Você ficou tempo demais perto do painel de frio. O ar gelado chegou antes de você perceber."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você entrou na câmara fria para pegar a última caixa. A porta bateu atrás de você, e o frio tomou conta da sala."
   },
   "solution": {
-    "culprit": "s3",
-    "motive": "Herança antecipada",
+    "culprit": "s2",
+    "motive": "Roubo do caixa",
     "weapon": "Barra de ferro do carrinho",
     "location": "Câmara fria",
-    "explanation": "Beto tinha a senha do gerente e voltou pelo beco depois de sair do cinema. Bateu no tio com a barra do carrinho, ligou o frio no máximo e trancou a porta, contando que a morte parecesse acidente."
+    "explanation": "O entregador voltou pelo beco depois da última entrega, sabendo que o cofre da gerência ficava aberto na quinta. Bateu no gerente com a barra do carrinho, ligou o compressor no máximo e trancou a câmara fria por fora, para que a morte parecesse acidente."
+  },
+  "closing": {
+    "debate": [
+      "Quem sabia que o cofre ficava aberto na quinta?",
+      "Quem voltou ao mercado depois da última entrega?"
+    ],
+    "recap": [
+      "A última entrega do dia foi registrada às 18h.",
+      "Uma nota de devolução foi assinada às 19h10, no ponto de carga.",
+      "A porta de carga bateu duas vezes depois das 20h.",
+      "Faltavam R$ 4.000 do cofre da gerência."
+    ]
   }
 }

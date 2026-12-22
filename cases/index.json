@@ -12,7 +12,9 @@
       "title": "A Câmara Fria",
       "file": "easy-001.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 6,
+      "schema": 5,
+      "synopsis": "O gerente de um mercado de bairro foi encontrado trancado na câmara fria, depois de uma noite em que o caixa da loja ficou mais leve."
     },
     {
       "id": "easy-002",
@@ -100,7 +102,9 @@
       "title": "O Plantão da Ala Norte",
       "file": "medium-001.json",
       "level": "medium",
-      "rounds": 8
+      "rounds": 9,
+      "schema": 5,
+      "synopsis": "O cirurgião-chefe da Ala Norte foi encontrado sem vida na sala de descanso, na madrugada em que revisava a morte de uma paciente."
     },
     {
       "id": "medium-002",
