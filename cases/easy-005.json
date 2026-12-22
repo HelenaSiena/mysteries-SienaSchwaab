@@ -1,9 +1,14 @@
 {
   "id": "easy-005",
-  "schema": 4,
+  "schema": 5,
   "level": "easy",
   "title": "O Cachorro Não Latiu",
   "synopsis": "O veterinário foi encontrado na sala de cirurgia da própria clínica. O cão de guarda estava calmo no canil.",
+  "victim": {
+    "name": "Gil Castanho",
+    "age": 58,
+    "role": "Veterinário, dono da clínica"
+  },
   "intro": {
     "text": "Gil Castanho tem 58 anos e dirige a Clínica Patas Felizes, no bairro da Penha, há dezenove anos. Antes de abrir a clínica, trabalhou em hospitais de animais de grande porte e ficou conhecido por operar com a mesma calma em qualquer caso. Os clientes o chamavam de Doutor Gil, e os funcionários diziam que ele era exigente, mas justo.\n\nNa terça-feira, a clínica fechou às 20h, depois do último atendimento. Na manhã seguinte, o faxineiro chegou às 7h e encontrou o veterinário caído na sala de cirurgia, com o corpo ainda ligado a um monitor desligado. Os funcionários foram chamados, e a polícia encontrou o cão de guarda, Bento, deitado no canil dos fundos, sem sinal de agitação.\n\nA clínica tem alarme na porta dos fundos, e o código de desligamento é conhecido pela equipe. Os sócios estão fora da cidade e só respondem por mensagem.",
     "scene": {
@@ -20,7 +25,8 @@
           "w": 1.5,
           "h": 1,
           "label": "resto de soro",
-          "color": "#d8e6ee"
+          "color": "#d8e6ee",
+          "id": "i0"
         },
         {
           "type": "table",
@@ -28,7 +34,8 @@
           "y": 2.5,
           "w": 4,
           "h": 2.5,
-          "label": "mesa de cirurgia"
+          "label": "mesa de cirurgia",
+          "id": "i1"
         },
         {
           "type": "body",
@@ -36,7 +43,8 @@
           "y": 3,
           "w": 2.4,
           "h": 1.2,
-          "label": "corpo do veterinário"
+          "label": "corpo do veterinário",
+          "id": "i2"
         },
         {
           "type": "shelf",
@@ -44,7 +52,8 @@
           "y": 0.5,
           "w": 1.5,
           "h": 6,
-          "label": "prateleira de medicamentos"
+          "label": "prateleira de medicamentos",
+          "id": "i3"
         },
         {
           "type": "bottle",
@@ -52,7 +61,8 @@
           "y": 0.6,
           "w": 0.6,
           "h": 1.2,
-          "label": "frasco de anestésico"
+          "label": "frasco de anestésico",
+          "id": "i4"
         },
         {
           "type": "counter",
@@ -60,21 +70,24 @@
           "y": 6,
           "w": 2,
           "h": 1,
-          "label": "bancada"
+          "label": "bancada",
+          "id": "i5"
         },
         {
           "type": "window",
           "side": "top",
           "x": 2,
           "w": 1.6,
-          "label": "janela da sala"
+          "label": "janela da sala",
+          "id": "i6"
         },
         {
           "type": "door",
           "side": "bottom",
           "x": 9.2,
           "w": 1.2,
-          "label": "porta para o canil"
+          "label": "porta para o canil",
+          "id": "i7"
         }
       ]
     }
@@ -83,26 +96,38 @@
     {
       "id": "s1",
       "name": "Fernanda Costa",
+      "age": 31,
       "role": "Assistente veterinária, 4 anos na clínica",
-      "alibi": "Diz que foi embora às 19h, depois do último atendimento."
+      "bio": "Trabalha com os animais em cirurgia e conhece a rotina da clínica.",
+      "alibi": "Diz que foi embora às 19h, depois do último atendimento.",
+      "truth": "Sabia o código do alarme e voltou pelos fundos depois de dizer que tinha ido embora. Gil a humilhava em público, e ela aplicou o anestésico na sala de cirurgia."
     },
     {
       "id": "s2",
       "name": "Ricardo Pinho",
+      "age": 45,
       "role": "Tutor de um cão em tratamento",
-      "alibi": "Diz que esteve no ponto de ônibus com a filha até as 22h."
+      "bio": "Levava o cão à clínica toda semana.",
+      "alibi": "Diz que esteve no ponto de ônibus com a filha até as 22h.",
+      "truth": "Estava com a filha no ponto de ônibus. Viu uma moça de jaleco de longe, sem certeza do rosto."
     },
     {
       "id": "s3",
       "name": "Lúcia Moura",
+      "age": 57,
       "role": "Recepcionista",
-      "alibi": "Diz que ficou na recepção até as 20h e foi para casa de carro."
+      "bio": "Trabalha na clínica há doze anos e guarda o código do alarme.",
+      "alibi": "Diz que ficou na recepção até as 20h e foi para casa de carro.",
+      "truth": "Saiu às 20h, como disse. Conhece o código, mas não voltou à clínica."
     },
     {
       "id": "s4",
       "name": "Helder Marques",
+      "age": 49,
       "role": "Sócio da clínica",
-      "alibi": "Diz que estava viajando, no interior, sem sinal de celular."
+      "bio": "Cuida da parte financeira e viaja para congressos.",
+      "alibi": "Diz que estava viajando, no interior, sem sinal de celular.",
+      "truth": "Estava viajando. Não tinha como estar na clínica naquela noite."
     }
   ],
   "dossier": [
@@ -133,9 +158,12 @@
     {
       "id": "d5",
       "type": "foto",
-      "title": "Canil dos fundos",
-      "body": "Bento, o cão de guarda, deitado calmo na caixa, sem latir. A gaiola foi aberta por dentro.",
-      "caption": "Canil, 22h."
+      "title": "Frasco de anestésico",
+      "body": "Frasco de anestésico sobre a prateleira, com a tampa solta. Ao lado, uma seringa usada no lixo.",
+      "caption": "Sala de cirurgia, 8h.",
+      "photo": {
+        "focus": "i4"
+      }
     },
     {
       "id": "d6",
@@ -146,125 +174,176 @@
     {
       "id": "d7",
       "type": "relatorio",
-      "title": "Mensagem do celular de Gil",
+      "title": "Mensagem no celular de Gil",
       "body": "Mensagem enviada às 18h ao sócio: 'Dei uma bronca na Fernanda na frente de todos de novo. Não aguento mais.'"
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "O corpo na sala de cirurgia",
+      "when": "Quarta, 7h00",
+      "text": "O faxineiro chegou às 7h e encontrou Gil caído na sala de cirurgia, com um monitor desligado. No canil dos fundos, o cão de guarda Bento estava deitado, calmo, sem ter latido. A clínica tinha fechado às 20h da véspera.",
+      "timeline": [
+        {
+          "at": "2026-03-11T20:00",
+          "when": "Terça, 20h00",
+          "what": "A clínica fecha depois do último atendimento."
+        },
+        {
+          "at": "2026-03-12T07:00",
+          "when": "Quarta, 7h00",
+          "what": "O faxineiro encontra Gil na sala de cirurgia."
+        }
+      ],
       "clues": [
         "d1"
       ],
-      "question": {
-        "text": "Qual foi a causa da morte?",
-        "options": [
-          "Overdose de anestésico",
-          "Envenenamento por comida",
-          "Queda da mesa de cirurgia"
-        ],
-        "answer": "Overdose de anestésico"
-      },
-      "reveal": "A dose foi aplicada com seringa, sem sinais de luta. Gil não foi forçado, e a porta dos fundos não foi arrombada."
+      "debate": [
+        "Por que o cão não reagiu a quem entrou?",
+        "Quem sabe o que acontece na sala de cirurgia depois do expediente?"
+      ],
+      "reveal": "O laudo aponta overdose de anestésico injetável, sem sinais de luta."
     },
     {
       "number": 2,
-      "clues": [
-        "d2",
-        "d3"
+      "phase": "cena",
+      "title": "O frasco e a seringa",
+      "when": "Quarta, 8h00",
+      "text": "A perícia encontrou o frasco de anestésico na prateleira, com a tampa solta, e a sala organizada. Não havia sinal de arrombamento na porta dos fundos.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Deitado de costas sobre a mesa auxiliar, sem sinais de luta."
+        },
+        {
+          "label": "Objetos",
+          "text": "Frasco de anestésico na prateleira, seringa usada no lixo."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Sala com luz acesa, o canil com a gaiola aberta por dentro, alarme da porta dos fundos sem disparo."
+        }
       ],
-      "question": {
-        "text": "Até que horas o alarme ficou desligado?",
-        "options": [
-          "20h",
-          "20h40",
-          "21h"
-        ],
-        "answer": "20h40"
-      },
-      "reveal": "O alarme foi desligado com o código da clínica, que só três pessoas conhecem. Lúcia já tinha saído quando isso aconteceu."
+      "timeline": [
+        {
+          "at": "2026-03-12T08:00",
+          "when": "Quarta, 8h00",
+          "what": "A perícia chega à clínica."
+        }
+      ],
+      "clues": [
+        "d5"
+      ],
+      "debate": [
+        "Quem sabia aplicar a dose sem resistência?",
+        "A ausência de luta muda quem poderia estar ali?"
+      ],
+      "reveal": "Não havia arrombamento. Quem entrou sabia desligar o alarme da porta dos fundos."
     },
     {
       "number": 3,
-      "clues": [
-        "d4",
-        "d6"
+      "phase": "testemunhas",
+      "title": "O alarme e a moça de jaleco",
+      "when": "Quarta, 10h00",
+      "text": "A recepção confirma que o alarme da porta dos fundos foi desligado às 20h40 com o código da clínica. Um cliente disse ter visto uma moça de jaleco saindo pelo portão dos fundos, por volta das 21h.",
+      "timeline": [
+        {
+          "at": "2026-03-11T20:40",
+          "when": "Terça, 20h40",
+          "what": "O alarme da porta dos fundos é desligado com o código."
+        },
+        {
+          "at": "2026-03-11T21:00",
+          "when": "Terça, 21h00",
+          "what": "Um cliente vê uma moça de jaleco no portão dos fundos."
+        }
       ],
-      "question": {
-        "text": "Quem voltou à clínica depois das 20h?",
-        "options": [
-          "Fernanda Costa",
-          "Lúcia Moura",
-          "Helder Marques"
-        ],
-        "answer": "Fernanda Costa"
-      },
-      "reveal": "Fernanda disse que tinha ido embora às 19h, mas o relato de Ricardo a coloca no portão dos fundos às 21h."
+      "clues": [
+        "d6",
+        "d2"
+      ],
+      "debate": [
+        "Quantas pessoas sabiam o código?",
+        "Uma moça de jaleco é alguém da clínica ou de fora?"
+      ],
+      "reveal": "Só três funcionários conhecem o código do alarme."
     },
     {
       "number": 4,
-      "clues": [],
-      "question": {
-        "text": "Quantas pessoas tinham o código do alarme?",
-        "options": [
-          "Duas",
-          "Uma",
-          "Cinco"
-        ],
-        "answer": "Duas"
-      },
-      "reveal": "O código era conhecido pela recepcionista e pelo próprio veterinário, e mais ninguém."
+      "phase": "interrogatorio",
+      "title": "Os três com o código",
+      "when": "Quarta, 15h00",
+      "text": "Lúcia diz que saiu às 20h e que Fernanda ficou na sala de cirurgia com o veterinário. Fernanda diz que foi embora às 19h e nega ter passado pelos fundos.",
+      "timeline": [
+        {
+          "at": "2026-03-11T19:00",
+          "when": "Terça, 19h00",
+          "what": "Fernanda diz que foi embora."
+        }
+      ],
+      "clues": [
+        "d3",
+        "d4"
+      ],
+      "debate": [
+        "Quem tinha mais motivo para ficar mais tempo na clínica?",
+        "Uma bronca em público pode levar a um gesto tão grave?"
+      ],
+      "reveal": "Gil mandou mensagem ao sócio às 18h, reclamando de brigas com a equipe."
     },
     {
       "number": 5,
+      "phase": "reviravolta",
+      "title": "A mensagem do celular",
+      "when": "Quinta, 9h00",
+      "text": "O celular de Gil mostra uma mensagem enviada às 18h ao sócio, sobre uma bronca dada na frente de todos. A polícia confere o horário de saída de cada funcionário.",
+      "timeline": [
+        {
+          "at": "2026-03-11T18:00",
+          "when": "Terça, 18h00",
+          "what": "Gil manda mensagem ao sócio sobre uma bronca."
+        }
+      ],
       "clues": [
-        "d5",
         "d7"
       ],
-      "question": {
-        "text": "Qual era o motivo principal?",
-        "options": [
-          "Vingança por humilhação",
-          "Dívida de clínica",
-          "Herança"
-        ],
-        "answer": "Vingança por humilhação"
-      },
-      "reveal": "A mensagem de Gil ao sócio mostra que ele vinha humilhando a assistente na frente da equipe, e o cão nunca latia para quem já conhecia."
+      "debate": [
+        "O que uma bronca pública provoca numa pessoa?",
+        "O sócio sabia mais do que contou?"
+      ],
+      "reveal": "O caso se fecha com o alarme e o código: quem o conhecia teve a oportunidade."
     }
   ],
   "options": {
     "motives": [
       "Vingança por humilhação",
-      "Dívida de clínica",
-      "Herança"
+      "Dívida com o sócio",
+      "Briga por herança",
+      "Furto de remédios"
     ],
     "weapons": [
       "Seringa com anestésico",
-      "Bisturi",
-      "Garrote de tecido"
+      "Bisturi de cirurgia",
+      "Vidro de remédio",
+      "Haste de metal"
     ],
     "locations": [
       "Sala de cirurgia",
       "Canil dos fundos",
-      "Recepção"
+      "Recepção",
+      "Estacionamento"
     ]
   },
   "killer": {
-    "deathText": "Você conhecia o código do alarme. O cão não latiu, e a última coisa que ouviu foi o silêncio da clínica."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você entrou pelos fundos com o código da clínica. O cão ficou quieto, como se soubesse quem era."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Vingança por humilhação",
     "weapon": "Seringa com anestésico",
     "location": "Sala de cirurgia",
-    "explanation": "Fernanda sabia o código do alarme e voltou pelos fundos depois de dizer que tinha ido embora. Gil a humilhava em público, e ela aplicou uma dose de anestésico na sala de cirurgia. O cão não latiu porque a conhecia."
+    "explanation": "Fernanda sabia o código do alarme e voltou pelos fundos depois de dizer que tinha ido embora. Gil a humilhava em público, como mostra a mensagem. Ela aplicou uma dose de anestésico na sala de cirurgia. O cão não latiu porque a conhecia."
   }
 }

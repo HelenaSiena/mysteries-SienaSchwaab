@@ -1,9 +1,14 @@
 {
   "id": "easy-006",
-  "schema": 4,
+  "schema": 5,
   "level": "easy",
   "title": "O Bistrô Serrano",
   "synopsis": "O chef do bistrô foi encontrado na cozinha, depois do último pedido da noite. A equipe jura que ele estava bem quando saiu.",
+  "victim": {
+    "name": "Rafael Motta",
+    "age": 44,
+    "role": "Chef e cozinheiro-chefe do bistrô"
+  },
   "intro": {
     "text": "Rafael Motta comanda a cozinha do Bistrô Serrano havia doze anos. Começou como ajudante em um restaurante de hotel, passou por três cidades e chegou ao bistrô com a fama de ser exigente com a equipe e rigoroso com o cardápio. Os clientes gostavam do molho de manteiga com ervas, que ele fazia pessoalmente todos os dias.\n\nNa noite de sábado, o bistrô serviu o último pedido às 23h. Rafael pediu que todos saíssem e disse que fecharia a cozinha sozinho, como costumava fazer nas noites de movimento. Na manhã seguinte, a faxineira encontrou o chef caído perto da bancada de corte, com uma faca de cozinha ao lado.\n\nO sócio, que mora fora do país, só responde por mensagem. A equipe não sabe se Rafael tinha inimigos no salão, mas sabe que ele andava preocupado com as contas da cozinha nas últimas semanas.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 1,
           "w": 6,
           "h": 1.2,
-          "label": "bancada de corte"
+          "label": "bancada de corte",
+          "id": "i0"
         },
         {
           "type": "stove",
@@ -27,7 +33,8 @@
           "y": 0.6,
           "w": 2.5,
           "h": 1.5,
-          "label": "fogão"
+          "label": "fogão",
+          "id": "i1"
         },
         {
           "type": "fridge",
@@ -35,7 +42,8 @@
           "y": 0.5,
           "w": 1.4,
           "h": 2,
-          "label": "geladeira"
+          "label": "geladeira",
+          "id": "i2"
         },
         {
           "type": "blood",
@@ -43,7 +51,8 @@
           "y": 3.2,
           "w": 2,
           "h": 2,
-          "label": "mancha de sangue"
+          "label": "mancha de sangue",
+          "id": "i3"
         },
         {
           "type": "body",
@@ -52,7 +61,8 @@
           "w": 1.2,
           "h": 2.4,
           "label": "chef caído",
-          "rot": 80
+          "rot": 80,
+          "id": "i4"
         },
         {
           "type": "knife",
@@ -60,14 +70,16 @@
           "y": 2.6,
           "w": 0.8,
           "h": 0.8,
-          "label": "faca no chão"
+          "label": "faca no chão",
+          "id": "i5"
         },
         {
           "type": "door",
           "side": "left",
           "y": 6,
           "w": 1.4,
-          "label": "porta do salão"
+          "label": "porta do salão",
+          "id": "i6"
         }
       ]
     }
@@ -76,26 +88,38 @@
     {
       "id": "s1",
       "name": "Bianca Moraes",
+      "age": 34,
       "role": "Sous-chef, 6 anos na casa",
-      "alibi": "Diz que saiu da cozinha às 23h e foi pegar o último ônibus."
+      "bio": "Organiza os pedidos e controla o estoque da cozinha.",
+      "alibi": "Diz que saiu da cozinha às 23h e foi pegar o último ônibus.",
+      "truth": "Desviava dinheiro dos pedidos e guardava as contas num caderno na despensa. Rafael descobriu e avisou que contaria aos sócios. Ela o confrontou na cozinha e usou a faca da bancada."
     },
     {
       "id": "s2",
       "name": "Tomás Reis",
+      "age": 23,
       "role": "Garçom",
-      "alibi": "Diz que estava servindo mesas no salão até meia-noite."
+      "bio": "Trabalha no salão e leva as contas à cozinha.",
+      "alibi": "Diz que estava servindo mesas no salão até meia-noite.",
+      "truth": "Levou a última conta às 23h15 e viu Rafael e Bianca discutindo. Não entrou na cozinha."
     },
     {
       "id": "s3",
       "name": "Hugo Campos",
+      "age": 19,
       "role": "Lavador de pratos",
-      "alibi": "Diz que foi embora com o turno, às 22h."
+      "bio": "Está no bistrô há seis meses e quer ser cozinheiro.",
+      "alibi": "Diz que foi embora com o turno, às 22h.",
+      "truth": "Foi embora às 22h com o turno. Não tinha acesso ao caderno nem à despensa."
     },
     {
       "id": "s4",
       "name": "Lorena Dias",
+      "age": 41,
       "role": "Sommelier",
-      "alibi": "Diz que trancou a adega às 22h45 e foi embora."
+      "bio": "Cuida da adega e das contas de vinho.",
+      "alibi": "Diz que trancou a adega às 22h45 e foi embora.",
+      "truth": "Trancou a adega às 22h45 e foi embora. Viu Bianca entrando na despensa, mas não sabia o que ela guardava."
     }
   ],
   "dossier": [
@@ -128,7 +152,10 @@
       "type": "foto",
       "title": "Bancada de corte",
       "body": "Faca de cozinha no chão, com cabo de madeira envelhecida e marcas de limpeza.",
-      "caption": "Cozinha, 7h10 de domingo."
+      "caption": "Bancada de corte, 7h30.",
+      "photo": {
+        "focus": "i5"
+      }
     },
     {
       "id": "d6",
@@ -140,132 +167,170 @@
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d5"
+      "phase": "descoberta",
+      "title": "O último pedido",
+      "when": "Sábado, 23h30",
+      "text": "Às 23h o bistrô serviu o último pedido, e Rafael mandou a equipe embora, dizendo que fecharia a cozinha sozinho. Na manhã seguinte, a faxineira encontrou o chef caído perto da bancada de corte.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:00",
+          "when": "Sábado, 23h00",
+          "what": "O último pedido é servido."
+        },
+        {
+          "at": "2026-03-15T07:00",
+          "when": "Domingo, 7h00",
+          "what": "A faxineira encontra Rafael na cozinha."
+        }
       ],
-      "question": {
-        "text": "Qual foi o instrumento do crime?",
-        "options": [
-          "Faca de cozinha",
-          "Frigideira de ferro",
-          "Pinça de aço"
-        ],
-        "answer": "Faca de cozinha"
-      },
-      "reveal": "O cabo da faca tem marcas de quem a segurou com força, e não há sinais de que Rafael tenha se defendido."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Por que um chef ficaria sozinho numa cozinha cheia de facas?",
+        "Quem sabia que ele ficaria até tarde?"
+      ],
+      "reveal": "O laudo aponta corte profundo e morte por hemorragia entre 23h e meia-noite."
     },
     {
       "number": 2,
-      "clues": [
-        "d2",
-        "d4"
+      "phase": "cena",
+      "title": "A bancada e a faca",
+      "when": "Domingo, 8h30",
+      "text": "A perícia isolou a cozinha. A faca estava no chão, perto da bancada, com marcas de limpeza no cabo. A porta da despensa, ao fundo, estava encostada.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído entre a bancada e a câmara, de lado."
+        },
+        {
+          "label": "Objetos",
+          "text": "Faca de cozinha no chão, sem digitais legíveis."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Despensa com a porta encostada, luz da câmara acesa."
+        }
       ],
-      "question": {
-        "text": "Quem esteve com Rafael perto da câmara às 23h15?",
-        "options": [
-          "Bianca Moraes",
-          "Tomás Reis",
-          "Hugo Campos"
-        ],
-        "answer": "Bianca Moraes"
-      },
-      "reveal": "A discussão terminou com a porta da despensa batendo. Bianca disse que foi embora às 23h, mas ainda estava na cozinha depois disso."
+      "timeline": [
+        {
+          "at": "2026-03-15T08:30",
+          "when": "Domingo, 8h30",
+          "what": "A perícia isola a cozinha."
+        }
+      ],
+      "clues": [
+        "d5"
+      ],
+      "debate": [
+        "Quem limparia uma faca e a deixaria no chão?",
+        "O que havia na despensa que pudesse importar?"
+      ],
+      "reveal": "A faca tinha marcas de limpeza, mas o cabo ainda guardava resíduo de gordura."
     },
     {
       "number": 3,
-      "clues": [
-        "d3"
+      "phase": "testemunhas",
+      "title": "A conta e a porta da câmara",
+      "when": "Domingo, 10h00",
+      "text": "Tomás, o garçom, levou a última conta às 23h15 e viu Rafael perto da câmara, discutindo em voz baixa com a sous-chef. Lorena, a sommelier, viu Bianca entrar na despensa com um caderno.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:15",
+          "when": "Sábado, 23h15",
+          "what": "Tomás vê Rafael e Bianca discutindo perto da câmara."
+        }
       ],
-      "question": {
-        "text": "Qual segredo Rafael ia revelar no dia seguinte?",
-        "options": [
-          "Desvio de dinheiro da planilha",
-          "Caso com a sócia",
-          "Receita roubada"
-        ],
-        "answer": "Desvio de dinheiro da planilha"
-      },
-      "reveal": "A mensagem mostra que Rafael já tinha descoberto o problema e ia contar a todos na reunião de domingo."
+      "clues": [
+        "d2",
+        "d6"
+      ],
+      "debate": [
+        "O que se discute baixinho no fim de um serviço?",
+        "Quem tinha motivo para entrar na despensa?"
+      ],
+      "reveal": "Lorena viu Bianca na despensa com um caderno na mão, e não sabe o que ela guardava."
     },
     {
       "number": 4,
-      "clues": [],
-      "question": {
-        "text": "Que caderno estava guardado na despensa?",
-        "options": [
-          "Caderno de contas",
-          "Caderno de receitas",
-          "Caderno de escala"
-        ],
-        "answer": "Caderno de contas"
-      },
-      "reveal": "Nele estavam as anotações paralelas dos pedidos, feitas à mão e fora do sistema."
+      "phase": "interrogatorio",
+      "title": "O celular e a versão da sous-chef",
+      "when": "Domingo, 14h00",
+      "text": "Na mensagem do celular de Rafael, enviada às 23h20 ao sócio, ele diz que alguém sabe da planilha e que contaria a todos no dia seguinte. Bianca diz que saiu às 23h e nega qualquer discussão grave.",
+      "timeline": [
+        {
+          "at": "2026-03-14T23:20",
+          "when": "Sábado, 23h20",
+          "what": "Rafael envia mensagem ao sócio sobre a planilha."
+        }
+      ],
+      "clues": [
+        "d3",
+        "d4"
+      ],
+      "debate": [
+        "Que planilha era essa?",
+        "Uma discussão sobre peixe pode esconder outra?"
+      ],
+      "reveal": "O sócio confirma que Rafael suspeitava de desvio nos pedidos."
     },
     {
       "number": 5,
+      "phase": "rastreamento",
+      "title": "A planilha e o caderno",
+      "when": "Domingo, 16h00",
+      "text": "A polícia analisou a planilha de pedidos. As diferenças aparecem em notas canceladas, e o caderno de contas guardado na despensa confirma as anotações paralelas.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "O que Rafael pretendia fazer no dia seguinte?",
-        "options": [
-          "Contar aos sócios",
-          "Pedir demissão",
-          "Vender a parte dele"
-        ],
-        "answer": "Contar aos sócios"
-      },
-      "reveal": "Ele tinha as contas em mãos e marcou uma reunião com os dois sócios para a manhã seguinte."
+      "debate": [
+        "Quem tinha acesso à planilha além da gerência?",
+        "Quanto dinheiro cabe numa diferença de pedidos?"
+      ],
+      "reveal": "O caderno de contas estava na despensa, com anotações feitas à mão."
     },
     {
       "number": 6,
-      "clues": [
-        "d6"
+      "phase": "reconstituicao",
+      "title": "A noite refeita",
+      "when": "Segunda, 9h00",
+      "text": "A cozinha foi refeita passo a passo: a saída da equipe, a conversa perto da câmara e a volta de quem ficou no bistrô.",
+      "timeline": [],
+      "clues": [],
+      "debate": [
+        "Quem sabia onde Rafael guardava a faca de trabalho?",
+        "Que álibi de saída pode ter sido mentira?"
       ],
-      "question": {
-        "text": "Quem estava na despensa com um caderno?",
-        "options": [
-          "Bianca Moraes",
-          "Lorena Dias",
-          "Hugo Campos"
-        ],
-        "answer": "Bianca Moraes"
-      },
-      "reveal": "O caderno da despensa tem as mesmas contas da planilha. Quem fazia os pedidos da cozinha era a pessoa que guardava esse caderno."
+      "reveal": "Quem voltou ao bistrô depois das 23h tinha motivo e oportunidade."
     }
   ],
   "options": {
     "motives": [
       "Encobrir desvio na cozinha",
-      "Briga por promoção",
+      "Briga de namoro",
       "Dívida de jogo",
-      "Ciúme profissional"
+      "Furto de vinho"
     ],
     "weapons": [
       "Faca de cozinha",
       "Frigideira de ferro",
-      "Pinça de aço"
+      "Garrafa de vinho",
+      "Saca-rolhas"
     ],
     "locations": [
       "Cozinha",
       "Adega",
+      "Despensa",
       "Salão"
     ]
   },
   "killer": {
-    "deathText": "Você ficou na cozinha depois de todos. A última coisa que viu foi a planilha aberta na tela."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você ficou na cozinha depois do último pedido. O som da câmara fria abafou a sua respiração."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Encobrir desvio na cozinha",
     "weapon": "Faca de cozinha",
     "location": "Cozinha",
-    "explanation": "Bianca desviava dinheiro dos pedidos e mantinha as contas num caderno na despensa. Rafael descobriu e avisou que contaria aos sócios. Ela o confrontou na cozinha, depois de sair de mentira, e usou a faca da bancada."
+    "explanation": "Bianca desviava dinheiro dos pedidos e guardava as contas num caderno na despensa. Rafael descobriu e avisou que contaria aos sócios. Ela o confrontou na cozinha, depois de dizer que saiu, e usou a faca da bancada."
   }
 }

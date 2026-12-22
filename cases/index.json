@@ -19,63 +19,81 @@
       "title": "O Último Ônibus",
       "file": "easy-002.json",
       "level": "easy",
-      "rounds": 4
+      "rounds": 4,
+      "schema": 5,
+      "synopsis": "Cláudio, fiscal de linhas, foi encontrado no pátio de lavagem da garagem, quando deveria ter ido para casa."
     },
     {
       "id": "easy-003",
       "title": "A Festa dos Setenta",
       "file": "easy-003.json",
       "level": "easy",
-      "rounds": 5
+      "rounds": 5,
+      "schema": 5,
+      "synopsis": "Dona Amélia passou mal no próprio aniversário, bem na mesa de frutas do jardim. O copo estava com a marca da família."
     },
     {
       "id": "easy-004",
       "title": "Vale do Sol",
       "file": "easy-004.json",
       "level": "easy",
-      "rounds": 5
+      "rounds": 5,
+      "schema": 5,
+      "synopsis": "O guia de pesca da pousada foi achado na pedra, abaixo do mirante, numa manhã de domingo. Ele deveria estar no barco."
     },
     {
       "id": "easy-005",
       "title": "O Cachorro Não Latiu",
       "file": "easy-005.json",
       "level": "easy",
-      "rounds": 5
+      "rounds": 5,
+      "schema": 5,
+      "synopsis": "O veterinário foi encontrado na sala de cirurgia da própria clínica. O cão de guarda estava calmo no canil."
     },
     {
       "id": "easy-006",
       "title": "O Bistrô Serrano",
       "file": "easy-006.json",
       "level": "easy",
-      "rounds": 6
+      "rounds": 6,
+      "schema": 5,
+      "synopsis": "O chef do bistrô foi encontrado na cozinha, depois do último pedido da noite. A equipe jura que ele estava bem quando saiu."
     },
     {
       "id": "easy-007",
       "title": "O Hotel Solar",
       "file": "easy-007.json",
       "level": "easy",
-      "rounds": 6
+      "rounds": 6,
+      "schema": 5,
+      "synopsis": "O gerente do hotel foi encontrado no fundo do poço do elevador de serviço, numa madrugada em que as câmeras estavam desligadas."
     },
     {
       "id": "easy-008",
       "title": "Quadra Vazia",
       "file": "easy-008.json",
       "level": "easy",
-      "rounds": 6
+      "rounds": 6,
+      "schema": 5,
+      "synopsis": "O professor de educação física foi encontrado trancado no depósito da quadra, depois do treino da equipe de vôlei."
     },
     {
       "id": "easy-009",
       "title": "Cartas Marcadas",
       "file": "easy-009.json",
       "level": "easy",
-      "rounds": 7
+      "rounds": 7,
+      "schema": 5,
+      "synopsis": "O colecionador de cartas foi encontrado na sala de jogos do clube, com um objeto de marfim cravado no peito. Quatro sócios estavam no clube naquela noite."
     },
     {
       "id": "easy-010",
       "title": "Villa Girassol",
       "file": "easy-010.json",
       "level": "easy",
-      "rounds": 7
+      "rounds": 7,
+      "schema": 5,
+      "synopsis": "A instrutora de pilates foi encontrada caída na borda da piscina do condomínio, com um haltere ao lado. A aula já tinha acabado."
     },
     {
       "id": "medium-001",

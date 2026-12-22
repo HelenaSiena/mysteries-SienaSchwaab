@@ -1,9 +1,14 @@
 {
   "id": "easy-004",
-  "schema": 4,
+  "schema": 5,
   "level": "easy",
   "title": "Vale do Sol",
   "synopsis": "O guia de pesca da pousada foi achado na pedra, abaixo do mirante, numa manhã de domingo. Ele deveria estar no barco.",
+  "victim": {
+    "name": "Vitor Amaral",
+    "age": 38,
+    "role": "Guia de pesca da Pousada Vale do Sol"
+  },
   "intro": {
     "text": "Vitor Amaral tem 38 anos e trabalha há onze anos na Pousada Vale do Sol, numa estrada de terra da serra de Santa Clara. Começou como caseiro, cuidando da horta e da casa de máquinas, e depois virou guia de pesca, levando hóspedes para o rio Verde antes do sol nascer. Ele conhecia cada pedra do rio e era querido pelos hóspedes que voltavam todo ano.\n\nNa madrugada de domingo, um hóspede ouviu um grito vindo do mirante, por volta das 3h45, e voltou a dormir achando que era brincadeira. Quando o dia clareou, a pousada descobriu Vitor caído na pedra abaixo do mirante, com o colete de pesca ainda preso no corpo. O barco estava amarrado no píer, como se ninguém tivesse saído com ele.\n\nOs sócios diziam que Vitor saía cedo aos domingos para arrumar o barco. Ninguém tinha visto ele sair naquela manhã, e a pousada ficou em silêncio até a chegada da perícia.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 2,
           "h": 2,
-          "label": "pinheiro"
+          "label": "pinheiro",
+          "id": "i0"
         },
         {
           "type": "footprints",
@@ -37,7 +43,8 @@
               4.4
             ]
           ],
-          "label": "pegadas na trilha"
+          "label": "pegadas na trilha",
+          "id": "i1"
         },
         {
           "type": "marker",
@@ -45,7 +52,8 @@
           "y": 6,
           "w": 1,
           "h": 1,
-          "label": "gancho de pesca"
+          "label": "gancho de pesca",
+          "id": "i2"
         },
         {
           "type": "bag",
@@ -53,7 +61,8 @@
           "y": 4,
           "w": 1.5,
           "h": 1.2,
-          "label": "caixa de iscas"
+          "label": "caixa de iscas",
+          "id": "i3"
         },
         {
           "type": "body",
@@ -63,7 +72,8 @@
           "h": 2.4,
           "label": "corpo do guia",
           "rot": -70,
-          "chalk": true
+          "chalk": true,
+          "id": "i4"
         },
         {
           "type": "lamp",
@@ -71,7 +81,8 @@
           "y": 0.5,
           "w": 1,
           "h": 1,
-          "label": "lanterna do mirante"
+          "label": "lanterna do mirante",
+          "id": "i5"
         }
       ]
     }
@@ -80,26 +91,38 @@
     {
       "id": "s1",
       "name": "Ronaldo Brito",
-      "role": "Sócio e administrador",
-      "alibi": "Diz que dormiu sozinho no quarto da administração."
+      "age": 46,
+      "role": "Sócio e administrador da pousada",
+      "bio": "Cuida das contas e das reservas da pousada.",
+      "alibi": "Diz que dormiu sozinho no quarto da administração.",
+      "truth": "Devia dinheiro a um agiota e tinha a pousada como garantia. Vitor descobriu o acordo e o confrontou no mirante. Ronaldo o atingiu com o gancho e o empurrou para a pedra."
     },
     {
       "id": "s2",
       "name": "Marta Lins",
+      "age": 51,
       "role": "Cozinheira",
-      "alibi": "Diz que saiu às 4h para buscar pão na cidade."
+      "bio": "Trabalha na pousada há quinze anos e acorda cedo.",
+      "alibi": "Diz que saiu às 4h para buscar pão na cidade.",
+      "truth": "Saiu às 4h para buscar pão e viu o carro de Ronaldo voltando ao pátio com lama da estrada de terra."
     },
     {
       "id": "s3",
       "name": "Tiago Novaes",
+      "age": 34,
       "role": "Hóspede de fim de semana",
-      "alibi": "Diz que ficou no quarto ouvindo música e não ouviu nada."
+      "bio": "Veio pescar com um grupo de amigos.",
+      "alibi": "Diz que ficou no quarto ouvindo música e não ouviu nada.",
+      "truth": "Ouviu o grito às 3h45 e voltou a dormir, achando que era brincadeira."
     },
     {
       "id": "s4",
       "name": "Dona Ivone Brito",
+      "age": 74,
       "role": "Dona da pousada, mãe de Ronaldo",
-      "alibi": "Diz que dormiu cedo e acordou às 7h."
+      "bio": "Fundou a pousada com o marido há quarenta anos.",
+      "alibi": "Diz que dormiu cedo e acordou às 7h.",
+      "truth": "Sabia que o filho andava nervoso ao telefone, mas não sabia da dívida."
     }
   ],
   "dossier": [
@@ -120,13 +143,16 @@
       "type": "foto",
       "title": "Barranco do mirante",
       "body": "Gancho de pesca preso na rocha, com fio de nylon enrolado.",
-      "caption": "Mirante, 9h."
+      "caption": "Barranco do mirante, 9h.",
+      "photo": {
+        "focus": "i2"
+      }
     },
     {
       "id": "d4",
       "type": "depoimento",
       "title": "Depoimento de Marta Lins",
-      "body": "Saí às 4h para buscar pão. Ao passar pela varanda, vi o carro do Ronaldo estacionado de volta no pátio, com lama da estrada de terra."
+      "body": "Saí às 4h para buscar pão. Ao passar pela varanda, vi o carro do Ronaldo de volta no pátio, com lama da estrada de terra."
     },
     {
       "id": "d5",
@@ -144,118 +170,162 @@
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "O grito no mirante",
+      "when": "Domingo, 3h45",
+      "text": "Por volta das 3h45, um hóspede ouviu um grito vindo do mirante e voltou a dormir. Quando o dia clareou, Vitor foi encontrado na pedra abaixo do mirante, com o colete de pesca ainda preso ao corpo. O barco continuava amarrado no píer.",
+      "timeline": [
+        {
+          "at": "2026-03-08T03:45",
+          "when": "Domingo, 3h45",
+          "what": "Um hóspede ouve um grito vindo do mirante."
+        },
+        {
+          "at": "2026-03-08T07:00",
+          "when": "Domingo, 7h00",
+          "what": "O corpo de Vitor é encontrado na pedra."
+        }
+      ],
       "clues": [
         "d1",
         "d2"
       ],
-      "question": {
-        "text": "Qual foi a hora provável da morte?",
-        "options": [
-          "3h30 às 4h30",
-          "6h",
-          "2h"
-        ],
-        "answer": "3h30 às 4h30"
-      },
-      "reveal": "O grito ouvido pelo hóspede bate com a hora da morte. O corpo também mostra que a queda veio depois do golpe, e não antes."
+      "debate": [
+        "Por que Vitor estaria no mirante às quatro da manhã?",
+        "Um grito no escuro pode ser confundido com brincadeira?"
+      ],
+      "reveal": "O laudo aponta fratura por objeto de metal curvo, e a queda veio depois do golpe."
     },
     {
       "number": 2,
+      "phase": "cena",
+      "title": "A pedra e o gancho",
+      "when": "Domingo, 9h00",
+      "text": "Na pedra, a perícia achou um gancho de pesca preso na rocha, com fio de nylon enrolado. A trilha até o mirante desce da pousada, passa pela horta e leva até a estrada de terra.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de bruços na pedra, com o colete ainda amarrado."
+        },
+        {
+          "label": "Objetos",
+          "text": "Gancho de pesca preso na rocha, caixa de iscas no caminho."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Trilha de terra molhada, com pegadas que descem para a pedra."
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-03-08T09:00",
+          "when": "Domingo, 9h00",
+          "what": "A perícia chega ao barranco do mirante."
+        }
+      ],
       "clues": [
         "d3"
       ],
-      "question": {
-        "text": "Qual objeto foi usado para ferir Vitor?",
-        "options": [
-          "Gancho de pesca",
-          "Remo de madeira",
-          "Pedra do rio"
-        ],
-        "answer": "Gancho de pesca"
-      },
-      "reveal": "O gancho foi encontrado preso na rocha do mirante, e não no barco. O barco ainda tinha o gancho original no lugar."
+      "debate": [
+        "Quem ia ao mirante além de quem pescava?",
+        "Um gancho de pesca pode ferir alguém?"
+      ],
+      "reveal": "As pegadas descem da pedra em direção à estrada de terra, e não ao píer."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "A cozinheira e o carro",
+      "when": "Domingo, 11h00",
+      "text": "Marta saiu às 4h para buscar pão e voltou pela varanda. Ela viu o carro de um dos sócios estacionado no pátio, com lama de estrada de terra. Nas anotações do escritório há um caderno de apostas.",
+      "timeline": [
+        {
+          "at": "2026-03-08T04:00",
+          "when": "Domingo, 4h00",
+          "what": "Marta sai para buscar pão e vê o carro no pátio."
+        }
+      ],
       "clues": [
         "d4",
-        "d6"
+        "d5"
       ],
-      "question": {
-        "text": "Quem voltou para a pousada no meio da madrugada?",
-        "options": [
-          "Ronaldo Brito",
-          "Marta Lins",
-          "Tiago Novaes"
-        ],
-        "answer": "Ronaldo Brito"
-      },
-      "reveal": "O carro de Ronaldo estava com lama fresca da estrada que leva ao mirante, e ele mentiu sobre ter dormido sozinho no quarto da administração."
+      "debate": [
+        "Quem tinha carro para descer até a estrada de terra?",
+        "Uma dívida de jogo pode levar alguém a um encontro no escuro?"
+      ],
+      "reveal": "O caderno de apostas tem dívidas de R$ 40 mil com vencimento no domingo."
     },
     {
       "number": 4,
-      "clues": [],
-      "question": {
-        "text": "Quando o guia foi visto pela última vez?",
-        "options": [
-          "Sábado à noite",
-          "Domingo cedo",
-          "Sexta à tarde"
-        ],
-        "answer": "Sábado à noite"
-      },
-      "reveal": "Ele jantou com os hóspedes e disse que sairia cedo para o barco, mas não apareceu."
+      "phase": "interrogatorio",
+      "title": "A mãe e a semana difícil",
+      "when": "Domingo, 16h00",
+      "text": "Dona Ivone diz que o filho passou a semana nervoso ao telefone e gritava com alguém. Tiago confirma o grito da madrugada. Ninguém sabe com quem Ronaldo falava.",
+      "timeline": [
+        {
+          "at": "2026-03-08T16:00",
+          "when": "Domingo, 16h00",
+          "what": "Dona Ivone conta que o filho estava nervoso havia uma semana."
+        }
+      ],
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "O que a mãe sabe e não diz?",
+        "Um telefonema tenso pode ser um pedido de dinheiro?"
+      ],
+      "reveal": "Ronaldo tinha a pousada como garantia do empréstimo, segundo o caderno."
     },
     {
       "number": 5,
-      "clues": [
-        "d5"
+      "phase": "reconstituicao",
+      "title": "A noite refeita",
+      "when": "Segunda, 8h00",
+      "text": "A polícia refez o trajeto da noite: a saída do quarto da administração, a descida pela trilha e a volta pelo pátio. Os tempos batem com o depoimento de Marta e com o barulho do grito.",
+      "timeline": [
+        {
+          "at": "2026-03-09T08:00",
+          "when": "Segunda, 8h00",
+          "what": "A polícia refaz o trajeto da noite."
+        }
       ],
-      "question": {
-        "text": "Qual era o motivo principal?",
-        "options": [
-          "Dívida de jogo",
-          "Briga pelo barco",
-          "Vingança de pesca"
-        ],
-        "answer": "Dívida de jogo"
-      },
-      "reveal": "A dívida era com um agiota da cidade e vencia no domingo. A administração da pousada tinha sido dada como garantia."
+      "clues": [],
+      "debate": [
+        "Quem sabia o caminho até a pedra sem usar a trilha principal?",
+        "Que álibi ainda pode ser falso?"
+      ],
+      "reveal": "O carro com lama na estrada de terra fecha a linha do tempo da madrugada."
     }
   ],
   "options": {
     "motives": [
       "Dívida de jogo",
-      "Briga pelo barco",
-      "Vingança de pesca",
-      "Herança da pousada"
+      "Briga de família",
+      "Ciúme profissional",
+      "Furto de equipamento"
     ],
     "weapons": [
       "Gancho de pesca",
       "Remo de madeira",
-      "Pedra do rio"
+      "Pedra de rio",
+      "Faca de pesca"
     ],
     "locations": [
       "Mirante",
-      "Barco no rio",
-      "Varanda da pousada"
+      "Píer",
+      "Barco",
+      "Horta"
     ]
   },
   "killer": {
-    "deathText": "Você foi até o mirante antes do sol. A névoa do rio escondeu a pedra, e a queda foi silenciosa."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você subiu o barranco antes do amanhecer. O rio fazia barulho suficiente para esconder o que acontecia no mirante."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Dívida de jogo",
     "weapon": "Gancho de pesca",
     "location": "Mirante",
-    "explanation": "Ronaldo devia dinheiro a um agiota e tinha a pousada como garantia. Vitor descobriu o acordo e o confrontou no mirante. Ronaldo o atingiu com o gancho e o empurrou para a pedra, depois voltou pela estrada e mentiu sobre a noite."
+    "explanation": "Ronaldo devia dinheiro a um agiota e tinha a pousada como garantia. Vitor descobriu o acordo e o confrontou no mirante, às 3h45. Ronaldo o atingiu com o gancho e o empurrou para a pedra. Depois voltou pela estrada de terra, e o carro trouxe a lama que Marta viu."
   }
 }

@@ -1,9 +1,14 @@
 {
   "id": "easy-007",
-  "schema": 4,
+  "schema": 5,
   "level": "easy",
   "title": "O Hotel Solar",
   "synopsis": "O gerente do hotel foi encontrado no fundo do poço do elevador de serviço, numa madrugada em que as câmeras estavam desligadas.",
+  "victim": {
+    "name": "Aurélio Penna",
+    "age": 58,
+    "role": "Gerente do Hotel Solar"
+  },
   "intro": {
     "text": "Aurélio Penna foi gerente do Hotel Solar desde a reforma de 2016. O prédio tem quarenta e dois quartos e funciona há trinta anos no centro antigo da cidade. Aurélio conhecia cada hóspede pelo nome e tinha o hábito de passar a madrugada revisando as contas na sala da recepção, com o cartão de serviço no bolso da camisa.\n\nNa madrugada de terça-feira, o elevador de serviço foi chamado no térreo às 0h55 e subiu sem parar até o terceiro andar. Quando o porteiro abriu a porta da escada, encontrou o corpo do gerente no fundo do poço, com o cabo de um extintor de incêndio sobre a cabine. O sistema de câmeras do térreo tinha sido desligado duas horas antes, segundo o técnico.\n\nA polícia encontrou no bolso de Aurélio uma nota manuscrita sem assinatura. A recepção ainda não sabe quem estava hospedado naquela semana, e a diretoria pediu discrição à imprensa.",
     "scene": {
@@ -19,7 +24,8 @@
           "y": 3.4,
           "w": 2.4,
           "h": 2,
-          "label": "sangue no piso"
+          "label": "sangue no piso",
+          "id": "i0"
         },
         {
           "type": "marker",
@@ -27,7 +33,8 @@
           "y": 5,
           "w": 1,
           "h": 1,
-          "label": "cabo de extintor"
+          "label": "cabo de extintor",
+          "id": "i1"
         },
         {
           "type": "stairs",
@@ -35,7 +42,8 @@
           "y": 0.6,
           "w": 1.5,
           "h": 5,
-          "label": "escada de serviço"
+          "label": "escada de serviço",
+          "id": "i2"
         },
         {
           "type": "box",
@@ -43,7 +51,8 @@
           "y": 6,
           "w": 2,
           "h": 1.2,
-          "label": "caixas de lençóis"
+          "label": "caixas de lençóis",
+          "id": "i3"
         },
         {
           "type": "key",
@@ -51,7 +60,8 @@
           "y": 1,
           "w": 0.6,
           "h": 0.6,
-          "label": "chave-mestra"
+          "label": "chave-mestra",
+          "id": "i4"
         },
         {
           "type": "phone",
@@ -59,7 +69,8 @@
           "y": 2.6,
           "w": 0.8,
           "h": 0.6,
-          "label": "telefone de emergência"
+          "label": "telefone de emergência",
+          "id": "i5"
         },
         {
           "type": "lamp",
@@ -67,7 +78,8 @@
           "y": 0.5,
           "w": 1,
           "h": 1,
-          "label": "luz de emergência"
+          "label": "luz de emergência",
+          "id": "i6"
         },
         {
           "type": "door",
@@ -75,7 +87,8 @@
           "x": 7.2,
           "w": 1.2,
           "label": "porta do elevador",
-          "locked": true
+          "locked": true,
+          "id": "i7"
         }
       ]
     }
@@ -84,26 +97,38 @@
     {
       "id": "s1",
       "name": "Kleber Montes",
+      "age": 52,
       "role": "Hóspede do quarto 302, representante comercial",
-      "alibi": "Diz que dormiu cedo e não saiu do quarto."
+      "bio": "Hospeda-se no hotel há meses, em nome de uma empresa.",
+      "alibi": "Diz que dormiu cedo e não saiu do quarto.",
+      "truth": "Pagava a estadia com uma fatura falsa. Aurélio descobriu e foi negociar com ele no terceiro andar. Kleber o atingiu com o cabo de extintor dentro do elevador de serviço."
     },
     {
       "id": "s2",
       "name": "Sônia Ribas",
+      "age": 27,
       "role": "Recepcionista da noite",
-      "alibi": "Diz que ficou na recepção a noite toda."
+      "bio": "Cuida da recepção e do painel das câmeras.",
+      "alibi": "Diz que ficou na recepção a noite toda.",
+      "truth": "Estava no telefone com a central quando ouviu a campainha. Achou que fosse o camareiro e não subiu."
     },
     {
       "id": "s3",
       "name": "Edu Pacheco",
+      "age": 33,
       "role": "Camareiro",
-      "alibi": "Diz que subiu ao terceiro andar às 2h para arrumar um quarto e voltou ao depósito."
+      "bio": "Arruma os quartos e tem cartão de serviço do elevador.",
+      "alibi": "Diz que subiu ao terceiro andar às 2h para arrumar um quarto e voltou ao depósito.",
+      "truth": "Subiu ao terceiro andar às 2h para arrumar um quarto. Não estava na escada à meia-noite."
     },
     {
       "id": "s4",
       "name": "Mirela Duarte",
+      "age": 39,
       "role": "Hóspede do quarto 305, jornalista",
-      "alibi": "Diz que chegou tarde e foi direto para o quarto."
+      "bio": "Escreve sobre hotelaria e chegou tarde na noite do crime.",
+      "alibi": "Diz que chegou tarde e foi direto para o quarto.",
+      "truth": "Viu um homem de terno subindo a escada de serviço, mas não tinha ligação com a fraude."
     }
   ],
   "dossier": [
@@ -130,7 +155,10 @@
       "type": "foto",
       "title": "Poço do elevador",
       "body": "Cabo de extintor vermelho caído sobre a cabine, com manchas de sangue.",
-      "caption": "Terceiro andar, 3h10."
+      "caption": "Poço do elevador, 3h.",
+      "photo": {
+        "focus": "i1"
+      }
     },
     {
       "id": "d5",
@@ -148,139 +176,167 @@
       "id": "d7",
       "type": "relatorio",
       "title": "Registro de hóspedes",
-      "body": "Kleber Montes trocou para o quarto 302 na semana passada, com um pedido de fatura em nome de uma empresa de fachada."
+      "body": "Um hóspede trocou para o quarto 302 na semana passada, com pedido de fatura em nome de uma empresa de fachada."
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "O poço do elevador",
+      "when": "Terça, 1h30",
+      "text": "Às 0h55 o elevador de serviço foi chamado no térreo e subiu sem parar até o terceiro andar. Pouco depois, o porteiro encontrou o corpo do gerente no fundo do poço.",
+      "timeline": [
+        {
+          "at": "2026-03-17T00:55",
+          "when": "Terça, 0h55",
+          "what": "O elevador de serviço é chamado no térreo."
+        }
+      ],
       "clues": [
         "d1",
-        "d4"
+        "d2"
       ],
-      "question": {
-        "text": "Qual objeto foi usado para ferir a vítima?",
-        "options": [
-          "Cabo de extintor",
-          "Chave de fenda",
-          "Vaso de porcelana"
-        ],
-        "answer": "Cabo de extintor"
-      },
-      "reveal": "O cabo estava sobre a cabine, e o golpe foi dado de dentro do elevador. Aurélio não caiu da escada."
+      "debate": [
+        "Quem chamou o elevador e por quê?",
+        "O elevador pode ser usado sem o cartão de serviço?"
+      ],
+      "reveal": "O laudo aponta traumatismo craniano e morte entre 1h e 2h30."
     },
     {
       "number": 2,
-      "clues": [
-        "d2",
-        "d3"
+      "phase": "cena",
+      "title": "O poço e a cabine",
+      "when": "Terça, 3h00",
+      "text": "A perícia encontrou o cabo de extintor vermelho sobre a cabine, com manchas de sangue. O sistema de câmeras do térreo tinha sido desligado duas horas antes.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "No fundo do poço, sobre a cabine, de lado."
+        },
+        {
+          "label": "Objetos",
+          "text": "Cabo de extintor vermelho com sangue, cartão de serviço no bolso da camisa da vítima."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Porta da escada de serviço aberta no terceiro andar, luz do corredor apagada."
+        }
       ],
-      "question": {
-        "text": "Em que andar estava o elevador quando parou?",
-        "options": [
-          "Terceiro andar",
-          "Térreo",
-          "Décimo andar"
-        ],
-        "answer": "Terceiro andar"
-      },
-      "reveal": "A porta do terceiro andar foi aberta com um cartão de serviço, e não por alguém da recepção. Quem entrou ali tinha acesso à área do camareiro."
+      "timeline": [
+        {
+          "at": "2026-03-17T03:00",
+          "when": "Terça, 3h00",
+          "what": "A perícia chega ao poço do elevador."
+        }
+      ],
+      "clues": [
+        "d4"
+      ],
+      "debate": [
+        "Quem tinha acesso ao cabo de extintor?",
+        "Por que o cartão de serviço ficou no bolso da vítima?"
+      ],
+      "reveal": "As câmeras do térreo foram desligadas duas horas antes da morte, pelo painel da recepção."
     },
     {
       "number": 3,
-      "clues": [
-        "d5",
-        "d6"
+      "phase": "testemunhas",
+      "title": "Recepção e escada",
+      "when": "Terça, 9h00",
+      "text": "Sônia, a recepcionista, ouviu a campainha do elevador e achou que fosse o camareiro. Mirela, hóspede do 305, viu um homem de terno subindo pela escada de serviço, de costas, com um envelope pardo.",
+      "timeline": [
+        {
+          "at": "2026-03-17T00:40",
+          "when": "Terça, 0h40",
+          "what": "Mirela vê um homem de terno subindo a escada com envelope."
+        }
       ],
-      "question": {
-        "text": "Quem estava no terceiro andar com um envelope à 0h40?",
-        "options": [
-          "Kleber Montes",
-          "Edu Pacheco",
-          "Mirela Duarte"
-        ],
-        "answer": "Kleber Montes"
-      },
-      "reveal": "A nota no bolso de Aurélio fala do quarto 302 e de uma fraude. O envelope que a hóspede viu tinha o mesmo papel."
+      "clues": [
+        "d3",
+        "d5"
+      ],
+      "debate": [
+        "Quem subia a escada de serviço naquela hora?",
+        "Um terno e um envelope são pistas ou coincidência?"
+      ],
+      "reveal": "Nenhuma das duas viu o rosto do homem."
     },
     {
       "number": 4,
-      "clues": [],
-      "question": {
-        "text": "Com que documento a estadia foi paga?",
-        "options": [
-          "Fatura falsa",
-          "Cheque",
-          "Cartão da empresa"
-        ],
-        "answer": "Fatura falsa"
-      },
-      "reveal": "A fatura tinha o nome de uma empresa inexistente, usada para encobrir a conta."
+      "phase": "laboratorio",
+      "title": "A nota no bolso",
+      "when": "Terça, 14h00",
+      "text": "No bolso da vítima, a perícia encontrou a foto recortada de um jornal, com uma nota manuscrita: 'Sei do quarto 302 e da fraude.'",
+      "timeline": [],
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "O que o quarto 302 tinha a ver com o gerente?",
+        "Quem pagaria para silenciar alguém?"
+      ],
+      "reveal": "O quarto 302 estava ocupado por um hóspede que trocou de quarto há pouco tempo."
     },
     {
       "number": 5,
-      "clues": [],
-      "question": {
-        "text": "O que aconteceu com as câmeras da área de serviço?",
-        "options": [
-          "Foram desligadas antes da meia-noite",
-          "Nunca funcionaram",
-          "Estavam sob manutenção"
-        ],
-        "answer": "Foram desligadas antes da meia-noite"
-      },
-      "reveal": "O registro mostra o desligamento antes da meia-noite, o que deixou a área de serviço sem imagens."
-    },
-    {
-      "number": 6,
+      "phase": "rastreamento",
+      "title": "Fatura e troca de quarto",
+      "when": "Terça, 18h00",
+      "text": "O registro de hóspedes mostra que um homem trocou para o quarto 302 na semana passada, com um pedido de fatura em nome de uma empresa de fachada.",
+      "timeline": [],
       "clues": [
         "d7"
       ],
-      "question": {
-        "text": "Qual era o motivo principal?",
-        "options": [
-          "Medo de ser exposto",
-          "Briga de herança",
-          "Dívida de jogo"
-        ],
-        "answer": "Medo de ser exposto"
-      },
-      "reveal": "A fatura falsa estava em nome de uma empresa de fachada, e Aurélio já havia comentado com a diretoria que ia levar o caso à polícia."
+      "debate": [
+        "Quem paga com fatura e não com cartão?",
+        "Uma empresa de fachada pode encobrir o quê?"
+      ],
+      "reveal": "A empresa da fatura não existe nos registros da cidade."
+    },
+    {
+      "number": 6,
+      "phase": "reconstituicao",
+      "title": "A madrugada refeita",
+      "when": "Quarta, 9h00",
+      "text": "A polícia refez a madrugada: a escada, o elevador e o caminho até o terceiro andar. O envelope e o cartão de serviço aparecem em pontos diferentes do percurso.",
+      "timeline": [],
+      "clues": [],
+      "debate": [
+        "Quem sabia usar o elevador sem ser visto?",
+        "O que um hóspede faria se fosse descoberto?"
+      ],
+      "reveal": "O caso se fecha no encontro do terceiro andar, com a fatura falsa e a nota no bolso."
     }
   ],
   "options": {
     "motives": [
       "Medo de ser exposto",
-      "Briga de herança",
-      "Dívida de jogo",
-      "Ciúme antigo"
+      "Dívida de aluguel",
+      "Briga por herança",
+      "Ciúme de hóspede"
     ],
     "weapons": [
       "Cabo de extintor",
-      "Chave de fenda",
-      "Vaso de porcelana"
+      "Chave de quarto",
+      "Barra de ferro",
+      "Abajur de bronze"
     ],
     "locations": [
       "Elevador de serviço",
-      "Escada de serviço",
-      "Recepção"
+      "Recepção",
+      "Escada de incêndio",
+      "Quarto 302"
     ]
   },
   "killer": {
-    "deathText": "Você subiu no elevador de serviço para pedir uma explicação. A porta se fechou, e o cartão do hotel ficou no chão."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você entrou no elevador de serviço às dez para a uma. A cabine subiu sem barulho, como se já soubesse o caminho."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Medo de ser exposto",
     "weapon": "Cabo de extintor",
     "location": "Elevador de serviço",
-    "explanation": "Kleber usava uma fatura falsa para pagar a estadia. Aurélio descobriu e o procurou no terceiro andar para negociar. Kleber o atingiu com o cabo de extintor dentro do elevador de serviço e o deixou cair no poço."
+    "explanation": "Kleber pagava a estadia com uma fatura falsa, em nome de uma empresa de fachada. Aurélio descobriu e o procurou no terceiro andar para negociar. Dentro do elevador de serviço, Kleber o atingiu com o cabo de extintor e deixou o corpo cair no poço. As câmeras foram desligadas pelo painel, antes da hora da morte."
   }
 }

@@ -1,9 +1,14 @@
 {
   "id": "easy-010",
-  "schema": 4,
+  "schema": 5,
   "level": "easy",
   "title": "Villa Girassol",
   "synopsis": "A instrutora de pilates foi encontrada caída na borda da piscina do condomínio, com um haltere ao lado. A aula já tinha acabado.",
+  "victim": {
+    "name": "Bruna Lacerda",
+    "age": 34,
+    "role": "Instrutora de pilates do condomínio"
+  },
   "intro": {
     "text": "Bruna Lacerda dá aulas de pilates no Condomínio Villa Girassol há três anos. Antes disso, trabalhou em uma academia do centro e começou a dar aulas particulares para moradores do prédio. Era querida pela maioria, e as turmas de manhã tinham fila de espera.\n\nNa terça-feira, a última aula terminou às 21h. Bruna ficou para arrumar o salão de pilates, que dá vista para a piscina, e pediu que o porteiro não trancasse a área de lazer. Às 22h15, o porteiro ouviu uma batida seca perto da piscina, que estava vazia para a limpeza, e encontrou Bruna caída na borda, com a cabeça ferida.\n\nO condomínio tem um grupo de mensagens com todos os moradores, e a síndica diz que houve algumas brigas nele nas últimas semanas, mas nada que tenha chegado à portaria. O marido de Bruna, Renato, trabalha em plantão de hospital e só voltou para casa depois da meia-noite.",
     "scene": {
@@ -20,7 +25,8 @@
           "w": 5,
           "h": 3,
           "label": "água da piscina",
-          "color": "#4fa3c7"
+          "color": "#4fa3c7",
+          "id": "i0"
         },
         {
           "type": "rug",
@@ -28,7 +34,8 @@
           "y": 2,
           "w": 2.5,
           "h": 3,
-          "label": "tapete de pilates"
+          "label": "tapete de pilates",
+          "id": "i1"
         },
         {
           "type": "plant",
@@ -36,7 +43,8 @@
           "y": 5.8,
           "w": 1.5,
           "h": 1.5,
-          "label": "vasos de girassol"
+          "label": "vasos de girassol",
+          "id": "i2"
         },
         {
           "type": "body",
@@ -45,7 +53,8 @@
           "w": 1.2,
           "h": 2.4,
           "label": "instrutora",
-          "rot": 90
+          "rot": 90,
+          "id": "i3"
         },
         {
           "type": "marker",
@@ -53,7 +62,8 @@
           "y": 5.4,
           "w": 1,
           "h": 1,
-          "label": "haltere"
+          "label": "haltere",
+          "id": "i4"
         },
         {
           "type": "footprints",
@@ -67,7 +77,8 @@
               5.5
             ]
           ],
-          "label": "pegadas molhadas"
+          "label": "pegadas molhadas",
+          "id": "i5"
         },
         {
           "type": "chair",
@@ -75,7 +86,8 @@
           "y": 4,
           "w": 1,
           "h": 1,
-          "label": "espreguiçadeira"
+          "label": "espreguiçadeira",
+          "id": "i6"
         },
         {
           "type": "lamp",
@@ -83,14 +95,16 @@
           "y": 0.5,
           "w": 1,
           "h": 1,
-          "label": "luminária"
+          "label": "luminária",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "left",
           "y": 6,
           "w": 1.4,
-          "label": "portão do condomínio"
+          "label": "portão do condomínio",
+          "id": "i8"
         }
       ]
     }
@@ -99,26 +113,38 @@
     {
       "id": "s1",
       "name": "Iara Vilela",
+      "age": 38,
       "role": "Moradora do oitavo andar",
-      "alibi": "Diz que estava em casa, cuidando da filha com febre."
+      "bio": "Mora no prédio com a filha e frequenta as aulas de manhã.",
+      "alibi": "Diz que estava em casa, cuidando da filha com febre.",
+      "truth": "Mandava mensagens a Renato e culpava Bruna pela separação. Desceu pelo elevador de serviço com o haltere da obra e atingiu Bruna na borda da piscina."
     },
     {
       "id": "s2",
       "name": "Renato Lacerda",
+      "age": 40,
       "role": "Marido da vítima",
-      "alibi": "Diz que estava no plantão do hospital até as 23h."
+      "bio": "Trabalha como enfermeiro em plantões de hospital.",
+      "alibi": "Diz que estava no plantão do hospital até as 23h.",
+      "truth": "Estava no plantão até as 23h. Recebia as mensagens de Iara, mas não tinha como estar na piscina."
     },
     {
       "id": "s3",
       "name": "Tomé Vasconcelos",
+      "age": 29,
       "role": "Colega de academia de Bruna",
-      "alibi": "Diz que deu a última aula às 21h e foi para casa de bicicleta."
+      "bio": "Dá aulas de musculação na academia onde Bruna trabalhava.",
+      "alibi": "Diz que deu a última aula às 21h e foi para casa de bicicleta.",
+      "truth": "Deu a última aula às 21h e foi para casa de bicicleta. Viu Bruna falando ao telefone no salão."
     },
     {
       "id": "s4",
       "name": "Elza Nunes",
+      "age": 61,
       "role": "Síndica",
-      "alibi": "Diz que estava na reunião de condomínio até as 22h."
+      "bio": "Administra o condomínio e modera o grupo de mensagens.",
+      "alibi": "Diz que estava na reunião de condomínio até as 22h.",
+      "truth": "Estava na reunião de condomínio até as 22h. Notou a moradora no elevador de serviço, sem saber do que se tratava."
     }
   ],
   "dossier": [
@@ -138,14 +164,17 @@
       "id": "d3",
       "type": "relatorio",
       "title": "Grupo de mensagens do prédio",
-      "body": "Mensagem da Iara às 19h: 'Vou falar com a Bruna pessoalmente hoje, e ela vai me ouvir.'"
+      "body": "Mensagem enviada às 19h: 'Vou falar com a Bruna pessoalmente hoje, e ela vai me ouvir.'"
     },
     {
       "id": "d4",
       "type": "foto",
       "title": "Borda da piscina",
       "body": "Haltere de cinco quilos, com pó de cimento de uma obra e um fio de cabelo claro preso no metal.",
-      "caption": "Piscina, 22h30."
+      "caption": "Borda da piscina, 23h.",
+      "photo": {
+        "focus": "i4"
+      }
     },
     {
       "id": "d5",
@@ -163,146 +192,180 @@
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d4"
+      "phase": "descoberta",
+      "title": "A batida perto da piscina",
+      "when": "Terça, 22h15",
+      "text": "Às 22h15 o porteiro ouviu uma batida seca perto da piscina, que estava vazia para a limpeza. Ele encontrou Bruna caída na borda, com a cabeça ferida.",
+      "timeline": [
+        {
+          "at": "2026-03-17T21:00",
+          "when": "Terça, 21h00",
+          "what": "A última aula termina e Bruna fica no salão."
+        },
+        {
+          "at": "2026-03-17T22:15",
+          "when": "Terça, 22h15",
+          "what": "O porteiro ouve a batida perto da piscina."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado?",
-        "options": [
-          "Haltere de cinco quilos",
-          "Pá de jardim",
-          "Bola de vôlei"
-        ],
-        "answer": "Haltere de cinco quilos"
-      },
-      "reveal": "O haltere tem pó de cimento de uma obra do prédio. Quem o usou pegou o objeto no caminho, e não o trouxe de casa."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Quem sabia que Bruna ficaria no salão depois da aula?",
+        "Por que a piscina estaria vazia?"
+      ],
+      "reveal": "O laudo aponta trauma craniano por golpe com objeto pesado, e morte por volta das 21h30."
     },
     {
       "number": 2,
-      "clues": [
-        "d2",
-        "d3"
+      "phase": "cena",
+      "title": "A borda e o haltere",
+      "when": "Terça, 23h00",
+      "text": "Ao lado do corpo, a perícia achou um haltere de cinco quilos com pó de cimento de uma obra e um fio de cabelo claro preso no metal. A área de lazer não tinha câmera na borda.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caída de lado, perto da borda, com a cabeça virada para a água."
+        },
+        {
+          "label": "Objetos",
+          "text": "Haltere de cinco quilos com pó de cimento, fio de cabelo claro preso no metal."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Piscina vazia para limpeza, salão de pilates com a luz acesa."
+        }
       ],
-      "question": {
-        "text": "Quem tinha uma discussão marcada com Bruna naquela noite?",
-        "options": [
-          "Iara Vilela",
-          "Renato Lacerda",
-          "Tomé Vasconcelos"
-        ],
-        "answer": "Iara Vilela"
-      },
-      "reveal": "Bruna tinha reclamado de mensagens insistentes no celular do marido, e o grupo do prédio mostra a mesma ameaça no fim da tarde."
+      "timeline": [],
+      "clues": [
+        "d4"
+      ],
+      "debate": [
+        "Quem leva um haltere de obra para a área de lazer?",
+        "Pó de cimento diz de onde o objeto veio?"
+      ],
+      "reveal": "O haltere é do material da obra da área da piscina, guardado perto do elevador de serviço."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "O elevador de serviço",
+      "when": "Quarta, 9h00",
+      "text": "A síndica, Elza, viu uma moradora do oitavo andar descendo pelo elevador de serviço, por volta das 21h20, com a mão no bolso. A moradora dizia que não usava aquele elevador.",
+      "timeline": [
+        {
+          "at": "2026-03-17T21:20",
+          "when": "Terça, 21h20",
+          "what": "Uma moradora do oitavo desce pelo elevador de serviço."
+        }
+      ],
       "clues": [
         "d5"
       ],
-      "question": {
-        "text": "Qual elevador a suspeita usou?",
-        "options": [
-          "Elevador de serviço",
-          "Elevador social",
-          "Escada de incêndio"
-        ],
-        "answer": "Elevador de serviço"
-      },
-      "reveal": "Quem desceu pelo elevador de serviço tinha acesso à área de lazer pela garagem. Esse caminho é restrito aos moradores do oitavo andar."
+      "debate": [
+        "Por que alguém esconderia a mão no bolso?",
+        "Quem costuma usar o elevador de serviço?"
+      ],
+      "reveal": "A moradora é conhecida por não usar o elevador de serviço, o que chamou a atenção da síndica."
     },
     {
       "number": 4,
-      "clues": [],
-      "question": {
-        "text": "Quem tinha a chave do elevador de serviço?",
-        "options": [
-          "A zeladoria",
-          "Os moradores do terceiro andar",
-          "Ninguém"
-        ],
-        "answer": "A zeladoria"
-      },
-      "reveal": "Só a zeladoria tinha a chave, mas a porta costumava ficar encostada durante a obra."
-    },
-    {
-      "number": 5,
-      "clues": [],
-      "question": {
-        "text": "Com que frequência Iara mandava mensagens a Renato?",
-        "options": [
-          "Todos os dias",
-          "Uma vez por mês",
-          "Nunca"
-        ],
-        "answer": "Todos os dias"
-      },
-      "reveal": "As mensagens chegavam à noite, e Renato guardou algumas delas como prova."
-    },
-    {
-      "number": 6,
-      "clues": [],
-      "question": {
-        "text": "Que obra estava em andamento no prédio?",
-        "options": [
-          "Reforma da piscina",
-          "Pintura da fachada",
-          "Troca de elevadores"
-        ],
-        "answer": "Reforma da piscina"
-      },
-      "reveal": "O pó de cimento veio da reforma da área da piscina, e a obra deixava material espalhado."
-    },
-    {
-      "number": 7,
+      "phase": "testemunhas",
+      "title": "A aula e o telefone",
+      "when": "Quarta, 11h00",
+      "text": "Tomé, colega de academia, deu a última aula às 21h. Ele viu Bruna no salão, que dá para a piscina, falando ao telefone com alguém do oitavo andar.",
+      "timeline": [],
       "clues": [
         "d6"
       ],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Ciúme do marido",
-          "Dívida de aluguel",
-          "Vingança de aula"
-        ],
-        "answer": "Ciúme do marido"
-      },
-      "reveal": "Renato apagou as mensagens do celular, mas a síndica confirma que a conversa entre eles era intensa e vinha de meses antes."
+      "debate": [
+        "Quem Bruna ligava naquela noite?",
+        "Uma conversa ao telefone pode mudar o rumo de uma briga?"
+      ],
+      "reveal": "Bruna tinha discutido com uma moradora por mensagens, dias antes."
+    },
+    {
+      "number": 5,
+      "phase": "interrogatorio",
+      "title": "O marido e as mensagens",
+      "when": "Quarta, 15h00",
+      "text": "Renato, o marido, disse que Bruna reclamava da moradora do oitavo andar, e que a moradora mandava mensagens insistentes para o celular dele, pedindo que escolhesse entre as duas.",
+      "timeline": [],
+      "clues": [
+        "d2"
+      ],
+      "debate": [
+        "Quem alimentou a briga por mensagens?",
+        "Ciúme é motivo suficiente para um golpe?"
+      ],
+      "reveal": "Renato mostrou as mensagens, e o tom delas é de ameaça."
+    },
+    {
+      "number": 6,
+      "phase": "rastreamento",
+      "title": "O grupo do prédio",
+      "when": "Quinta, 9h00",
+      "text": "No grupo de mensagens do prédio, às 19h, uma moradora escreveu que ia falar com Bruna pessoalmente naquela noite e que ela iria ouvi-la.",
+      "timeline": [
+        {
+          "at": "2026-03-17T19:00",
+          "when": "Terça, 19h00",
+          "what": "Mensagem no grupo do prédio anuncia a conversa."
+        }
+      ],
+      "clues": [
+        "d3"
+      ],
+      "debate": [
+        "Por que a mensagem foi pública?",
+        "Quem tinha como ver o grupo sem ser moradora?"
+      ],
+      "reveal": "A mensagem foi enviada pelo celular de uma moradora do oitavo andar."
+    },
+    {
+      "number": 7,
+      "phase": "reconstituicao",
+      "title": "A noite refeita",
+      "when": "Quinta, 14h00",
+      "text": "A polícia refez o caminho do oitavo andar até a piscina pelo elevador de serviço, o tempo da descida e a volta até o apartamento.",
+      "timeline": [],
+      "clues": [],
+      "debate": [
+        "Quem tinha a chave do elevador de serviço?",
+        "O que se diz numa conversa que acaba em briga?"
+      ],
+      "reveal": "O caso se fecha no elevador de serviço e no haltere da obra."
     }
   ],
   "options": {
     "motives": [
       "Ciúme do marido",
+      "Briga de vizinhança",
       "Dívida de aluguel",
-      "Vingança de aula",
-      "Briga de condomínio"
+      "Furto de bicicleta"
     ],
     "weapons": [
       "Haltere de cinco quilos",
-      "Pá de jardim",
-      "Bola de vôlei"
+      "Vaso de cerâmica",
+      "Corda de aço",
+      "Barra de ferro"
     ],
     "locations": [
       "Piscina do prédio",
-      "Garagem",
-      "Elevador social"
+      "Salão de pilates",
+      "Elevador de serviço",
+      "Garagem"
     ]
   },
   "killer": {
-    "deathText": "Você foi até a borda da piscina para conversar. O eco da batida ficou no salão vazio."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você desceu de elevador até a piscina vazia. A água parada refletia a luz do salão, e ninguém olhou para baixo."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Ciúme do marido",
     "weapon": "Haltere de cinco quilos",
     "location": "Piscina do prédio",
-    "explanation": "Iara mandava mensagens a Renato e culpava Bruna pela separação. Desceu pelo elevador de serviço com o haltere da obra e encontrou Bruna na borda da piscina. Ela negou a acusação e recebeu o golpe."
+    "explanation": "Iara mandava mensagens a Renato e culpava Bruna pela separação. Desceu pelo elevador de serviço, às 21h20, com o haltere da obra. Encontrou Bruna na borda da piscina, e a discussão terminou com o golpe. A mensagem pública das 19h mostra que ela já tinha anunciado a conversa."
   }
 }

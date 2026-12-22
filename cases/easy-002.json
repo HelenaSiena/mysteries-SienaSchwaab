@@ -1,9 +1,14 @@
 {
   "id": "easy-002",
-  "schema": 4,
+  "schema": 5,
   "level": "easy",
   "title": "O Último Ônibus",
   "synopsis": "Cláudio, fiscal de linhas, foi encontrado no pátio de lavagem da garagem, quando deveria ter ido para casa.",
+  "victim": {
+    "name": "Cláudio Vidal",
+    "age": 52,
+    "role": "Fiscal de linhas da Viação Serra Azul"
+  },
   "intro": {
     "text": "Cláudio Vidal tem 52 anos e fiscaliza as linhas da Viação Serra Azul há catorze anos. Começou como motorista, passou por dois anos na manutenção e foi promovido a fiscal porque era o único que anotava cada ônibus que saía atrasado. Ele mandava o relatório de atrasos direto para a diretoria, e alguns colegas diziam que ele gostava de ser temido.\n\nNa sexta-feira, a última saída do ônibus 7 estava marcada para as 22h10. O vigia da garagem fez a ronda às 23h e encontrou Cláudio caído no pátio de lavagem, perto da bomba d'água, com o ônibus 7 ainda estacionado ao lado. Na mesa da sala de fiscalização, o relatório de atrasos do mês estava aberto, com uma caneta marcando uma folha.\n\nA escala de sexta-feira tinha sido alterada à noite. A equipe ainda não sabe quem mexeu nela, e a diretoria só quer saber se o relatório de Cláudio ia mudar alguma coisa na garagem.",
     "scene": {
@@ -20,7 +25,8 @@
           "w": 3,
           "h": 2,
           "label": "água da lavagem",
-          "color": "#7fa7c9"
+          "color": "#7fa7c9",
+          "id": "i0"
         },
         {
           "type": "car",
@@ -28,7 +34,8 @@
           "y": 0.8,
           "w": 4,
           "h": 2,
-          "label": "ônibus na lavagem"
+          "label": "ônibus na lavagem",
+          "id": "i1"
         },
         {
           "type": "marker",
@@ -36,7 +43,8 @@
           "y": 5.2,
           "w": 1,
           "h": 1,
-          "label": "chave de roda"
+          "label": "chave de roda",
+          "id": "i2"
         },
         {
           "type": "box",
@@ -44,7 +52,8 @@
           "y": 0.5,
           "w": 2,
           "h": 1.5,
-          "label": "caixas de peças"
+          "label": "caixas de peças",
+          "id": "i3"
         },
         {
           "type": "counter",
@@ -52,7 +61,8 @@
           "y": 5.5,
           "w": 1.5,
           "h": 1,
-          "label": "bomba d'água"
+          "label": "bomba d'água",
+          "id": "i4"
         },
         {
           "type": "footprints",
@@ -66,14 +76,16 @@
               5.6
             ]
           ],
-          "label": "pegadas molhadas"
+          "label": "pegadas molhadas",
+          "id": "i5"
         },
         {
           "type": "door",
           "side": "left",
           "y": 3,
           "w": 1.6,
-          "label": "portão da garagem"
+          "label": "portão da garagem",
+          "id": "i6"
         }
       ]
     }
@@ -82,26 +94,38 @@
     {
       "id": "s1",
       "name": "Sílvia Rocha",
+      "age": 41,
       "role": "Despachante, 9 anos na garagem",
-      "alibi": "Diz que saiu da garagem às 21h, depois do último despacho."
+      "bio": "Controla as saídas dos ônibus e a escala da semana.",
+      "alibi": "Diz que saiu da garagem às 21h, depois do último despacho.",
+      "truth": "Usou o próprio login para alterar a escala e tirar Nelson do ônibus 7. Cláudio ia levar à diretoria um relatório que pedia a demissão dela. Ela o encontrou na lavagem e o atingiu com a chave de roda."
     },
     {
       "id": "s2",
       "name": "Nelson Pires",
+      "age": 33,
       "role": "Motorista do ônibus 7",
-      "alibi": "Diz que levou o ônibus para a lavagem às 21h40 e foi embora de carona."
+      "bio": "Dirige a linha 7 há cinco anos, sem multas.",
+      "alibi": "Diz que levou o ônibus para a lavagem às 21h40 e foi embora de carona.",
+      "truth": "Levou o ônibus para a lavagem, como disse. Só descobriu a troca de escala no dia seguinte."
     },
     {
       "id": "s3",
       "name": "Tânia Gomes",
+      "age": 46,
       "role": "Cobradora",
-      "alibi": "Diz que pegou o ônibus para casa às 20h."
+      "bio": "Trabalha na linha 7 há uma década e conhece o fiscal.",
+      "alibi": "Diz que pegou o ônibus para casa às 20h.",
+      "truth": "Pegou o ônibus das 20h e não voltou à garagem. Ouviu comentários sobre o relatório, mas estava em casa."
     },
     {
       "id": "s4",
       "name": "Rogério Lima",
+      "age": 55,
       "role": "Mecânico",
-      "alibi": "Diz que estava trocando a bateria do ônibus 3 até meia-noite."
+      "bio": "Cuida da manutenção da frota há vinte anos.",
+      "alibi": "Diz que estava trocando a bateria do ônibus 3 até meia-noite.",
+      "truth": "Passou a noite no ônibus 3. Ouviu a discussão, mas não viu quem era."
     }
   ],
   "dossier": [
@@ -115,7 +139,7 @@
       "id": "d2",
       "type": "relatorio",
       "title": "Cartão de ponto",
-      "body": "O cartão de ponto de Sílvia registra saída às 21h05. Não há registro de catraca no portão de serviço."
+      "body": "O cartão de ponto de Sílvia registra saída às 21h05. Não há registro de catraca no portão de serviço naquela noite."
     },
     {
       "id": "d3",
@@ -127,20 +151,23 @@
       "id": "d4",
       "type": "depoimento",
       "title": "Depoimento de Tânia Gomes",
-      "body": "Peguei o ônibus das 20h. Ouvi do ponto que o Cláudio tinha ido levar o relatório para a diretoria. Ele falava que ia pedir a demissão de uma despachante."
+      "body": "Peguei o ônibus das 20h. Ouvi do ponto que o Cláudio ia levar um relatório à diretoria, e que ele pediria a demissão de uma despachante."
     },
     {
       "id": "d5",
       "type": "foto",
       "title": "Pátio de lavagem",
       "body": "Chave de roda caída perto da bomba d'água, com respingos de lavagem.",
-      "caption": "23h05, ônibus 7 ao fundo."
+      "caption": "Pátio de lavagem, 23h30.",
+      "photo": {
+        "focus": "i2"
+      }
     },
     {
       "id": "d6",
       "type": "relatorio",
       "title": "Registro da escala",
-      "body": "A escala de sexta foi alterada às 20h30 no sistema. A alteração foi feita com o login da despachante Sílvia Rocha."
+      "body": "A escala de sexta foi alterada às 20h30 no sistema, com o login de uma despachante da garagem."
     },
     {
       "id": "d7",
@@ -152,106 +179,148 @@
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d5"
+      "phase": "descoberta",
+      "title": "O corpo perto da bomba",
+      "when": "Sexta, 23h00",
+      "text": "O vigia fez a ronda das 23h e encontrou Cláudio caído no pátio de lavagem, ao lado do ônibus 7. Na sala de fiscalização, o relatório de atrasos do mês estava aberto, com uma caneta marcando uma folha.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:10",
+          "when": "Sexta, 21h10",
+          "what": "A última saída prevista do ônibus 7 é cancelada."
+        },
+        {
+          "at": "2026-03-13T23:00",
+          "when": "Sexta, 23h00",
+          "what": "O vigia encontra Cláudio no pátio de lavagem."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado no crime?",
-        "options": [
-          "Chave de roda",
-          "Macaco hidráulico",
-          "Lanterna de metal"
-        ],
-        "answer": "Chave de roda"
-      },
-      "reveal": "A chave de roda pertence ao kit da sala de fiscalização, e não ao ônibus 7. Alguém a levou até a lavagem de propósito."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Por que o ônibus 7 ainda estava na lavagem?",
+        "Quem tinha motivo para ir à sala de fiscalização naquela noite?"
+      ],
+      "reveal": "O laudo aponta morte entre 21h e 22h30, bem antes da ronda do vigia."
     },
     {
       "number": 2,
+      "phase": "cena",
+      "title": "A perícia no pátio",
+      "when": "Sexta, 23h30",
+      "text": "A perícia isolou o pátio. A chave de roda estava no chão, perto da bomba, com respingos de água de lavagem. No computador da sala de fiscalização, a escala da semana aparecia aberta.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de lado, com a cabeça virada para a bomba d'água."
+        },
+        {
+          "label": "Objetos",
+          "text": "Chave de roda perto da bomba, sem digitais legíveis."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Pátio molhado, portão de serviço encostado, luz da sala de fiscalização acesa."
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-03-13T23:30",
+          "when": "Sexta, 23h30",
+          "what": "A perícia isola o pátio e a sala de fiscalização."
+        }
+      ],
+      "clues": [
+        "d5",
+        "d6"
+      ],
+      "debate": [
+        "A chave de roda é de quem trabalha na garagem?",
+        "Quem sabia mexer na escala sem ser visto?"
+      ],
+      "reveal": "A escala de sexta foi alterada às 20h30, com um login de despachante."
+    },
+    {
+      "number": 3,
+      "phase": "interrogatorio",
+      "title": "Cartão de ponto e a discussão",
+      "when": "Sábado, 9h00",
+      "text": "Sílvia diz que saiu às 21h, e o cartão de ponto confirma. Nelson, o motorista, afirma que deixou o ônibus na lavagem às 21h40 e que Sílvia ainda estava na sala de fiscalização, discutindo com o fiscal.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:05",
+          "when": "Sexta, 21h05",
+          "what": "O cartão de ponto de Sílvia registra a saída."
+        },
+        {
+          "at": "2026-03-13T21:40",
+          "when": "Sexta, 21h40",
+          "what": "Nelson leva o ônibus 7 para a lavagem."
+        }
+      ],
       "clues": [
         "d2",
         "d3"
       ],
-      "question": {
-        "text": "Até que horas a despachante esteve na sala de fiscalização?",
-        "options": [
-          "21h05",
-          "21h40",
-          "22h30"
-        ],
-        "answer": "21h40"
-      },
-      "reveal": "O cartão de ponto marca saída às 21h05, mas nenhum registro confirma. Ela ainda estava na sala quando Nelson saiu para a lavagem."
-    },
-    {
-      "number": 3,
-      "clues": [
-        "d6",
-        "d7"
+      "debate": [
+        "Um cartão de ponto prova que alguém saiu do prédio?",
+        "Por que um motorista levaria o ônibus à lavagem tão tarde?"
       ],
-      "question": {
-        "text": "Quem alterou a escala do ônibus 7 naquela noite?",
-        "options": [
-          "Sílvia Rocha",
-          "Nelson Pires",
-          "Rogério Lima"
-        ],
-        "answer": "Sílvia Rocha"
-      },
-      "reveal": "A alteração apagou o nome de Nelson do ônibus 7 e colocou o de Rogério. Rogério só ouviu a discussão e não entrou na sala."
+      "reveal": "Nenhuma catraca do portão de serviço registrou passagem naquela noite."
     },
     {
       "number": 4,
-      "clues": [
-        "d4"
+      "phase": "reviravolta",
+      "title": "O que o relatório pedia",
+      "when": "Sábado, 15h00",
+      "text": "Tânia confirma que Cláudio levava um relatório à diretoria, e que ele pedia a demissão de uma despachante. Rogério, o mecânico, passou a noite no ônibus 3 e ouviu uma discussão alta vinda da sala de fiscalização.",
+      "timeline": [
+        {
+          "at": "2026-03-13T20:00",
+          "when": "Sexta, 20h00",
+          "what": "Tânia pega o ônibus das 20h, sabendo do relatório."
+        }
       ],
-      "question": {
-        "text": "Qual era o motivo principal?",
-        "options": [
-          "Demissão injusta",
-          "Dívida de empréstimo",
-          "Vingança pessoal",
-          "Briga por horário"
-        ],
-        "answer": "Demissão injusta"
-      },
-      "reveal": "Os documentos mostram que o relatório de Cláudio pedia a demissão de uma funcionária, com a decisão marcada para segunda-feira."
+      "clues": [
+        "d4",
+        "d7"
+      ],
+      "debate": [
+        "Quem seria demitido se o relatório fosse aceito?",
+        "Uma discussão alta é briga ou só pressa?"
+      ],
+      "reveal": "O relatório de atrasos pedia a demissão de uma despachante, e o nome dela está na escala alterada."
     }
   ],
   "options": {
     "motives": [
       "Demissão injusta",
-      "Dívida de empréstimo",
-      "Vingança pessoal",
-      "Briga por horário"
+      "Dívida de jogo",
+      "Briga por herança",
+      "Furto de peças"
     ],
     "weapons": [
       "Chave de roda",
-      "Macaco hidráulico",
-      "Lanterna de metal"
+      "Barra de ferro",
+      "Cabo de aço",
+      "Pedra de calçada"
     ],
     "locations": [
       "Pátio de lavagem",
       "Sala de fiscalização",
+      "Portão de serviço",
       "Ponto final"
     ]
   },
   "killer": {
-    "deathText": "Você saiu da garagem depois de todos. Ninguém ouviu o motor da sua lanterna parar."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você desceu ao pátio de lavagem depois que o último ônibus saiu. O barulho da bomba d'água cobriu os seus passos."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Demissão injusta",
     "weapon": "Chave de roda",
     "location": "Pátio de lavagem",
-    "explanation": "Sílvia usou o login para alterar a escala e tirou Nelson do ônibus 7. Cláudio ia levar à diretoria um relatório que pedia a demissão dela. Ela o encontrou na lavagem e o atingiu com a chave de roda."
+    "explanation": "Sílvia usou o próprio login para alterar a escala e tirar Nelson do ônibus 7. Cláudio levaria à diretoria um relatório que pedia a demissão dela. Ela o encontrou no pátio de lavagem e o atingiu com a chave de roda. O cartão de ponto e a catraca não registraram a saída que ela declarou."
   }
 }
