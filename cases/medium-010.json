@@ -1,11 +1,16 @@
 {
   "id": "medium-010",
-  "schema": 4,
+  "schema": 5,
   "level": "medium",
   "title": "Cartório do Morro",
-  "synopsis": "O tabelião do cartório da cidade alta foi encontrado na sala de registros, com um livro aberto e uma página faltando.",
+  "synopsis": "O tabelião foi encontrado morto na sala de registros, com um carimbo ao lado e uma página arrancada do livro de nascimentos.",
+  "victim": {
+    "name": "Otacílio Brás",
+    "age": 63,
+    "role": "Tabelião do Cartório do Morro"
+  },
   "intro": {
-    "text": "Otacílio Brás é tabelião do Cartório do Morro havia trinta e um anos. Assumiu o ofício depois do pai, num prédio de pedra, com um arquivo de livros de registro que começam em 1896. Era conhecido como um homem rigoroso com prazos e com a grafia de cada nome, e costumava dizer que um cartório sem cuidado é uma cidade sem memória.\n\nNa terça-feira, um advogado de inventário pediu uma certidão de nascimento para a partilha de uma herança. O escrevente Ivo, que atende a maior parte das certidões, recebeu o pedido e disse que o livro estava em manutenção. Otacílio, que estava numa audiência naquela tarde, foi avisado pelo telefone e pediu que a certidão fosse conferida no dia seguinte.\n\nNa manhã seguinte, a recepcionista Dulce chegou às 8h e encontrou o tabelião caído na sala de registros, com um carimbo de metal ao lado e a página 214 do livro de nascimentos rasgada. A polícia lacrou a sala e pediu o livro de visitas do cartório.",
+    "text": "Otacílio Brás é tabelião do Cartório do Morro havia trinta e um anos. Assumiu o ofício depois do pai, num prédio de pedra, com um arquivo de livros de registro que começam em 1896. Era conhecido como um homem rigoroso com prazos e com a grafia de cada nome, e costumava dizer que um cartório sem cuidado é uma cidade sem memória.\n\nNa terça-feira, um advogado de inventário pediu uma certidão de nascimento para a partilha de uma herança. O escrevente, que atende a maior parte das certidões, recebeu o pedido e disse que o livro estava em manutenção. Otacílio, que estava numa audiência naquela tarde, foi avisado pelo telefone e pediu que a certidão fosse conferida no dia seguinte.\n\nNa manhã seguinte, a recepcionista Dulce chegou às 8h e encontrou o tabelião caído na sala de registros, com um carimbo de metal ao lado e a página 214 do livro de nascimentos rasgada. A polícia lacrou a sala e pediu o livro de visitas do cartório.",
     "scene": {
       "w": 10,
       "h": 7,
@@ -19,7 +24,8 @@
           "y": 0.3,
           "w": 1.8,
           "h": 6,
-          "label": "estantes de livros"
+          "label": "estantes de livros",
+          "id": "i0"
         },
         {
           "type": "desk",
@@ -27,7 +33,8 @@
           "y": 1.2,
           "w": 4,
           "h": 2,
-          "label": "mesa de registro"
+          "label": "mesa de registro",
+          "id": "i1"
         },
         {
           "type": "paper",
@@ -35,7 +42,8 @@
           "y": 1.6,
           "w": 1.4,
           "h": 1.2,
-          "label": "papel rasgado"
+          "label": "papel rasgado",
+          "id": "i2"
         },
         {
           "type": "marker",
@@ -43,7 +51,8 @@
           "y": 2.6,
           "w": 1,
           "h": 1,
-          "label": "carimbo de metal"
+          "label": "carimbo de metal",
+          "id": "i3"
         },
         {
           "type": "body",
@@ -51,7 +60,8 @@
           "y": 4.3,
           "w": 2.4,
           "h": 1.2,
-          "label": "tabelião caído"
+          "label": "tabelião caído",
+          "id": "i4"
         },
         {
           "type": "chair",
@@ -59,7 +69,8 @@
           "y": 4.5,
           "w": 1,
           "h": 1,
-          "label": "cadeira"
+          "label": "cadeira",
+          "id": "i5"
         },
         {
           "type": "lamp",
@@ -67,21 +78,24 @@
           "y": 0.3,
           "w": 1,
           "h": 1,
-          "label": "luminária"
+          "label": "luminária",
+          "id": "i6"
         },
         {
           "type": "window",
           "side": "top",
           "x": 7,
           "w": 1.6,
-          "label": "janela"
+          "label": "janela",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "bottom",
           "x": 2,
           "w": 1.6,
-          "label": "porta do cartório"
+          "label": "porta do cartório",
+          "id": "i8"
         }
       ]
     }
@@ -90,32 +104,47 @@
     {
       "id": "s1",
       "name": "Ivo Brasil",
+      "age": 29,
       "role": "Escrevente, atende a maior parte das certidões",
-      "alibi": "Diz que saiu do cartório às 18h, depois de fechar o arquivo, e foi para casa de ônibus."
+      "bio": "Trabalha no cartório há seis anos e cuida do arquivo de livros antigos.",
+      "alibi": "Diz que saiu do cartório às 18h, depois de fechar o arquivo, e foi para casa de ônibus.",
+      "truth": "Falsificou a certidão de nascimento usando o carimbo da sala e o formato de um livro antigo. O tabelião descobriu a fraude e o confrontou na sala de registros."
     },
     {
       "id": "s2",
       "name": "Dulce Maia",
+      "age": 36,
       "role": "Recepcionista",
-      "alibi": "Diz que saiu às 17h, depois de entregar a chave do armário de carimbos."
+      "bio": "Recebe o público e guarda a chave do armário de carimbos.",
+      "alibi": "Diz que saiu às 17h, depois de entregar a chave do armário de carimbos.",
+      "truth": "Entregou a chave do armário às 17h, a pedido do escrevente, achando que vinha do tabelião."
     },
     {
       "id": "s3",
       "name": "Agnaldo Penha",
+      "age": 50,
       "role": "Advogado de inventário",
-      "alibi": "Diz que esteve no cartório às 17h30 e foi embora sem entrar na sala de registros."
+      "bio": "Cuida do inventário da herança e pediu a certidão para a partilha.",
+      "alibi": "Diz que esteve no cartório às 17h30 e foi embora sem entrar na sala de registros.",
+      "truth": "Pediu a certidão, mas nunca entrou na sala de registros. Foi embora às 17h30."
     },
     {
       "id": "s4",
       "name": "Rosário Teles",
+      "age": 41,
       "role": "Herdeira do inventário",
-      "alibi": "Diz que estava em casa, na cidade baixa, com a família."
+      "bio": "Espera a partilha da herança e tem interesse direto na certidão.",
+      "alibi": "Diz que estava em casa, na cidade baixa, com a família.",
+      "truth": "Foi oferecida uma certidão falsa por cinco mil reais e recusou a oferta."
     },
     {
       "id": "s5",
       "name": "Vicente Lacerda",
+      "age": 72,
       "role": "Vizinho do cartório",
-      "alibi": "Diz que estava na varanda de casa e viu um rapaz de camisa azul saindo pela porta lateral."
+      "bio": "Mora em frente ao cartório e costuma ficar na varanda à tarde.",
+      "alibi": "Diz que estava na varanda de casa e viu um rapaz de camisa azul saindo pela porta lateral.",
+      "truth": "Viu um rapaz de camisa azul saindo pela porta lateral às 18h10, apressado, com uma pasta debaixo do braço."
     }
   ],
   "dossier": [
@@ -135,20 +164,23 @@
       "id": "d3",
       "type": "depoimento",
       "title": "Depoimento de Dulce Maia",
-      "body": "Às 17h, o Ivo pediu a chave do armário de carimbos, dizendo que o doutor Otacílio tinha mandado. Entreguei a chave."
+      "body": "Às 17h, o escrevente pediu a chave do armário de carimbos, dizendo que o doutor Otacílio tinha mandado. Entreguei a chave."
     },
     {
       "id": "d4",
       "type": "foto",
       "title": "Sala de registros",
       "body": "Carimbo de metal caído perto da mesa, com tinta fresca na base.",
-      "caption": "Sala, 19h."
+      "caption": "Sala, 19h.",
+      "photo": {
+        "focus": "i3"
+      }
     },
     {
       "id": "d5",
       "type": "depoimento",
       "title": "Depoimento de Agnaldo Penha",
-      "body": "Pedi a certidão de nascimento para o inventário, mas o Otacílio disse que havia um problema no livro, e que ia resolver."
+      "body": "Pedi a certidão de nascimento para o inventário, mas o tabelião disse que havia um problema no livro, e que ia resolver."
     },
     {
       "id": "d6",
@@ -166,234 +198,288 @@
       "id": "d8",
       "type": "depoimento",
       "title": "Depoimento de Rosário Teles",
-      "body": "O Ivo me ofereceu uma certidão para o inventário, por cinco mil reais. Eu recusei e fui embora."
+      "body": "O escrevente me ofereceu uma certidão para o inventário, por cinco mil reais. Eu recusei e fui embora."
+    },
+    {
+      "id": "d9",
+      "type": "foto",
+      "title": "Mesa de registro",
+      "body": "Papel rasgado sobre a mesa, com as bordas ainda úmidas de tinta do carimbo.",
+      "caption": "Mesa de registro, 19h10.",
+      "photo": {
+        "focus": "i2"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d4"
+      "phase": "descoberta",
+      "title": "O tabelião caído",
+      "when": "Quarta, 8h00",
+      "text": "A recepcionista encontrou o tabelião caído na sala de registros, com um carimbo de metal ao lado e a página 214 do livro de nascimentos rasgada.",
+      "timeline": [
+        {
+          "at": "2026-03-10T17:00",
+          "when": "Terça, 17h00",
+          "what": "A chave do armário de carimbos é entregue."
+        },
+        {
+          "at": "2026-03-10T18:10",
+          "when": "Terça, 18h10",
+          "what": "Um rapaz sai pela porta lateral, apressado."
+        },
+        {
+          "at": "2026-03-11T08:00",
+          "when": "Quarta, 8h00",
+          "what": "A recepcionista encontra o tabelião caído."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado no crime?",
-        "options": [
-          "Carimbo de metal",
-          "Caneta-tinteiro",
-          "Pesa-papel de mármore"
-        ],
-        "answer": "Carimbo de metal"
-      },
-      "reveal": "A tinta do carimbo ainda está fresca, e o cabo tem marca de mão de quem estava com tinta nos dedos. Não era o tabelião, que estava na audiência."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Por que a página foi rasgada?",
+        "Quem sabia onde estava a chave do armário?"
+      ],
+      "reveal": "O laudo aponta golpe na têmpora com objeto de metal de cabo curto, e morte entre 18h e 19h."
     },
     {
       "number": 2,
-      "clues": [
-        "d2"
+      "phase": "cena",
+      "title": "A sala de registros",
+      "when": "Quarta, 9h00",
+      "text": "A perícia encontrou um carimbo de metal caído perto da mesa, com tinta fresca na base, e papel rasgado espalhado sobre a mesa de registro.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de costas, perto da mesa de registro, com um braço estendido."
+        },
+        {
+          "label": "Objetos",
+          "text": "Carimbo de metal com tinta fresca, papel rasgado sobre a mesa."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Sala de registros com estantes de livros, janela fechada, porta lateral destrancada."
+        }
       ],
-      "question": {
-        "text": "Qual documento era falso?",
-        "options": [
-          "Certidão de nascimento de Heitor Teles",
-          "Testamento de Ernesto",
-          "Procuração de Agnaldo"
-        ],
-        "answer": "Certidão de nascimento de Heitor Teles"
-      },
-      "reveal": "O número de registro não existe no livro. Alguém copiou o formato de um registro antigo, com o mesmo carimbo da sala."
+      "timeline": [],
+      "clues": [
+        "d4",
+        "d9"
+      ],
+      "debate": [
+        "O carimbo com tinta fresca foi usado há pouco?",
+        "Quem sabia que o papel estava sobre a mesa?"
+      ],
+      "reveal": "A tinta do carimbo era do mesmo tipo usado nas certidões do cartório."
     },
     {
       "number": 3,
+      "phase": "testemunhas",
+      "title": "A chave do armário",
+      "when": "Quarta, 11h00",
+      "text": "A recepcionista disse que, na terça às 17h, o escrevente pediu a chave do armário de carimbos, dizendo que o tabelião tinha mandado.",
+      "timeline": [
+        {
+          "at": "2026-03-10T17:00",
+          "when": "Terça, 17h00",
+          "what": "O escrevente pede a chave do armário de carimbos."
+        }
+      ],
       "clues": [
         "d3"
       ],
-      "question": {
-        "text": "Quem pediu a chave do armário de carimbos?",
-        "options": [
-          "Ivo Brasil",
-          "Dulce Maia",
-          "Agnaldo Penha"
-        ],
-        "answer": "Ivo Brasil"
-      },
-      "reveal": "Ivo disse que o tabelião tinha mandado, mas Otacílio estava numa audiência naquela tarde e não falou com ninguém do cartório."
+      "debate": [
+        "Quem costumava pedir a chave do armário?",
+        "Uma ordem dada em nome do tabelião foi verdadeira?"
+      ],
+      "reveal": "O tabelião não tinha mandado ninguém pegar a chave."
     },
     {
       "number": 4,
+      "phase": "testemunhas",
+      "title": "O rapaz de camisa azul",
+      "when": "Quarta, 14h00",
+      "text": "O vizinho disse que viu um rapaz de camisa azul saindo pela porta lateral do cartório às 18h10, apressado, com uma pasta debaixo do braço.",
+      "timeline": [
+        {
+          "at": "2026-03-10T18:10",
+          "when": "Terça, 18h10",
+          "what": "Um rapaz de camisa azul sai pela porta lateral, com uma pasta."
+        }
+      ],
       "clues": [
         "d6"
       ],
-      "question": {
-        "text": "Quem saiu pela porta lateral às 18h10?",
-        "options": [
-          "Um rapaz de camisa azul",
-          "Agnaldo Penha",
-          "Rosário Teles"
-        ],
-        "answer": "Um rapaz de camisa azul"
-      },
-      "reveal": "A camisa azul é comum entre os funcionários do cartório, e a pasta mostra que não era um visitante. Isso põe mais de uma pessoa no caso."
+      "debate": [
+        "Quem usava camisa azul no cartório?",
+        "Uma pasta pode levar um documento para fora?"
+      ],
+      "reveal": "A porta lateral era usada apenas pela equipe do arquivo."
     },
     {
       "number": 5,
+      "phase": "laboratorio",
+      "title": "A certidão sem registro",
+      "when": "Quarta, 16h00",
+      "text": "A certidão de nascimento apresentada no inventário tem um número de registro que não existe no livro de nascimentos do cartório.",
+      "timeline": [],
       "clues": [
-        "d5"
+        "d2"
       ],
-      "question": {
-        "text": "O que Otacílio disse ao advogado sobre o livro?",
-        "options": [
-          "Havia um problema no livro",
-          "Que estava de férias",
-          "Que o caso estava fechado"
-        ],
-        "answer": "Havia um problema no livro"
-      },
-      "reveal": "Otacílio tinha descoberto a fraude e pretendia comunicar à corregedoria assim que voltasse da audiência."
+      "debate": [
+        "Um número que não existe pode ser de outro cartório?",
+        "Quem preparou a certidão?"
+      ],
+      "reveal": "A certidão foi preparada com o carimbo da sala e o formato de um livro antigo."
     },
     {
       "number": 6,
+      "phase": "laboratorio",
+      "title": "A página 214",
+      "when": "Quinta, 9h00",
+      "text": "O livro de nascimentos mostra a página 214 retirada, e a folha restante traz o número do carimbo da sala.",
+      "timeline": [],
       "clues": [
         "d7"
       ],
-      "question": {
-        "text": "Qual página do livro foi retirada?",
-        "options": [
-          "Página 214",
-          "Página 41",
-          "Página 241"
-        ],
-        "answer": "Página 214"
-      },
-      "reveal": "A folha retirada tinha o número do carimbo da sala, o que mostra que a fraude partiu de dentro do cartório."
+      "debate": [
+        "Quem tinha acesso ao livro?",
+        "A folha restante ainda diz alguma coisa?"
+      ],
+      "reveal": "O número da folha restante bate com o carimbo que estava na sala de registros."
     },
     {
       "number": 7,
+      "phase": "interrogatorio",
+      "title": "O inventário",
+      "when": "Quinta, 11h00",
+      "text": "O advogado de inventário disse que pediu a certidão e que o tabelião falou de um problema no livro, e que ia resolver.",
+      "timeline": [],
       "clues": [
-        "d8"
+        "d5"
       ],
-      "question": {
-        "text": "Quem ofereceu a certidão a Rosário?",
-        "options": [
-          "Ivo Brasil",
-          "Dulce Maia",
-          "Vicente Lacerda"
-        ],
-        "answer": "Ivo Brasil"
-      },
-      "reveal": "Rosário recusou, mas o nome de Heitor já aparecia no inventário, porque a certidão falsa tinha sido enviada por outra via antes da oferta."
+      "debate": [
+        "Que problema era esse?",
+        "Quem sabia do problema antes do tabelião?"
+      ],
+      "reveal": "O problema era a certidão que não batia com o livro."
     },
     {
       "number": 8,
-      "clues": [],
-      "question": {
-        "text": "Quantas certidões foram emitidas naquele mês?",
-        "options": [
-          "Doze",
-          "Três",
-          "Trinta"
-        ],
-        "answer": "Doze"
-      },
-      "reveal": "Doze certidões saíram do cartório naquele mês, e uma delas era a de Heitor."
+      "phase": "interrogatorio",
+      "title": "A oferta",
+      "when": "Quinta, 14h00",
+      "text": "A herdeira do inventário disse que lhe ofereceram uma certidão para o inventário, por cinco mil reais, e que recusou.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Quem fez a oferta?",
+        "Uma certidão à venda ainda é um documento verdadeiro?"
+      ],
+      "reveal": "A oferta foi feita pelo escrevente, no mesmo dia da retirada da página."
     },
     {
       "number": 9,
+      "phase": "rastreamento",
+      "title": "O livro de visitas",
+      "when": "Sexta, 9h00",
+      "text": "O livro de visitas do cartório mostra quem entrou e saiu na terça, com os horários de cada um.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Em que ano o livro foi aberto?",
-        "options": [
-          "1978",
-          "1992",
-          "2001"
-        ],
-        "answer": "1978"
-      },
-      "reveal": "O livro com a página 214 era o registro mais antigo da cidade alta."
+      "debate": [
+        "Quem assinou o livro na terça?",
+        "Um livro de visitas pode estar incompleto?"
+      ],
+      "reveal": "O livro de visitas não tem registro de quem saiu pela porta lateral."
     },
     {
       "number": 10,
+      "phase": "reviravolta",
+      "title": "O carimbo com tinta fresca",
+      "when": "Sexta, 11h00",
+      "text": "A tinta do carimbo foi comparada com a tinta usada nas certidões recentes do cartório.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem conferia o livro de carimbos?",
-        "options": [
-          "O escrevente de plantão",
-          "O tabelião",
-          "Um advogado externo"
-        ],
-        "answer": "O escrevente de plantão"
-      },
-      "reveal": "O livro era conferido pelo escrevente toda sexta."
+      "debate": [
+        "Quem usava essa tinta?",
+        "A tinta fresca diz quando o carimbo foi usado?"
+      ],
+      "reveal": "A tinta era a mesma das certidões do dia anterior."
     },
     {
       "number": 11,
+      "phase": "reviravolta",
+      "title": "A porta lateral",
+      "when": "Sexta, 14h00",
+      "text": "A equipe conferiu quem tinha chave da porta lateral e quem costumava usá-la no fim do expediente.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Que cor era o papel da certidão falsa?",
-        "options": [
-          "Branco",
-          "Amarelado",
-          "Azul"
-        ],
-        "answer": "Amarelado"
-      },
-      "reveal": "O papel amarelado imitava os livros antigos do cartório."
+      "debate": [
+        "Quem tinha chave da porta lateral?",
+        "Quem saía por ali sem ser visto?"
+      ],
+      "reveal": "A chave da porta lateral estava com o arquivo, e só o escrevente a usava à tarde."
     },
     {
       "number": 12,
+      "phase": "reconstituicao",
+      "title": "O cartório à noite",
+      "when": "Sábado, 9h00",
+      "text": "A polícia refez a noite de terça: a chave do armário, a sala de registros, a porta lateral e o caminho até a rua.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quanto foi cobrado pela certidão?",
-        "options": [
-          "Dois mil reais",
-          "Duzentos reais",
-          "Dez mil reais"
-        ],
-        "answer": "Dois mil reais"
-      },
-      "reveal": "O pagamento foi em dinheiro, e o valor ficou anotado num papel."
+      "debate": [
+        "Quanto tempo leva da sala à porta lateral?",
+        "Quem conhecia o caminho?"
+      ],
+      "reveal": "O caminho leva três minutos, e a porta lateral dá direto para a rua."
     },
     {
       "number": 13,
+      "phase": "reconstituicao",
+      "title": "A pasta",
+      "when": "Sábado, 11h00",
+      "text": "A reconstituição mostra a pasta levada pela porta lateral e o que ela poderia conter.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quanto tempo o cartório esperou antes de avisar a corregedoria?",
-        "options": [
-          "Uma semana",
-          "Um dia",
-          "Um mês"
-        ],
-        "answer": "Uma semana"
-      },
-      "reveal": "Otacílio pediu uma semana para confirmar a suspeita antes de avisar a corregedoria."
+      "debate": [
+        "O que cabe numa pasta de inventário?",
+        "Onde estava a pasta depois da saída?"
+      ],
+      "reveal": "A pasta levava a certidão falsa e o carimbo, cobertos por papéis do arquivo."
     },
     {
       "number": 14,
+      "phase": "reconstituicao",
+      "title": "O prazo da corregedoria",
+      "when": "Domingo, 9h00",
+      "text": "O tabelião tinha marcado para a segunda-feira a comunicação da fraude à corregedoria. A equipe confirmou o prazo.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem levou o carimbo para a sala de registros?",
-        "options": [
-          "Ivo Brasil",
-          "Otacílio",
-          "Um estagiário"
-        ],
-        "answer": "Ivo Brasil"
-      },
-      "reveal": "Ele pegou o carimbo no armário e o deixou sobre a mesa, com tinta fresca."
+      "debate": [
+        "Quem sabia do prazo?",
+        "A comunicação à corregedoria mudaria o que?"
+      ],
+      "reveal": "Quem sabia do prazo tinha motivo para agir antes da segunda-feira."
     },
     {
       "number": 15,
+      "phase": "reconstituicao",
+      "title": "O fechamento do livro",
+      "when": "Domingo, 11h00",
+      "text": "A investigação reúne a certidão, a página rasgada, o carimbo e a porta lateral em um único quadro.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Falsificação de certidão",
-          "Briga de vizinhança",
-          "Herança disputada"
-        ],
-        "answer": "Falsificação de certidão"
-      },
-      "reveal": "Ivo sabia que seria desmascarado pela corregedoria. Matou Otacílio e tentou sumir com a página 214 para apagar a prova da fraude."
+      "debate": [
+        "Qual é a sequência da terça à noite?",
+        "Quem estava no cartório depois das 17h?"
+      ],
+      "reveal": "O caso se fecha na sala de registros, no carimbo e na porta lateral."
     }
   ],
   "options": {
@@ -406,29 +492,36 @@
     "weapons": [
       "Carimbo de metal",
       "Caneta-tinteiro",
-      "Pesa-papel de mármore"
+      "Pesa-papel de mármore",
+      "Régua de aço"
     ],
     "locations": [
       "Sala de registros",
       "Porta lateral do cartório",
-      "Arquivo de livros"
+      "Arquivo de livros",
+      "Balcão de atendimento"
     ]
   },
   "killer": {
     "deathText": "Você abriu o livro na página errada. O cartório fechou em silêncio, e a tinta do carimbo ainda estava úmida."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
   },
   "solution": {
     "culprit": "s1",
     "motive": "Falsificação de certidão",
     "weapon": "Carimbo de metal",
     "location": "Sala de registros",
-    "explanation": "Ivo falsificou a certidão de Heitor Teles usando o carimbo da sala e o formato de um livro antigo. Otacílio descobriu a fraude e ia comunicá-la à corregedoria. Ivo o confrontou na sala de registros, o atingiu com o carimbo e arrancou a página 214 antes de sair pela lateral."
+    "explanation": "O escrevente falsificou a certidão de Heitor Teles usando o carimbo da sala e o formato de um livro antigo. O tabelião descobriu a fraude e ia comunicá-la à corregedoria. O escrevente o confrontou na sala de registros, o atingiu com o carimbo e arrancou a página 214 antes de sair pela porta lateral."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha a chave do armário de carimbos naquela semana?",
+      "Quem sabia que a comunicação à corregedoria estava marcada?"
+    ],
+    "recap": [
+      "A chave do armário de carimbos foi pedida na terça, às 17h, em nome do tabelião.",
+      "A certidão no inventário tinha um número que não existe no livro.",
+      "A página 214 foi retirada, e a folha restante traz o número do carimbo.",
+      "Um rapaz de camisa azul saiu pela porta lateral às 18h10, com uma pasta."
+    ]
   }
 }

@@ -1,11 +1,16 @@
 {
   "id": "medium-007",
-  "schema": 4,
+  "schema": 5,
   "level": "medium",
   "title": "Companhia do Teatro Ruína",
-  "synopsis": "O diretor de uma companhia de teatro foi encontrado na coxia, minutos antes do segundo ato. Um contrapeso de cena estava no chão.",
+  "synopsis": "O diretor da companhia foi encontrado caído na coxia, na noite da estreia, logo depois de uma troca de papéis que ninguém tinha comunicado.",
+  "victim": {
+    "name": "Lourenço Faria",
+    "age": 61,
+    "role": "Diretor da companhia"
+  },
   "intro": {
-    "text": "Lourenço Faria dirige a Companhia do Teatro Ruína havia vinte e dois anos, numa sala antiga do centro, com quatrocentas poltronas e um palco que range a cada passo. Começou como ator, passou a escrever e depois passou a dirigir todas as peças da companhia. Os atores diziam que ele era generoso com o texto e implacável com os ensaios, e que cada papel passava por uma semana de testes antes de ser definido.\n\nNa sexta-feira, a companhia estreava uma nova montagem de uma tragédia antiga. Na semana anterior, Lourenço tinha decidido trocar a protagonista, o papel de Viola, de Ana Clara Dias para Gustavo Bastos, que estudava o texto havia pouco tempo. A decisão não foi comunicada à equipe, e a atriz principal soube dela pelos corredores.\n\nNa noite da estreia, antes do segundo ato, o contrarregra Pedro desceu o contrapeso de cena para a queda da cortina. Minutos depois, a equipe encontrou Lourenço caído na coxia, com a cabeça ferida. A polícia pediu que o espetáculo fosse suspenso, e os atores foram levados para o camarim.",
+    "text": "Lourenço Faria dirige a Companhia do Teatro Ruína havia vinte e dois anos, numa sala antiga do centro, com quatrocentas poltronas e um palco que range a cada passo. Começou como ator, passou a escrever e depois passou a dirigir todas as peças da companhia. Os atores diziam que ele era generoso com o texto e implacável com os ensaios, e que cada papel passava por uma semana de testes antes de ser definido.\n\nNa sexta-feira, a companhia estreava uma nova montagem de uma tragédia antiga. Na semana anterior, Lourenço tinha decidido trocar a protagonista, o papel de Viola, da atriz principal para Gustavo Bastos, que estudava o texto havia pouco tempo. A decisão não foi comunicada à equipe, e a atriz principal soube dela pelos corredores.\n\nNa noite da estreia, antes do segundo ato, o contrarregra Pedro desceu o contrapeso de cena para a queda da cortina. Minutos depois, a equipe encontrou Lourenço caído na coxia, com a cabeça ferida. A polícia pediu que o espetáculo fosse suspenso, e os atores foram levados para o camarim.",
     "scene": {
       "w": 12,
       "h": 6,
@@ -19,7 +24,8 @@
           "y": 0.5,
           "w": 1.6,
           "h": 4,
-          "label": "escada de palco"
+          "label": "escada de palco",
+          "id": "i0"
         },
         {
           "type": "box",
@@ -27,7 +33,8 @@
           "y": 4,
           "w": 2,
           "h": 1.5,
-          "label": "caixas de cenário"
+          "label": "caixas de cenário",
+          "id": "i1"
         },
         {
           "type": "lamp",
@@ -35,7 +42,8 @@
           "y": 0.3,
           "w": 1,
           "h": 1,
-          "label": "refletor"
+          "label": "refletor",
+          "id": "i2"
         },
         {
           "type": "blood",
@@ -43,7 +51,8 @@
           "y": 2.2,
           "w": 1.8,
           "h": 1.6,
-          "label": "sangue no piso"
+          "label": "sangue no piso",
+          "id": "i3"
         },
         {
           "type": "body",
@@ -51,7 +60,8 @@
           "y": 2.4,
           "w": 2.4,
           "h": 1.2,
-          "label": "diretor caído"
+          "label": "diretor caído",
+          "id": "i4"
         },
         {
           "type": "marker",
@@ -59,7 +69,8 @@
           "y": 2.4,
           "w": 1,
           "h": 1,
-          "label": "contrapeso de chumbo"
+          "label": "contrapeso de chumbo",
+          "id": "i5"
         },
         {
           "type": "bag",
@@ -67,7 +78,8 @@
           "y": 4.2,
           "w": 1.4,
           "h": 1,
-          "label": "sapatilha de cena"
+          "label": "sapatilha de cena",
+          "id": "i6"
         },
         {
           "type": "clock",
@@ -75,14 +87,16 @@
           "y": 0.3,
           "w": 1,
           "h": 1,
-          "label": "relógio de cena"
+          "label": "relógio de cena",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "top",
           "x": 9,
           "w": 1.6,
-          "label": "porta do palco"
+          "label": "porta do palco",
+          "id": "i8"
         }
       ]
     }
@@ -91,32 +105,47 @@
     {
       "id": "s1",
       "name": "Ana Clara Dias",
+      "age": 34,
       "role": "Atriz principal",
-      "alibi": "Diz que estava no camarim, chorando, e voltou para o palco pouco antes do segundo ato."
+      "bio": "Ensaiava a protagonista desde o início da temporada e era a favorita da plateia.",
+      "alibi": "Diz que estava no camarim, chorando, e voltou para o palco pouco antes do segundo ato.",
+      "truth": "Soube da troca pelos corredores e ouviu o diretor falar com Gustavo. Pegou a sapatilha de outra peça para parecer que a caixa tinha sido mexida, desceu à coxia durante a troca e soltou o contrapeso sobre o diretor."
     },
     {
       "id": "s2",
       "name": "Gustavo Bastos",
+      "age": 27,
       "role": "Ator reserva",
-      "alibi": "Diz que estava se preparando no palco, esperando o aviso do diretor."
+      "bio": "Estudava o papel de Viola havia pouco tempo, como substituto.",
+      "alibi": "Diz que estava se preparando no palco, esperando o aviso do diretor.",
+      "truth": "Ensaiou até as 20h e não sabia que a atriz principal sairia da peça."
     },
     {
       "id": "s3",
       "name": "Clélia Motta",
+      "age": 48,
       "role": "Figurinista",
-      "alibi": "Diz que estava arrumando as roupas da troca de cena, no camarim feminino."
+      "bio": "Cuida dos figurinos desde a primeira montagem da companhia.",
+      "alibi": "Diz que estava arrumando as roupas da troca de cena, no camarim feminino.",
+      "truth": "Ouviu a atriz principal reclamar no camarim, antes de qualquer aviso sobre a troca."
     },
     {
       "id": "s4",
       "name": "Pedro Hanna",
+      "age": 39,
       "role": "Contrarregra",
-      "alibi": "Diz que desceu o contrapeso às 21h e foi para o depósito de cenário."
+      "bio": "Cuida do maquinário de cena e das cordas do teatro.",
+      "alibi": "Diz que desceu o contrapeso às 21h e foi para o depósito de cenário.",
+      "truth": "Desceu o contrapeso às 21h para a queda da cortina e deixou o cabo amarrado no tripé, como sempre."
     },
     {
       "id": "s5",
       "name": "Bia Antunes",
+      "age": 30,
       "role": "Iluminadora",
-      "alibi": "Diz que apagou a luz da coxia às 21h15 e ficou na mesa de luz até o fim."
+      "bio": "Controla a luz da coxia e a mesa de luz durante os espetáculos.",
+      "alibi": "Diz que apagou a luz da coxia às 21h15 e ficou na mesa de luz até o fim.",
+      "truth": "Apagou a luz da coxia às 21h15 e viu a atriz principal voltando do camarim com o rosto molhado."
     }
   ],
   "dossier": [
@@ -143,230 +172,295 @@
       "type": "foto",
       "title": "Coxia do teatro",
       "body": "Contrapeso de chumbo caído ao lado de uma sapatilha de cena, sem a fita de segurança.",
-      "caption": "Coxia, 21h40."
+      "caption": "Coxia, 21h40.",
+      "photo": {
+        "focus": "i5"
+      }
     },
     {
       "id": "d5",
       "type": "depoimento",
       "title": "Depoimento de Bia Antunes",
-      "body": "Apaguei a luz da coxia às 21h15. Vi a Ana Clara voltando do camarim com o rosto molhado, quase sem conseguir andar."
+      "body": "Apaguei a luz da coxia às 21h15. Vi a atriz principal voltando do camarim com o rosto molhado, quase sem conseguir andar."
     },
     {
       "id": "d6",
       "type": "depoimento",
       "title": "Depoimento de Gustavo Bastos",
-      "body": "Ensaiei a Viola até as 20h. O Lourenço disse que eu seria o substituto, mas nunca falou que a Ana Clara sairia da peça."
+      "body": "Ensaiei a Viola até as 20h. O Lourenço disse que eu seria o substituto, mas nunca falou que a atriz principal sairia da peça."
     },
     {
       "id": "d7",
       "type": "relatorio",
       "title": "Registro do camarim",
-      "body": "A caixa de figurino de Ana Clara estava aberta às 21h, com uma sapatilha de outra peça dentro, que não deveria estar ali."
+      "body": "A caixa de figurino da atriz principal estava aberta às 21h, com uma sapatilha de outra peça dentro, que não deveria estar ali."
     },
     {
       "id": "d8",
       "type": "depoimento",
       "title": "Depoimento de Clélia Motta",
-      "body": "Ouvi a Ana Clara dizer no camarim: 'Se eu não fizer a Viola, ele não faz mais nada.' Foi antes de qualquer aviso sobre a troca."
+      "body": "Ouvi a atriz principal dizer no camarim: 'Se eu não fizer a Viola, ele não faz mais nada.' Foi antes de qualquer aviso sobre a troca."
+    },
+    {
+      "id": "d9",
+      "type": "foto",
+      "title": "Caixa de figurino",
+      "body": "Sapatilha de cena fora do lugar, dentro de uma caixa que não é da peça.",
+      "caption": "Camarim feminino, 21h50.",
+      "photo": {
+        "focus": "i6"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d4"
+      "phase": "descoberta",
+      "title": "A queda na coxia",
+      "when": "Sexta, 21h40",
+      "text": "Minutos antes do segundo ato, a equipe encontrou o diretor caído na coxia, com a cabeça ferida. O espetáculo foi suspenso e os atores foram levados para o camarim.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:00",
+          "when": "Sexta, 21h00",
+          "what": "O contrapeso de cena é descido para a queda da cortina."
+        },
+        {
+          "at": "2026-03-13T21:40",
+          "when": "Sexta, 21h40",
+          "what": "A equipe encontra o diretor caído na coxia."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado no crime?",
-        "options": [
-          "Contrapeso de cena",
-          "Espada de madeira",
-          "Lâmpada de palco"
-        ],
-        "answer": "Contrapeso de cena"
-      },
-      "reveal": "A fita de segurança foi arrancada, o que mostra que o contrapeso foi solto do tripé pela mão de alguém que conhecia o peso e a corda."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Por que o diretor estava na coxia naquele momento?",
+        "Quem tinha acesso ao palco antes do segundo ato?"
+      ],
+      "reveal": "O laudo aponta pancada com objeto metálico pesado, e morte entre 21h10 e 21h30."
     },
     {
       "number": 2,
-      "clues": [
-        "d2"
+      "phase": "cena",
+      "title": "O contrapeso sem fita",
+      "when": "Sexta, 22h00",
+      "text": "A perícia encontrou um contrapeso de chumbo caído ao lado de uma sapatilha de cena, sem a fita de segurança.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de costas na coxia, com a cabeça voltada para a parede."
+        },
+        {
+          "label": "Objetos",
+          "text": "Contrapeso de chumbo no chão, sapatilha de cena perto do corpo."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Coxia escura, escada de palco ao lado, luz de refletor apagada."
+        }
       ],
-      "question": {
-        "text": "Onde estava o contrapeso antes do crime?",
-        "options": [
-          "Amarrado no tripé",
-          "No camarim",
-          "Na caixa de figurino"
-        ],
-        "answer": "Amarrado no tripé"
-      },
-      "reveal": "Quem soltou o contrapeso precisava conhecer o cabo e a corda de descida. Pedro sabia onde ela estava, mas não estava na coxia naquele horário."
+      "timeline": [],
+      "clues": [
+        "d4"
+      ],
+      "debate": [
+        "Quem sabia que o contrapeso estava solto?",
+        "Uma sapatilha perto do corpo quer dizer alguma coisa?"
+      ],
+      "reveal": "A fita de segurança do contrapeso não estava presa, e a sapatilha pertence a outra peça."
     },
     {
       "number": 3,
-      "clues": [
-        "d5"
-      ],
-      "question": {
-        "text": "Quem voltou do camarim com o rosto molhado?",
-        "options": [
-          "Ana Clara Dias",
-          "Gustavo Bastos",
-          "Clélia Motta"
-        ],
-        "answer": "Ana Clara Dias"
-      },
-      "reveal": "Ana Clara estava chorando, e a iluminadora acha que era por causa da troca. Mas choro não é prova de nada, e ela sabia onde ficava o contrapeso."
-    },
-    {
-      "number": 4,
+      "phase": "testemunhas",
+      "title": "A troca de papéis",
+      "when": "Sexta, 23h30",
+      "text": "Um documento do ensaio mostra que o diretor decidiu trocar o papel de Viola na semana anterior, sem avisar a equipe nem a atriz que ensaiava o papel.",
+      "timeline": [],
       "clues": [
         "d3"
       ],
-      "question": {
-        "text": "Quem perdeu o papel principal no ensaio da semana?",
-        "options": [
-          "Ana Clara Dias",
-          "Gustavo Bastos",
-          "Bia Antunes"
-        ],
-        "answer": "Ana Clara Dias"
-      },
-      "reveal": "O diretor decidiu a troca sem avisar a equipe. Isso virou assunto nos bastidores e ninguém confirmou para a atriz principal."
+      "debate": [
+        "Quem perdia o papel com a troca?",
+        "Uma decisão não comunicada pode virar motivo?"
+      ],
+      "reveal": "A atriz principal ensaiava o papel desde o início da temporada."
+    },
+    {
+      "number": 4,
+      "phase": "testemunhas",
+      "title": "O cabo do tripé",
+      "when": "Sábado, 9h00",
+      "text": "O contrarregra disse que desceu o contrapeso às 21h e deixou o cabo amarrado no tripé, como sempre faz para a cena do segundo ato.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:00",
+          "when": "Sexta, 21h00",
+          "what": "Pedro desce o contrapeso e amarra o cabo no tripé."
+        }
+      ],
+      "clues": [
+        "d2"
+      ],
+      "debate": [
+        "O cabo amarrado no tripé podia ser solto por quem?",
+        "Quem sabia do cabo?"
+      ],
+      "reveal": "O cabo estava amarrado, mas a fita de segurança não tinha sido presa."
     },
     {
       "number": 5,
-      "clues": [
-        "d6"
+      "phase": "interrogatorio",
+      "title": "A luz da coxia",
+      "when": "Sábado, 11h00",
+      "text": "A iluminadora disse que apagou a luz da coxia às 21h15 e viu uma atriz voltando do camarim com o rosto molhado, quase sem conseguir andar.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:15",
+          "when": "Sexta, 21h15",
+          "what": "A luz da coxia é apagada."
+        }
       ],
-      "question": {
-        "text": "Quem foi avisado como substituto?",
-        "options": [
-          "Gustavo Bastos",
-          "Clélia Motta",
-          "Pedro Hanna"
-        ],
-        "answer": "Gustavo Bastos"
-      },
-      "reveal": "Gustavo era o substituto, mas Lourenço nunca disse à atriz principal que ela sairia. Gustavo também tinha motivo para não querer a troca desfeita."
+      "clues": [
+        "d5"
+      ],
+      "debate": [
+        "Quem voltou do camarim naquele horário?",
+        "A luz apagada muda quem estava na coxia?"
+      ],
+      "reveal": "A atriz principal voltou do camarim pouco antes do segundo ato."
     },
     {
       "number": 6,
+      "phase": "interrogatorio",
+      "title": "O ensaio com o substituto",
+      "when": "Sábado, 14h00",
+      "text": "O ator reserva disse que ensaiou o papel até as 20h e que o diretor lhe avisou que seria o substituto, sem falar da saída da atriz principal.",
+      "timeline": [],
       "clues": [
-        "d7"
+        "d6"
       ],
-      "question": {
-        "text": "O que havia na caixa de figurino de Ana Clara?",
-        "options": [
-          "Sapatilha de outra peça",
-          "Peruca",
-          "Espada de cena"
-        ],
-        "answer": "Sapatilha de outra peça"
-      },
-      "reveal": "A sapatilha é da cena da queda. A caixa já estava aberta quando Ana Clara desceu para a coxia, e a sapatilha de outra peça estava ao lado do contrapeso."
+      "debate": [
+        "O substituto sabia da saída da atriz?",
+        "Quem foi avisado primeiro sobre a troca?"
+      ],
+      "reveal": "O ator reserva só soube da troca pelo próprio diretor, na semana anterior."
     },
     {
       "number": 7,
-      "clues": [
-        "d8"
+      "phase": "laboratorio",
+      "title": "A caixa de figurino",
+      "when": "Sábado, 16h00",
+      "text": "O registro do camarim mostra a caixa de figurino da atriz principal aberta às 21h, com uma sapatilha de outra peça dentro.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:00",
+          "when": "Sexta, 21h00",
+          "what": "A caixa de figurino é encontrada aberta."
+        }
       ],
-      "question": {
-        "text": "Quem disse que o diretor não faria mais nada se ela saísse da peça?",
-        "options": [
-          "Ana Clara Dias",
-          "Gustavo Bastos",
-          "Pedro Hanna"
-        ],
-        "answer": "Ana Clara Dias"
-      },
-      "reveal": "A frase foi dita antes de qualquer aviso sobre a troca. Ela já sabia que perderia o papel e planejava uma reação."
+      "clues": [
+        "d7"
+      ],
+      "debate": [
+        "Quem tinha a chave da caixa de figurino?",
+        "Uma sapatilha de outra peça pode ser um disfarce?"
+      ],
+      "reveal": "A sapatilha dentro da caixa pertence ao elenco de outra montagem da companhia."
     },
     {
       "number": 8,
-      "clues": [],
-      "question": {
-        "text": "Quantas sessões faltavam para a estreia?",
-        "options": [
-          "Três",
-          "Uma",
-          "Dez"
-        ],
-        "answer": "Três"
-      },
-      "reveal": "O ensaio geral estava marcado para sexta, faltando três sessões."
+      "phase": "rastreamento",
+      "title": "Ouvido no camarim",
+      "when": "Domingo, 9h00",
+      "text": "A figurinista disse que ouviu uma frase no camarim antes de qualquer aviso sobre a troca de papéis.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Quem sabia da troca antes do aviso?",
+        "Uma frase dita no camarim pode ser uma confissão?"
+      ],
+      "reveal": "A frase foi dita antes do aviso oficial sobre a troca."
     },
     {
       "number": 9,
-      "clues": [],
-      "question": {
-        "text": "Qual ato tinha a cena de troca de papel?",
-        "options": [
-          "Segundo ato",
-          "Primeiro ato",
-          "Epílogo"
-        ],
-        "answer": "Segundo ato"
-      },
-      "reveal": "A troca aconteceu entre as cenas do segundo ato, quando a coxia ficava vazia."
+      "phase": "laboratorio",
+      "title": "A sapatilha fora do lugar",
+      "when": "Domingo, 11h00",
+      "text": "A foto da caixa mostra a sapatilha de cena fora do lugar, dentro de uma caixa que não é da peça em cartaz.",
+      "timeline": [],
+      "clues": [
+        "d9"
+      ],
+      "debate": [
+        "Quem arrumou a caixa de figurino?",
+        "A sapatilha teria sido colocada de propósito?"
+      ],
+      "reveal": "A sapatilha não era usada na montagem da tragédia antiga."
     },
     {
       "number": 10,
+      "phase": "reviravolta",
+      "title": "Quem mexeu na caixa",
+      "when": "Domingo, 15h00",
+      "text": "A companhia lista quem tinha acesso ao camarim feminino e à caixa de figurino durante a semana da estreia.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem levou o contrapeso de chumbo à coxia?",
-        "options": [
-          "Equipe de palco",
-          "Ana Clara",
-          "O diretor"
-        ],
-        "answer": "Equipe de palco"
-      },
-      "reveal": "O contrapeso era de rotina e subia com a equipe, mas a fita de segurança foi retirada depois."
+      "debate": [
+        "Quem tinha acesso ao camarim feminino?",
+        "Acesso e motivo são a mesma coisa?"
+      ],
+      "reveal": "Apenas a atriz principal e a figurinista tinham acesso à caixa naquela noite."
     },
     {
       "number": 11,
+      "phase": "reviravolta",
+      "title": "Os corredores",
+      "when": "Segunda, 9h00",
+      "text": "A equipe conta como a notícia da troca circulou pelos corredores da companhia antes do aviso oficial.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem tinha a chave do camarim?",
-        "options": [
-          "Ana Clara",
-          "Gustavo Bastos",
-          "A figurinista"
-        ],
-        "answer": "Ana Clara"
-      },
-      "reveal": "Ela tinha a chave do próprio camarim, e ninguém mais a usava."
+      "debate": [
+        "Quem ouviu a conversa no corredor?",
+        "Uma notícia que circula sem aviso quem prejudica?"
+      ],
+      "reveal": "A notícia já circulava pelos corredores na quinta-feira, dois dias antes do aviso."
     },
     {
       "number": 12,
+      "phase": "reconstituicao",
+      "title": "Do camarim à coxia",
+      "when": "Segunda, 11h00",
+      "text": "A polícia refez o caminho do camarim feminino até a coxia, no mesmo horário da troca de cena.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem o diretor chamou para ensaiar a cena três vezes?",
-        "options": [
-          "Ana Clara",
-          "Gustavo Bastos",
-          "A figurinista"
-        ],
-        "answer": "Ana Clara"
-      },
-      "reveal": "Ele repetiu a cena três vezes, sempre com Ana Clara ao lado."
+      "debate": [
+        "Quanto tempo leva do camarim à coxia?",
+        "Quem conhece o atalho pelo palco?"
+      ],
+      "reveal": "O caminho leva três minutos, e a escada de palco é a passagem mais rápida."
     },
     {
       "number": 13,
+      "phase": "reconstituicao",
+      "title": "O palco às 21h",
+      "when": "Segunda, 14h00",
+      "text": "A reconstituição mostra a troca de cena no palco, o contrapeso descido e o momento em que a coxia ficou escura.",
+      "timeline": [
+        {
+          "at": "2026-03-13T21:15",
+          "when": "Sexta, 21h15",
+          "what": "A coxia fica escura durante a troca."
+        }
+      ],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Papel roubado",
-          "Briga por herança",
-          "Dívida de bilheteria"
-        ],
-        "answer": "Papel roubado"
-      },
-      "reveal": "A troca dava a Gustavo o papel que Ana Clara considerava seu. Ela desceu à coxia durante a troca de cena e atingiu o diretor com o contrapeso."
+      "debate": [
+        "O que acontece na coxia durante a troca?",
+        "Quem estava no escuro naquela hora?"
+      ],
+      "reveal": "O caso se fecha no camarim, na caixa de figurino e na queda do contrapeso."
     }
   ],
   "options": {
@@ -379,29 +473,36 @@
     "weapons": [
       "Contrapeso de cena",
       "Espada de madeira",
-      "Lâmpada de palco"
+      "Lâmpada de palco",
+      "Corda de cortina"
     ],
     "locations": [
       "Coxia do teatro",
       "Camarim feminino",
-      "Mesa de luz"
+      "Mesa de luz",
+      "Palco principal"
     ]
   },
   "killer": {
     "deathText": "Você desceu à coxia para a última cena. O palco ficou escuro, e alguém disse seu nome sem que ninguém respondesse."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
   },
   "solution": {
     "culprit": "s1",
     "motive": "Papel roubado",
     "weapon": "Contrapeso de cena",
     "location": "Coxia do teatro",
-    "explanation": "Ana Clara soube da troca pelos corredores e ouviu o diretor falar com Gustavo. Pegou a sapatilha de outra peça para parecer que a caixa tinha sido mexida por outra pessoa, desceu à coxia durante a troca e soltou o contrapeso sobre o diretor."
+    "explanation": "A atriz principal soube da troca pelos corredores e ouviu o diretor falar com Gustavo. Pegou a sapatilha de outra peça para parecer que a caixa tinha sido mexida por outra pessoa, desceu à coxia durante a troca e soltou o contrapeso sobre o diretor."
+  },
+  "closing": {
+    "debate": [
+      "Quem sabia da troca antes do aviso oficial?",
+      "Uma sapatilha fora do lugar muda quem entrou no camarim?"
+    ],
+    "recap": [
+      "A troca do papel de Viola foi decidida na semana anterior, sem aviso.",
+      "O contrapeso de cena estava solto, sem a fita de segurança.",
+      "A caixa de figurino foi encontrada aberta, com uma sapatilha de outra peça.",
+      "A frase no camarim foi dita antes de qualquer aviso sobre a troca."
+    ]
   }
 }

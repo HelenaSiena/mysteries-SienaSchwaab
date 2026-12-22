@@ -152,28 +152,36 @@
       "title": "Companhia do Teatro Ruína",
       "file": "medium-007.json",
       "level": "medium",
-      "rounds": 13
+      "rounds": 13,
+      "schema": 5,
+      "synopsis": "O diretor da companhia foi encontrado caído na coxia, na noite da estreia, logo depois de uma troca de papéis que ninguém tinha comunicado."
     },
     {
       "id": "medium-008",
       "title": "Pedreira Nova",
       "file": "medium-008.json",
       "level": "medium",
-      "rounds": 14
+      "rounds": 14,
+      "schema": 5,
+      "synopsis": "O engenheiro responsável pelo talude norte foi encontrado perto do britador, na véspera de entregar o laudo de estabilidade da pedreira."
     },
     {
       "id": "medium-009",
       "title": "Corrida das Serras",
       "file": "medium-009.json",
       "level": "medium",
-      "rounds": 15
+      "rounds": 15,
+      "schema": 5,
+      "synopsis": "O treinador de uma equipe de ciclismo foi encontrado caído no box de apoio, na véspera da largada, perto de um frasco de injeção sem registro."
     },
     {
       "id": "medium-010",
       "title": "Cartório do Morro",
       "file": "medium-010.json",
       "level": "medium",
-      "rounds": 15
+      "rounds": 15,
+      "schema": 5,
+      "synopsis": "O tabelião foi encontrado morto na sala de registros, com um carimbo ao lado e uma página arrancada do livro de nascimentos."
     },
     {
       "id": "hard-001",

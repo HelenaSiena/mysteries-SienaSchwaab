@@ -1,11 +1,16 @@
 {
   "id": "medium-009",
-  "schema": 4,
+  "schema": 5,
   "level": "medium",
   "title": "Corrida das Serras",
-  "synopsis": "O treinador de uma equipe de ciclismo foi encontrado no box de apoio, horas antes da largada. Um exame de controle estava marcado para a semana seguinte.",
+  "synopsis": "O treinador de uma equipe de ciclismo foi encontrado caído no box de apoio, na véspera da largada, perto de um frasco de injeção sem registro.",
+  "victim": {
+    "name": "Gilberto Nunes",
+    "age": 58,
+    "role": "Treinador da equipe"
+  },
   "intro": {
-    "text": "Gilberto Nunes treina equipes de ciclismo de estrada havia vinte e cinco anos. Foi atleta na juventude, correu em três estados e depois se tornou um dos treinadores mais respeitados do circuito das serras. Dizia que o segredo de um bom atleta não era a força, mas a disciplina, e costumava repetir isso para os jovens da equipe.\n\nNa sexta-feira, a equipe estava no box de apoio da Corrida das Serras, a sessenta quilômetros da cidade, preparando as bicicletas para a largada de sábado. Às 18h, Gilberto discutiu com uma das atletas, Renata Melo, sobre um exame de controle que a organização faria na semana seguinte. Ele queria que ela se retirasse da corrida. Por volta das 19h, a massagista Lúcia encontrou o treinador caído perto de uma bicicleta, com ferimentos na cabeça.\n\nNa mesa de apoio, havia um frasco de injeção com etiqueta de vitamina. A equipe médica disse que não aplicou nada fora do protocolo, e a organização pediu o silêncio dos atletas até o fim da investigação.",
+    "text": "Gilberto Nunes treina equipes de ciclismo de estrada havia vinte e cinco anos. Foi atleta na juventude, correu em três estados e depois se tornou um dos treinadores mais respeitados do circuito das serras. Dizia que o segredo de um bom atleta não era a força, mas a disciplina, e costumava repetir isso para os jovens da equipe.\n\nNa sexta-feira, a equipe estava no box de apoio da Corrida das Serras, a sessenta quilômetros da cidade, preparando as bicicletas para a largada de sábado. Às 18h, Gilberto discutiu com uma das atletas sobre um exame de controle que a organização faria na semana seguinte. Ele queria que ela se retirasse da corrida. Por volta das 19h, a massagista Lúcia encontrou o treinador caído perto de uma bicicleta, com ferimentos na cabeça.\n\nNa mesa de apoio, havia um frasco de injeção com etiqueta de vitamina. A equipe médica disse que não aplicou nada fora do protocolo, e a organização pediu o silêncio dos atletas até o fim da investigação.",
     "scene": {
       "w": 10,
       "h": 7,
@@ -19,7 +24,8 @@
           "y": 1,
           "w": 4,
           "h": 1.8,
-          "label": "mesa de apoio"
+          "label": "mesa de apoio",
+          "id": "i0"
         },
         {
           "type": "bottle",
@@ -27,7 +33,8 @@
           "y": 1.2,
           "w": 0.6,
           "h": 0.8,
-          "label": "frasco de estimulante"
+          "label": "frasco de estimulante",
+          "id": "i1"
         },
         {
           "type": "blood",
@@ -35,7 +42,8 @@
           "y": 4.2,
           "w": 2,
           "h": 1.8,
-          "label": "sangue no piso"
+          "label": "sangue no piso",
+          "id": "i2"
         },
         {
           "type": "marker",
@@ -43,7 +51,8 @@
           "y": 3.4,
           "w": 1,
           "h": 1,
-          "label": "estribo de bicicleta"
+          "label": "estribo de bicicleta",
+          "id": "i3"
         },
         {
           "type": "body",
@@ -51,7 +60,8 @@
           "y": 4.6,
           "w": 2.4,
           "h": 1.2,
-          "label": "treinador"
+          "label": "treinador",
+          "id": "i4"
         },
         {
           "type": "bag",
@@ -59,7 +69,8 @@
           "y": 0.5,
           "w": 1.6,
           "h": 1.2,
-          "label": "bolsa de equipe"
+          "label": "bolsa de equipe",
+          "id": "i5"
         },
         {
           "type": "paper",
@@ -67,7 +78,8 @@
           "y": 3.5,
           "w": 1.2,
           "h": 1.5,
-          "label": "ficha de exame"
+          "label": "ficha de exame",
+          "id": "i6"
         },
         {
           "type": "key",
@@ -75,14 +87,16 @@
           "y": 5.5,
           "w": 0.6,
           "h": 0.6,
-          "label": "chave do box"
+          "label": "chave do box",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "right",
           "y": 2,
           "w": 1.4,
-          "label": "porta do box"
+          "label": "porta do box",
+          "id": "i8"
         }
       ]
     }
@@ -91,32 +105,47 @@
     {
       "id": "s1",
       "name": "Renata Melo",
+      "age": 26,
       "role": "Atleta da equipe",
-      "alibi": "Diz que saiu do box às 18h45 para pegar o ônibus da organização."
+      "bio": "Corredora de estrada, promessa da equipe, com contrato para a temporada seguinte.",
+      "alibi": "Diz que saiu do box às 18h45 para pegar o ônibus da organização.",
+      "truth": "Usava um frasco de estimulante disfarçado de vitamina. Gilberto ia denunciá-la antes da largada. Voltou ao box depois de sair e o atingiu com o estribo da própria bicicleta."
     },
     {
       "id": "s2",
       "name": "Otávio Brito",
+      "age": 41,
       "role": "Médico da equipe",
-      "alibi": "Diz que estava no hotel, atendendo outros atletas, desde as 17h."
+      "bio": "Cuida dos exames e das prescrições de vitamina da equipe.",
+      "alibi": "Diz que estava no hotel, atendendo outros atletas, desde as 17h.",
+      "truth": "Prescreveu vitamina sempre com registro. Não tinha o frasco encontrado no box no estoque."
     },
     {
       "id": "s3",
       "name": "Lúcia Fraga",
+      "age": 45,
       "role": "Massagista",
-      "alibi": "Diz que estava no box, secando as bicicletas, até as 19h."
+      "bio": "Trabalha com a equipe há doze anos e cuida das bicicletas no box.",
+      "alibi": "Diz que estava no box, secando as bicicletas, até as 19h.",
+      "truth": "Ajudou a corredora a secar a bicicleta às 18h e encontrou o treinador caído às 19h."
     },
     {
       "id": "s4",
       "name": "Leandro Sampaio",
+      "age": 29,
       "role": "Atleta de equipe rival",
-      "alibi": "Diz que estava no pelotão de treino, na estrada, até o pôr do sol."
+      "bio": "Corre por outra equipe e treinava na estrada naquela tarde.",
+      "alibi": "Diz que estava no pelotão de treino, na estrada, até o pôr do sol.",
+      "truth": "Viu a corredora sair do box com a mochila às 18h45, correndo para o ônibus."
     },
     {
       "id": "s5",
       "name": "Chico Almeida",
+      "age": 53,
       "role": "Organizador da corrida",
-      "alibi": "Diz que estava na sala de inscrições, conferindo os números dos atletas."
+      "bio": "Cuida das inscrições, dos números e da organização do exame de controle.",
+      "alibi": "Diz que estava na sala de inscrições, conferindo os números dos atletas.",
+      "truth": "Ouviu o treinador dizer que contaria à organização o caso de uma atleta antes da largada."
     }
   ],
   "dossier": [
@@ -136,26 +165,29 @@
       "id": "d3",
       "type": "depoimento",
       "title": "Depoimento de Otávio Brito",
-      "body": "Prescrevi vitamina para a equipe, sempre com registro. Não dei nada para a Renata sem registro, e não tenho esse frasco no meu estoque."
+      "body": "Prescrevi vitamina para a equipe, sempre com registro. Não dei nada para a atleta sem registro, e não tenho esse frasco no meu estoque."
     },
     {
       "id": "d4",
       "type": "foto",
       "title": "Box de apoio",
       "body": "Estribo de bicicleta no chão, com fita de guidão desfiada e marca de luva.",
-      "caption": "Box, 19h30."
+      "caption": "Box, 19h30.",
+      "photo": {
+        "focus": "i3"
+      }
     },
     {
       "id": "d5",
       "type": "depoimento",
       "title": "Depoimento de Lúcia Fraga",
-      "body": "Às 18h, a Renata me pediu para secar a bicicleta dela no box. Ela estava discutindo com o treinador sobre o exame."
+      "body": "Às 18h, a atleta me pediu para secar a bicicleta dela no box. Ela estava discutindo com o treinador sobre o exame."
     },
     {
       "id": "d6",
       "type": "depoimento",
       "title": "Depoimento de Leandro Sampaio",
-      "body": "Vi a Renata sair do box com a mochila às 18h45, correndo para o ônibus. O ônibus só saía às 19h30, então ela estava com pressa."
+      "body": "Vi a corredora sair do box com a mochila às 18h45, correndo para o ônibus. O ônibus só saía às 19h30, então ela estava com pressa."
     },
     {
       "id": "d7",
@@ -167,269 +199,326 @@
       "id": "d8",
       "type": "depoimento",
       "title": "Depoimento de Chico Almeida",
-      "body": "Ouvi o Gilberto dizer na sala de inscrições que ia contar à organização o caso da Renata antes da largada."
+      "body": "Ouvi o Gilberto dizer na sala de inscrições que ia contar à organização o caso da atleta antes da largada."
+    },
+    {
+      "id": "d9",
+      "type": "foto",
+      "title": "Mesa de apoio",
+      "body": "Frasco de estimulante com etiqueta de vitamina, sem lacre, ao lado da ficha de exame.",
+      "caption": "Mesa de apoio, 19h40.",
+      "photo": {
+        "focus": "i1"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d4"
+      "phase": "descoberta",
+      "title": "O treinador no box",
+      "when": "Sexta, 19h00",
+      "text": "A massagista encontrou o treinador caído perto de uma bicicleta, com ferimentos na cabeça. A equipe estava no box de apoio, preparando as bicicletas para a largada de sábado.",
+      "timeline": [
+        {
+          "at": "2026-03-13T18:00",
+          "when": "Sexta, 18h00",
+          "what": "Gilberto discute com uma atleta sobre o exame de controle."
+        },
+        {
+          "at": "2026-03-13T19:00",
+          "when": "Sexta, 19h00",
+          "what": "A massagista encontra o treinador caído no box."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado no crime?",
-        "options": [
-          "Estribo de bicicleta",
-          "Garrafa de água",
-          "Cronômetro"
-        ],
-        "answer": "Estribo de bicicleta"
-      },
-      "reveal": "O estribo tem marca de luva, e não de sapato. Quem o usou estava com as mãos firmes e preparado para o golpe."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Por que a discussão foi no box?",
+        "Quem sabia do exame de controle?"
+      ],
+      "reveal": "O laudo aponta golpe na têmpora com objeto de metal curvo, e morte entre 19h e 20h."
     },
     {
       "number": 2,
-      "clues": [
-        "d2"
+      "phase": "cena",
+      "title": "O estribo no chão",
+      "when": "Sexta, 20h00",
+      "text": "A perícia encontrou um estribo de bicicleta no chão do box, com a fita de guidão desfiada e uma marca de luva. Na mesa de apoio, um frasco de injeção estava aberto.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de lado, perto de uma bicicleta da equipe, com a cabeça voltada para a porta."
+        },
+        {
+          "label": "Objetos",
+          "text": "Estribo de bicicleta no chão, frasco de injeção na mesa de apoio, bolsa de equipe fechada."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Box de apoio com bicicletas alinhadas, porta lateral aberta para a estrada."
+        }
       ],
-      "question": {
-        "text": "O que foi encontrado na mesa de apoio?",
-        "options": [
-          "Frasco de estimulante disfarçado de vitamina",
-          "Cronômetro",
-          "Mapa da prova"
-        ],
-        "answer": "Frasco de estimulante disfarçado de vitamina"
-      },
-      "reveal": "O frasco não tinha registro da equipe médica. Quem usava o box tinha acesso a esse tipo de material."
+      "timeline": [],
+      "clues": [
+        "d4"
+      ],
+      "debate": [
+        "Quem usava luva no box?",
+        "Um estribo pode ser arma se alguém o levantar do chão?"
+      ],
+      "reveal": "A marca de luva no estribo é compatível com as luvas de treino da equipe."
     },
     {
       "number": 3,
-      "clues": [
-        "d3"
+      "phase": "testemunhas",
+      "title": "A discussão das seis",
+      "when": "Sábado, 9h00",
+      "text": "A massagista disse que, às 18h, uma atleta pediu que ela secasse a bicicleta no box, enquanto discutia com o treinador sobre o exame.",
+      "timeline": [
+        {
+          "at": "2026-03-13T18:00",
+          "when": "Sexta, 18h00",
+          "what": "A atleta pede a secagem da bicicleta e discute com o treinador."
+        }
       ],
-      "question": {
-        "text": "Quem prescreveu vitamina para a equipe?",
-        "options": [
-          "Otávio Brito",
-          "Gilberto Nunes",
-          "Lúcia Fraga"
-        ],
-        "answer": "Otávio Brito"
-      },
-      "reveal": "O médico confirma que nunca prescreveu estimulante. O frasco foi usado por alguém que conhecia o nome da vitamina e sabia onde ficava o box."
-    },
-    {
-      "number": 4,
       "clues": [
         "d5"
       ],
-      "question": {
-        "text": "Sobre o que Renata discutia com o treinador?",
-        "options": [
-          "O exame antidoping",
-          "O preço da bicicleta",
-          "A rota da prova"
-        ],
-        "answer": "O exame antidoping"
-      },
-      "reveal": "O treinador queria que ela se retirasse da corrida, e ela recusou. Ela sabia que o exame sairia na semana seguinte."
+      "debate": [
+        "Sobre o que era a discussão?",
+        "Quem ouviu a conversa do box?"
+      ],
+      "reveal": "A discussão era sobre a retirada da atleta da corrida, por causa do exame."
     },
     {
-      "number": 5,
+      "number": 4,
+      "phase": "testemunhas",
+      "title": "A saída com pressa",
+      "when": "Sábado, 11h00",
+      "text": "Um atleta de equipe rival disse que viu a corredora sair do box com a mochila às 18h45, correndo para o ônibus.",
+      "timeline": [
+        {
+          "at": "2026-03-13T18:45",
+          "when": "Sexta, 18h45",
+          "what": "A corredora sai do box com a mochila, correndo para o ônibus."
+        }
+      ],
       "clues": [
         "d6"
       ],
-      "question": {
-        "text": "Quem saiu do box correndo às 18h45?",
-        "options": [
-          "Renata Melo",
-          "Leandro Sampaio",
-          "Chico Almeida"
-        ],
-        "answer": "Renata Melo"
-      },
-      "reveal": "Leandro achou que ela estava com pressa para o ônibus, mas ele só saía às 19h30. Ela tinha tempo de sobra para voltar ao box."
+      "debate": [
+        "Por que a pressa, se o ônibus saía só às 19h30?",
+        "Uma saída apressada prova alguma coisa?"
+      ],
+      "reveal": "O ônibus só saiu às 19h30, e a atleta não estava nele."
+    },
+    {
+      "number": 5,
+      "phase": "laboratorio",
+      "title": "O frasco no box",
+      "when": "Sábado, 14h00",
+      "text": "A perícia encontrou um frasco de injeção com etiqueta de vitamina, mas com resíduo de estimulante, na mesa de apoio, sem registro na equipe médica.",
+      "timeline": [],
+      "clues": [
+        "d2"
+      ],
+      "debate": [
+        "Quem tinha acesso à mesa de apoio?",
+        "Uma etiqueta de vitamina pode esconder outra substância?"
+      ],
+      "reveal": "O resíduo no frasco é de estimulante, e não de vitamina."
     },
     {
       "number": 6,
+      "phase": "interrogatorio",
+      "title": "Prescrições registradas",
+      "when": "Sábado, 16h00",
+      "text": "O médico da equipe disse que prescreveu vitamina sempre com registro e que não tem esse frasco no estoque.",
+      "timeline": [],
       "clues": [
-        "d7"
+        "d3"
       ],
-      "question": {
-        "text": "Quando foi marcada a coleta do exame?",
-        "options": [
-          "Na semana seguinte",
-          "Hoje",
-          "No ano que vem"
-        ],
-        "answer": "Na semana seguinte"
-      },
-      "reveal": "O exame tinha resultado positivo, mas a coleta só seria feita depois. A atleta ainda tinha tempo para tentar esconder o problema."
+      "debate": [
+        "Quem tinha acesso ao estoque do médico?",
+        "Um frasco sem registro vem de onde?"
+      ],
+      "reveal": "O estoque do médico não tinha o mesmo lote do frasco encontrado no box."
     },
     {
       "number": 7,
+      "phase": "laboratorio",
+      "title": "O exame de controle",
+      "when": "Domingo, 9h00",
+      "text": "O exame de sangue feito pela organização mostrou resultado positivo para estimulante, com coleta marcada para a semana seguinte.",
+      "timeline": [],
       "clues": [
-        "d8"
+        "d7"
       ],
-      "question": {
-        "text": "Quem ia contar à organização o caso da atleta antes da largada?",
-        "options": [
-          "Gilberto Nunes",
-          "Renata Melo",
-          "Otávio Brito"
-        ],
-        "answer": "Gilberto Nunes"
-      },
-      "reveal": "Gilberto já tinha avisado a organização, e a atleta seria suspensa antes do fim da prova. Ela sabia disso por causa da conversa do fim da tarde."
+      "debate": [
+        "Quem sabia do exame antes da largada?",
+        "O resultado positivo muda o motivo da discussão?"
+      ],
+      "reveal": "O resultado positivo era de uma amostra coletada antes da discussão."
     },
     {
       "number": 8,
-      "clues": [],
-      "question": {
-        "text": "Quantos dias faltavam para a largada?",
-        "options": [
-          "Dois",
-          "Sete",
-          "Quinze"
-        ],
-        "answer": "Dois"
-      },
-      "reveal": "A largada estava marcada para dois dias depois, com a equipe já no hotel."
+      "phase": "rastreamento",
+      "title": "A mesa de apoio",
+      "when": "Domingo, 11h00",
+      "text": "A foto da mesa mostra o frasco de estimulante sem lacre, ao lado da ficha de exame da equipe.",
+      "timeline": [],
+      "clues": [
+        "d9"
+      ],
+      "debate": [
+        "Quem mexeu na ficha de exame?",
+        "Um frasco sem lacre foi usado?"
+      ],
+      "reveal": "O frasco estava sem lacre, e a ficha de exame estava ao lado dele."
     },
     {
       "number": 9,
-      "clues": [],
-      "question": {
-        "text": "Onde o frasco ficava escondido?",
-        "options": [
-          "Dentro de uma caixa de vitaminas",
-          "Na bolsa de treino",
-          "Na bicicleta"
-        ],
-        "answer": "Dentro de uma caixa de vitaminas"
-      },
-      "reveal": "A caixa tinha o rótulo da equipe, e só a atleta a usava."
+      "phase": "interrogatorio",
+      "title": "O aviso da organização",
+      "when": "Domingo, 14h00",
+      "text": "O organizador da corrida disse que ouviu o treinador dizer, na sala de inscrições, que contaria à organização o caso de uma atleta antes da largada.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Qual caso o treinador ia contar?",
+        "Quem sabia que a denúncia viria antes da largada?"
+      ],
+      "reveal": "O caso era o do exame de controle, e a denúncia seria feita antes da largada."
     },
     {
       "number": 10,
+      "phase": "reviravolta",
+      "title": "O ônibus das 19h30",
+      "when": "Segunda, 9h00",
+      "text": "A organização confirmou os horários dos ônibus. O ônibus da equipe só saiu às 19h30, e a lista de passageiros não tem a atleta.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem recolhia o material do box?",
-        "options": [
-          "O mecânico da equipe",
-          "O treinador",
-          "Ninguém"
-        ],
-        "answer": "O mecânico da equipe"
-      },
-      "reveal": "O mecânico guardava as ferramentas e os frascos no mesmo armário."
+      "debate": [
+        "Onde a atleta esteve entre 18h45 e 19h30?",
+        "Quem viu a atleta depois de sair do box?"
+      ],
+      "reveal": "A atleta não estava na lista de passageiros do ônibus das 19h30."
     },
     {
       "number": 11,
+      "phase": "reviravolta",
+      "title": "A mochila",
+      "when": "Segunda, 11h00",
+      "text": "A equipe conferiu o que havia na mochila levada pela atleta na saída do box.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantas vezes o exame antidoping foi remarcado?",
-        "options": [
-          "Uma",
-          "Nenhuma",
-          "Três"
-        ],
-        "answer": "Uma"
-      },
-      "reveal": "A coleta foi remarcada uma vez, a pedido da atleta."
+      "debate": [
+        "O que levava uma mochila de treino?",
+        "Uma mochila pode esconder um frasco?"
+      ],
+      "reveal": "A mochila tinha uma garrafa vazia e um lacre de injeção."
     },
     {
       "number": 12,
+      "phase": "reconstituicao",
+      "title": "O caminho do box",
+      "when": "Segunda, 14h00",
+      "text": "A polícia refez o caminho do box até a estrada, no horário da saída com pressa.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "A que horas começou a chuva no treino?",
-        "options": [
-          "17h",
-          "16h",
-          "18h30"
-        ],
-        "answer": "17h"
-      },
-      "reveal": "A chuva atrasou os treinos e deixou o box molhado."
+      "debate": [
+        "Quanto tempo leva do box à estrada?",
+        "Quem conhece o atalho pelo pátio?"
+      ],
+      "reveal": "O atalho leva cinco minutos, e passa perto da porta lateral do box."
     },
     {
       "number": 13,
+      "phase": "reconstituicao",
+      "title": "A bicicleta",
+      "when": "Terça, 9h00",
+      "text": "A perícia refez a posição da bicicleta e do estribo, e a marca de luva aparece no mesmo lugar do golpe.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "De que cor era a bicicleta de Renata?",
-        "options": [
-          "Azul",
-          "Vermelha",
-          "Preta"
-        ],
-        "answer": "Azul"
-      },
-      "reveal": "O estribo com fita desfiada pertencia à bicicleta azul da equipe."
+      "debate": [
+        "O estribo caiu sozinho?",
+        "Quem tinha como levantá-lo do chão?"
+      ],
+      "reveal": "O estribo foi levantado do chão antes do golpe, e a marca de luva é de quem segurou."
     },
     {
       "number": 14,
+      "phase": "reconstituicao",
+      "title": "A largada de sábado",
+      "when": "Terça, 11h00",
+      "text": "A organização refez o calendário da corrida e avisou a equipe sobre o exame de controle que seria feito antes da largada.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos atletas da equipe fariam a prova?",
-        "options": [
-          "Três",
-          "Um",
-          "Seis"
-        ],
-        "answer": "Três"
-      },
-      "reveal": "Três atletas estavam inscritas, e Renata era a principal delas."
+      "debate": [
+        "A equipe sabia do exame antes da largada?",
+        "Quem perderia a corrida com o exame?"
+      ],
+      "reveal": "A equipe sabia do exame, e o treinador já tinha avisado a organização."
     },
     {
       "number": 15,
+      "phase": "reconstituicao",
+      "title": "O resultado",
+      "when": "Terça, 14h00",
+      "text": "A investigação reúne o exame, a mesa de apoio, o ônibus e a mochila em um único quadro.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Doping escondido",
-          "Briga por prêmio",
-          "Dívida de patrocínio"
-        ],
-        "answer": "Doping escondido"
-      },
-      "reveal": "Renata matou o treinador antes que a organização recebesse a denúncia, e tentou fazer parecer um acidente no box."
+      "debate": [
+        "Quem estava no box entre 18h e 19h?",
+        "Qual é a sequência da noite?"
+      ],
+      "reveal": "O caso se fecha no box, no frasco de estimulante e no estribo de bicicleta."
     }
   ],
   "options": {
     "motives": [
       "Doping escondido",
-      "Briga por prêmio",
-      "Dívida de patrocínio",
-      "Ciúme de equipe"
+      "Briga de equipe",
+      "Dívida de bicicleta",
+      "Ciúme de treino"
     ],
     "weapons": [
       "Estribo de bicicleta",
-      "Garrafa de água",
-      "Cronômetro"
+      "Chave de roda",
+      "Garrafa de metal",
+      "Bomba de ar"
     ],
     "locations": [
       "Box de apoio",
-      "Ônibus da organização",
+      "Ônibus da equipe",
+      "Estrada das serras",
       "Hotel da equipe"
     ]
   },
   "killer": {
-    "deathText": "Você estava no box quando a conversa virou discussão. Alguém apagou a luz, e a bicicleta caiu sobre o chão de cimento."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
+    "deathText": "Você saiu do box com pressa, e o treinador ficou para trás, na última luz da tarde."
   },
   "solution": {
     "culprit": "s1",
     "motive": "Doping escondido",
     "weapon": "Estribo de bicicleta",
     "location": "Box de apoio",
-    "explanation": "Renata usava um frasco de estimulante disfarçado de vitamina. Gilberto ia denunciá-la antes da largada. Ela voltou ao box depois de sair correndo e o atingiu com o estribo da própria bicicleta, tentando passar a morte por acidente."
+    "explanation": "A atleta usava um frasco de estimulante disfarçado de vitamina. O treinador ia denunciá-la antes da largada. Ela saiu com pressa, voltou ao box depois e o atingiu com o estribo da própria bicicleta, tentando passar a morte por acidente."
+  },
+  "closing": {
+    "debate": [
+      "Quem sabia do exame antes da largada?",
+      "Quem tinha acesso ao frasco na mesa de apoio?"
+    ],
+    "recap": [
+      "O exame de controle deu resultado positivo para estimulante.",
+      "O frasco na mesa de apoio não tinha registro na equipe médica.",
+      "A saída do box foi feita com pressa, às 18h45.",
+      "O ônibus da equipe saiu às 19h30, sem a atleta na lista."
+    ]
   }
 }

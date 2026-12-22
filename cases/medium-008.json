@@ -1,9 +1,14 @@
 {
   "id": "medium-008",
-  "schema": 4,
+  "schema": 5,
   "level": "medium",
   "title": "Pedreira Nova",
-  "synopsis": "O engenheiro responsável pelo laudo de uma pedreira foi encontrado junto ao britador, no fim do expediente, enquanto o laudo de segurança era liberado.",
+  "synopsis": "O engenheiro responsável pelo talude norte foi encontrado perto do britador, na véspera de entregar o laudo de estabilidade da pedreira.",
+  "victim": {
+    "name": "Ramiro Sá",
+    "age": 52,
+    "role": "Engenheiro de minas responsável pelos laudos"
+  },
   "intro": {
     "text": "Ramiro Sá é engenheiro de minas e trabalha na Pedreira Nova havia dezenove anos. Começou como topógrafo, passou a cuidar das frentes de lavra e, nos últimos seis anos, assinou os laudos de estabilidade do talude norte, a maior parede de rocha da região. Ramiro era metódico, dava aula para os jovens engenheiros e recusava liberar qualquer frente sem medição completa.\n\nNa sexta-feira, a pedreira tinha prazo para entregar ao Ministério o laudo final de estabilidade do talude norte, que determinaria se a frente poderia voltar a operar depois de seis meses parada. Ramiro tinha dito à equipe que o talude estava em risco alto e que ele entregaria a versão original na sexta de manhã.\n\nÀs 17h30, o operador do britador desligou a máquina para a troca de correia. Por volta de 18h, o chefe de segurança encontrou Ramiro caído na frente do painel de comando, com uma marreta de aço ao lado. O laudo original não estava no arquivo técnico, e a versão que circulava tinha risco baixo.",
     "scene": {
@@ -20,7 +25,8 @@
           "w": 3,
           "h": 1.5,
           "label": "pó de pedra",
-          "color": "#8d8277"
+          "color": "#8d8277",
+          "id": "i0"
         },
         {
           "type": "counter",
@@ -28,7 +34,8 @@
           "y": 0.5,
           "w": 4,
           "h": 1.4,
-          "label": "painel de comando"
+          "label": "painel de comando",
+          "id": "i1"
         },
         {
           "type": "marker",
@@ -36,7 +43,8 @@
           "y": 0.6,
           "w": 1,
           "h": 1,
-          "label": "marreta de aço"
+          "label": "marreta de aço",
+          "id": "i2"
         },
         {
           "type": "body",
@@ -45,7 +53,8 @@
           "w": 2.4,
           "h": 1.2,
           "label": "engenheiro",
-          "rot": 180
+          "rot": 180,
+          "id": "i3"
         },
         {
           "type": "box",
@@ -53,7 +62,8 @@
           "y": 5,
           "w": 2,
           "h": 1.5,
-          "label": "pedra britada"
+          "label": "pedra britada",
+          "id": "i4"
         },
         {
           "type": "car",
@@ -61,7 +71,8 @@
           "y": 2,
           "w": 3.5,
           "h": 2,
-          "label": "caminhão de carga"
+          "label": "caminhão de carga",
+          "id": "i5"
         },
         {
           "type": "paper",
@@ -69,7 +80,8 @@
           "y": 5,
           "w": 1.2,
           "h": 1.5,
-          "label": "laudo de segurança"
+          "label": "laudo de segurança",
+          "id": "i6"
         },
         {
           "type": "lamp",
@@ -77,14 +89,16 @@
           "y": 0.5,
           "w": 1,
           "h": 1,
-          "label": "luz de alerta"
+          "label": "luz de alerta",
+          "id": "i7"
         },
         {
           "type": "door",
           "side": "bottom",
           "x": 10,
           "w": 1.4,
-          "label": "portão da pedreira"
+          "label": "portão da pedreira",
+          "id": "i8"
         }
       ]
     }
@@ -93,32 +107,47 @@
     {
       "id": "s1",
       "name": "Celso Ramalho",
+      "age": 47,
       "role": "Chefe de segurança",
-      "alibi": "Diz que fez a ronda do talude às 17h e voltou para a sala da segurança às 18h."
+      "bio": "Cuida da ronda, das chaves e do acesso ao arquivo técnico da pedreira.",
+      "alibi": "Diz que fez a ronda do talude às 17h e voltou para a sala da segurança às 18h.",
+      "truth": "Pegou o laudo original no arquivo com o cartão da segurança, gerou uma versão com risco baixo usando o certificado do computador da segurança e confrontou Ramiro perto do britador."
     },
     {
       "id": "s2",
       "name": "Dalva Nunes",
+      "age": 38,
       "role": "Técnica de laboratório",
-      "alibi": "Diz que saiu da pedreira às 16h, depois de coletar as amostras de rocha."
+      "bio": "Coleta as amostras de rocha e registra os ensaios de resistência.",
+      "alibi": "Diz que saiu da pedreira às 16h, depois de coletar as amostras de rocha.",
+      "truth": "Saiu às 16h. Nunca assinou o laudo final, que foi gerado com um certificado que não era dela."
     },
     {
       "id": "s3",
       "name": "Rildo Costa",
+      "age": 44,
       "role": "Operador do britador",
-      "alibi": "Diz que trocou a correia do britador entre 17h30 e 18h e não saiu da máquina."
+      "bio": "Opera o britador há doze anos e conhece a máquina de cor.",
+      "alibi": "Diz que trocou a correia do britador entre 17h30 e 18h e não saiu da máquina.",
+      "truth": "Desligou o britador às 17h30 e viu o chefe de segurança subindo a escada de serviço com um rolo de papel."
     },
     {
       "id": "s4",
       "name": "Viviane Prado",
-      "role": "Engenheira-assistente de Ramiro",
-      "alibi": "Diz que estava no escritório da engenharia, revisando as medições do talude."
+      "age": 31,
+      "role": "Engenheira-assistente",
+      "bio": "Trabalha com Ramiro nas medições do talude e tinha cópias dos cálculos.",
+      "alibi": "Diz que estava no escritório da engenharia, revisando as medições do talude.",
+      "truth": "Tinha cópias das medições. O original do laudo estava no arquivo técnico, e a chave foi pedida pelo chefe de segurança."
     },
     {
       "id": "s5",
       "name": "Valdemar Lima",
+      "age": 66,
       "role": "Dono da pedreira",
-      "alibi": "Diz que estava em reunião com a prefeitura até as 17h30."
+      "bio": "Administra a pedreira e negocia com a prefeitura a volta das operações.",
+      "alibi": "Diz que estava em reunião com a prefeitura até as 17h30.",
+      "truth": "Queria liberar a pedreira na sexta e deu ordens para a segurança, mas não sabia da adulteração."
     }
   ],
   "dossier": [
@@ -138,26 +167,29 @@
       "id": "d3",
       "type": "depoimento",
       "title": "Depoimento de Viviane Prado",
-      "body": "O Ramiro ia entregar o laudo original na sexta. Eu tinha cópias, mas o Celso pediu a chave do arquivo técnico, e o original estava lá."
+      "body": "O Ramiro ia entregar o laudo original na sexta. Eu tinha cópias, mas o chefe de segurança pediu a chave do arquivo técnico, e o original estava lá."
     },
     {
       "id": "d4",
       "type": "foto",
       "title": "Britador",
       "body": "Marreta de aço encostada no painel de comando, com marcas de solda no cabo.",
-      "caption": "Britador, 18h10."
+      "caption": "Britador, 18h10.",
+      "photo": {
+        "focus": "i2"
+      }
     },
     {
       "id": "d5",
       "type": "depoimento",
       "title": "Depoimento de Rildo Costa",
-      "body": "Às 17h30 desliguei o britador para a troca de correia. Vi o Celso subindo a escada de serviço com um rolo de papel."
+      "body": "Às 17h30 desliguei o britador para a troca de correia. Vi o chefe de segurança subindo a escada de serviço com um rolo de papel."
     },
     {
       "id": "d6",
       "type": "relatorio",
       "title": "Registro de acesso ao arquivo",
-      "body": "Chave do arquivo técnico usada às 16h50 com o cartão do chefe de segurança."
+      "body": "Chave do arquivo técnico usada às 16h50 com o cartão da segurança."
     },
     {
       "id": "d7",
@@ -169,220 +201,275 @@
       "id": "d8",
       "type": "depoimento",
       "title": "Depoimento de Valdemar Lima",
-      "body": "Mandei o Celso cuidar da segurança, e não da assinatura. Ele tinha ordens para liberar a pedreira na sexta, se o laudo permitisse."
+      "body": "Mandei a segurança cuidar da liberação, e não da assinatura. Ela tinha ordens para liberar a pedreira na sexta, se o laudo permitisse."
+    },
+    {
+      "id": "d9",
+      "type": "foto",
+      "title": "Mesa de comando",
+      "body": "Laudo de segurança sobre a mesa, com carimbo de risco baixo e data apagada.",
+      "caption": "Painel, 18h20.",
+      "photo": {
+        "focus": "i6"
+      }
     }
   ],
   "rounds": [
     {
       "number": 1,
-      "clues": [
-        "d1",
-        "d4"
+      "phase": "descoberta",
+      "title": "O painel do britador",
+      "when": "Sexta, 18h00",
+      "text": "Por volta das 18h, a equipe encontrou o engenheiro caído na frente do painel de comando do britador, que estava desligado. Ao lado do corpo havia uma marreta de aço.",
+      "timeline": [
+        {
+          "at": "2026-03-13T17:30",
+          "when": "Sexta, 17h30",
+          "what": "O britador é desligado para a troca de correia."
+        },
+        {
+          "at": "2026-03-13T18:00",
+          "when": "Sexta, 18h00",
+          "what": "A equipe encontra o engenheiro caído perto do painel."
+        }
       ],
-      "question": {
-        "text": "Qual objeto foi usado no crime?",
-        "options": [
-          "Marreta de aço",
-          "Chave de tubo",
-          "Pá de concreto"
-        ],
-        "answer": "Marreta de aço"
-      },
-      "reveal": "A marreta foi limpa, mas a solda do cabo mostra que ela veio de outra área da pedreira, não da oficina do britador."
+      "clues": [
+        "d1"
+      ],
+      "debate": [
+        "Por que o britador estava desligado naquele horário?",
+        "Quem tinha motivo para estar perto do painel?"
+      ],
+      "reveal": "O laudo aponta traumatismo craniano com objeto de aço pesado, e morte entre 17h e 18h."
     },
     {
       "number": 2,
-      "clues": [
-        "d2"
+      "phase": "cena",
+      "title": "A marreta e o laudo",
+      "when": "Sexta, 19h00",
+      "text": "A perícia encontrou uma marreta de aço encostada no painel, com marcas de solda no cabo. Sobre a mesa de comando estava um laudo de segurança com carimbo de risco baixo.",
+      "report": [
+        {
+          "label": "Posição do corpo",
+          "text": "Caído de frente para o painel, com um braço apoiado na mesa de comando."
+        },
+        {
+          "label": "Objetos",
+          "text": "Marreta de aço encostada no painel, laudo de segurança sobre a mesa."
+        },
+        {
+          "label": "Ambiente",
+          "text": "Britador desligado, luz de alerta acesa, portão da pedreira fechado por dentro."
+        }
       ],
-      "question": {
-        "text": "Qual laudo estava em circulação?",
-        "options": [
-          "Versão com risco baixo",
-          "Versão original com risco alto",
-          "Nenhum laudo"
-        ],
-        "answer": "Versão com risco baixo"
-      },
-      "reveal": "A versão baixa tem a assinatura de Ramiro, mas não tem data de revisão. Quem a assinou tinha acesso ao certificado digital."
+      "timeline": [],
+      "clues": [
+        "d4",
+        "d9"
+      ],
+      "debate": [
+        "Quem usava marretas na área do britador?",
+        "O laudo sobre a mesa era o original?"
+      ],
+      "reveal": "O laudo sobre a mesa era a versão de risco baixo, com a data apagada."
     },
     {
       "number": 3,
-      "clues": [
-        "d3"
+      "phase": "testemunhas",
+      "title": "A correia e a escada",
+      "when": "Sábado, 9h00",
+      "text": "O operador do britador disse que desligou a máquina às 17h30 e viu alguém subindo a escada de serviço com um rolo de papel.",
+      "timeline": [
+        {
+          "at": "2026-03-13T17:30",
+          "when": "Sexta, 17h30",
+          "what": "Um homem sobe a escada de serviço com um rolo de papel."
+        }
       ],
-      "question": {
-        "text": "Quem pediu a chave do arquivo técnico?",
-        "options": [
-          "Celso Ramalho",
-          "Viviane Prado",
-          "Valdemar Lima"
-        ],
-        "answer": "Celso Ramalho"
-      },
-      "reveal": "Viviane tinha as cópias, mas o original estava guardado no arquivo técnico, e só a segurança tinha a chave de acesso."
-    },
-    {
-      "number": 4,
-      "clues": [
-        "d6"
-      ],
-      "question": {
-        "text": "Com qual cartão a chave do arquivo foi usada às 16h50?",
-        "options": [
-          "Cartão do chefe de segurança",
-          "Cartão de Ramiro",
-          "Cartão de Rildo"
-        ],
-        "answer": "Cartão do chefe de segurança"
-      },
-      "reveal": "O chefe diz que o cartão estava guardado no armário da segurança. Mas o armário só tinha o cartão de Ramiro, que estava na engenharia."
-    },
-    {
-      "number": 5,
       "clues": [
         "d5"
       ],
-      "question": {
-        "text": "Quem foi visto subindo a escada de serviço com um rolo de papel?",
-        "options": [
-          "Celso Ramalho",
-          "Ramiro Sá",
-          "Viviane Prado"
-        ],
-        "answer": "Celso Ramalho"
-      },
-      "reveal": "Rildo não viu o rosto no primeiro momento, mas reconhece o rolo de papel do arquivo técnico, que tinha a marca da segurança."
+      "debate": [
+        "Quem usava a escada de serviço naquela hora?",
+        "Um rolo de papel pode ser um laudo?"
+      ],
+      "reveal": "O rolo de papel era do arquivo técnico, e a escada leva direto ao painel."
+    },
+    {
+      "number": 4,
+      "phase": "laboratorio",
+      "title": "A versão de risco baixo",
+      "when": "Sábado, 11h00",
+      "text": "O laudo que circulava na pedreira tinha risco baixo e assinatura digital do engenheiro, mas sem data de revisão.",
+      "timeline": [],
+      "clues": [
+        "d2"
+      ],
+      "debate": [
+        "Uma assinatura digital prova quem assinou?",
+        "Quem sabia que o laudo final estava sendo revisto?"
+      ],
+      "reveal": "A versão original, com risco alto, não foi encontrada no arquivo técnico."
+    },
+    {
+      "number": 5,
+      "phase": "testemunhas",
+      "title": "O original sumido",
+      "when": "Sábado, 14h00",
+      "text": "A engenheira-assistente disse que tinha cópias das medições, mas que o original estava no arquivo técnico, e que alguém pediu a chave na sexta.",
+      "timeline": [],
+      "clues": [
+        "d3"
+      ],
+      "debate": [
+        "Quem pediu a chave do arquivo?",
+        "Uma cópia de medições vale como laudo?"
+      ],
+      "reveal": "O original estava guardado no arquivo técnico até a sexta à tarde."
     },
     {
       "number": 6,
-      "clues": [
-        "d7"
+      "phase": "rastreamento",
+      "title": "A chave do arquivo",
+      "when": "Sábado, 16h00",
+      "text": "O registro de acesso mostra que a chave do arquivo técnico foi usada às 16h50, com o cartão da segurança.",
+      "timeline": [
+        {
+          "at": "2026-03-13T16:50",
+          "when": "Sexta, 16h50",
+          "what": "A chave do arquivo técnico é usada com o cartão da segurança."
+        }
       ],
-      "question": {
-        "text": "Quem tinha o certificado digital instalado no computador da segurança?",
-        "options": [
-          "Ramiro Sá",
-          "Dalva Nunes",
-          "Celso Ramalho"
-        ],
-        "answer": "Celso Ramalho"
-      },
-      "reveal": "Dalva não assinou o laudo final. Quem tinha o certificado podia gerar a assinatura sem a presença de Ramiro."
+      "clues": [
+        "d6"
+      ],
+      "debate": [
+        "Quem tinha o cartão da segurança?",
+        "Um cartão pode ser usado por outra pessoa?"
+      ],
+      "reveal": "O cartão usado pertence à equipe da segurança, que tinha acesso ao arquivo."
     },
     {
       "number": 7,
+      "phase": "interrogatorio",
+      "title": "O certificado do computador",
+      "when": "Domingo, 9h00",
+      "text": "A técnica de laboratório disse que não assinou o laudo final, e que o certificado digital estava instalado no computador da segurança.",
+      "timeline": [],
       "clues": [
-        "d8"
+        "d7"
       ],
-      "question": {
-        "text": "Quem recebeu ordem para liberar a pedreira se o laudo permitisse?",
-        "options": [
-          "Celso Ramalho",
-          "Rildo Costa",
-          "Viviane Prado"
-        ],
-        "answer": "Celso Ramalho"
-      },
-      "reveal": "A liberação dependia do laudo de risco baixo, e o dono sabia disso. Ele não sabia, porém, que a assinatura tinha sido feita sem Ramiro."
+      "debate": [
+        "Quem usava o computador da segurança?",
+        "Um certificado instalado num computador prova quem assinou?"
+      ],
+      "reveal": "A assinatura digital foi gerada no computador da segurança, não no do engenheiro."
     },
     {
       "number": 8,
-      "clues": [],
-      "question": {
-        "text": "Qual era a data do laudo original?",
-        "options": [
-          "Sexta-feira",
-          "Segunda-feira",
-          "Quinta-feira"
-        ],
-        "answer": "Sexta-feira"
-      },
-      "reveal": "O laudo original tinha sido assinado na sexta, antes da revisão."
+      "phase": "interrogatorio",
+      "title": "Ordens da direção",
+      "when": "Domingo, 11h00",
+      "text": "O dono da pedreira disse que mandou a segurança cuidar da liberação, e que ela tinha ordens para liberar a operação na sexta, se o laudo permitisse.",
+      "timeline": [],
+      "clues": [
+        "d8"
+      ],
+      "debate": [
+        "Quem ganhava com a liberação da pedreira?",
+        "Uma ordem pode ser usada para encobrir um laudo?"
+      ],
+      "reveal": "A liberação dependia de um laudo de risco baixo, que ninguém tinha verificado."
     },
     {
       "number": 9,
+      "phase": "reviravolta",
+      "title": "A reunião com a prefeitura",
+      "when": "Domingo, 14h00",
+      "text": "A prefeitura confirma a reunião do dono da pedreira, mas não tem registro de quem saiu antes do fim.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos arquivos foram alterados no sistema?",
-        "options": [
-          "Dois",
-          "Cinco",
-          "Um"
-        ],
-        "answer": "Dois"
-      },
-      "reveal": "Foram alterados o laudo e o relatório que o acompanhava."
+      "debate": [
+        "Quem estava na reunião naquela tarde?",
+        "Quem poderia sair sem ser visto?"
+      ],
+      "reveal": "Ninguém se lembra de ter visto o dono sair antes das 17h30."
     },
     {
       "number": 10,
+      "phase": "reviravolta",
+      "title": "A ronda do talude",
+      "when": "Segunda, 9h00",
+      "text": "A ronda das 17h no talude norte foi conferida com o registro dos portões e das lanternas da segurança.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Em que sala ficava o arquivo técnico?",
-        "options": [
-          "Sala 2 do térreo",
-          "Sala 5 do subsolo",
-          "Sala de segurança"
-        ],
-        "answer": "Sala 2 do térreo"
-      },
-      "reveal": "O arquivo ficava perto da portaria, e só a engenharia tinha a chave."
+      "debate": [
+        "Quem fez a ronda naquele horário?",
+        "Uma ronda pode terminar fora do talude?"
+      ],
+      "reveal": "A ronda registrada não passou pela escada de serviço."
     },
     {
       "number": 11,
+      "phase": "reviravolta",
+      "title": "Os papéis do arquivo",
+      "when": "Segunda, 11h00",
+      "text": "A equipe conferiu quais papéis saíram do arquivo técnico na semana do laudo.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quem assinava os laudos da pedreira?",
-        "options": [
-          "O engenheiro responsável",
-          "O chefe de segurança",
-          "O diretor comercial"
-        ],
-        "answer": "O engenheiro responsável"
-      },
-      "reveal": "A assinatura digital era do engenheiro, guardada no computador da segurança."
+      "debate": [
+        "Quais papéis saíram do arquivo?",
+        "Quem registra a saída de um papel?"
+      ],
+      "reveal": "Um rolo de papel foi retirado do arquivo sem registro de devolução."
     },
     {
       "number": 12,
+      "phase": "reconstituicao",
+      "title": "A escada de serviço",
+      "when": "Segunda, 14h00",
+      "text": "A polícia refez o caminho da escada de serviço até o painel do britador, carregando um rolo de papel.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Que horas o britador foi desligado?",
-        "options": [
-          "17h",
-          "16h",
-          "18h30"
-        ],
-        "answer": "17h"
-      },
-      "reveal": "O britador parou às cinco para o último turno, e o painel ficou com o comando liberado."
+      "debate": [
+        "Quanto tempo leva da escada ao painel?",
+        "Quem sabia que a escada leva direto ao painel?"
+      ],
+      "reveal": "O trajeto leva dois minutos, e a escada fica fora da vista do operador."
     },
     {
       "number": 13,
+      "phase": "reconstituicao",
+      "title": "O talude refeito",
+      "when": "Terça, 9h00",
+      "text": "A perícia refez as medições do talude norte com o original encontrado, e o risco aparece como alto.",
+      "timeline": [],
       "clues": [],
-      "question": {
-        "text": "Quantos funcionários ainda estavam na pedreira às 17h30?",
-        "options": [
-          "Três",
-          "Nenhum",
-          "Dez"
-        ],
-        "answer": "Três"
-      },
-      "reveal": "Três funcionários da manutenção saíram depois da discussão."
+      "debate": [
+        "O talude estava em risco alto mesmo?",
+        "Quem sabia do risco?"
+      ],
+      "reveal": "O risco alto estava documentado no original, e o laudo de risco baixo não tinha base nas medições."
     },
     {
       "number": 14,
+      "phase": "reconstituicao",
+      "title": "O fim do expediente",
+      "when": "Terça, 11h00",
+      "text": "A reconstituição do fim do expediente mostra o engenheiro indo ao painel para conferir o laudo, e o encontro perto do britador.",
+      "timeline": [
+        {
+          "at": "2026-03-13T17:50",
+          "when": "Sexta, 17h50",
+          "what": "O engenheiro vai ao painel para conferir o laudo."
+        }
+      ],
       "clues": [],
-      "question": {
-        "text": "Qual foi o motivo principal?",
-        "options": [
-          "Laudo adulterado",
-          "Briga de equipe",
-          "Dívida com fornecedor"
-        ],
-        "answer": "Laudo adulterado"
-      },
-      "reveal": "Celso ganhava bônus pela liberação de frentes de lavra. Ramiro ia derrubar o laudo na sexta e impedir a liberação."
+      "debate": [
+        "O que o engenheiro foi conferir no painel?",
+        "Quem estava perto do britador às 17h50?"
+      ],
+      "reveal": "O caso se fecha na escada de serviço, no arquivo técnico e na marreta do painel."
     }
   ],
   "options": {
@@ -395,29 +482,36 @@
     "weapons": [
       "Marreta de aço",
       "Chave de tubo",
-      "Pá de concreto"
+      "Pá de concreto",
+      "Barra de ferro"
     ],
     "locations": [
       "Britador",
       "Arquivo técnico",
-      "Talude norte"
+      "Talude norte",
+      "Escada de serviço"
     ]
   },
   "killer": {
     "deathText": "Você leu o laudo original até o fim. O painel do britador acendeu, e a máquina começou a girar sozinha."
-  },
-  "scoring": {
-    "round": 10,
-    "culprit": 40,
-    "motive": 20,
-    "weapon": 20,
-    "location": 20
   },
   "solution": {
     "culprit": "s1",
     "motive": "Laudo adulterado",
     "weapon": "Marreta de aço",
     "location": "Britador",
-    "explanation": "Celso pegou o original no arquivo com o cartão da segurança e gerou a assinatura digital do laudo com risco baixo, usando o certificado do computador da segurança. Ramiro descobriu a adulteração ao final do expediente e foi confrontá-lo perto do britador. Celso o atingiu com a marreta de aço."
+    "explanation": "O chefe de segurança pegou o original no arquivo com o cartão da segurança e gerou a assinatura digital do laudo com risco baixo, usando o certificado do computador da segurança. O engenheiro descobriu a adulteração ao final do expediente e foi confrontá-lo perto do britador. O chefe de segurança o atingiu com a marreta de aço."
+  },
+  "closing": {
+    "debate": [
+      "Quem tinha acesso ao arquivo técnico e ao computador da segurança?",
+      "O laudo de risco baixo tinha base nas medições?"
+    ],
+    "recap": [
+      "A chave do arquivo técnico foi usada às 16h50, com o cartão da segurança.",
+      "O original, com risco alto, não estava no arquivo.",
+      "O certificado digital estava no computador da segurança.",
+      "O britador foi desligado às 17h30, e uma escada de serviço leva ao painel."
+    ]
   }
 }
