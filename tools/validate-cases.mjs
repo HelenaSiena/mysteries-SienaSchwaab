@@ -1,4 +1,4 @@
-// Valida todos os casos de cases/index.json contra o esquema v3.
+// Valida todos os casos de cases/index.json contra o esquema v5 (e aceita os v4 ainda não convertidos).
 // Uso: node tools/validate-cases.mjs
 import { readFileSync, existsSync } from 'node:fs';
 import { SCENE_TYPES } from '../js/scene.js';
@@ -10,8 +10,27 @@ const checkScene = (scene, where, problems) => {
 };
 
 const LEVELS = { easy: [3, 7], medium: [8, 15], hard: [16, 20], 'heavy-hard': [21, 25] };
+const PHASES = new Set(['descoberta', 'cena', 'testemunhas', 'laboratorio', 'interrogatorio', 'rastreamento', 'reviravolta', 'reconstituicao']);
 const index = JSON.parse(readFileSync('cases/index.json', 'utf8'));
 let failed = 0;
+
+function checkV5(c, problems) {
+  if (!c.intro?.scene) problems.push('falta intro.scene');
+  if (!c.victim?.name) problems.push('falta victim');
+  if (c.rounds[0].phase !== 'descoberta') problems.push('a etapa 1 precisa ser descoberta');
+  if (!c.rounds.slice(0, 2).some((r) => r.phase === 'cena' || r.report?.length >= 3)) problems.push('falta a perícia da cena (report) na etapa 1 ou 2');
+  c.suspects.forEach((s) => { ['name', 'role', 'bio', 'alibi', 'truth'].forEach((k) => { if (!s[k]) problems.push(`suspeito ${s.id}: falta ${k}`); }); });
+  const used = new Set(c.rounds.flatMap((r) => r.clues || []));
+  c.dossier.forEach((d) => {
+    if (!used.has(d.id)) problems.push(`pista ${d.id} não aparece em nenhuma etapa`);
+    if (d.type !== 'foto') return;
+    const scene = d.photo?.scene || c.intro?.scene;
+    checkScene(d.photo?.scene, `foto ${d.id}`, problems);
+    if (!d.photo) problems.push(`foto ${d.id}: falta photo`);
+    else if (!d.photo.scene && !d.photo.focus) problems.push(`foto ${d.id}: precisa de focus ou scene`);
+    if (d.photo?.focus && !scene?.items?.some((it) => it.id === d.photo.focus)) problems.push(`foto ${d.id}: focus "${d.photo.focus}" não existe na cena`);
+  });
+}
 
 for (const entry of index.cases) {
   const problems = [];
@@ -33,7 +52,15 @@ for (const entry of index.cases) {
     c.rounds.forEach((r, i) => {
       if (r.number !== i + 1) problems.push(`rodada ${i + 1} com number ${r.number}`);
       (r.clues || []).forEach((x) => { if (!ids.has(x)) problems.push(`rodada ${r.number}: pista ${x} não existe`); });
-      if (!r.question?.options?.includes(r.question?.answer)) problems.push(`rodada ${r.number}: answer fora de options`);
+      if (c.schema >= 5) {
+        if (r.question) problems.push(`etapa ${r.number}: question não existe mais no esquema 5`);
+        if (!PHASES.has(r.phase)) problems.push(`etapa ${r.number}: phase inválida "${r.phase}"`);
+        ['title', 'when', 'text'].forEach((k) => { if (!r[k]) problems.push(`etapa ${r.number}: falta ${k}`); });
+        if (!Array.isArray(r.debate) || r.debate.length < 2) problems.push(`etapa ${r.number}: debate precisa de 2 ou 3 perguntas`);
+        if (r.phase === 'cena' && !(r.report?.length >= 3)) problems.push(`etapa ${r.number}: cena sem report completo`);
+        (r.report || []).forEach((x) => { if (!x.label || !x.text) problems.push(`etapa ${r.number}: item de report incompleto`); });
+        (r.timeline || []).forEach((t) => { if (!t.when || !t.what || Number.isNaN(Date.parse(t.at))) problems.push(`etapa ${r.number}: item de timeline incompleto ou com at inválido`); });
+      } else if (!r.question?.options?.includes(r.question?.answer)) problems.push(`rodada ${r.number}: answer fora de options`);
       if (!r.reveal) problems.push(`rodada ${r.number}: falta reveal`);
     });
     (c.dossier || []).forEach((d) => {
@@ -41,6 +68,7 @@ for (const entry of index.cases) {
       checkScene(d.scene, `pista ${d.id}`, problems);
     });
     checkScene(c.intro?.scene, 'introdução', problems);
+    if (c.schema >= 5) checkV5(c, problems);
   }
   const s = c.solution || {};
   if (!(c.suspects || []).some((x) => x.id === s.culprit)) problems.push('culpado fora de suspects');

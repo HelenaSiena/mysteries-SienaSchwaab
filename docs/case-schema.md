@@ -3,53 +3,76 @@
 Cada história é um arquivo JSON em `cases/` e uma entrada em `cases/index.json`.
 Use este formato exato para o app conseguir ler o caso.
 
-**Versão do esquema: 4** (níveis, introdução longa, descobertas por rodada, modo assassino e mapa da cena `scene`, desenhado pelo app).
+**Versão do esquema: 5.** O que mudou em relação à 4: as rodadas viraram **etapas de uma investigação**, com hora, narrativa, relatório e linha do tempo; saiu a pergunta de múltipla escolha; em toda etapa cada jogador aponta um suspeito; a cena virou **fotografia pericial**, gerada a partir de `scene`.
+
+## Como se joga
+1. Um jogador convoca o outro para um caso. A partida só começa quando o outro aceita.
+2. **Introdução**: quem era a vítima, o lugar e o chamado à polícia.
+3. **Etapas**: cada uma traz a narrativa, as pistas novas e perguntas para **debater em voz alta**. Depois, em segredo, cada um aponta quem acha que é o culpado (sempre todos os suspeitos como opções). Dá para corrigir o palpite até os dois confirmarem a próxima etapa.
+4. A **descoberta** (`reveal`) aparece no começo da etapa seguinte, quando ninguém mais pode mudar o palpite.
+5. **Fechamento**: culpado, motivo, arma e local.
+6. **Veredito**: a verdade, os pontos e o vencedor.
+
+O app não diz se um palpite está certo durante a partida. Os textos também não podem dizer.
+
+### Pontos (calculados pelo app, não vão no arquivo)
+- Investigação: até 100, divididos igualmente entre as etapas. Quem aponta o culpado mais vezes, e mais cedo, soma mais.
+- Fechamento: até 100 (culpado 40, motivo 20, arma 20, local 20).
 
 ## Níveis
-| `level`      | Nome no app | Rodadas | Pistas e pegadinhas |
-|--------------|-------------|---------|---------------------|
-| `easy`       | Easy        | 3 a 7   | Poucas pegadinhas, culpado dedutível com atenção. Bom para jogar rápido. |
-| `medium`     | Medium      | 8 a 15  | Um falso culpado forte e pelo menos duas pegadinhas. |
-| `hard`       | Hard        | 16 a 20 | Vários falsos culpados, depoimentos que se contradizem, pistas que só fazem sentido juntas. |
-| `heavy-hard` | Heavy Hard  | 21 a 25 | Tudo do Hard, mais reviravoltas tardias e pelo menos uma pista plantada pelo culpado. |
+| `level`      | Etapas  | Suspeitos | Dificuldade |
+|--------------|---------|-----------|-------------|
+| `easy`       | 3 a 7   | 4         | Dá para deduzir com atenção. Um falso culpado. |
+| `medium`     | 8 a 15  | 4 a 5     | Um falso culpado forte e duas pegadinhas. |
+| `hard`       | 16 a 20 | 5 a 6     | Vários falsos culpados e depoimentos que se contradizem. |
+| `heavy-hard` | 21 a 25 | 6 a 8     | Tudo do Hard, com reviravoltas tardias e uma pista plantada. |
 
-O app mostra o nível e o número de rodadas na lista de casos.
+## A linha da investigação
+Conte como numa série policial ou num caso real, em ordem cronológica. As fases (`phase`):
 
-## Ordem de uma partida
-1. **Introdução** (`intro.text`): conta a história de verdade, em detalhes. Quem era a vítima (idade, profissão, há quanto tempo fazia o que fazia, com quem convivia), o lugar, o que aconteceu naquele dia, como e por quem a cena foi encontrada, o que a polícia sabe no começo. **Não diga quantos suspeitos existem.** Vários parágrafos, separados por linha em branco (`\n\n`).
-2. **Rodadas**: em ordem. Cada rodada libera as pistas de `clues` e faz uma pergunta. Os dois respondem em sigilo. Quando os dois respondem, o app mostra a **descoberta** da rodada (`reveal`): um detalhe novo sobre o crime. A próxima rodada só abre depois disso.
-3. **Acusação final**: culpado, motivo, arma e local.
-4. **Revelação**: a solução e o placar.
+| `phase`          | O que acontece |
+|------------------|----------------|
+| `descoberta`     | Quem achou o corpo, o chamado, quem estava lá quando a polícia chegou. |
+| `cena`           | Perícia no local. Obrigatório ter `report` com posição do corpo, roupas, ferimentos, objetos e ambiente. |
+| `testemunhas`    | Vizinhos, colegas, quem viu ou ouviu algo. |
+| `laboratorio`    | Autópsia, digitais, DNA, toxicologia, perícia de celular. |
+| `interrogatorio` | Suspeitos na delegacia, álibis confrontados. |
+| `rastreamento`   | Câmeras, extratos, ligações, deslocamentos. |
+| `reviravolta`    | Algo muda a leitura do caso. |
+| `reconstituicao` | A noite do crime refeita passo a passo. |
 
-Os jogadores podem selecionar e salvar trechos de qualquer texto (introdução, pistas, descobertas).
+A etapa 1 é sempre `descoberta`. A `cena` vem na 1 ou na 2. Casos longos repetem fases.
 
-## Modo assassino (opcional, escolhido no início da partida)
-Cada resposta errada numa rodada aumenta o perigo de quem errou. Ao chegar ao limite do nível (Easy 2, Medium 3, Hard 4, Heavy Hard 5 erros), o assassino mata o jogador, que para de responder. Se os dois morrerem, o assassino vence.
-O caso pode trazer `killer.deathText`, o texto mostrado quando alguém morre (sem revelar o nome do culpado).
-
-## Regras gerais
-- Pistas pouco óbvias, de acordo com o nível.
-- 4 a 8 suspeitos, conforme o nível.
-- Uma pergunta por rodada; `answer` tem que estar exatamente em `options`. As perguntas variam: a arma, a hora da morte, quem mentiu, o que sumiu, de onde veio um objeto, quem tinha a chave.
-- `reveal` de uma rodada não pode entregar a resposta da pergunta dessa mesma rodada para quem ainda não respondeu (ela só aparece depois que os dois responderam, mas não deve entregar respostas de rodadas futuras).
-- A solução tem que ser única e coerente com as pistas e descobertas.
-- Português do Brasil. Sem imagens geradas por IA. Para ilustrar, use `scene` (mapa desenhado pelo app). Não escreva SVG à mão: gasta muito mais do plano.
-- Não repetir premissa, culpado, motivo ou arma de casos anteriores (veja `cases/index.json`).
+## Regras de escrita
+- **Nada de interpretação de texto.** A resposta nunca está escrita numa pista. O jogador cruza informações: um horário que não fecha, um objeto fora do lugar, alguém que sabe o que não devia.
+- **O culpado tem que ser defensável desde cedo, mas nunca óbvio.** Em cada etapa, pelo menos dois suspeitos precisam continuar plausíveis; só o conjunto final fecha em um.
+- Pistas e descobertas trazem fatos, não conclusões ("a trava foi forçada por dentro", e não "logo, foi alguém da casa").
+- `debate`: 2 ou 3 perguntas **abertas**, sem resposta certa, que façam os dois discordarem ("Quem ganha se a porta parecer arrombada?").
+- Toda pista plantada para enganar precisa ter explicação no final (`suspects[].truth`).
+- **Não diga quantos suspeitos existem** na introdução.
+- Não repetir premissa, culpado, motivo ou arma de casos anteriores.
+- Violência descrita com sobriedade, como num laudo. Português do Brasil.
 
 ## Campos
 ```json
 {
   "id": "easy-001",
-  "schema": 4,
+  "schema": 5,
   "level": "easy",
   "title": "Título do caso",
-  "synopsis": "Uma frase, sem entregar a solução e sem número de suspeitos.",
+  "synopsis": "Uma frase, sem entregar a solução.",
+  "victim": { "name": "Nome", "age": 64, "role": "Dono do mercado" },
   "intro": {
-    "text": "Parágrafo 1...\n\nParágrafo 2...\n\nParágrafo 3...",
-    "scene": { "...": "mapa opcional da cena, ver abaixo" }
+    "text": "Vários parágrafos separados por linha em branco (\n\n).",
+    "scene": { "...": "cena principal, ver abaixo" }
   },
   "suspects": [
-    { "id": "s1", "name": "Nome", "role": "Papel", "alibi": "O que diz ter feito." }
+    {
+      "id": "s1", "name": "Nome", "age": 41, "role": "Relação com a vítima",
+      "bio": "Quem é, em 1 ou 2 frases.",
+      "alibi": "O que diz ter feito.",
+      "truth": "O que essa pessoa fazia de verdade e por que parecia (ou era) culpada. Só aparece no veredito."
+    }
   ],
   "dossier": [
     {
@@ -57,58 +80,54 @@ O caso pode trazer `killer.deathText`, o texto mostrado quando alguém morre (se
       "type": "documento | depoimento | foto | relatorio",
       "title": "Título",
       "body": "Texto da pista.",
-      "caption": "Legenda (opcional; obrigatória para foto)",
-      "scene": { "...": "mapa da cena (opcional), ver abaixo" }
+      "caption": "Legenda da foto (só para foto)",
+      "photo": { "focus": "faca" }
     }
   ],
   "rounds": [
     {
       "number": 1,
+      "phase": "descoberta",
+      "title": "O vapor na porta dos fundos",
+      "when": "Quinta-feira, 21h10",
+      "text": "Narrativa da etapa, 2 a 4 parágrafos.",
+      "report": [
+        { "label": "Posição do corpo", "text": "..." },
+        { "label": "Roupas", "text": "..." }
+      ],
+      "timeline": [
+        { "at": "2026-03-12T19:00", "when": "Quinta, 19h00", "what": "O mercado fecha as portas." }
+      ],
       "clues": ["d1", "d2"],
-      "question": {
-        "text": "Pergunta da rodada?",
-        "options": ["Opção A", "Opção B", "Opção C"],
-        "answer": "Opção B"
-      },
-      "reveal": "O que vocês descobrem depois que os dois respondem."
+      "debate": ["Pergunta aberta?", "Outra pergunta aberta?"],
+      "reveal": "Fato novo, mostrado no começo da próxima etapa."
     }
   ],
-  "options": {
-    "motives": ["..."],
-    "weapons": ["..."],
-    "locations": ["..."]
-  },
+  "options": { "motives": ["..."], "weapons": ["..."], "locations": ["..."] },
   "killer": { "deathText": "Texto da morte do jogador, sem nomear o culpado." },
-  "scoring": { "round": 10, "culprit": 40, "motive": 20, "weapon": 20, "location": 20 },
   "solution": {
     "culprit": "s1",
     "motive": "Um dos itens de options.motives",
     "weapon": "Um dos itens de options.weapons",
     "location": "Um dos itens de options.locations",
-    "explanation": "Explicação, lida ao final."
+    "explanation": "A reconstituição completa, em ordem, citando as pistas que provam."
   }
 }
 ```
 
-## Entrada em `cases/index.json`
-```json
-{ "id": "easy-001", "title": "Título", "file": "easy-001.json", "level": "easy", "rounds": 5 }
-```
-`rounds` é o número de itens de `rounds` no arquivo do caso.
+- `report` é opcional fora da fase `cena`.
+- `timeline`: só o que os investigadores **já sabem** naquela etapa. O app junta tudo e ordena por `at`. Mentira de suspeito entra como declaração ("Beto diz que entrou no cinema").
+- `options`: 4 itens em cada lista.
 
-## Checklist antes de salvar o caso
-1. `id` novo, igual ao nome do arquivo, no padrão `<nível>-<número>` (ex.: `medium-004`).
-2. `level` válido e número de rodadas dentro da faixa do nível.
-3. `intro.text` detalhado e sem número de suspeitos.
-4. Todo id em `rounds[].clues` existe em `dossier`; toda rodada tem `reveal`.
-5. Rodadas numeradas de 1 em diante, sem pulos; todo `answer` está em `options`.
-6. `solution.culprit` existe em `suspects`; motivo, arma e local existem em `options`.
-7. Todo caso tem pelo menos um mapa `scene` (na pista da cena do crime ou em `intro.scene`), com tipos válidos e legendas.
-8. Entrada em `cases/index.json` com `level` e `rounds`.
-9. Validar com `node tools/validate-cases.mjs`.
+## Fotos (`scene` e `photo`)
+O app não usa mais o mapa. A ferramenta `tools/render-photos.py` lê `scene` e gera uma fotografia pericial em preto e branco para cada caso. **Você só descreve a cena; quem gera as fotos é a thread do app.**
 
-## Mapa da cena (`scene`)
-O app desenha um mapa visto de cima, no estilo de RPG, com legendas numeradas. Você só descreve o cômodo e o que há nele. Cada casa do mapa é um quadrado; `x` e `y` contam a partir do canto superior esquerdo do cômodo.
+- A foto da introdução sai de `intro.scene`. Cada item com `label` ganha uma placa numerada na foto e uma linha na legenda.
+- Uma pista `foto` usa `photo.focus`, com o `id` de um item da cena principal (foto de perto), ou `photo.scene`, com uma cena própria (outro lugar), que pode vir junto com `focus`.
+- Dê `id` aos itens que terão foto de perto.
+- Pelo menos uma pista `foto` a cada três etapas.
+- De 6 a 12 itens e de 3 a 8 legendas. Deixe espaço entre os itens. O que fica **sobre** outro (faca na mesa) usa as mesmas coordenadas do móvel.
+- O corpo aparece coberto por um lençol. Posição e roupas ficam no `report`.
 
 ```json
 "scene": {
@@ -137,4 +156,17 @@ O app desenha um mapa visto de cima, no estilo de RPG, com legendas numeradas. V
 
 Tipos disponíveis: `table`, `desk`, `chair`, `sofa`, `bed`, `shelf`, `rack` (suporte de ferramentas com uma vaga vazia), `rug`, `plant`, `tree`, `lamp`, `candle`, `body`, `blood`, `spill`, `knife`, `gun`, `glass`, `bottle`, `clock`, `safe`, `box`, `bag`, `paper`, `phone`, `key`, `stairs`, `bathtub`, `counter`, `stove`, `fridge`, `tv`, `piano`, `easel`, `canvas`, `car`, `marker` (cone amarelo de evidência), `door`, `window`, `footprints`.
 
-Mantenha de 6 a 15 itens e de 5 a 12 legendas. A legenda deve dizer o que é, sem entregar a solução.
+
+## Entrada em `cases/index.json`
+```json
+{ "id": "easy-001", "title": "Título", "file": "easy-001.json", "level": "easy", "rounds": 5, "schema": 5, "synopsis": "A mesma frase do caso." }
+```
+
+## Checklist
+1. `id` igual ao nome do arquivo; `level` e número de etapas dentro da faixa.
+2. Etapa 1 é `descoberta`; existe uma etapa `cena` com `report`, na 1 ou na 2.
+3. Toda etapa tem `phase`, `title`, `when`, `text`, `debate` e `reveal`; não existe `question`.
+4. Todo id de `clues` existe, e toda pista aparece em alguma etapa.
+5. Solução dentro de `options` e culpado em `suspects`; todo suspeito tem `truth`.
+6. Nenhum texto antes do veredito afirma quem é o culpado.
+7. `node tools/validate-cases.mjs` sem erros.
